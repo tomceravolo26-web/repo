@@ -1,0 +1,56 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 26.016,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 5.857,
+   "text": "Três de cada quatro sacas de café que o Brasil exportou em dois mil e vinte e quatro eram de arábica."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.707,
+   "end": 9.355,
+   "text": "Foram quase trinta e sete milhões de sacas."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 9.675,
+   "end": 10.683,
+   "text": "Um recorde."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 11.533,
+   "end": 15.093,
+   "text": "Com o dólar alto, vender lá fora pagava melhor do que vender aqui."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 15.943,
+   "end": 19.929,
+   "text": "Resultado: mais café saindo do país e menos sobrando pro mercado interno."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 20.779,
+   "end": 22.962,
+   "text": "E o preço da sua xícara subiu junto."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 23.282,
+   "end": 25.166,
+   "text": "O resto da história está no canal."
+  }
+ ]
+}

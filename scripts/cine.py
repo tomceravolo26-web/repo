@@ -175,7 +175,11 @@ class Scene:
             if rot:
                 r = math.radians(rot * p); dx, dy = sx - CX, sy - CY
                 sx, sy = CX + dx * math.cos(r) - dy * math.sin(r), CY + dx * math.sin(r) + dy * math.cos(r)
-            M = affine(sx, sy, w, h, sc * zl, lrot + rot * p, sx_)
+            ks = 1.0
+            sf = self.s.get("safe")   # Shorts: encolhe e reposiciona o conteúdo para a zona segura das 3 redes (fundos com "full" ficam de fora)
+            if sf and not L.get("full"):
+                ks, wx, wy, tx, ty = sf; sx = tx + (sx - wx) * ks; sy = ty + (sy - wy) * ks
+            M = affine(sx, sy, w, h, sc * zl * ks, lrot + rot * p, sx_)
             out = composite(out, prem, alpha, M, L.get("blend", "normal"), op)
         # pós-produção
         if self.tintM is not None: out = cv2.transform(out, self.tintM)

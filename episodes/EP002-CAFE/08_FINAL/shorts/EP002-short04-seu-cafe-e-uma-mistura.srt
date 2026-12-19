@@ -1,0 +1,76 @@
+1
+00:00:00,250 --> 00:00:02,211
+O café do seu pacote provavelmente
+
+2
+00:00:02,211 --> 00:00:03,365
+não é de um grão só.
+
+3
+00:00:03,685 --> 00:00:04,599
+É uma mistura.
+
+4
+00:00:05,448 --> 00:00:07,257
+Existem dois tipos principais:
+
+5
+00:00:07,257 --> 00:00:08,583
+o arábica, mais suave,
+
+6
+00:00:08,583 --> 00:00:09,969
+e o conilon, mais forte
+
+7
+00:00:09,969 --> 00:00:10,813
+e mais barato.
+
+8
+00:00:11,663 --> 00:00:12,890
+A indústria combina os
+
+9
+00:00:12,890 --> 00:00:14,340
+dois, e ajusta a proporção
+
+10
+00:00:14,340 --> 00:00:15,679
+conforme o preço de cada
+
+11
+00:00:15,679 --> 00:00:15,846
+um.
+
+12
+00:00:16,696 --> 00:00:18,125
+Quando o arábica dispara,
+
+13
+00:00:18,125 --> 00:00:19,324
+entra mais conilon na
+
+14
+00:00:19,324 --> 00:00:19,782
+receita.
+
+15
+00:00:20,632 --> 00:00:21,895
+Por isso, a receita do
+
+16
+00:00:21,895 --> 00:00:23,216
+mesmo pacote pode mudar
+
+17
+00:00:23,216 --> 00:00:24,364
+de um ano pro outro.
+
+18
+00:00:24,684 --> 00:00:25,882
+O caminho completo do
+
+19
+00:00:25,882 --> 00:00:26,966
+grão está no canal.
+

@@ -1,0 +1,63 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 25.974,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 4.122,
+   "text": "O preço do café que você toma hoje começou a ser decidido numa flor."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.972,
+   "end": 6.926,
+   "text": "O cafeeiro é uma planta perene."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.246,
+   "end": 9.059,
+   "text": "Ele não é replantado todo ano."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 9.909,
+   "end": 14.12,
+   "text": "Se o calor e a seca atrapalham a florada, quem sente é a colheita seguinte."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 14.97,
+   "end": 18.082,
+   "text": "Por isso, um problema no clima demora a aparecer no preço,"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 18.782,
+   "end": 20.553,
+   "text": "e demora a sair dele também."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 21.403,
+   "end": 23.795,
+   "text": "Quer ver o caminho todo, do pé até a xícara?"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 24.115,
+   "end": 25.124,
+   "text": "Está no canal."
+  }
+ ]
+}

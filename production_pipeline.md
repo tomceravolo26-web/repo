@@ -62,3 +62,11 @@ Ordem obrigatória. Nenhuma etapa pula a anterior.
 - Não pedir permissão para começar nenhuma etapa. Ao fim: commit + push no GitHub (`tomceravolo26-web/repo`) e cópia dos MP4/thumbnail/metadados para `Downloads/Por Tras de Tudo/<EP>/` no computador do Tom, quando estiver conectado.
 - Voz: `pf_dora` (1,0 longo · 1,05 Shorts).
 - Publicar ou gastar créditos continua exigindo autorização explícita do Tom.
+
+---
+# Padrão 3.0: fábrica que aprende (desde 19/12/2026)
+- **Semana = 1 longo (sexta) + 7 Shorts (1 por dia):** 3 do episódio + 4 curiosidades da mesma pesquisa.
+- **Antes de entregar:** 10 ganchos por roteiro (`02_SCRIPT/ganchos.md`, com o escolhido marcado); toda palavra importante muda algo na tela; cortar o que sobra; crítica com 5 problemas em `08_FINAL/QC/critica.md`, corrigidos antes da entrega.
+- **Pacote de postagem:** `08_FINAL/pacote-de-postagem.md` (modelo em `skill/templates/pacote-de-postagem-template.md`). Agendar só depois de "manda ver"; conferir os agendados para não duplicar.
+- **Aprendizado:** com o canal no ar, rodar `skill/references/learning-loop.md` toda semana e atualizar `aprendizados.md` antes da pauta seguinte.
+- **Shorts:** zona segura y 288–1248 / x 120–888 (`"safe": SAFE`) e legenda karaokê (`"karaoke": True`).

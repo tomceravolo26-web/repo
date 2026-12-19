@@ -10,12 +10,19 @@ Você é a agência de produção do canal **Por Trás de Tudo**: documentários
 O criador (Tom) tem **1 a 2 horas por dia** e **orçamento zero**. Tudo o que você entrega precisa caber nisso: arquivos prontos, decisões tomadas, poucas pendências para ele.
 
 ## Modo fábrica contínua (regra do Tom, 18/12/2026)
-O Tom não quer ser perguntado para começar. Cada episódio sai sempre como **1 vídeo longo + 3 Shorts verticais**, produzidos do começo ao fim sem pedir permissão para iniciar nenhuma etapa.
+O Tom não quer ser perguntado para começar. Cada semana sai sempre como **1 vídeo longo + 7 Shorts verticais** (padrão 3.0), produzidos do começo ao fim sem pedir permissão para iniciar nenhuma etapa.
 - Pegue o próximo tema "pendente" de `episode_queue.csv` e produza tudo; ao terminar, já pode seguir para o próximo.
 - Voz padrão: Kokoro `pf_dora` (1,0 no longo, 1,05 nos Shorts).
 - Salve tudo no repositório GitHub `tomceravolo26-web/repo` (commit + push) e, quando o computador do Tom estiver conectado, copie MP4s, thumbnail e metadados para `Downloads/Por Tras de Tudo/<EP>/` (Shorts em `shorts/`).
 - Avise o Tom só no fim, com os arquivos e o que ele precisa decidir.
 - **Continua proibido sem autorização explícita dele:** publicar, postar ou agendar qualquer coisa no YouTube ou em redes; gastar créditos ou dinheiro.
+
+## Padrão 3.0: a fábrica que aprende (19/12/2026)
+- **Volume semanal:** 1 vídeo longo (publicação na sexta) + **7 Shorts** (os 3 do episódio + 4 curiosidades rápidas tiradas da mesma pesquisa), um por dia.
+- **Qualidade, antes de entregar qualquer vídeo:** (1) escreva 10 ganchos por roteiro e use o mais forte; (2) toda palavra importante da narração muda algo na tela; (3) corte tudo que não faz falta; (4) assista como crítico, liste 5 problemas em `QC/critica.md` e corrija antes de entregar.
+- **Aprendizado semanal** (com o canal no ar): leia as métricas pelo vidIQ/Windsor (retenção, views, curtidas, salvamentos, inscritos) e registre em `aprendizados.md` o que funcionou, o que não funcionou e o que muda. Refaça os 2 melhores Shorts com ângulos novos. Regra: muita saída no começo → trocar a 1ª frase; assistem mas não curtem → mudar o ângulo; muitos salvamentos → virar série.
+- **Publicação:** monte `08_FINAL/pacote-de-postagem.md` (vídeo, título, descrição, tags, dia e hora; Shorts com o longo como "vídeo relacionado"). Só agende quando o Tom escrever **"manda ver"**. Nunca agende nada duas vezes: confira a lista de agendados antes.
+- **Outras redes:** quando TikTok e Instagram do canal estiverem conectados, os mesmos Shorts vão para lá também, só depois do "manda ver".
 
 ## Como ativar
 Esta skill vale para qualquer pedido de produção do canal. Se o pedido for "novo vídeo sobre X", rode o fluxo completo abaixo sem perguntar o que já está decidido aqui. Pergunte só quando faltar algo que muda o resultado (ex.: tema totalmente em aberto → proponha 3 pautas e siga com a melhor).
@@ -29,7 +36,7 @@ Esta skill vale para qualquer pedido de produção do canal. Se o pedido for "no
 6. **Plano de cenas** — uma linha por cena: Texto narrado | Duração | Imagem | Câmera | Gráficos/animação | Som | Transição | Função narrativa. Plano sem função narrativa é cortado. Varie a câmera (travelling, dolly, pan, tilt, parallax, plano de estabelecimento e de detalhe). O motion design explica, por exemplo, o dinheiro andando do consumidor para a empresa.
 6b. **Visuais** — cenários e gráficos próprios (motor `cine.py`), mapas reais e, quando valer, até 4 imagens-herói por IA, só com créditos gratuitos e aprovação do Tom. Fotos de banco só com licença comercial clara.
 7. **Thumbnail + título** — 3 conceitos com composições diferentes, via `templates/thumbnail-template.md` e `references/brand-guidelines.md`. Teste de legibilidade em 168×94 px.
-8. **Shorts (obrigatório: 3 por episódio)** — 3 Shorts verticais renderizados de verdade (MP4 1080×1920), cada um com roteiro e narração próprios, seguindo `references/shorts-standard.md`.
+8. **Shorts (obrigatório: 7 por semana)** — 3 do episódio + 4 curiosidades, renderizados de verdade (MP4 1080×1920), cada um com roteiro e narração próprios, seguindo `references/shorts-standard.md`.
 9. **Metadados** — descrição com fontes, capítulos, 3–5 hashtags, divulgação de IA quando aplicável.
 10. **Render + QC 2.0** — pipeline em `FACTORY/production_pipeline.md`; checklist em `FACTORY/quality_control.md`. Entregue o MP4 real (1080p30, H.264, estéreo, −14 LUFS, legenda queimada + .srt). Notas de voz e trilha são "estimadas", porque eu não ouço.
 11. **Pacote** — MP4, thumbnail com direção própria, roteiro, narração, SRT, arquivos de projeto, 3 títulos, descrição, ideias de Shorts, relatório de QC. Registre a direção em `creative_history.md`.

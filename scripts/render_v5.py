@@ -146,7 +146,17 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
                  f"Style: D,{STYLE['font']},{STYLE['size']},{STYLE['primary']},{STYLE['primary']},{STYLE['outline']},{STYLE.get('back','&H96000000')},{STYLE.get('bold',0)},0,0,0,100,100,{STYLE.get('spacing',0.5)},0,{STYLE.get('border_style',1)},{STYLE.get('outline_w',1.6)},{STYLE.get('shadow',2.5)},{STYLE.get('align',2)},{STYLE.get('margin_lr',160)},{STYLE.get('margin_lr',160)},{STYLE['margin_v']},1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
         hl = STYLE["keywords"]
         for a, b, c in subs:
-            t_ = re.sub(hl, lambda m: "{\\c" + STYLE["accent"] + "&}" + m.group(1) + "{\\c" + STYLE["primary"] + "&}", c, flags=re.I)
+            if STYLE.get("karaoke"):   # palavra falada acende na hora (tempo estimado por caractere dentro do bloco)
+                ws = c.split(); tot = sum(len(w) + 1 for w in ws); acc = 0.0; parts = []
+                for w in ws:
+                    d = (b - a) * (len(w) + 1) / tot; t0, t1 = int(acc * 1000), int((acc + d) * 1000); acc += d
+                    if re.fullmatch(hl, w.strip(".,!?:;"), flags=re.I) or re.search(hl, w, flags=re.I):
+                        parts.append("{\\c" + STYLE["accent"] + "&}" + w + "{\\c" + STYLE["primary"] + "&}")
+                    else:
+                        parts.append("{\\t(" + f"{t0},{t0 + 1}" + ",\\c" + STYLE.get("active", STYLE["accent"]) + "&)\\t(" + f"{t1},{t1 + 1}" + ",\\c" + STYLE["primary"] + "&)}" + w + "{\\c" + STYLE["primary"] + "&}")
+                t_ = " ".join(parts)
+            else:
+                t_ = re.sub(hl, lambda m: "{\\c" + STYLE["accent"] + "&}" + m.group(1) + "{\\c" + STYLE["primary"] + "&}", c, flags=re.I)
             fh.write(f"Dialogue: 0,{tass(a)},{tass(b)},D,,0,0,0,,{{\\fad(90,60)\\blur0.6}}{t_}\n")
     sh(["ffmpeg", "-y", "-v", "error", "-i", f"{work}/video.mp4", "-i", f"{work}/audio.m4a", "-vf", f"ass={ass}", "-map", "0:v", "-map", "1:a",
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-movflags", "+faststart", "-t", f"{total:.3f}", outbase + ".mp4"])

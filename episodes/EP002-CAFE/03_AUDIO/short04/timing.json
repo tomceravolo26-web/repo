@@ -1,0 +1,56 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 27.816,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.365,
+   "text": "O café do seu pacote provavelmente não é de um grão só."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.685,
+   "end": 4.599,
+   "text": "É uma mistura."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.449,
+   "end": 10.813,
+   "text": "Existem dois tipos principais: o arábica, mais suave, e o conilon, mais forte e mais barato."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 11.663,
+   "end": 15.847,
+   "text": "A indústria combina os dois, e ajusta a proporção conforme o preço de cada um."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 16.697,
+   "end": 19.782,
+   "text": "Quando o arábica dispara, entra mais conilon na receita."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 20.632,
+   "end": 24.365,
+   "text": "Por isso, a receita do mesmo pacote pode mudar de um ano pro outro."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 24.685,
+   "end": 26.966,
+   "text": "O caminho completo do grão está no canal."
+  }
+ ]
+}

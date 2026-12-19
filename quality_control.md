@@ -39,3 +39,11 @@ A nota é honesta: quando uma limitação técnica impede chegar a 8, isso é re
 **Exportação**: 1920×1080, 30 fps, H.264, estéreo, sem quadro preto ou congelado (blackdetect/freezedetect), duração igual à da narração ±1 s.
 **Direitos**: sem marca registrada desenhada, sem material de terceiros, música e SFX próprios ou da Biblioteca do YouTube.
 **Limites declarados**: nota da narração e da trilha marcadas como "estimada" (não consigo ouvir).
+
+---
+# QC 3.0: passe do crítico (obrigatório)
+Antes de entregar, assista ao vídeo (folha de contato + quadros nos cortes) como um crítico exigente e escreva `QC/critica.md` com **5 problemas concretos** (tempo, o que está errado, como corrigir). Corrija e registre o que mudou. Também conferir:
+- 1º quadro e 1ª frase: o gancho está ali? Foi o melhor dos 10?
+- Cada palavra importante da narração muda algo na tela (número, ícone, corte, destaque)?
+- Algum trecho pode sair sem perder o sentido? Se pode, sai.
+- Shorts: nada de texto fora de y 288–1248 / x 120–888.

@@ -1,0 +1,63 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 30.143,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.226,
+   "text": "O Brasil deve colher a maior safra de café da história."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.076,
+   "end": 8.277,
+   "text": "A Conab estima sessenta e seis milhões de sacas em dois mil e vinte e seis."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.597,
+   "end": 11.246,
+   "text": "São dezessete por cento a mais que no ano anterior."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 12.096,
+   "end": 16.104,
+   "text": "O recorde anterior era de dois mil e vinte, com sessenta e três milhões."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 16.954,
+   "end": 22.289,
+   "text": "São cerca de quarenta e quatro milhões de sacas de arábica e vinte e dois milhões de conilon."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 23.139,
+   "end": 25.559,
+   "text": "É essa safra que está fazendo o preço cair."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 25.879,
+   "end": 26.813,
+   "text": "Mas devagar."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 27.133,
+   "end": 29.293,
+   "text": "Entenda no vídeo completo do canal."
+  }
+ ]
+}
