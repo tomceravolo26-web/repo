@@ -1,0 +1,63 @@
+{
+ "voice": "pm_alex",
+ "speed": 0.95,
+ "total": 38.519,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 4.747,
+   "text": "O Méc Dónalds que você frequenta no Brasil não é operado pelo Méc Dónalds."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.597,
+   "end": 11.621,
+   "text": "Quem cuida das lojas daqui é a Arcos Dorados, a maior franqueada independente da marca no mundo."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 12.471,
+   "end": 19.835,
+   "text": "Ela tem o direito exclusivo de operar e franquear a marca em vinte e um países e territórios da América Latina e do Caribe."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.155,
+   "end": 23.202,
+   "text": "São mais de dois mil e quinhentos restaurantes."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.052,
+   "end": 26.802,
+   "text": "E, como todo franqueado, ela paga róialtis."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 27.122,
+   "end": 32.763,
+   "text": "Só em dois mil e vinte e cinco, foram cerca de duzentos e setenta e três milhões de dólares."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.613,
+   "end": 35.072,
+   "text": "A marca é americana."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 35.392,
+   "end": 37.669,
+   "text": "A operação aqui é de outra empresa."
+  }
+ ]
+}

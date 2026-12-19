@@ -1,0 +1,426 @@
+[
+ {
+  "id": "01-cidade",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "fadeblack",
+  "why": "abre na experiência comum: a loja iluminada à noite",
+  "_t0": 0.0,
+  "dur": 4.307
+ },
+ {
+  "id": "02-caixa",
+  "start": [
+   0,
+   1
+  ],
+  "trans": "hblur",
+  "why": "aproxima no visor: o dinheiro do lanche",
+  "_t0": 4.307,
+  "dur": 5.927999999999999
+ },
+ {
+  "id": "03-grafico-vendas",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "smoothleft",
+  "why": "o paradoxo em dado: barras crescem enquanto o número é dito",
+  "_t0": 10.235,
+  "dur": 11.247
+ },
+ {
+  "id": "04-lucro",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "contador do lucro e a pergunta como golpe",
+  "_t0": 21.482,
+  "dur": 5.178000000000001
+ },
+ {
+  "id": "05-relatorio",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "fadeblack",
+  "why": "investigação: a câmera desce do título até a linha do aluguel",
+  "_t0": 26.66,
+  "dur": 6.4090000000000025
+ },
+ {
+  "id": "06-batata-chao",
+  "start": [
+   3,
+   1
+  ],
+  "trans": "dissolve",
+  "why": "corte do produto para o chão; câmera aérea recua",
+  "_t0": 33.069,
+  "dur": 8.003999999999998
+ },
+ {
+  "id": "cap1",
+  "insert": 2.4,
+  "trans": "fadeblack",
+  "_t0": 41.073,
+  "dur": 2.469999999999999
+ },
+ {
+  "id": "07-california",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "pan pelo deserto até o drive-in",
+  "_t0": 43.543,
+  "dur": 8.030000000000001
+ },
+ {
+  "id": "08-milkshakes",
+  "start": [
+   4,
+   1
+  ],
+  "trans": "cut",
+  "why": "os copos surgem um a um, no ritmo da fala",
+  "_t0": 51.573,
+  "dur": 5.888999999999996
+ },
+ {
+  "id": "09-sistema",
+  "start": [
+   5,
+   0
+  ],
+  "trans": "cut",
+  "why": "do detalhe do restaurante ao sistema, em 3 cartões",
+  "_t0": 57.461999999999996,
+  "dur": 12.155999999999999
+ },
+ {
+  "id": "10-des-plaines",
+  "start": [
+   6,
+   0
+  ],
+  "trans": "fadeblack",
+  "why": "a primeira loja de Kroc, à noite",
+  "_t0": 69.618,
+  "dur": 12.623000000000005
+ },
+ {
+  "id": "11-recibo",
+  "start": [
+   6,
+   3
+  ],
+  "trans": "hblur",
+  "why": "o número concreto: US$ 366,12",
+  "_t0": 82.241,
+  "dur": 5.171999999999997
+ },
+ {
+  "id": "12-linha-tempo",
+  "start": [
+   7,
+   0
+  ],
+  "trans": "smoothleft",
+  "why": "a câmera percorre a linha do tempo até 1961",
+  "_t0": 87.413,
+  "dur": 7.909999999999997
+ },
+ {
+  "id": "13-pouco-ideia",
+  "start": [
+   8,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "pouco dinheiro → a chave da ideia",
+  "_t0": 95.323,
+  "dur": 10.850000000000009
+ },
+ {
+  "id": "cap2",
+  "insert": 2.4,
+  "trans": "fadeblack",
+  "_t0": 106.173,
+  "dur": 2.4699999999999847
+ },
+ {
+  "id": "14-sonneborn",
+  "start": [
+   9,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "a planta do terreno: a ideia vira frase de impacto",
+  "_t0": 108.64299999999999,
+  "dur": 15.932000000000002
+ },
+ {
+  "id": "15-lote",
+  "start": [
+   10,
+   0
+  ],
+  "trans": "zoomin",
+  "why": "vista aérea: o prédio nasce no terreno",
+  "_t0": 124.57499999999999,
+  "dur": 8.836000000000013
+ },
+ {
+  "id": "16-aluguel-royalty",
+  "start": [
+   11,
+   0
+  ],
+  "trans": "smoothleft",
+  "why": "o mecanismo em diagrama, seta a seta",
+  "_t0": 133.411,
+  "dur": 14.365000000000009
+ },
+ {
+  "id": "17-contrato",
+  "start": [
+   12,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "o carimbo dos 20 anos; depois a posse dos imóveis em números",
+  "_t0": 147.776,
+  "dur": 11.891999999999996
+ },
+ {
+  "id": "18-shopping",
+  "start": [
+   13,
+   0
+  ],
+  "trans": "fadewhite",
+  "why": "dolly pelo corredor: a analogia ganha espaço",
+  "_t0": 159.668,
+  "dur": 7.2690000000000055
+ },
+ {
+  "id": "19-mundo",
+  "start": [
+   13,
+   2
+  ],
+  "trans": "zoomin",
+  "why": "o 'shopping' espalhado pelo mundo",
+  "_t0": 166.937,
+  "dur": 7.401999999999987
+ },
+ {
+  "id": "cap3",
+  "insert": 2.4,
+  "trans": "fadeblack",
+  "_t0": 174.339,
+  "dur": 2.4699999999999704
+ },
+ {
+  "id": "20-venda-receita",
+  "start": [
+   14,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "a distinção que organiza o capítulo, em tipografia",
+  "_t0": 176.80899999999997,
+  "dur": 8.829000000000008
+ },
+ {
+  "id": "21-95",
+  "start": [
+   15,
+   0
+  ],
+  "trans": "wiperight",
+  "why": "95 de 100 quadrados acendem",
+  "_t0": 185.63799999999998,
+  "dur": 13.905000000000001
+ },
+ {
+  "id": "22-composicao",
+  "start": [
+   16,
+   0
+  ],
+  "trans": "smoothup",
+  "why": "a receita se monta pedaço por pedaço",
+  "_t0": 199.54299999999998,
+  "dur": 9.450000000000017
+ },
+ {
+  "id": "23-lojas-proprias",
+  "start": [
+   17,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "dentro da loja própria: receita direta e seus custos",
+  "_t0": 208.993,
+  "dur": 15.887
+ },
+ {
+  "id": "24-virada",
+  "start": [
+   18,
+   0
+  ],
+  "trans": "hblur",
+  "why": "o número grande; a virada volta ao documento",
+  "_t0": 224.88,
+  "dur": 7.350999999999999
+ },
+ {
+  "id": "25-aluguel-royalties",
+  "start": [
+   19,
+   0
+  ],
+  "trans": "cut",
+  "why": "barras verticais e a revelação central",
+  "_t0": 232.231,
+  "dur": 13.251999999999981
+ },
+ {
+  "id": "26-de-cada-100",
+  "start": [
+   21,
+   0
+  ],
+  "trans": "wiperight",
+  "why": "a fatia de 13% revelada na ponta da barra",
+  "_t0": 245.48299999999998,
+  "dur": 7.119
+ },
+ {
+  "id": "27-margens",
+  "start": [
+   22,
+   0
+  ],
+  "trans": "smoothleft",
+  "why": "onde o lucro de verdade aparece",
+  "_t0": 252.60199999999998,
+  "dur": 15.523000000000025
+ },
+ {
+  "id": "28-lucro-final",
+  "start": [
+   23,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "fecha os números com o lucro",
+  "_t0": 268.125,
+  "dur": 5.187999999999988
+ },
+ {
+  "id": "cap4",
+  "insert": 2.4,
+  "trans": "fadeblack",
+  "_t0": 273.313,
+  "dur": 2.4700000000000273
+ },
+ {
+  "id": "29-franqueado",
+  "start": [
+   24,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "quem banca a operação: o dono da loja",
+  "_t0": 275.783,
+  "dur": 10.636000000000024
+ },
+ {
+  "id": "30-vendas-lucro",
+  "start": [
+   25,
+   0
+  ],
+  "trans": "cut",
+  "why": "tipografia: a regra que pesa no franqueado",
+  "_t0": 286.41900000000004,
+  "dur": 8.883999999999958
+ },
+ {
+  "id": "31-arcos-dorados",
+  "start": [
+   26,
+   0
+  ],
+  "trans": "zoomin",
+  "why": "o mapa real da América Latina: a operação no Brasil",
+  "_t0": 295.303,
+  "dur": 23.073000000000036
+ },
+ {
+  "id": "32-laboratorio",
+  "start": [
+   27,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "teste antes da rede",
+  "_t0": 318.37600000000003,
+  "dur": 10.069999999999993
+ },
+ {
+  "id": "33-entao",
+  "start": [
+   28,
+   0
+  ],
+  "trans": "fadeblack",
+  "why": "volta à cena de abertura: a pergunta retorna",
+  "_t0": 328.446,
+  "dur": 5.303999999999974
+ },
+ {
+  "id": "34-pilares",
+  "start": [
+   29,
+   0
+  ],
+  "trans": "dissolve",
+  "why": "a resposta em três pilares, no ritmo da fala",
+  "_t0": 333.75,
+  "dur": 11.682000000000016
+ },
+ {
+  "id": "35-chave",
+  "start": [
+   30,
+   0
+  ],
+  "trans": "fadewhite",
+  "why": "o hambúrguer vira chave",
+  "_t0": 345.432,
+  "dur": 11.267999999999972
+ },
+ {
+  "id": "36-fim",
+  "start": [
+   31,
+   0
+  ],
+  "trans": "circleopen",
+  "why": "encerramento com a marca e a pergunta para comentários",
+  "_t0": 356.7,
+  "dur": 17.22188200000005
+ }
+]

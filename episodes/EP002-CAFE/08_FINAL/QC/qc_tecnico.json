@@ -1,0 +1,16 @@
+{
+ "arquivo": "EP002-por-que-o-cafe-ficou-tao-caro.mp4",
+ "resolucao": "1920x1080",
+ "fps": 30.0,
+ "duracao_s": 269.7,
+ "codec_video": "h264",
+ "audio": "aac",
+ "tamanho_MB": 154.4,
+ "trechos_pretos": [],
+ "trechos_congelados_3s": [],
+ "loudness_LUFS": -14.0,
+ "pico_real_dBTP": -1.5,
+ "silencios_2_5s": [],
+ "problemas": [],
+ "aprovado_tecnico": true
+}

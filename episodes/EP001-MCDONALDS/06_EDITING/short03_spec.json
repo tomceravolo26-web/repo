@@ -1,0 +1,108 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "music_db": -15,
+ "tail": 1.2,
+ "burn_subs": true,
+ "sfx_dir": "03_AUDIO",
+ "spelling": {
+  "Méc Dónalds": "McDonald's",
+  "Méc Dónald": "McDonald",
+  "Rêi Cróc": "Ray Kroc",
+  "Ríchard": "Richard",
+  "Morís": "Maurice",
+  "róialtis": "royalties",
+  "róialti": "royalty"
+ },
+ "timing": "03_AUDIO/short03/timing.json",
+ "audio": "03_AUDIO/short03/narracao.wav",
+ "music": "03_AUDIO/short03/trilha.wav",
+ "out": "08_FINAL/shorts/EP001-short03",
+ "shots": [
+  {
+   "at": [
+    0,
+    0
+   ],
+   "img": "04_VISUALS/vertical/v11-arcos.svg",
+   "motion": "push:0.5,0.45",
+   "trans": "cut",
+   "sfx": "riser"
+  },
+  {
+   "at": [
+    1,
+    0
+   ],
+   "img": "04_VISUALS/vertical/v11-arcos.svg",
+   "motion": "zoom_out",
+   "trans": "cut"
+  },
+  {
+   "at": [
+    2,
+    0
+   ],
+   "img": "04_VISUALS/vertical/v12-21.svg",
+   "motion": "zoom_in",
+   "trans": "fade"
+  },
+  {
+   "at": [
+    2,
+    0
+   ],
+   "img": "04_VISUALS/vertical/v12-21.svg",
+   "motion": "push:0.5,0.7",
+   "trans": "cut",
+   "offset": 3.8
+  },
+  {
+   "at": [
+    2,
+    1
+   ],
+   "img": "04_VISUALS/vertical/v12-21.svg",
+   "motion": "push:0.5,0.73",
+   "trans": "cut",
+   "sfx": "tick"
+  },
+  {
+   "at": [
+    3,
+    0
+   ],
+   "img": "04_VISUALS/vertical/v05-duas-contas.svg",
+   "motion": "push:0.63,0.63",
+   "trans": "cut"
+  },
+  {
+   "at": [
+    3,
+    1
+   ],
+   "img": "04_VISUALS/vertical/v13-273.svg",
+   "motion": "zoom_in",
+   "trans": "cut",
+   "sfx": "hit"
+  },
+  {
+   "at": [
+    4,
+    0
+   ],
+   "img": "04_VISUALS/vertical/v14-marca-operacao.svg",
+   "motion": "push:0.5,0.42",
+   "trans": "cut"
+  },
+  {
+   "at": [
+    4,
+    1
+   ],
+   "img": "04_VISUALS/vertical/v14-marca-operacao.svg",
+   "motion": "push:0.5,0.6",
+   "trans": "cut"
+  }
+ ]
+}

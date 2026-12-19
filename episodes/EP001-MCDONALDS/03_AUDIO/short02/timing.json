@@ -1,0 +1,49 @@
+{
+ "voice": "pm_alex",
+ "speed": 0.95,
+ "total": 39.657,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 4.62,
+   "text": "O homem que transformou o Méc Dónalds num império não fundou o Méc Dónalds."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.47,
+   "end": 14.128,
+   "text": "Quem criou o sistema foram dois irmãos, Ríchard e Morís Méc Dónald, na Califórnia: cardápio curto, comida rápida, preparo em linha de montagem."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 14.978,
+   "end": 23.435,
+   "text": "Em mil novecentos e cinquenta e quatro, um vendedor de máquinas de milk-shake, Rêi Cróc, ficou impressionado e virou o agente de franquias deles."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.285,
+   "end": 29.835,
+   "text": "Sete anos depois, comprou os direitos dos irmãos por dois milhões e setecentos mil dólares."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 30.685,
+   "end": 34.832,
+   "text": "Hoje, a marca tem mais de quarenta e cinco mil restaurantes no mundo."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 35.682,
+   "end": 38.807,
+   "text": "E o nome na fachada continua sendo o dos irmãos."
+  }
+ ]
+}

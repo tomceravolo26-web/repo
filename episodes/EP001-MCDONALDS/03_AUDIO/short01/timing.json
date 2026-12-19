@@ -1,0 +1,84 @@
+{
+ "voice": "pm_alex",
+ "speed": 0.95,
+ "total": 43.813,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.87,
+   "text": "Quase dois terços do que o Méc Dónalds recebe dos franqueados,"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 4.57,
+   "end": 5.469,
+   "text": "é aluguel."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.319,
+   "end": 12.826,
+   "text": "Funciona assim: cerca de noventa e cinco por cento das lojas da marca pertencem a empresários locais."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 13.146,
+   "end": 16.894,
+   "text": "Só que, em muitos casos, o terreno ou o prédio é do Méc Dónalds."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 17.744,
+   "end": 23.583,
+   "text": "Então o franqueado paga duas contas todo mês: o róialti, pelo uso da marca, e o aluguel do ponto."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 23.903,
+   "end": 26.474,
+   "text": "As duas são uma porcentagem das vendas."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 27.324,
+   "end": 32.072,
+   "text": "Em dois mil e vinte e cinco, isso deu seis bilhões de dólares em róialtis,"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 32.772,
+   "end": 35.78,
+   "text": "e dez bilhões e quatrocentos milhões em aluguel."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 36.63,
+   "end": 38.139,
+   "text": "Ele vende hambúrguer."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 38.459,
+   "end": 39.937,
+   "text": "Mas vive de aluguel."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 40.787,
+   "end": 42.963,
+   "text": "O vídeo completo está no canal."
+  }
+ ]
+}

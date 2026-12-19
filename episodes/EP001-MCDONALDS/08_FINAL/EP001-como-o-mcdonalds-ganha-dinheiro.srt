@@ -1,0 +1,600 @@
+1
+00:00:00,250 --> 00:00:03,449
+Todo dia, milhões de pessoas compram um lanche no
+
+2
+00:00:03,449 --> 00:00:04,167
+McDonald's.
+
+3
+00:00:04,487 --> 00:00:06,180
+Mas na maioria dessas lojas,
+
+4
+00:00:06,180 --> 00:00:08,900
+o dinheiro do hambúrguer não vai para o caixa
+
+5
+00:00:08,900 --> 00:00:09,565
+da empresa.
+
+6
+00:00:10,415 --> 00:00:12,260
+Em dois mil e vinte e cinco,
+
+7
+00:00:12,260 --> 00:00:15,951
+os restaurantes da marca venderam quase cento e quarenta
+
+8
+00:00:15,951 --> 00:00:17,203
+bilhões de dólares.
+
+9
+00:00:17,523 --> 00:00:20,433
+A receita do McDonald's foi menos de um quinto
+
+10
+00:00:20,433 --> 00:00:20,812
+disso.
+
+11
+00:00:21,662 --> 00:00:22,584
+E mesmo assim,
+
+12
+00:00:22,584 --> 00:00:25,088
+a empresa lucrou mais de oito bilhões.
+
+13
+00:00:25,408 --> 00:00:25,990
+Como?
+
+14
+00:00:26,840 --> 00:00:29,854
+Para entender, a gente vai abrir o relatório anual
+
+15
+00:00:29,854 --> 00:00:32,929
+que a própria empresa entrega ao governo americano.
+
+16
+00:00:33,249 --> 00:00:35,980
+E a resposta tem menos a ver com batata
+
+17
+00:00:35,980 --> 00:00:36,400
+frita,
+
+18
+00:00:37,100 --> 00:00:39,124
+e muito mais com quem é o dono do
+
+19
+00:00:39,124 --> 00:00:40,473
+chão onde a loja está.
+
+20
+00:00:43,323 --> 00:00:45,768
+Em mil novecentos e cinquenta e quatro,
+
+21
+00:00:45,768 --> 00:00:49,153
+um vendedor de máquinas de milk-shake chamado Ray Kroc
+
+22
+00:00:49,153 --> 00:00:51,033
+ficou intrigado com um pedido.
+
+23
+00:00:51,353 --> 00:00:55,435
+Um restaurante pequeno na Califórnia estava usando oito máquinas
+
+24
+00:00:55,435 --> 00:00:56,392
+ao mesmo tempo.
+
+25
+00:00:57,242 --> 00:01:00,869
+O restaurante era dos irmãos Richard e Maurice McDonald.
+
+26
+00:01:01,189 --> 00:01:03,579
+Eles tinham criado um sistema simples:
+
+27
+00:01:03,579 --> 00:01:06,409
+cardápio curto, preparo em linha de montagem,
+
+28
+00:01:06,409 --> 00:01:08,548
+e comida pronta em poucos minutos.
+
+29
+00:01:09,398 --> 00:01:12,230
+Kroc viu ali algo maior que uma lanchonete.
+
+30
+00:01:12,550 --> 00:01:15,366
+Virou o agente de franquias dos irmãos.
+
+31
+00:01:15,686 --> 00:01:18,197
+E, em abril de mil novecentos e cinquenta e
+
+32
+00:01:18,197 --> 00:01:20,708
+cinco, abriu a própria loja em Des Plaines,
+
+33
+00:01:20,708 --> 00:01:21,701
+perto de Chicago.
+
+34
+00:01:22,021 --> 00:01:23,119
+No primeiro dia,
+
+35
+00:01:23,119 --> 00:01:26,343
+ela vendeu trezentos e sessenta e seis dólares.
+
+36
+00:01:27,193 --> 00:01:29,356
+Em mil novecentos e sessenta e um,
+
+37
+00:01:29,356 --> 00:01:32,663
+Kroc comprou os direitos dos irmãos por dois milhões
+
+38
+00:01:32,663 --> 00:01:34,253
+e setecentos mil dólares.
+
+39
+00:01:35,103 --> 00:01:36,671
+Só que vender franquias,
+
+40
+00:01:36,671 --> 00:01:38,108
+sozinho, rendia pouco.
+
+41
+00:01:38,428 --> 00:01:40,167
+A taxa cobrada era pequena,
+
+42
+00:01:40,167 --> 00:01:42,164
+e o dinheiro demorava a chegar.
+
+43
+00:01:42,484 --> 00:01:45,173
+Foi aí que entrou uma ideia que mudaria tudo.
+
+44
+00:01:48,023 --> 00:01:50,793
+A estratégia é atribuída a Harry Sonneborn,
+
+45
+00:01:50,793 --> 00:01:52,661
+o homem das finanças de Kroc.
+
+46
+00:01:52,981 --> 00:01:55,404
+Em vez de só vender o direito de usar
+
+47
+00:01:55,404 --> 00:01:58,612
+a marca, a empresa passaria a controlar o terreno
+
+48
+00:01:58,612 --> 00:02:00,707
+e o prédio onde a loja funciona.
+
+49
+00:02:01,027 --> 00:02:03,105
+E o franqueado viraria inquilino.
+
+50
+00:02:03,955 --> 00:02:05,144
+Funciona assim.
+
+51
+00:02:05,464 --> 00:02:07,288
+O McDonald's escolhe o ponto,
+
+52
+00:02:07,288 --> 00:02:08,860
+compra ou aluga o imóvel,
+
+53
+00:02:08,860 --> 00:02:11,941
+e entrega a loja para um empresário local operar.
+
+54
+00:02:12,791 --> 00:02:15,361
+Esse empresário paga duas coisas todo mês:
+
+55
+00:02:15,361 --> 00:02:16,890
+um aluguel, e um royalty,
+
+56
+00:02:16,890 --> 00:02:18,970
+que é uma taxa pelo uso da marca e
+
+57
+00:02:18,970 --> 00:02:19,643
+do sistema.
+
+58
+00:02:19,963 --> 00:02:23,638
+Os dois são calculados como uma porcentagem das vendas.
+
+59
+00:02:23,958 --> 00:02:26,306
+E o aluguel ainda tem um valor mínimo.
+
+60
+00:02:27,156 --> 00:02:29,806
+Os contratos costumam durar vinte anos.
+
+61
+00:02:30,126 --> 00:02:32,461
+Nos principais mercados da empresa,
+
+62
+00:02:32,461 --> 00:02:35,263
+ela é dona de mais da metade dos terrenos,
+
+63
+00:02:35,263 --> 00:02:38,198
+e de cerca de oitenta por cento dos prédios.
+
+64
+00:02:39,048 --> 00:02:40,484
+Pensa num shopping.
+
+65
+00:02:40,804 --> 00:02:42,180
+O lojista vende roupa,
+
+66
+00:02:42,180 --> 00:02:44,683
+mas quem garante a renda do shopping é o
+
+67
+00:02:44,683 --> 00:02:45,997
+aluguel de cada loja.
+
+68
+00:02:46,317 --> 00:02:50,201
+O McDonald's montou um shopping espalhado pelo mundo inteiro,
+
+69
+00:02:50,201 --> 00:02:52,939
+em que todas as lojas vendem a mesma coisa.
+
+70
+00:02:55,789 --> 00:02:58,293
+Agora, os números de dois mil e vinte e
+
+71
+00:02:58,293 --> 00:02:58,678
+cinco.
+
+72
+00:02:58,998 --> 00:03:00,609
+Uma separação importante,
+
+73
+00:03:00,609 --> 00:03:03,768
+primeiro: venda da loja não é receita da empresa.
+
+74
+00:03:04,618 --> 00:03:06,611
+Somando todos os restaurantes,
+
+75
+00:03:06,611 --> 00:03:09,534
+a marca vendeu cento e trinta e nove bilhões
+
+76
+00:03:09,534 --> 00:03:10,265
+de dólares.
+
+77
+00:03:10,585 --> 00:03:13,540
+Mas cerca de noventa e cinco por cento dessas
+
+78
+00:03:13,540 --> 00:03:15,182
+lojas são de franqueados.
+
+79
+00:03:15,502 --> 00:03:17,673
+Esse dinheiro do lanche é deles.
+
+80
+00:03:18,523 --> 00:03:21,345
+A receita do McDonald's foi de vinte e seis
+
+81
+00:03:21,345 --> 00:03:23,970
+bilhões e novecentos milhões de dólares.
+
+82
+00:03:24,290 --> 00:03:27,123
+E ela vem de dois lugares diferentes.
+
+83
+00:03:27,973 --> 00:03:31,089
+O primeiro são os restaurantes que a própria empresa
+
+84
+00:03:31,089 --> 00:03:31,449
+opera.
+
+85
+00:03:31,769 --> 00:03:35,619
+Eles venderam quase nove bilhões e setecentos milhões.
+
+86
+00:03:35,939 --> 00:03:38,688
+Aqui, sim, o hambúrguer vira receita direta.
+
+87
+00:03:39,008 --> 00:03:41,304
+Mas também vem com todos os custos:
+
+88
+00:03:41,304 --> 00:03:43,010
+comida, salários, energia.
+
+89
+00:03:43,860 --> 00:03:46,250
+O segundo é o que os franqueados pagam:
+
+90
+00:03:46,250 --> 00:03:48,457
+dezesseis bilhões e meio de dólares.
+
+91
+00:03:48,777 --> 00:03:50,361
+E aqui está a virada.
+
+92
+00:03:51,211 --> 00:03:54,616
+Dez bilhões e quatrocentos milhões disso foram aluguel.
+
+93
+00:03:54,936 --> 00:03:56,908
+Seis bilhões foram royalties.
+
+94
+00:03:57,758 --> 00:04:00,642
+Ou seja: quase dois terços do que o McDonald's
+
+95
+00:04:00,642 --> 00:04:01,958
+recebe das franquias,
+
+96
+00:04:02,658 --> 00:04:03,613
+é aluguel.
+
+97
+00:04:04,463 --> 00:04:05,603
+Fazendo as contas,
+
+98
+00:04:05,603 --> 00:04:08,389
+de cada cem dólares que um franqueado vende,
+
+99
+00:04:08,389 --> 00:04:10,732
+cerca de treze voltam para a empresa.
+
+100
+00:04:11,582 --> 00:04:13,231
+E é aí que mora o lucro.
+
+101
+00:04:13,551 --> 00:04:15,347
+Em dois mil e vinte e cinco,
+
+102
+00:04:15,347 --> 00:04:19,067
+a margem dos restaurantes franqueados foi de quase catorze
+
+103
+00:04:19,067 --> 00:04:20,286
+bilhões de dólares.
+
+104
+00:04:20,606 --> 00:04:21,955
+A das lojas próprias,
+
+105
+00:04:21,955 --> 00:04:24,076
+um bilhão e quatrocentos milhões.
+
+106
+00:04:24,396 --> 00:04:26,255
+Quase dez vezes menos.
+
+107
+00:04:27,105 --> 00:04:27,987
+No fim do ano,
+
+108
+00:04:27,987 --> 00:04:30,820
+o lucro líquido passou de oito bilhões e meio
+
+109
+00:04:30,820 --> 00:04:31,513
+de dólares.
+
+110
+00:04:34,363 --> 00:04:35,873
+Esse modelo tem um custo,
+
+111
+00:04:35,873 --> 00:04:37,503
+e quem paga é o franqueado.
+
+112
+00:04:37,823 --> 00:04:40,276
+Ele fica com a maior parte das vendas,
+
+113
+00:04:40,276 --> 00:04:41,502
+mas banca a comida,
+
+114
+00:04:41,502 --> 00:04:44,149
+os funcionários, as contas e as reformas.
+
+115
+00:04:44,999 --> 00:04:48,140
+Como aluguel e royalty são cobrados sobre as vendas,
+
+116
+00:04:48,140 --> 00:04:49,348
+e não sobre o lucro,
+
+117
+00:04:49,348 --> 00:04:50,798
+num ano de custos altos,
+
+118
+00:04:50,798 --> 00:04:53,033
+quem sente primeiro é o dono da loja.
+
+119
+00:04:53,883 --> 00:04:54,821
+Aqui no Brasil,
+
+120
+00:04:54,821 --> 00:04:57,946
+por exemplo, quem opera e franqueia o McDonald's é
+
+121
+00:04:57,946 --> 00:04:58,946
+a Arcos Dorados,
+
+122
+00:04:58,946 --> 00:05:02,072
+a maior franqueada independente da marca no mundo.
+
+123
+00:05:02,392 --> 00:05:05,034
+Ela cuida de mais de dois mil e quinhentos
+
+124
+00:05:05,034 --> 00:05:07,739
+restaurantes na América Latina e no Caribe.
+
+125
+00:05:08,059 --> 00:05:10,071
+Só em dois mil e vinte e cinco,
+
+126
+00:05:10,071 --> 00:05:13,380
+reservou cerca de duzentos e setenta e três milhões
+
+127
+00:05:13,380 --> 00:05:16,106
+de dólares em royalties para o McDonald's.
+
+128
+00:05:16,956 --> 00:05:19,856
+E a empresa ainda mantém lojas próprias.
+
+129
+00:05:20,176 --> 00:05:21,996
+Elas servem de laboratório:
+
+130
+00:05:21,996 --> 00:05:24,019
+é onde novidades são testadas,
+
+131
+00:05:24,019 --> 00:05:26,176
+antes de chegar aos franqueados.
+
+132
+00:05:27,026 --> 00:05:28,043
+Então,
+
+133
+00:05:28,743 --> 00:05:31,480
+como o McDonald's realmente ganha dinheiro?
+
+134
+00:05:32,330 --> 00:05:33,907
+Ele vende hambúrguer.
+
+135
+00:05:34,227 --> 00:05:36,289
+Mas o negócio de verdade é outro:
+
+136
+00:05:36,289 --> 00:05:37,414
+ser dono do ponto,
+
+137
+00:05:37,414 --> 00:05:38,538
+ser dono da marca,
+
+138
+00:05:38,538 --> 00:05:41,288
+e cobrar uma fatia das vendas de milhares de
+
+139
+00:05:41,288 --> 00:05:43,162
+empresários ao redor do mundo.
+
+140
+00:05:44,012 --> 00:05:46,534
+Da próxima vez que você pedir um lanche,
+
+141
+00:05:46,534 --> 00:05:49,624
+lembre: o dinheiro do hambúrguer fica no caixa da
+
+142
+00:05:49,624 --> 00:05:49,939
+loja.
+
+143
+00:05:50,259 --> 00:05:52,682
+O do McDonald's chega no fim do mês,
+
+144
+00:05:53,382 --> 00:05:54,430
+como aluguel.
+
+145
+00:05:55,280 --> 00:05:58,165
+Se você curtiu descobrir o que existe por trás
+
+146
+00:05:58,165 --> 00:06:00,298
+de uma marca que você vê todo dia,
+
+147
+00:06:00,298 --> 00:06:01,615
+se inscreve no canal.
+
+148
+00:06:01,935 --> 00:06:04,200
+Toda semana tem um novo por trás.
+
+149
+00:06:04,520 --> 00:06:06,262
+E me conta nos comentários:
+
+150
+00:06:06,262 --> 00:06:08,972
+qual empresa a gente investiga na próxima?
+

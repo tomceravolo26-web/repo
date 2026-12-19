@@ -1,0 +1,7 @@
+assets/tts_models/
+*.mp4
+*.wav
+*.mp3
+*.zip
+episodes/*/04_VISUALS/
+__pycache__/

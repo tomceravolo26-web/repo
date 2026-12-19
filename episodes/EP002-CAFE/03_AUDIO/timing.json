@@ -1,0 +1,378 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.0,
+ "total": 240.069,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 7.533,
+   "text": "Entre o começo de dois mil e vinte e quatro e o meio de dois mil e vinte e cinco, o café no Brasil praticamente dobrou de preço."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 8.383,
+   "end": 12.219,
+   "text": "Aí, em dois mil e vinte e seis, veio a maior queda desde o Plano Real."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 12.539,
+   "end": 15.235,
+   "text": "O mesmo pacote, o mesmo pó, a mesma marca."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 15.555,
+   "end": 18.093,
+   "text": "O que mudou foi tudo o que está por trás dele."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 18.943,
+   "end": 25.503,
+   "text": "Neste vídeo, vamos seguir o caminho do café, do pé até a sua xícara, com dados do í bê gê é, da Conab e do Cepéa."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 25.823,
+   "end": 28.372,
+   "text": "E entender por que o preço sobe de elevador,"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 29.072,
+   "end": 30.421,
+   "text": "e desce de escada."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 31.271,
+   "end": 33.956,
+   "text": "O Brasil é o maior produtor de café do mundo."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 34.276,
+   "end": 37.657,
+   "text": "Por isso, quando o clima falha aqui, o planeta inteiro sente."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 38.507,
+   "end": 39.716,
+   "text": "E o clima falhou."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 40.036,
+   "end": 43.219,
+   "text": "Calor forte e pouca chuva atrapalharam as lavouras."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 43.539,
+   "end": 48.26,
+   "text": "O café é uma planta perene: um problema na florada aparece na colheita seguinte."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 49.11,
+   "end": 53.151,
+   "text": "Ao mesmo tempo, o Vietnã, segundo maior produtor, também colheu menos."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 53.471,
+   "end": 56.017,
+   "text": "E os estoques no mundo já estavam baixos."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 56.337,
+   "end": 61.071,
+   "text": "Resultado: pouca oferta, e o mundo continuando a tomar a mesma quantidade de café."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 61.921,
+   "end": 69.918,
+   "text": "Em fevereiro de dois mil e vinte e cinco, a saca de sessenta quilos do café arábica chegou a dois mil setecentos e sessenta e nove reais."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 70.238,
+   "end": 74.71,
+   "text": "O maior valor da série do Cepéa, que começou em mil novecentos e noventa e seis."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 75.56,
+   "end": 81.909,
+   "text": "Aqui está o primeiro por trás: o preço do café é definido numa bolsa de mercadorias em Nova Iórque, em dólar."
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "start": 82.759,
+   "end": 87.572,
+   "text": "Compradores do mundo inteiro negociam ali contratos de café para entrega futura."
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "start": 87.892,
+   "end": 93.093,
+   "text": "Quando aparece uma notícia de seca no Brasil, o preço sobe antes mesmo da colheita acabar."
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "start": 93.943,
+   "end": 97.801,
+   "text": "E como o produtor brasileiro recebe em reais, o dólar entra na conta."
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "start": 98.121,
+   "end": 101.73,
+   "text": "Dólar alto deixa o café ainda mais valioso para quem exporta."
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "start": 102.58,
+   "end": 107.418,
+   "text": "Em dois mil e vinte e quatro, o Brasil exportou um volume recorde de café arábica."
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "start": 107.738,
+   "end": 109.399,
+   "text": "Mais café indo para fora,"
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "start": 110.099,
+   "end": 111.689,
+   "text": "menos sobrando aqui dentro."
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "start": 112.539,
+   "end": 114.81,
+   "text": "Agora, o caminho até o supermercado."
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "start": 115.13,
+   "end": 120.219,
+   "text": "O grão verde é comprado pela torrefadora, que torra, mói, embala e vende para o varejo."
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "start": 121.069,
+   "end": 123.276,
+   "text": "Cada etapa tem estoque e contrato."
+  },
+  {
+   "para": 12,
+   "sent": 1,
+   "start": 123.596,
+   "end": 129.661,
+   "text": "Por isso o preço do pacote demora a reagir: a indústria vai repassando aos poucos o que pagou meses antes."
+  },
+  {
+   "para": 13,
+   "sent": 0,
+   "start": 130.511,
+   "end": 132.289,
+   "text": "E os números mostram isso."
+  },
+  {
+   "para": 13,
+   "sent": 1,
+   "start": 132.609,
+   "end": 138.619,
+   "text": "Na inflação oficial, o café moído subiu trinta e nove vírgula seis por cento em dois mil e vinte e quatro."
+  },
+  {
+   "para": 13,
+   "sent": 2,
+   "start": 138.939,
+   "end": 142.778,
+   "text": "E mais trinta e cinco vírgula seis por cento em dois mil e vinte e cinco."
+  },
+  {
+   "para": 13,
+   "sent": 3,
+   "start": 143.098,
+   "end": 145.705,
+   "text": "Somando os dois anos, quase noventa por cento."
+  },
+  {
+   "para": 14,
+   "sent": 0,
+   "start": 146.555,
+   "end": 151.894,
+   "text": "Nos doze meses até maio de dois mil e vinte e cinco, a alta chegou a oitenta e dois por cento."
+  },
+  {
+   "para": 14,
+   "sent": 1,
+   "start": 152.214,
+   "end": 153.952,
+   "text": "A maior desde o Plano Real."
+  },
+  {
+   "para": 15,
+   "sent": 0,
+   "start": 154.802,
+   "end": 163.552,
+   "text": "Para fugir do custo, a indústria também mexe na receita: muitos cafés são misturas de arábica com conilon, e a proporção muda conforme o preço de cada um."
+  },
+  {
+   "para": 16,
+   "sent": 0,
+   "start": 164.402,
+   "end": 166.462,
+   "text": "Até que a natureza mudou de lado."
+  },
+  {
+   "para": 16,
+   "sent": 1,
+   "start": 166.782,
+   "end": 173.352,
+   "text": "Com chuva boa, a Conab projetou para dois mil e vinte e seis uma safra recorde: sessenta e seis milhões de sacas."
+  },
+  {
+   "para": 16,
+   "sent": 2,
+   "start": 173.672,
+   "end": 176.232,
+   "text": "Dezessete por cento a mais que no ano anterior."
+  },
+  {
+   "para": 17,
+   "sent": 0,
+   "start": 177.082,
+   "end": 178.576,
+   "text": "A bolsa reagiu na hora."
+  },
+  {
+   "para": 17,
+   "sent": 1,
+   "start": 178.896,
+   "end": 184.893,
+   "text": "Em fevereiro de dois mil e vinte e seis, o preço internacional caiu quase dez por cento em um único mês."
+  },
+  {
+   "para": 18,
+   "sent": 0,
+   "start": 185.743,
+   "end": 188.801,
+   "text": "E, de novo com atraso, a queda chegou ao supermercado."
+  },
+  {
+   "para": 18,
+   "sent": 1,
+   "start": 189.121,
+   "end": 194.632,
+   "text": "Nos doze meses até julho de dois mil e vinte e seis, o café moído caiu dezessete por cento."
+  },
+  {
+   "para": 18,
+   "sent": 2,
+   "start": 194.952,
+   "end": 196.99,
+   "text": "A maior queda desde o Plano Real."
+  },
+  {
+   "para": 19,
+   "sent": 0,
+   "start": 197.84,
+   "end": 201.399,
+   "text": "Em Belo Horizonte, a queda passou de vinte e três por cento."
+  },
+  {
+   "para": 20,
+   "sent": 0,
+   "start": 202.249,
+   "end": 209.457,
+   "text": "Mas a queda também tem outro lado: com o preço caindo, muitos produtores seguram o café no armazém, esperando dias melhores."
+  },
+  {
+   "para": 21,
+   "sent": 0,
+   "start": 210.307,
+   "end": 211.219,
+   "text": "Então,"
+  },
+  {
+   "para": 21,
+   "sent": 1,
+   "start": 211.919,
+   "end": 213.714,
+   "text": "por que o café ficou tão caro?"
+  },
+  {
+   "para": 21,
+   "sent": 2,
+   "start": 214.034,
+   "end": 221.257,
+   "text": "Porque o preço dele é decidido por três coisas que você não vê na prateleira: o clima no campo, a bolsa em Nova Iórque, e o dólar."
+  },
+  {
+   "para": 22,
+   "sent": 0,
+   "start": 222.107,
+   "end": 224.569,
+   "text": "E por que ele sobe rápido e desce devagar?"
+  },
+  {
+   "para": 22,
+   "sent": 1,
+   "start": 224.889,
+   "end": 230.037,
+   "text": "Porque entre o grão e a sua xícara existe uma fila de estoques, contratos e meses de atraso."
+  },
+  {
+   "para": 23,
+   "sent": 0,
+   "start": 230.887,
+   "end": 235.347,
+   "text": "Se você quer entender o dinheiro por trás das coisas do dia a dia, se inscreve."
+  },
+  {
+   "para": 23,
+   "sent": 1,
+   "start": 235.667,
+   "end": 239.219,
+   "text": "E comenta: qual preço do mercado a gente investiga na próxima?"
+  }
+ ]
+}

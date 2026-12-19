@@ -1,0 +1,532 @@
+{
+ "voice": "pm_alex",
+ "speed": 0.9,
+ "total": 361.822,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 4.167,
+   "text": "Todo dia, milhões de pessoas compram um lanche no Méc Dónalds."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 4.487,
+   "end": 9.565,
+   "text": "Mas na maioria dessas lojas, o dinheiro do hambúrguer não vai para o caixa da empresa."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 10.415,
+   "end": 17.203,
+   "text": "Em dois mil e vinte e cinco, os restaurantes da marca venderam quase cento e quarenta bilhões de dólares."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 17.523,
+   "end": 20.812,
+   "text": "A receita do Méc Dónalds foi menos de um quinto disso."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 21.662,
+   "end": 25.088,
+   "text": "E mesmo assim, a empresa lucrou mais de oito bilhões."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 25.408,
+   "end": 25.99,
+   "text": "Como?"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 26.84,
+   "end": 32.929,
+   "text": "Para entender, a gente vai abrir o relatório anual que a própria empresa entrega ao governo americano."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 33.249,
+   "end": 36.4,
+   "text": "E a resposta tem menos a ver com batata frita,"
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 37.1,
+   "end": 40.473,
+   "text": "e muito mais com quem é o dono do chão onde a loja está."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 41.323,
+   "end": 49.033,
+   "text": "Em mil novecentos e cinquenta e quatro, um vendedor de máquinas de milk-shake chamado Rêi Cróc ficou intrigado com um pedido."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 49.353,
+   "end": 54.392,
+   "text": "Um restaurante pequeno na Califórnia estava usando oito máquinas ao mesmo tempo."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 55.242,
+   "end": 58.869,
+   "text": "O restaurante era dos irmãos Ríchard e Morís Méc Dónald."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 59.189,
+   "end": 66.548,
+   "text": "Eles tinham criado um sistema simples: cardápio curto, preparo em linha de montagem, e comida pronta em poucos minutos."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 67.398,
+   "end": 70.23,
+   "text": "Cróc viu ali algo maior que uma lanchonete."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 70.55,
+   "end": 73.366,
+   "text": "Virou o agente de franquias dos irmãos."
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "start": 73.686,
+   "end": 79.701,
+   "text": "E, em abril de mil novecentos e cinquenta e cinco, abriu a própria loja em Dés Plêins, perto de Chicágo."
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "start": 80.021,
+   "end": 84.343,
+   "text": "No primeiro dia, ela vendeu trezentos e sessenta e seis dólares."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 85.193,
+   "end": 92.253,
+   "text": "Em mil novecentos e sessenta e um, Cróc comprou os direitos dos irmãos por dois milhões e setecentos mil dólares."
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "start": 93.103,
+   "end": 96.108,
+   "text": "Só que vender franquias, sozinho, rendia pouco."
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "start": 96.428,
+   "end": 100.164,
+   "text": "A taxa cobrada era pequena, e o dinheiro demorava a chegar."
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "start": 100.484,
+   "end": 103.173,
+   "text": "Foi aí que entrou uma ideia que mudaria tudo."
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "start": 104.023,
+   "end": 108.661,
+   "text": "A estratégia é atribuída a Réri Sónenbórn, o homem das finanças de Cróc."
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "start": 108.981,
+   "end": 116.707,
+   "text": "Em vez de só vender o direito de usar a marca, a empresa passaria a controlar o terreno e o prédio onde a loja funciona."
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "start": 117.027,
+   "end": 119.105,
+   "text": "E o franqueado viraria inquilino."
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "start": 119.955,
+   "end": 121.144,
+   "text": "Funciona assim."
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "start": 121.464,
+   "end": 127.941,
+   "text": "O Méc Dónalds escolhe o ponto, compra ou aluga o imóvel, e entrega a loja para um empresário local operar."
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "start": 128.791,
+   "end": 135.643,
+   "text": "Esse empresário paga duas coisas todo mês: um aluguel, e um róialti, que é uma taxa pelo uso da marca e do sistema."
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "start": 135.963,
+   "end": 139.638,
+   "text": "Os dois são calculados como uma porcentagem das vendas."
+  },
+  {
+   "para": 11,
+   "sent": 2,
+   "start": 139.958,
+   "end": 142.306,
+   "text": "E o aluguel ainda tem um valor mínimo."
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "start": 143.156,
+   "end": 145.806,
+   "text": "Os contratos costumam durar vinte anos."
+  },
+  {
+   "para": 12,
+   "sent": 1,
+   "start": 146.126,
+   "end": 154.198,
+   "text": "Nos principais mercados da empresa, ela é dona de mais da metade dos terrenos, e de cerca de oitenta por cento dos prédios."
+  },
+  {
+   "para": 13,
+   "sent": 0,
+   "start": 155.048,
+   "end": 156.484,
+   "text": "Pensa num shopping."
+  },
+  {
+   "para": 13,
+   "sent": 1,
+   "start": 156.804,
+   "end": 161.997,
+   "text": "O lojista vende roupa, mas quem garante a renda do shopping é o aluguel de cada loja."
+  },
+  {
+   "para": 13,
+   "sent": 2,
+   "start": 162.317,
+   "end": 168.939,
+   "text": "O Méc Dónalds montou um shopping espalhado pelo mundo inteiro, em que todas as lojas vendem a mesma coisa."
+  },
+  {
+   "para": 14,
+   "sent": 0,
+   "start": 169.789,
+   "end": 172.678,
+   "text": "Agora, os números de dois mil e vinte e cinco."
+  },
+  {
+   "para": 14,
+   "sent": 1,
+   "start": 172.998,
+   "end": 177.768,
+   "text": "Uma separação importante, primeiro: venda da loja não é receita da empresa."
+  },
+  {
+   "para": 15,
+   "sent": 0,
+   "start": 178.618,
+   "end": 184.265,
+   "text": "Somando todos os restaurantes, a marca vendeu cento e trinta e nove bilhões de dólares."
+  },
+  {
+   "para": 15,
+   "sent": 1,
+   "start": 184.585,
+   "end": 189.182,
+   "text": "Mas cerca de noventa e cinco por cento dessas lojas são de franqueados."
+  },
+  {
+   "para": 15,
+   "sent": 2,
+   "start": 189.502,
+   "end": 191.673,
+   "text": "Esse dinheiro do lanche é deles."
+  },
+  {
+   "para": 16,
+   "sent": 0,
+   "start": 192.523,
+   "end": 197.97,
+   "text": "A receita do Méc Dónalds foi de vinte e seis bilhões e novecentos milhões de dólares."
+  },
+  {
+   "para": 16,
+   "sent": 1,
+   "start": 198.29,
+   "end": 201.123,
+   "text": "E ela vem de dois lugares diferentes."
+  },
+  {
+   "para": 17,
+   "sent": 0,
+   "start": 201.973,
+   "end": 205.449,
+   "text": "O primeiro são os restaurantes que a própria empresa opera."
+  },
+  {
+   "para": 17,
+   "sent": 1,
+   "start": 205.769,
+   "end": 209.619,
+   "text": "Eles venderam quase nove bilhões e setecentos milhões."
+  },
+  {
+   "para": 17,
+   "sent": 2,
+   "start": 209.939,
+   "end": 212.688,
+   "text": "Aqui, sim, o hambúrguer vira receita direta."
+  },
+  {
+   "para": 17,
+   "sent": 3,
+   "start": 213.008,
+   "end": 217.01,
+   "text": "Mas também vem com todos os custos: comida, salários, energia."
+  },
+  {
+   "para": 18,
+   "sent": 0,
+   "start": 217.86,
+   "end": 222.457,
+   "text": "O segundo é o que os franqueados pagam: dezesseis bilhões e meio de dólares."
+  },
+  {
+   "para": 18,
+   "sent": 1,
+   "start": 222.777,
+   "end": 224.361,
+   "text": "E aqui está a virada."
+  },
+  {
+   "para": 19,
+   "sent": 0,
+   "start": 225.211,
+   "end": 228.616,
+   "text": "Dez bilhões e quatrocentos milhões disso foram aluguel."
+  },
+  {
+   "para": 19,
+   "sent": 1,
+   "start": 228.936,
+   "end": 230.908,
+   "text": "Seis bilhões foram róialtis."
+  },
+  {
+   "para": 20,
+   "sent": 0,
+   "start": 231.758,
+   "end": 235.958,
+   "text": "Ou seja: quase dois terços do que o Méc Dónalds recebe das franquias,"
+  },
+  {
+   "para": 20,
+   "sent": 1,
+   "start": 236.658,
+   "end": 237.613,
+   "text": "é aluguel."
+  },
+  {
+   "para": 21,
+   "sent": 0,
+   "start": 238.463,
+   "end": 244.732,
+   "text": "Fazendo as contas, de cada cem dólares que um franqueado vende, cerca de treze voltam para a empresa."
+  },
+  {
+   "para": 22,
+   "sent": 0,
+   "start": 245.582,
+   "end": 247.231,
+   "text": "E é aí que mora o lucro."
+  },
+  {
+   "para": 22,
+   "sent": 1,
+   "start": 247.551,
+   "end": 254.286,
+   "text": "Em dois mil e vinte e cinco, a margem dos restaurantes franqueados foi de quase catorze bilhões de dólares."
+  },
+  {
+   "para": 22,
+   "sent": 2,
+   "start": 254.606,
+   "end": 258.076,
+   "text": "A das lojas próprias, um bilhão e quatrocentos milhões."
+  },
+  {
+   "para": 22,
+   "sent": 3,
+   "start": 258.396,
+   "end": 260.255,
+   "text": "Quase dez vezes menos."
+  },
+  {
+   "para": 23,
+   "sent": 0,
+   "start": 261.105,
+   "end": 265.513,
+   "text": "No fim do ano, o lucro líquido passou de oito bilhões e meio de dólares."
+  },
+  {
+   "para": 24,
+   "sent": 0,
+   "start": 266.363,
+   "end": 269.503,
+   "text": "Esse modelo tem um custo, e quem paga é o franqueado."
+  },
+  {
+   "para": 24,
+   "sent": 1,
+   "start": 269.823,
+   "end": 276.149,
+   "text": "Ele fica com a maior parte das vendas, mas banca a comida, os funcionários, as contas e as reformas."
+  },
+  {
+   "para": 25,
+   "sent": 0,
+   "start": 276.999,
+   "end": 285.033,
+   "text": "Como aluguel e róialti são cobrados sobre as vendas, e não sobre o lucro, num ano de custos altos, quem sente primeiro é o dono da loja."
+  },
+  {
+   "para": 26,
+   "sent": 0,
+   "start": 285.883,
+   "end": 294.072,
+   "text": "Aqui no Brasil, por exemplo, quem opera e franqueia o Méc Dónalds é a Arcos Dorados, a maior franqueada independente da marca no mundo."
+  },
+  {
+   "para": 26,
+   "sent": 1,
+   "start": 294.392,
+   "end": 299.739,
+   "text": "Ela cuida de mais de dois mil e quinhentos restaurantes na América Latina e no Caribe."
+  },
+  {
+   "para": 26,
+   "sent": 2,
+   "start": 300.059,
+   "end": 308.106,
+   "text": "Só em dois mil e vinte e cinco, reservou cerca de duzentos e setenta e três milhões de dólares em róialtis para o Méc Dónalds."
+  },
+  {
+   "para": 27,
+   "sent": 0,
+   "start": 308.956,
+   "end": 311.856,
+   "text": "E a empresa ainda mantém lojas próprias."
+  },
+  {
+   "para": 27,
+   "sent": 1,
+   "start": 312.176,
+   "end": 318.176,
+   "text": "Elas servem de laboratório: é onde novidades são testadas, antes de chegar aos franqueados."
+  },
+  {
+   "para": 28,
+   "sent": 0,
+   "start": 319.026,
+   "end": 320.043,
+   "text": "Então,"
+  },
+  {
+   "para": 28,
+   "sent": 1,
+   "start": 320.743,
+   "end": 323.48,
+   "text": "como o Méc Dónalds realmente ganha dinheiro?"
+  },
+  {
+   "para": 29,
+   "sent": 0,
+   "start": 324.33,
+   "end": 325.907,
+   "text": "Ele vende hambúrguer."
+  },
+  {
+   "para": 29,
+   "sent": 1,
+   "start": 326.227,
+   "end": 335.162,
+   "text": "Mas o negócio de verdade é outro: ser dono do ponto, ser dono da marca, e cobrar uma fatia das vendas de milhares de empresários ao redor do mundo."
+  },
+  {
+   "para": 30,
+   "sent": 0,
+   "start": 336.012,
+   "end": 341.939,
+   "text": "Da próxima vez que você pedir um lanche, lembre: o dinheiro do hambúrguer fica no caixa da loja."
+  },
+  {
+   "para": 30,
+   "sent": 1,
+   "start": 342.259,
+   "end": 344.682,
+   "text": "O do Méc Dónalds chega no fim do mês,"
+  },
+  {
+   "para": 30,
+   "sent": 2,
+   "start": 345.382,
+   "end": 346.43,
+   "text": "como aluguel."
+  },
+  {
+   "para": 31,
+   "sent": 0,
+   "start": 347.28,
+   "end": 353.615,
+   "text": "Se você curtiu descobrir o que existe por trás de uma marca que você vê todo dia, se inscreve no canal."
+  },
+  {
+   "para": 31,
+   "sent": 1,
+   "start": 353.935,
+   "end": 356.2,
+   "text": "Toda semana tem um novo por trás."
+  },
+  {
+   "para": 31,
+   "sent": 2,
+   "start": 356.52,
+   "end": 360.972,
+   "text": "E me conta nos comentários: qual empresa a gente investiga na próxima?"
+  }
+ ]
+}

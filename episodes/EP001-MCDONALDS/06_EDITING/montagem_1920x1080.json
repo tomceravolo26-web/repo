@@ -1,0 +1,1017 @@
+[
+ {
+  "at": [
+   0,
+   0
+  ],
+  "motion": "parallax",
+  "bg": "04_VISUALS/cenas/px-fundo.svg",
+  "fg": "04_VISUALS/cenas/px-hamburguer.svg",
+  "dir": 1,
+  "trans": "cut",
+  "why": "abertura: objeto conhecido com profundidade",
+  "_start": 0.0,
+  "_dur": 4.367,
+  "_clipdur": 5.433333333333334
+ },
+ {
+  "at": [
+   0,
+   1
+  ],
+  "img": "04_VISUALS/cenas/x02-caixa.svg",
+  "motion": "push:0.42,0.30",
+  "trans": "cut",
+  "why": "aproxima no visor do caixa: 'não vai para o caixa da empresa'",
+  "_start": 4.367,
+  "_dur": 5.928,
+  "_clipdur": 7.366666666666666
+ },
+ {
+  "at": [
+   1,
+   0
+  ],
+  "img": "04_VISUALS/frames/cnt-139",
+  "motion": "frames",
+  "trans": "fade",
+  "sfx": "riser",
+  "why": "número sobe enquanto é dito",
+  "_start": 10.295,
+  "_dur": 7.107999999999999,
+  "_clipdur": 8.666666666666666
+ },
+ {
+  "at": [
+   1,
+   1
+  ],
+  "img": "04_VISUALS/graficos/g1-vendas-vs-receita.svg",
+  "motion": "zoom_in",
+  "trans": "wiperight",
+  "why": "revela as barras: vendas x receita",
+  "_start": 17.403,
+  "_dur": 4.138999999999999,
+  "_clipdur": 5.2
+ },
+ {
+  "at": [
+   2,
+   0
+  ],
+  "img": "04_VISUALS/frames/cnt-8-56",
+  "motion": "frames",
+  "trans": "cut",
+  "sfx": "tick",
+  "why": "contador do lucro",
+  "_start": 21.541999999999998,
+  "_dur": 3.746000000000002,
+  "_clipdur": 4.8
+ },
+ {
+  "at": [
+   2,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s02-pergunta.svg",
+  "motion": "hold",
+  "trans": "cut",
+  "sfx": "hit",
+  "why": "pausa de suspense na pergunta",
+  "_start": 25.288,
+  "_dur": 1.4319999999999986,
+  "_clipdur": 2.8666666666666667
+ },
+ {
+  "at": [
+   3,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s03-relatorio.svg",
+  "motion": "push:0.50,0.80",
+  "trans": "fade",
+  "why": "vai até a linha RENTS · ROYALTIES do relatório",
+  "_start": 26.72,
+  "_dur": 6.409000000000006,
+  "_clipdur": 7.466666666666667
+ },
+ {
+  "at": [
+   3,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s00-hamburguer.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "why": "'batata frita': volta ao produto",
+  "_start": 33.129000000000005,
+  "_dur": 3.850999999999999,
+  "_clipdur": 4.9
+ },
+ {
+  "at": [
+   3,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s04-terreno.svg",
+  "motion": "zoom_in",
+  "trans": "cut",
+  "why": "o chão: aproxima do terreno",
+  "_start": 36.980000000000004,
+  "_dur": 4.142999999999994,
+  "_clipdur": 5.833333333333333
+ },
+ {
+  "insert": 2.0,
+  "img": "04_VISUALS/graficos/capitulo-1.svg",
+  "motion": "hold",
+  "trans": "fadeblack",
+  "sfx": "whoosh",
+  "_start": 41.123,
+  "_dur": 2.0800000000000054,
+  "_clipdur": 3.6666666666666665
+ },
+ {
+  "at": [
+   4,
+   0
+  ],
+  "img": "04_VISUALS/cenas/x03-vendedor.svg",
+  "motion": "pan_right",
+  "trans": "dissolve",
+  "why": "percorre maleta → batedeira",
+  "_start": 43.203,
+  "_dur": 8.030000000000001,
+  "_clipdur": 9.1
+ },
+ {
+  "at": [
+   4,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s05-milkshakes.svg",
+  "motion": "pan_left",
+  "trans": "cut",
+  "why": "percorre os 8 copos",
+  "_start": 51.233000000000004,
+  "_dur": 5.888999999999996,
+  "_clipdur": 6.933333333333334
+ },
+ {
+  "at": [
+   5,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s06-sistema.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "why": "abre para mostrar o sistema inteiro",
+  "_start": 57.122,
+  "_dur": 3.9470000000000027,
+  "_clipdur": 5.0
+ },
+ {
+  "at": [
+   5,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s06-sistema.svg",
+  "motion": "pan_right",
+  "trans": "cut",
+  "why": "acompanha a fala item a item",
+  "_start": 61.069,
+  "_dur": 8.208999999999989,
+  "_clipdur": 9.266666666666667
+ },
+ {
+  "at": [
+   6,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s07-des-plaines.svg",
+  "motion": "detail:0.50,0.55",
+  "trans": "cut",
+  "why": "detalhe do prédio, recuando",
+  "_start": 69.27799999999999,
+  "_dur": 3.152000000000001,
+  "_clipdur": 4.6
+ },
+ {
+  "at": [
+   6,
+   1
+  ],
+  "img": "04_VISUALS/graficos/g6-linha-do-tempo.svg",
+  "motion": "push:0.50,0.55",
+  "trans": "fade",
+  "why": "marca 1955 na linha do tempo",
+  "_start": 72.42999999999999,
+  "_dur": 3.13600000000001,
+  "_clipdur": 4.2
+ },
+ {
+  "at": [
+   6,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s07-des-plaines.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "_start": 75.566,
+  "_dur": 6.334999999999994,
+  "_clipdur": 7.4
+ },
+ {
+  "at": [
+   6,
+   3
+  ],
+  "img": "04_VISUALS/cenas/s07-des-plaines.svg",
+  "motion": "push:0.50,0.88",
+  "trans": "cut",
+  "sfx": "tick",
+  "why": "aproxima do valor US$ 366,12",
+  "_start": 81.901,
+  "_dur": 5.171999999999997,
+  "_clipdur": 6.233333333333333
+ },
+ {
+  "at": [
+   7,
+   0
+  ],
+  "img": "04_VISUALS/graficos/g6-linha-do-tempo.svg",
+  "motion": "push:0.68,0.55",
+  "trans": "cut",
+  "why": "caminha até 1961",
+  "_start": 87.073,
+  "_dur": 7.909999999999997,
+  "_clipdur": 8.966666666666667
+ },
+ {
+  "at": [
+   8,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s08-pouco-dinheiro.svg",
+  "motion": "zoom_in",
+  "trans": "cut",
+  "_start": 94.98299999999999,
+  "_dur": 3.325000000000003,
+  "_clipdur": 4.4
+ },
+ {
+  "at": [
+   8,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s08-pouco-dinheiro.svg",
+  "motion": "push:0.50,0.64",
+  "trans": "cut",
+  "why": "aproxima das poucas moedas",
+  "_start": 98.30799999999999,
+  "_dur": 4.055999999999997,
+  "_clipdur": 5.1
+ },
+ {
+  "at": [
+   8,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s04-terreno.svg",
+  "motion": "detail:0.50,0.78",
+  "trans": "cut",
+  "sfx": "riser",
+  "why": "suspense antes da virada",
+  "_start": 102.36399999999999,
+  "_dur": 3.459000000000003,
+  "_clipdur": 5.166666666666667
+ },
+ {
+  "insert": 2.0,
+  "img": "04_VISUALS/graficos/capitulo-2.svg",
+  "motion": "hold",
+  "trans": "fadeblack",
+  "sfx": "whoosh",
+  "_start": 105.823,
+  "_dur": 2.0799999999999983,
+  "_clipdur": 3.6666666666666665
+ },
+ {
+  "at": [
+   9,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s09-sonneborn.svg",
+  "motion": "zoom_in",
+  "trans": "dissolve",
+  "_start": 107.90299999999999,
+  "_dur": 4.957999999999998,
+  "_clipdur": 6.033333333333333
+ },
+ {
+  "at": [
+   9,
+   1
+  ],
+  "motion": "parallax",
+  "bg": "04_VISUALS/cenas/px-fundo.svg",
+  "fg": "04_VISUALS/cenas/px-predio-chave.svg",
+  "dir": 1,
+  "trans": "cut",
+  "why": "prédio e chave em camadas: o imóvel é a peça central",
+  "_start": 112.86099999999999,
+  "_dur": 8.046000000000006,
+  "_clipdur": 9.1
+ },
+ {
+  "at": [
+   9,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s09-sonneborn.svg",
+  "motion": "push:0.60,0.89",
+  "trans": "cut",
+  "sfx": "hit",
+  "why": "pousa em INQUILINO",
+  "_start": 120.907,
+  "_dur": 2.9279999999999973,
+  "_clipdur": 4.0
+ },
+ {
+  "at": [
+   10,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s11-aluguel-royalty.svg",
+  "motion": "detail:0.22,0.55",
+  "trans": "cut",
+  "why": "a loja",
+  "_start": 123.835,
+  "_dur": 1.5090000000000003,
+  "_clipdur": 2.966666666666667
+ },
+ {
+  "at": [
+   10,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s10-como-funciona.svg",
+  "motion": "pan_right",
+  "trans": "fade",
+  "why": "segue os 3 passos na ordem da fala",
+  "_start": 125.344,
+  "_dur": 7.326999999999998,
+  "_clipdur": 8.866666666666667
+ },
+ {
+  "at": [
+   11,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s11-aluguel-royalty.svg",
+  "motion": "zoom_in",
+  "trans": "wiperight",
+  "why": "setas de aluguel e royalty",
+  "_start": 132.671,
+  "_dur": 7.171999999999997,
+  "_clipdur": 8.233333333333333
+ },
+ {
+  "at": [
+   11,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s11-aluguel-royalty.svg",
+  "motion": "push:0.50,0.92",
+  "trans": "cut",
+  "why": "legenda 'porcentagem das vendas'",
+  "_start": 139.843,
+  "_dur": 3.9950000000000045,
+  "_clipdur": 5.066666666666666
+ },
+ {
+  "at": [
+   11,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s11-aluguel-royalty.svg",
+  "motion": "detail:0.52,0.42",
+  "trans": "cut",
+  "why": "seta do ALUGUEL",
+  "_start": 143.838,
+  "_dur": 3.1980000000000075,
+  "_clipdur": 4.266666666666667
+ },
+ {
+  "at": [
+   12,
+   0
+  ],
+  "img": "04_VISUALS/cenas/x04-contrato.svg",
+  "motion": "push:0.58,0.75",
+  "trans": "cut",
+  "why": "selo de 20 anos",
+  "_start": 147.036,
+  "_dur": 2.969999999999999,
+  "_clipdur": 4.433333333333334
+ },
+ {
+  "at": [
+   12,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s12-contratos.svg",
+  "motion": "pan_right",
+  "trans": "fade",
+  "why": "20 → 56% → 80%, na ordem da fala",
+  "_start": 150.006,
+  "_dur": 8.921999999999997,
+  "_clipdur": 9.966666666666667
+ },
+ {
+  "at": [
+   13,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s13-shopping.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "_start": 158.928,
+  "_dur": 1.7560000000000002,
+  "_clipdur": 2.8
+ },
+ {
+  "at": [
+   13,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s13-shopping.svg",
+  "motion": "pan_left",
+  "trans": "cut",
+  "why": "passa pelas lojas pagando aluguel",
+  "_start": 160.684,
+  "_dur": 5.513000000000005,
+  "_clipdur": 7.1
+ },
+ {
+  "at": [
+   13,
+   2
+  ],
+  "img": "04_VISUALS/cenas/x05-escala.svg",
+  "motion": "zoom_out",
+  "trans": "dissolve",
+  "why": "o 'shopping' do mundo: 45 mil pontos",
+  "_start": 166.197,
+  "_dur": 7.391999999999996,
+  "_clipdur": 9.1
+ },
+ {
+  "insert": 2.0,
+  "img": "04_VISUALS/graficos/capitulo-3.svg",
+  "motion": "hold",
+  "trans": "fadeblack",
+  "sfx": "whoosh",
+  "_start": 173.589,
+  "_dur": 2.079999999999984,
+  "_clipdur": 3.6666666666666665
+ },
+ {
+  "at": [
+   14,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s14-venda-nao-e-receita.svg",
+  "motion": "zoom_in",
+  "trans": "dissolve",
+  "_start": 175.66899999999998,
+  "_dur": 3.209000000000003,
+  "_clipdur": 4.266666666666667
+ },
+ {
+  "at": [
+   14,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s14-venda-nao-e-receita.svg",
+  "motion": "push:0.50,0.55",
+  "trans": "cut",
+  "sfx": "hit",
+  "why": "o sinal de diferente",
+  "_start": 178.878,
+  "_dur": 5.6200000000000045,
+  "_clipdur": 6.666666666666667
+ },
+ {
+  "at": [
+   15,
+   0
+  ],
+  "img": "04_VISUALS/graficos/g1-vendas-vs-receita.svg",
+  "motion": "zoom_in",
+  "trans": "cut",
+  "why": "a barra das vendas",
+  "_start": 184.498,
+  "_dur": 5.967000000000013,
+  "_clipdur": 7.533333333333333
+ },
+ {
+  "at": [
+   15,
+   1
+  ],
+  "img": "04_VISUALS/graficos/g4-95-porcento-franqueados.svg",
+  "motion": "zoom_in",
+  "trans": "wiperight",
+  "why": "quadrados dos franqueados",
+  "_start": 190.465,
+  "_dur": 4.917000000000002,
+  "_clipdur": 5.966666666666667
+ },
+ {
+  "at": [
+   15,
+   2
+  ],
+  "img": "04_VISUALS/cenas/x02-caixa.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "_start": 195.382,
+  "_dur": 3.0209999999999866,
+  "_clipdur": 4.566666666666666
+ },
+ {
+  "at": [
+   16,
+   0
+  ],
+  "img": "04_VISUALS/graficos/g2-composicao-receita.svg",
+  "motion": "zoom_in",
+  "trans": "wiperight",
+  "why": "revela a composição da receita",
+  "_start": 198.403,
+  "_dur": 5.766999999999996,
+  "_clipdur": 6.833333333333333
+ },
+ {
+  "at": [
+   16,
+   1
+  ],
+  "img": "04_VISUALS/graficos/g2-composicao-receita.svg",
+  "motion": "pan_right",
+  "trans": "cut",
+  "_start": 204.17,
+  "_dur": 3.683000000000021,
+  "_clipdur": 4.733333333333333
+ },
+ {
+  "at": [
+   17,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s17-lojas-proprias.svg",
+  "motion": "detail:0.29,0.52",
+  "trans": "cut",
+  "_start": 207.853,
+  "_dur": 3.7959999999999923,
+  "_clipdur": 4.866666666666666
+ },
+ {
+  "at": [
+   17,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s17-lojas-proprias.svg",
+  "motion": "push:0.66,0.56",
+  "trans": "cut",
+  "why": "US$ 9,7 bi",
+  "_start": 211.649,
+  "_dur": 4.1699999999999875,
+  "_clipdur": 5.233333333333333
+ },
+ {
+  "at": [
+   17,
+   2
+  ],
+  "motion": "parallax",
+  "bg": "04_VISUALS/cenas/px-fundo.svg",
+  "fg": "04_VISUALS/cenas/px-hamburguer.svg",
+  "dir": -1,
+  "trans": "cut",
+  "why": "aqui o hambúrguer vira receita",
+  "_start": 215.819,
+  "_dur": 3.069000000000017,
+  "_clipdur": 4.133333333333334
+ },
+ {
+  "at": [
+   17,
+   3
+  ],
+  "img": "04_VISUALS/cenas/s17-lojas-proprias.svg",
+  "motion": "push:0.66,0.74",
+  "trans": "cut",
+  "why": "comida · salários · energia",
+  "_start": 218.888,
+  "_dur": 4.852000000000004,
+  "_clipdur": 5.9
+ },
+ {
+  "at": [
+   18,
+   0
+  ],
+  "img": "04_VISUALS/frames/cnt-16-5",
+  "motion": "frames",
+  "trans": "cut",
+  "sfx": "riser",
+  "_start": 223.74,
+  "_dur": 4.916999999999973,
+  "_clipdur": 5.966666666666667
+ },
+ {
+  "at": [
+   18,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s03-relatorio.svg",
+  "motion": "detail:0.50,0.80",
+  "trans": "cut",
+  "sfx": "hit",
+  "why": "'a virada' volta ao relatório",
+  "_start": 228.65699999999998,
+  "_dur": 2.434000000000026,
+  "_clipdur": 4.0
+ },
+ {
+  "at": [
+   19,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s19-aluguel-vs-royalties.svg",
+  "motion": "push:0.36,0.55",
+  "trans": "wiperight",
+  "why": "barra do aluguel",
+  "_start": 231.091,
+  "_dur": 3.7249999999999943,
+  "_clipdur": 4.8
+ },
+ {
+  "at": [
+   19,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s19-aluguel-vs-royalties.svg",
+  "motion": "push:0.64,0.66",
+  "trans": "cut",
+  "why": "barra dos royalties",
+  "_start": 234.816,
+  "_dur": 2.8220000000000027,
+  "_clipdur": 3.8666666666666667
+ },
+ {
+  "at": [
+   20,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s19-aluguel-vs-royalties.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "_start": 237.638,
+  "_dur": 4.899999999999977,
+  "_clipdur": 5.966666666666667
+ },
+ {
+  "at": [
+   20,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s20-dois-tercos.svg",
+  "motion": "hold",
+  "trans": "cut",
+  "sfx": "hit",
+  "why": "revelação central com pausa",
+  "_start": 242.53799999999998,
+  "_dur": 1.8050000000000068,
+  "_clipdur": 3.3666666666666667
+ },
+ {
+  "at": [
+   21,
+   0
+  ],
+  "img": "04_VISUALS/graficos/g5-de-cada-100-dolares.svg",
+  "motion": "zoom_in",
+  "trans": "wiperight",
+  "_start": 244.343,
+  "_dur": 7.119,
+  "_clipdur": 8.666666666666666
+ },
+ {
+  "at": [
+   22,
+   0
+  ],
+  "img": "04_VISUALS/graficos/g3-margem-restaurantes.svg",
+  "motion": "hold",
+  "trans": "wiperight",
+  "_start": 251.462,
+  "_dur": 1.968999999999994,
+  "_clipdur": 3.033333333333333
+ },
+ {
+  "at": [
+   22,
+   1
+  ],
+  "img": "04_VISUALS/graficos/g3-margem-restaurantes.svg",
+  "motion": "zoom_in",
+  "trans": "cut",
+  "why": "margem das franquias",
+  "_start": 253.43099999999998,
+  "_dur": 7.055000000000007,
+  "_clipdur": 8.1
+ },
+ {
+  "at": [
+   22,
+   2
+  ],
+  "img": "04_VISUALS/graficos/g3-margem-restaurantes.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "why": "margem das lojas próprias",
+  "_start": 260.486,
+  "_dur": 3.7900000000000205,
+  "_clipdur": 4.866666666666666
+ },
+ {
+  "at": [
+   22,
+   3
+  ],
+  "img": "04_VISUALS/graficos/g3-margem-restaurantes.svg",
+  "motion": "detail:0.52,0.74",
+  "trans": "cut",
+  "why": "≈ 9 de cada 10",
+  "_start": 264.276,
+  "_dur": 2.709000000000003,
+  "_clipdur": 3.7666666666666666
+ },
+ {
+  "at": [
+   23,
+   0
+  ],
+  "img": "04_VISUALS/frames/cnt-8-56",
+  "motion": "frames",
+  "trans": "cut",
+  "sfx": "riser",
+  "_start": 266.985,
+  "_dur": 5.177999999999997,
+  "_clipdur": 6.866666666666666
+ },
+ {
+  "insert": 2.0,
+  "img": "04_VISUALS/graficos/capitulo-4.svg",
+  "motion": "hold",
+  "trans": "fadeblack",
+  "sfx": "whoosh",
+  "_start": 272.163,
+  "_dur": 2.079999999999984,
+  "_clipdur": 3.6666666666666665
+ },
+ {
+  "at": [
+   24,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s24-custos-franqueado.svg",
+  "motion": "zoom_in",
+  "trans": "dissolve",
+  "_start": 274.243,
+  "_dur": 3.4599999999999795,
+  "_clipdur": 4.533333333333333
+ },
+ {
+  "at": [
+   24,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s24-custos-franqueado.svg",
+  "motion": "pan_right",
+  "trans": "cut",
+  "why": "comida → funcionários → contas → reformas",
+  "_start": 277.703,
+  "_dur": 7.176000000000045,
+  "_clipdur": 8.233333333333333
+ },
+ {
+  "at": [
+   25,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s25-vendas-nao-lucro.svg",
+  "motion": "push:0.50,0.58",
+  "trans": "cut",
+  "why": "LUCRO riscado",
+  "_start": 284.879,
+  "_dur": 8.883999999999958,
+  "_clipdur": 10.333333333333334
+ },
+ {
+  "at": [
+   26,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s26-arcos-dorados.svg",
+  "motion": "zoom_in",
+  "trans": "fade",
+  "_start": 293.763,
+  "_dur": 8.509000000000015,
+  "_clipdur": 9.566666666666666
+ },
+ {
+  "at": [
+   26,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s26-arcos-dorados.svg",
+  "motion": "push:0.50,0.55",
+  "trans": "cut",
+  "why": "21 territórios",
+  "_start": 302.272,
+  "_dur": 5.66700000000003,
+  "_clipdur": 6.733333333333333
+ },
+ {
+  "at": [
+   26,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s26-arcos-dorados.svg",
+  "motion": "push:0.62,0.86",
+  "trans": "cut",
+  "sfx": "tick",
+  "why": "US$ 273 mi",
+  "_start": 307.939,
+  "_dur": 8.896999999999991,
+  "_clipdur": 9.966666666666667
+ },
+ {
+  "at": [
+   27,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s17-lojas-proprias.svg",
+  "motion": "zoom_out",
+  "trans": "cut",
+  "_start": 316.836,
+  "_dur": 3.2199999999999704,
+  "_clipdur": 4.266666666666667
+ },
+ {
+  "at": [
+   27,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s27-laboratorio.svg",
+  "motion": "zoom_in",
+  "trans": "cut",
+  "_start": 320.056,
+  "_dur": 6.850000000000023,
+  "_clipdur": 8.566666666666666
+ },
+ {
+  "at": [
+   28,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s28-entao.svg",
+  "motion": "hold",
+  "trans": "fadeblack",
+  "_start": 326.906,
+  "_dur": 1.7169999999999845,
+  "_clipdur": 2.7666666666666666
+ },
+ {
+  "at": [
+   28,
+   1
+  ],
+  "motion": "parallax",
+  "bg": "04_VISUALS/cenas/px-fundo.svg",
+  "fg": "04_VISUALS/cenas/px-hamburguer.svg",
+  "dir": -1,
+  "trans": "cut",
+  "why": "",
+  "_start": 328.623,
+  "_dur": 3.586999999999989,
+  "_clipdur": 4.633333333333334
+ },
+ {
+  "at": [
+   29,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s00-hamburguer.svg",
+  "motion": "detail:0.50,0.48",
+  "trans": "cut",
+  "_start": 332.21,
+  "_dur": 1.8969999999999914,
+  "_clipdur": 3.3333333333333335
+ },
+ {
+  "at": [
+   29,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s29-tres-pilares.svg",
+  "motion": "pan_right",
+  "trans": "fade",
+  "why": "ponto → marca → fatia",
+  "_start": 334.10699999999997,
+  "_dur": 9.785000000000025,
+  "_clipdur": 10.833333333333334
+ },
+ {
+  "at": [
+   30,
+   0
+  ],
+  "motion": "parallax",
+  "bg": "04_VISUALS/cenas/px-fundo.svg",
+  "fg": "04_VISUALS/cenas/px-hamburguer-chave.svg",
+  "dir": 1,
+  "trans": "cut",
+  "why": "o hambúrguer vira chave",
+  "_start": 343.892,
+  "_dur": 6.247000000000014,
+  "_clipdur": 7.3
+ },
+ {
+  "at": [
+   30,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s30-hamburguer-chave.svg",
+  "motion": "push:0.69,0.50",
+  "trans": "cut",
+  "_start": 350.139,
+  "_dur": 3.1229999999999905,
+  "_clipdur": 4.166666666666667
+ },
+ {
+  "at": [
+   30,
+   2
+  ],
+  "img": "04_VISUALS/cenas/s30-hamburguer-chave.svg",
+  "motion": "push:0.50,0.86",
+  "trans": "cut",
+  "sfx": "hit",
+  "why": "…COMO ALUGUEL",
+  "_start": 353.262,
+  "_dur": 1.8979999999999677,
+  "_clipdur": 3.3333333333333335
+ },
+ {
+  "at": [
+   31,
+   0
+  ],
+  "img": "04_VISUALS/cenas/s31-fim.svg",
+  "motion": "zoom_in",
+  "trans": "fade",
+  "_start": 355.15999999999997,
+  "_dur": 6.65500000000003,
+  "_clipdur": 7.7
+ },
+ {
+  "at": [
+   31,
+   1
+  ],
+  "img": "04_VISUALS/cenas/s31-fim.svg",
+  "motion": "detail:0.50,0.37",
+  "trans": "cut",
+  "_start": 361.815,
+  "_dur": 2.5849999999999795,
+  "_clipdur": 4.033333333333333
+ },
+ {
+  "at": [
+   31,
+   2
+  ],
+  "img": "04_VISUALS/cenas/x06-comentarios.svg",
+  "motion": "zoom_in",
+  "trans": "fade",
+  "_start": 364.4,
+  "_dur": 7.421882000000039,
+  "_clipdur": 8.466666666666667
+ }
+]

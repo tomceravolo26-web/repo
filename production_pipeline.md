@@ -1,0 +1,57 @@
+# Pipeline de produção (um episódio por ciclo)
+
+```
+episode_queue.csv → pesquisa → roteiro → narração → trilha/efeitos → visuais → decupagem → render → QC → correções → 08_FINAL
+```
+
+| # | Etapa | Quem/Como | Saída |
+|---|---|---|---|
+| 1 | Escolher o próximo episódio "pendente" em `episode_queue.csv` | Claude | linha marcada "em produção" |
+| 2 | Pesquisa com fontes primárias, ficha de checagem | Claude + Skill (`fact-checking.md`) | `01_RESEARCH/` |
+| 3 | Roteiro (gancho ≤ 20 s, capítulos, CTA) e versão para voz (números por extenso, grafia fonética) | Claude + templates | `02_SCRIPT/roteiro.md`, `narracao-final-revisada.txt` |
+| 4 | Narração local | `tts.py` (Kokoro) | `03_AUDIO/narracao.wav` + `timing.json` (tempo de cada frase) |
+| 5 | Trilha e efeitos | `music.py` | `03_AUDIO/trilha.wav`, `sfx_*.wav` |
+| 6 | Visuais: cenas SVG, gráficos de dados, camadas de parallax, contadores | Claude (`brand.py`, `scenes.py`, `visuals.py` do episódio) | `04_VISUALS/` |
+| 7 | Decupagem: 1 plano por frase, com movimento, transição e efeito justificados | `06_EDITING/make_spec.py` | `edit_spec.json` |
+| 8 | Render | `render_video.py` | `08_FINAL/*.mp4` + `.srt` |
+| 9 | QC técnico | `validate_video.py` | `08_FINAL/QC/qc_tecnico.json` + folha de contato |
+| 10 | QC visual e narrativo (Claude olha quadros e nota de 0 a 10) | `quality_control.md` | `08_FINAL/QC/relatorio-qualidade.md` |
+| 11 | Correções e novo render se alguma nota < 8 ou falha técnica | Claude | versão nova (a anterior é mantida) |
+| 12 | Shorts (decupagem vertical própria, legenda queimada) | `make_shorts.py` + `render_video.py` | `08_FINAL/shorts/` |
+| 13 | Metadados (título, descrição, capítulos, tags, fontes) e ZIP do episódio | Claude | `08_FINAL/` |
+| 14 | Atualizar `progress.md` e preparar a pesquisa do próximo episódio | Claude | — |
+
+Comando único (depois das etapas 2, 3, 6 e 7 escritas):
+```
+python3 FACTORY/scripts/produce_episode.py EP00X-NOME
+```
+
+**Regras:** nunca sobrescrever um episódio publicado; renders novos ganham sufixo `-v2`, `-v3`. Nada é publicado sem autorização explícita do Tom.
+
+---
+# Padrão 2.0 (vale para todos os episódios a partir do EP002)
+
+Ordem obrigatória. Nenhuma etapa pula a anterior.
+
+1. **Pesquisa** → `01_RESEARCH/` (fontes primárias, números conferidos).
+2. **Roteiro** → `02_SCRIPT/` (gancho de 5–15 s, 3–4 atos, frases curtas para a voz).
+3. **Direção de arte própria** → `00_DIRECAO/direcao-de-arte.md`, a partir de `art_direction_template.md`. Antes de escrever, leia `creative_history.md`. A seção "O que NÃO repetir" é obrigatória. Paleta, tipografia, cenários-assinatura e humor sonoro têm que ser diferentes do episódio anterior, a menos que haja um motivo escrito.
+4. **Narração** → `tts.py` (voz e velocidade escolhidas na direção) → `03_AUDIO/narracao.wav` + `timing.json`.
+5. **Plano de cenas** → `05_STORYBOARD/plano-de-cenas.md`, uma linha por cena: texto narrado | duração | imagem | câmera | gráficos/animação | som | transição | **função narrativa**. Uma cena sem função narrativa é cortada.
+6. **Assets** → camadas próprias do episódio, num arquivo `assets_<ep>.py` novo (pode importar utilitários de `assets_v5.py`, mas os cenários são criados para este tema). Imagens por IA, quando houver: no máximo 4, com créditos gratuitos e aprovação.
+7. **Spec de cena** → `06_EDITING/spec.py` com `SUBS = {...}` próprio (fonte, cor, palavras-chave da legenda).
+8. **Trilha + SFX** → `music.py <dir> <dur> <seed> <humor>`, com o humor da direção.
+9. **Render** → `render_v5.py`: prévia (`--preview`) de 3 cenas-chave primeiro, depois o render integral.
+10. **QC 2.0** (`quality_control.md`) → relatório em `08_FINAL/QC/`. Reprovou: corrige e renderiza de novo.
+11. **Pacote de entrega** (lista abaixo) → ZIP. **Nada é publicado sem autorização explícita.**
+12. **Registro** → uma linha nova em `creative_history.md` e atualização de `episode_queue.csv` / `progress.md`.
+
+## Entregáveis por episódio (`08_FINAL/`)
+- MP4 1920×1080, 30 fps, H.264 (High), AAC estéreo 48 kHz, −14 LUFS, legenda queimada
+- `.srt` separado
+- Thumbnail com direção própria (não reaproveita o layout da anterior) + 2 variações
+- `roteiro.md` e `narracao.mp3`
+- `metadados-youtube.md`: 3 títulos, descrição com fontes e capítulos, tags
+- `ideias-de-shorts.md`: 3 cortes com tempo de início e fim e gancho próprio
+- `QC/relatorio-qualidade.md` (resumo) + folha de contato
+- Arquivos de projeto: `00_DIRECAO`, `05_STORYBOARD`, `06_EDITING/spec.py`, assets
