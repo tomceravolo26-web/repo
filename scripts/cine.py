@@ -5,7 +5,8 @@ import os, math, subprocess, functools
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS = 1920, 1080, 30
+W, H, FPS = int(os.environ.get("CINE_W", 1920)), int(os.environ.get("CINE_H", 1080)), 30   # vertical: CINE_W=1080 CINE_H=1920
+CX, CY = W / 2, H / 2
 FONTS = os.path.join(os.path.dirname(__file__), "..", "assets", "fonts")
 
 # ---------- utilidades ----------
@@ -88,7 +89,7 @@ class Scene:
     camera: lista [t, x, y, zoom, rot, (cut)] — x,y = ponto do mundo no centro da tela."""
     def __init__(self, spec, root):
         self.s = spec; self.root = root
-        self.dur = spec["dur"]; self.layers = spec["layers"]; self.cam = spec.get("camera", [[0, 960, 540, 1.0, 0]])
+        self.dur = spec["dur"]; self.layers = spec["layers"]; self.cam = spec.get("camera", [[0, CX, CY, 1.0, 0]])
         self.post = spec.get("post", {})
         self.vig = None; self.grain = None
 
@@ -168,12 +169,12 @@ class Scene:
             if "pulse" in A:
                 e = prog(t, A["pulse"][0], A["pulse"][1], "lin"); sc *= 1 + 0.07 * math.sin(math.pi * e)
             zl = 1 + (zoom - 1) * p
-            camx = 960 + (cx - 960) * p; camy = 540 + (cy - 540) * p
+            camx = CX + (cx - CX) * p; camy = CY + (cy - CY) * p
             sx_ = L.get("sx", 1.0)
-            sx = (x + shift_x * sc * sx_ - camx) * zl + 960; sy = (y + shift_y * sc - camy) * zl + 540
+            sx = (x + shift_x * sc * sx_ - camx) * zl + CX; sy = (y + shift_y * sc - camy) * zl + CY
             if rot:
-                r = math.radians(rot * p); dx, dy = sx - 960, sy - 540
-                sx, sy = 960 + dx * math.cos(r) - dy * math.sin(r), 540 + dx * math.sin(r) + dy * math.cos(r)
+                r = math.radians(rot * p); dx, dy = sx - CX, sy - CY
+                sx, sy = CX + dx * math.cos(r) - dy * math.sin(r), CY + dx * math.sin(r) + dy * math.cos(r)
             M = affine(sx, sy, w, h, sc * zl, lrot + rot * p, sx_)
             out = composite(out, prem, alpha, M, L.get("blend", "normal"), op)
         # pós-produção

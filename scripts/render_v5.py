@@ -65,10 +65,12 @@ def _render_one(args):
 TRD = {"cut": .04, "fade": .5, "dissolve": .7, "fadeblack": .8, "fadewhite": .5, "hblur": .45, "smoothleft": .6, "smoothup": .6, "wiperight": .6, "zoomin": .7, "circleopen": .8}
 
 def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
-    T = json.load(open(os.path.join(ep, "03_AUDIO", "timing.json")))
-    narr = os.path.join(ep, "03_AUDIO", "narracao.wav"); nd = dur_of(narr)
-    scenes, cuts, total = timeline(load_spec(spec_py), T, nd)
-    work = f"/tmp/v5_{os.path.basename(ep)}"; os.makedirs(work, exist_ok=True)
+    SP = load_spec(spec_py)
+    AD = STYLE.get("audio_dir", "03_AUDIO"); TAG = STYLE.get("tag", "")   # Shorts: pasta de áudio e cache próprios
+    T = json.load(open(os.path.join(ep, AD, "timing.json")))
+    narr = os.path.join(ep, AD, "narracao.wav"); nd = dur_of(narr)
+    scenes, cuts, total = timeline(SP, T, nd, STYLE.get("tail", 2.5))
+    work = f"/tmp/v5_{os.path.basename(ep)}{TAG}"; os.makedirs(work, exist_ok=True)
     jpath = f"{work}/scenes.json"; json.dump(scenes, open(jpath, "w"), ensure_ascii=False, default=str)
     idxs = [i for i, s in enumerate(scenes) if not only or s["id"] in only]
     if not skip_render:
@@ -103,9 +105,9 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
     parts.append(f"[0]atrim={prev:.3f},asetpts=PTS-STARTPTS[n{len(cuts)}]")
     seq = "".join(f"[n{k}][z{k}]" for k in range(len(cuts))) + f"[n{len(cuts)}]"
     af = ";".join(parts) + f";{seq}concat=n={2*len(cuts)+1}:v=0:a=1,apad=whole_dur={total:.3f}[voz]"
-    ain = ["-i", narr, "-i", os.path.join(ep, "03_AUDIO", "trilha.wav")]; idx = 2
+    ain = ["-i", narr, "-i", os.path.join(ep, AD, "trilha.wav")]; idx = 2
     mus_db = STYLE.get("music_db", -15); labs = []
-    sfxd = os.path.join(ep, "03_AUDIO")
+    sfxd = os.path.join(ep, AD)
     events = []
     for s in scenes:
         if s.get("sfx"): events.append((s["sfx"], s["_t0"] - (0.35 if s["sfx"] == "whoosh" else 0)))
@@ -139,8 +141,9 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
         for n, (a, b, c) in enumerate(subs, 1): fh.write(f"{n}\n{tsrt(a)} --> {tsrt(b)}\n{c}\n\n")
     ass = f"{work}/s.ass"
     with open(ass, "w") as fh:
-        fh.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\nWrapStyle: 0\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-                 f"Style: D,{STYLE['font']},{STYLE['size']},{STYLE['primary']},{STYLE['primary']},{STYLE['outline']},{STYLE.get('back','&H96000000')},{STYLE.get('bold',0)},0,0,0,100,100,{STYLE.get('spacing',0.5)},0,{STYLE.get('border_style',1)},{STYLE.get('outline_w',1.6)},{STYLE.get('shadow',2.5)},2,160,160,{STYLE['margin_v']},1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
+        fh.write(f"[Script Info]\nScriptType: v4.00+\nPlayResX: {cine.W}\nPlayResY: {cine.H}\nWrapStyle: 0\n"
+                 "\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+                 f"Style: D,{STYLE['font']},{STYLE['size']},{STYLE['primary']},{STYLE['primary']},{STYLE['outline']},{STYLE.get('back','&H96000000')},{STYLE.get('bold',0)},0,0,0,100,100,{STYLE.get('spacing',0.5)},0,{STYLE.get('border_style',1)},{STYLE.get('outline_w',1.6)},{STYLE.get('shadow',2.5)},{STYLE.get('align',2)},{STYLE.get('margin_lr',160)},{STYLE.get('margin_lr',160)},{STYLE['margin_v']},1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
         hl = STYLE["keywords"]
         for a, b, c in subs:
             t_ = re.sub(hl, lambda m: "{\\c" + STYLE["accent"] + "&}" + m.group(1) + "{\\c" + STYLE["primary"] + "&}", c, flags=re.I)
@@ -148,7 +151,7 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
     sh(["ffmpeg", "-y", "-v", "error", "-i", f"{work}/video.mp4", "-i", f"{work}/audio.m4a", "-vf", f"ass={ass}", "-map", "0:v", "-map", "1:a",
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-movflags", "+faststart", "-t", f"{total:.3f}", outbase + ".mp4"])
     json.dump([{k: v for k, v in s.items() if k in ("id", "_t0", "dur", "trans", "why", "start", "insert")} for s in scenes],
-              open(os.path.join(ep, "06_EDITING", "montagem_v5.json"), "w"), ensure_ascii=False, indent=1)
+              open(os.path.join(ep, "06_EDITING", f"montagem_v5{TAG}.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps({"out": outbase + ".mp4", "dur": round(total, 2), "cenas": len(scenes)}))
 
 if __name__ == "__main__":

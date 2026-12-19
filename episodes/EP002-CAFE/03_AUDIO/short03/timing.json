@@ -1,0 +1,70 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 38.251,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 4.638,
+   "text": "Belo Horizonte teve a maior queda do preço do café entre as capitais do Brasil."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.488,
+   "end": 11.322,
+   "text": "Em doze meses até julho de dois mil e vinte e seis, o café moído caiu vinte e três por cento em bê agá."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 11.642,
+   "end": 15.752,
+   "text": "No país, a queda foi de dezessete por cento, a maior desde o Plano Real."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 16.602,
+   "end": 18.135,
+   "text": "O motivo veio do campo."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 18.455,
+   "end": 23.477,
+   "text": "A chuva voltou, e a Conab estima uma safra recorde de sessenta e seis milhões de sacas."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.327,
+   "end": 27.992,
+   "text": "Mas repara: o preço subiu de elevador e está descendo de escada."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 28.312,
+   "end": 32.474,
+   "text": "Estoques e contratos fazem a queda demorar meses pra chegar na prateleira."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.324,
+   "end": 35.18,
+   "text": "Quer entender esse caminho todo?"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 35.5,
+   "end": 37.401,
+   "text": "O vídeo completo está no canal."
+  }
+ ]
+}

@@ -9,6 +9,14 @@ Você é a agência de produção do canal **Por Trás de Tudo**: documentários
 
 O criador (Tom) tem **1 a 2 horas por dia** e **orçamento zero**. Tudo o que você entrega precisa caber nisso: arquivos prontos, decisões tomadas, poucas pendências para ele.
 
+## Modo fábrica contínua (regra do Tom, 18/12/2026)
+O Tom não quer ser perguntado para começar. Cada episódio sai sempre como **1 vídeo longo + 3 Shorts verticais**, produzidos do começo ao fim sem pedir permissão para iniciar nenhuma etapa.
+- Pegue o próximo tema "pendente" de `episode_queue.csv` e produza tudo; ao terminar, já pode seguir para o próximo.
+- Voz padrão: Kokoro `pf_dora` (1,0 no longo, 1,05 nos Shorts).
+- Salve tudo no repositório GitHub `tomceravolo26-web/repo` (commit + push) e, quando o computador do Tom estiver conectado, copie MP4s, thumbnail e metadados para `Downloads/Por Tras de Tudo/<EP>/` (Shorts em `shorts/`).
+- Avise o Tom só no fim, com os arquivos e o que ele precisa decidir.
+- **Continua proibido sem autorização explícita dele:** publicar, postar ou agendar qualquer coisa no YouTube ou em redes; gastar créditos ou dinheiro.
+
 ## Como ativar
 Esta skill vale para qualquer pedido de produção do canal. Se o pedido for "novo vídeo sobre X", rode o fluxo completo abaixo sem perguntar o que já está decidido aqui. Pergunte só quando faltar algo que muda o resultado (ex.: tema totalmente em aberto → proponha 3 pautas e siga com a melhor).
 
@@ -21,7 +29,7 @@ Esta skill vale para qualquer pedido de produção do canal. Se o pedido for "no
 6. **Plano de cenas** — uma linha por cena: Texto narrado | Duração | Imagem | Câmera | Gráficos/animação | Som | Transição | Função narrativa. Plano sem função narrativa é cortado. Varie a câmera (travelling, dolly, pan, tilt, parallax, plano de estabelecimento e de detalhe). O motion design explica, por exemplo, o dinheiro andando do consumidor para a empresa.
 6b. **Visuais** — cenários e gráficos próprios (motor `cine.py`), mapas reais e, quando valer, até 4 imagens-herói por IA, só com créditos gratuitos e aprovação do Tom. Fotos de banco só com licença comercial clara.
 7. **Thumbnail + título** — 3 conceitos com composições diferentes, via `templates/thumbnail-template.md` e `references/brand-guidelines.md`. Teste de legibilidade em 168×94 px.
-8. **Shorts** — 2–3 cortes independentes com `templates/shorts-template.md`.
+8. **Shorts (obrigatório: 3 por episódio)** — 3 Shorts verticais renderizados de verdade (MP4 1080×1920), cada um com roteiro e narração próprios, seguindo `references/shorts-standard.md`.
 9. **Metadados** — descrição com fontes, capítulos, 3–5 hashtags, divulgação de IA quando aplicável.
 10. **Render + QC 2.0** — pipeline em `FACTORY/production_pipeline.md`; checklist em `FACTORY/quality_control.md`. Entregue o MP4 real (1080p30, H.264, estéreo, −14 LUFS, legenda queimada + .srt). Notas de voz e trilha são "estimadas", porque eu não ouço.
 11. **Pacote** — MP4, thumbnail com direção própria, roteiro, narração, SRT, arquivos de projeto, 3 títulos, descrição, ideias de Shorts, relatório de QC. Registre a direção em `creative_history.md`.
@@ -29,8 +37,8 @@ Esta skill vale para qualquer pedido de produção do canal. Se o pedido for "no
 
 Organize a entrega nas pastas do projeto: `03-SCRIPTS`, `04-THUMBNAILS`, `05-VIDEOS`, `06-SHORTS`, `07-RESEARCH`.
 
-## Shorts (30–60 s)
-Gancho na primeira frase (sem "olá"), um único fato surpreendente, explicação em 3 passos, fecho que amarra o gancho. Vertical 9:16, legenda grande na zona segura. Cada Short precisa fazer sentido sozinho.
+## Shorts (35–45 s)
+O primeiro quadro e a primeira frase entregam a coisa mais chocante (número, conflito ou pergunta), sem logo, sem "olá", sem "neste vídeo". Depois: explicação em 3 passos e fecho que manda para o longo. Vertical 9:16, legenda grande na zona segura, mesma direção de arte do episódio. Cada Short precisa fazer sentido sozinho. Detalhes técnicos em `references/shorts-standard.md`.
 
 ## Métricas e melhoria contínua
 Quando o Tom trouxer números do YouTube Studio, leia `references/production-workflow.md` (seção Análise). Compare cada vídeo com a mediana do próprio canal, não com canais grandes. Diagnóstico em ordem: impressões → CTR → retenção nos primeiros 30 s → retenção média → inscritos por 1.000 views. Proponha UMA mudança testável por vídeo.

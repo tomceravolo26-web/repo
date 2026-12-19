@@ -55,3 +55,10 @@ Ordem obrigatória. Nenhuma etapa pula a anterior.
 - `ideias-de-shorts.md`: 3 cortes com tempo de início e fim e gancho próprio
 - `QC/relatorio-qualidade.md` (resumo) + folha de contato
 - Arquivos de projeto: `00_DIRECAO`, `05_STORYBOARD`, `06_EDITING/spec.py`, assets
+
+---
+# Modo fábrica contínua (desde 18/12/2026, a pedido do Tom)
+- Todo episódio = **1 longo + 3 Shorts verticais** (padrão em `skill/references/shorts-standard.md`; exemplo em `episodes/EP002-CAFE/06_EDITING/shorts/`).
+- Não pedir permissão para começar nenhuma etapa. Ao fim: commit + push no GitHub (`tomceravolo26-web/repo`) e cópia dos MP4/thumbnail/metadados para `Downloads/Por Tras de Tudo/<EP>/` no computador do Tom, quando estiver conectado.
+- Voz: `pf_dora` (1,0 longo · 1,05 Shorts).
+- Publicar ou gastar créditos continua exigindo autorização explícita do Tom.
