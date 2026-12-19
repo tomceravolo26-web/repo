@@ -19,15 +19,25 @@ def load_spec(path):
     STYLE.update(getattr(m, "SUBS", {}))   # cada episódio pode definir a própria tipografia/cores da legenda
     return m.scenes
 
-def resolve(obj, mark):
+import unicodedata
+def _n(w):
+    w = unicodedata.normalize("NFD", str(w).lower()); return re.sub(r"[^a-z0-9%]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+def resolve(obj, mark, markw=None):
     if isinstance(obj, list):
         if len(obj) == 4 and obj[0] == "s" and isinstance(obj[1], int): return mark(obj[1], obj[2]) + obj[3]
-        return [resolve(x, mark) for x in obj]
-    if isinstance(obj, dict): return {k: resolve(v, mark) for k, v in obj.items()}
+        if len(obj) == 5 and obj[0] == "w" and isinstance(obj[1], int) and markw: return markw(obj[1], obj[2], obj[3]) + obj[4]
+        return [resolve(x, mark, markw) for x in obj]
+    if isinstance(obj, dict): return {k: resolve(v, mark, markw) for k, v in obj.items()}
     return obj
 
 def timeline(scenes, timing, narr_dur, tail=2.5):
-    sent = {(x["para"], x["sent"]): x for x in timing["sentences"]}
+    _sent = {(x["para"], x["sent"]): x for x in timing["sentences"]}
+    class _S(dict):                              # frase pulada na gravação: usa a frase gravada mais próxima antes dela
+        def __missing__(self, k):
+            prev = [x for x in _sent if x <= k]; key = max(prev) if prev else min(_sent)
+            print(f"AVISO: frase {k} não está na narração; usando {key}", file=sys.stderr); return _sent[key]
+    sent = _S(_sent)
     shift, cuts, out = 0.0, [], []
     for i, s in enumerate(scenes):
         if "insert" in s:
@@ -46,8 +56,16 @@ def timeline(scenes, timing, narr_dur, tail=2.5):
         def mark(p, q, s=s, sh_=sh_):
             cut_before = sum(d for (nt, d) in cuts if nt <= sent[(p, q)]["start"])
             return sent[(p, q)]["start"] + cut_before - s["_t0"]
+        def markw(p, q, palavra, s=s):          # W(p, s, "palavra"): o instante em que a palavra é dita
+            x = sent[(p, q)]; base = mark(p, q)
+            alvo = _n(palavra)
+            for w in x.get("words", []):
+                if _n(w["w"]).startswith(alvo) or alvo.startswith(_n(w["w"]) or "#"): return base + (w["start"] - x["start"])
+            txt = x["text"]; i = _n(txt.replace(" ", "|")).find(alvo)   # voz sintética: estimativa pela posição no texto
+            frac = (len(_n(txt[:max(0, txt.lower().find(palavra.lower()))])) / max(1, len(_n(txt)))) if palavra.lower() in txt.lower() else 0
+            return base + frac * (x["end"] - x["start"])
         for k in ("layers", "camera", "flash", "sfx_at"):
-            if k in s: s[k] = resolve(s[k], mark)
+            if k in s: s[k] = resolve(s[k], mark, markw)
         for L in s.get("layers", []):
             if "counter" in L and isinstance(L["counter"]["fmt"], str): L["counter"]["fmt"] = L["counter"]["fmt"]
     return out, cuts, total
@@ -122,42 +140,83 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
     # legendas: SRT + ASS elegante (Inter SemiBold grande, sombra suave, palavras-chave em dourado)
     spell = {"Méc Dónalds": "McDonald's", "Méc Dónald": "McDonald", "Rêi Cróc": "Ray Kroc", "Cróc": "Kroc", "Ríchard": "Richard", "Morís": "Maurice",
              "Dés Plêins": "Des Plaines", "Chicágo": "Chicago", "Réri Sónenbórn": "Harry Sonneborn", "róialtis": "royalties", "róialti": "royalty"}
-    subs = []
+    subs = []                                   # (início, fim, texto, [(palavra, t0, t1)])
     spell.update(STYLE.get("spell", {}))
     for x in T["sentences"]:
+        cb = sum(d for (nt, d) in cuts if nt <= x["start"])
+        if x.get("words"):                      # gravação real (voz.py): blocos montados com os tempos de cada palavra
+            ws = [(w["w"], w["start"] + cb, w["end"] + cb) for w in x["words"]]; cur = []
+            for i, (w, t0, t1) in enumerate(ws):
+                cur.append((w, t0, t1))
+                txt_ = " ".join(c[0] for c in cur)
+                if len(txt_) > STYLE["max_chars"] or (re.search(r"[,:;.!?]$", w) and len(cur) >= 3) or i == len(ws) - 1:
+                    subs.append([cur[0][1], cur[-1][2], txt_, cur]); cur = []
+            continue
         txt = x["text"]
         for k, v in spell.items(): txt = txt.replace(k, v)
-        cb = sum(d for (nt, d) in cuts if nt <= x["start"]); a, b = x["start"] + cb, x["end"] + cb
+        a, b = x["start"] + cb, x["end"] + cb
         words = txt.split(); chunks = []; cur = []
         for w_ in words:
             cur.append(w_)
             if len(" ".join(cur)) > STYLE["max_chars"] or (re.search(r"[,:;]$", w_) and len(cur) >= 4): chunks.append(" ".join(cur)); cur = []
         if cur: chunks.append(" ".join(cur))
         L_ = sum(len(c) for c in chunks); u = a
-        for c in chunks: d = (b - a) * len(c) / L_; subs.append((u, u + d, c)); u += d
+        for c in chunks:
+            d = (b - a) * len(c) / L_; ws_ = c.split(); tot = sum(len(w) + 1 for w in ws_); acc = u; tl_ = []
+            for w in ws_:
+                dd = d * (len(w) + 1) / tot; tl_.append((w, acc, acc + dd)); acc += dd
+            subs.append([u, u + d, c, tl_]); u += d
+    subs.sort(key=lambda z: z[0])
+    for i in range(len(subs) - 1):              # nada de buraco piscando entre blocos próximos, nem sobreposição
+        gap = subs[i + 1][0] - subs[i][1]
+        if 0 < gap < 0.35: subs[i][1] = subs[i + 1][0] - 0.02
+        if gap < 0: subs[i][1] = subs[i + 1][0] - 0.02
+    # posicionamento inteligente: mede o "conteúdo importante" (bordas e contraste) em cada faixa candidata no vídeo sem legenda
+    import cv2
+    cap = cv2.VideoCapture(f"{work}/video.mp4"); Wv, Hv = cine.W, cine.H
+    base_y = Hv - STYLE["margin_v"]                                  # base da legenda padrão
+    bh = int(STYLE["size"] * 2.6)                                    # altura de até 2 linhas
+    if Hv > Wv: cands = {"baixo": base_y, "cima": 288 + bh + 20}      # vertical: dentro da zona segura das 3 redes
+    else: cands = {"baixo": base_y, "cima": 70 + bh}
+    def ocupacao(t, yb):
+        cap.set(cv2.CAP_PROP_POS_MSEC, max(0, t) * 1000); ok, fr = cap.read()
+        if not ok: return 0.0
+        y0 = max(0, yb - bh); band = fr[y0:yb, int(Wv * .12):int(Wv * .88)]
+        g = cv2.cvtColor(band, cv2.COLOR_BGR2GRAY); e = cv2.Canny(g, 60, 160)
+        return float((e > 0).mean())
+    posic = []
+    for a, b, c, tl_ in subs:
+        if STYLE.get("smart_pos", True) is False: posic.append("baixo"); continue
+        oc = {k: max(ocupacao(t, y) for t in (a + .05, (a + b) / 2, b - .05)) for k, y in cands.items()}
+        posic.append("cima" if oc["baixo"] > 0.035 and oc["cima"] < oc["baixo"] * 0.45 else "baixo")
+    cap.release()
+    for i in range(1, len(posic) - 1):          # evita pula-pula: bloco isolado segue os vizinhos
+        if posic[i - 1] == posic[i + 1] != posic[i]: posic[i] = posic[i - 1]
+    json.dump([{"t": round(a, 2), "texto": c, "posicao": p_} for (a, b, c, _), p_ in zip(subs, posic)], open(f"{work}/legendas_posicao.json", "w"), ensure_ascii=False, indent=0)
     def tsrt(t): h, r = divmod(max(0, t), 3600); m, s = divmod(r, 60); return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int((s-int(s))*1000):03d}"
     def tass(t): h, r = divmod(max(0, t), 3600); m, s = divmod(r, 60); return f"{int(h)}:{int(m):02d}:{s:05.2f}"
     with open(outbase + ".srt", "w") as fh:
-        for n, (a, b, c) in enumerate(subs, 1): fh.write(f"{n}\n{tsrt(a)} --> {tsrt(b)}\n{c}\n\n")
+        for n, (a, b, c, _) in enumerate(subs, 1): fh.write(f"{n}\n{tsrt(a)} --> {tsrt(b)}\n{c}\n\n")
     ass = f"{work}/s.ass"
     with open(ass, "w") as fh:
         fh.write(f"[Script Info]\nScriptType: v4.00+\nPlayResX: {cine.W}\nPlayResY: {cine.H}\nWrapStyle: 0\n"
                  "\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
                  f"Style: D,{STYLE['font']},{STYLE['size']},{STYLE['primary']},{STYLE['primary']},{STYLE['outline']},{STYLE.get('back','&H96000000')},{STYLE.get('bold',0)},0,0,0,100,100,{STYLE.get('spacing',0.5)},0,{STYLE.get('border_style',1)},{STYLE.get('outline_w',1.6)},{STYLE.get('shadow',2.5)},{STYLE.get('align',2)},{STYLE.get('margin_lr',160)},{STYLE.get('margin_lr',160)},{STYLE['margin_v']},1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
         hl = STYLE["keywords"]
-        for a, b, c in subs:
-            if STYLE.get("karaoke"):   # palavra falada acende na hora (tempo estimado por caractere dentro do bloco)
-                ws = c.split(); tot = sum(len(w) + 1 for w in ws); acc = 0.0; parts = []
-                for w in ws:
-                    d = (b - a) * (len(w) + 1) / tot; t0, t1 = int(acc * 1000), int((acc + d) * 1000); acc += d
-                    if re.fullmatch(hl, w.strip(".,!?:;"), flags=re.I) or re.search(hl, w, flags=re.I):
+        for (a, b, c, tl_), p_ in zip(subs, posic):
+            if STYLE.get("karaoke"):   # a palavra acende no instante em que é falada (tempos reais quando a gravação é do Tom)
+                parts = []
+                for w, t0, t1 in tl_:
+                    r0, r1 = int(max(0, t0 - a) * 1000), int(max(0, t1 - a) * 1000)
+                    if re.search(hl, w, flags=re.I):
                         parts.append("{\\c" + STYLE["accent"] + "&}" + w + "{\\c" + STYLE["primary"] + "&}")
                     else:
-                        parts.append("{\\t(" + f"{t0},{t0 + 1}" + ",\\c" + STYLE.get("active", STYLE["accent"]) + "&)\\t(" + f"{t1},{t1 + 1}" + ",\\c" + STYLE["primary"] + "&)}" + w + "{\\c" + STYLE["primary"] + "&}")
+                        parts.append("{\\t(" + f"{r0},{r0 + 1}" + ",\\c" + STYLE.get("active", STYLE["accent"]) + "&)\\t(" + f"{r1},{r1 + 1}" + ",\\c" + STYLE["primary"] + "&)}" + w + "{\\c" + STYLE["primary"] + "&}")
                 t_ = " ".join(parts)
             else:
                 t_ = re.sub(hl, lambda m: "{\\c" + STYLE["accent"] + "&}" + m.group(1) + "{\\c" + STYLE["primary"] + "&}", c, flags=re.I)
-            fh.write(f"Dialogue: 0,{tass(a)},{tass(b)},D,,0,0,0,,{{\\fad(90,60)\\blur0.6}}{t_}\n")
+            pos = "" if p_ == "baixo" else "\\an2\\pos(" + f"{cine.W // 2},{cands['cima']}" + ")"
+            fh.write(f"Dialogue: 0,{tass(a)},{tass(b)},D,,0,0,0,,{{{pos}\\fad(90,60)\\blur0.6}}{t_}\n")
     sh(["ffmpeg", "-y", "-v", "error", "-i", f"{work}/video.mp4", "-i", f"{work}/audio.m4a", "-vf", f"ass={ass}", "-map", "0:v", "-map", "1:a",
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-movflags", "+faststart", "-t", f"{total:.3f}", outbase + ".mp4"])
     json.dump([{k: v for k, v in s.items() if k in ("id", "_t0", "dur", "trans", "why", "start", "insert")} for s in scenes],

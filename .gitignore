@@ -5,3 +5,4 @@ assets/tts_models/
 *.zip
 episodes/*/04_VISUALS/
 __pycache__/
+assets/asr/

@@ -70,3 +70,17 @@ Ordem obrigatória. Nenhuma etapa pula a anterior.
 - **Pacote de postagem:** `08_FINAL/pacote-de-postagem.md` (modelo em `skill/templates/pacote-de-postagem-template.md`). Agendar só depois de "manda ver"; conferir os agendados para não duplicar.
 - **Aprendizado:** com o canal no ar, rodar `skill/references/learning-loop.md` toda semana e atualizar `aprendizados.md` antes da pauta seguinte.
 - **Shorts:** zona segura y 288–1248 / x 120–888 (`"safe": SAFE`) e legenda karaokê (`"karaoke": True`).
+
+---
+# Padrão 3.1: a voz do Tom e a produtora que aprende (desde 19/12/2026)
+
+**A narração principal é a voz do Tom.** A voz sintética (pf_dora) só entra como provisória, quando ele não gravar. Nunca recriar nem imitar a voz dele.
+
+## Fluxo (7 fases)
+1. **Planejamento:** pesquisa → narrativa → roteiro → direção criativa → 3+ referências audiovisuais em `producao/banco-referencias.md` (dizendo o que foi assistido e o que foi só lido). Entregar `02_SCRIPT/roteiro-para-gravar.txt` (grafia normal, um parágrafo por bloco, e os Shorts separados) + `producao/guia-de-gravacao.md`. **Parar e esperar o áudio.**
+2. **Gravação:** o Tom grava e manda os arquivos.
+3. **Preparação:** `python3 scripts/voz.py <ep> 02_SCRIPT/roteiro-para-gravar.txt <arquivos...>` faz ordem, medição, tratamento leve, transcrição (Whisper small offline), alinhamento ao roteiro, `timing.json` com palavras e `revisao-audio.md`. Ler o relatório: o que foi falado diferente, frases faltando, alertas. Palavra que não deu para entender: perguntar ao Tom, sem inventar. Shorts: `--saida 03_AUDIO/short0N`.
+4. **Produção:** plano de cenas a partir dos tempos reais. Cena nova no início da frase (`S`), elemento no instante da palavra (`W(p, s, "palavra")`). Cena que precisa de mais tempo ganha mais tempo; nunca cortar no meio da frase. Trilha gerada depois do corte, com o humor da direção.
+5. **Finalização:** `render_v5.py`. A legenda vem do que foi falado, em karaokê com os tempos reais e posição adaptativa (sobe quando há conteúdo embaixo); sai também o `.srt`.
+6. **Controle de qualidade (3 etapas):** técnica (`validate_video.py`) → audiovisual (`revisao_completa.py` no vídeo inteiro + olhar TODAS as folhas + `QC/critica.md` com 5 problemas) → como espectador (`QC/revisao-espectador.md`, 9 perguntas). Problema encontrado = corrigir e renderizar de novo.
+7. **Aprendizado:** atualizar `producao/historico-producao.md`, `banco-melhorias.md`, `padrao-qualidade.md` (se o padrão mudou), `banco-referencias.md` e `producao/evolucao/<EP>-relatorio-evolucao.md`. Todo problema vira mudança concreta no processo; não repetir erro já registrado.

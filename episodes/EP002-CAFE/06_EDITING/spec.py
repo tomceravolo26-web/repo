@@ -17,6 +17,12 @@ class Mk(list):
     def __add__(self, o): return Mk(["s", self[1], self[2], self[3] + o]) if isinstance(o, (int, float)) else list(self) + o
     __radd__ = __add__
 def S(p, s, off=0.0): return Mk(["s", p, s, off])
+class MkW(list):
+    def __add__(self, o): return MkW(["w", self[1], self[2], self[3], self[4] + o]) if isinstance(o, (int, float)) else list(self) + o
+    __radd__ = __add__
+def W(p, s, palavra, off=0.0):
+    """instante em que 'palavra' é dita na frase (p, s); com a voz do Tom usa o tempo real da palavra"""
+    return MkW(["w", p, s, palavra, off])
 def L(img, x=960, y=540, z=1.0, scale=1.0, **kw): d = {"img": R + img + ".png", "x": x, "y": y, "z": z, "scale": scale}; d.update(kw); return d
 def T(text, x, y, size=80, color=ESP, z=1.0, font="bitter", weight="ExtraBold", **kw):
     d = {"text": text, "x": x, "y": y, "size": size, "color": color, "z": z, "font": font, "weight": weight, "shadow": False}; d.update(kw); return d
