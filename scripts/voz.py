@@ -114,6 +114,19 @@ def transcrever(a, sr, rec, sil):
         if s > t + 0.05: falas.append([t, s])
         t = e if e is not None else dur
     if t < dur - 0.05: falas.append([t, dur])
+    def rms50(b0, b1):
+        x = a16[int(b0 * 16000): int(b1 * 16000)]; n = len(x) // 800
+        return np.sqrt((x[:n * 800].reshape(n, 800) ** 2).mean(1) + 1e-12)
+    picadas = []
+    for f0, f1 in falas:                                # fala corrida longa (Whisper só aceita < 30 s): corta nos pontos mais silenciosos
+        segs = [[f0, f1]]
+        while any(b - a > 18 for a, b in segs):
+            i = next(k for k, (a, b) in enumerate(segs) if b - a > 18); a, b = segs[i]
+            r = rms50(a, b); lo, hi = int(5 / 0.05), len(r) - int(5 / 0.05)
+            j = lo + int(np.argmin(np.convolve(r, np.ones(5) / 5, "same")[lo:hi])); c = a + j * 0.05
+            segs[i:i + 1] = [[a, c], [c, b]]
+        picadas += segs
+    falas = picadas
     blocos = []
     for f in falas:                                     # junta falas curtas
         if blocos and (f[0] - blocos[-1][1] < 0.35 or blocos[-1][1] - blocos[-1][0] < 1.2) and f[1] - blocos[-1][0] < 20: blocos[-1][1] = f[1]

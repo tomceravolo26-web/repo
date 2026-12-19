@@ -4,7 +4,7 @@ R = "04_VISUALS/cafe/"
 CREAM, ESP, TERRA, LEAF, ROAST, SUN = "#F3E7D3", "#2B1A12", "#C8643B", "#6E8B4E", "#8A5A3B", "#E9B35F"
 
 SUBS = {"font": "DM Sans", "size": 58, "bold": -1, "primary": "&H00D3E7F3", "accent": "&H006FA9F0", "outline": "&H28121A2B",
-        "back": "&H00000000", "border_style": 3, "outline_w": 13, "shadow": 0, "spacing": 0.3, "margin_v": 58, "max_chars": 40, "music_db": -14,
+        "back": "&H00000000", "border_style": 3, "outline_w": 13, "shadow": 0, "spacing": 0.3, "margin_v": 58, "max_chars": 40, "music_db": -14, "audio_dir": "03_AUDIO/voz_tom", "tag": "_tom",
         "keywords": r"((?:\b(?:sobe|subiu|caro|recorde|bolsa|dólar|queda|caiu|elevador|escada|estoques?)\b)|(?:R\$ ?[\d.]+)|(?:\d+(?:,\d+)?%))",
         "spell": {"Cepéa": "Cepea", "í bê gê é": "IBGE", "Nova Iórque": "Nova York",
                   "dois mil setecentos e sessenta e nove reais": "2.769 reais", "mil novecentos e noventa e seis": "1996",
@@ -134,12 +134,12 @@ scenes = [
             [T("pouca oferta, mesmo consumo", 960, 790, 56, ESP, anims=fin(2.6))],
   "camera": [[0, 980, 480, 1.0, 0], [S(6, 0), 980, 470, 1.04, 0]], "post": NEUTRAL, "sfx_at": [["paper", 1.2], ["paper", 1.5], ["paper", 1.8]],
   "why": "oferta e demanda visível: as sacas somem, as xícaras ficam"},
- {"id": "13-recorde", "start": [6, 0], "trans": "fadewhite", "bg": "#EAD9BD", "flash": [S(6, 0, 7.2)],
+ {"id": "13-recorde", "start": [6, 0], "trans": "fadewhite", "bg": "#EAD9BD", "flash": [S(6, 1, -0.2)],
   "layers": [KR, L("warm_glow", 640, 560, 2, 1.8, opacity=.6), L("sack", 640, 560, 1, 1.35, anims=popin(.2)),
-             L("price_tag", 1290, 470, 1, 1.15, anims=fin(1.0)), C(num(2, "R$ "), 2769.45, 3.0, 7.2, 1330, 465, 100, TERRA),
+             L("price_tag", 1290, 470, 1, 1.15, anims=fin(1.0)), C(num(2, "R$ "), 2769.45, W(6, 0, "arábica", 0.1), S(6, 1, -0.2), 1330, 465, 100, TERRA),
              Lb("saca de 60 kg · arábica · 12/02/2025", 1290, 680, 30, ROAST, anims=fin(1.4)),
              L("pill_terra", 1290, 780, 1, .8, anims=fin(S(6, 1))), Lb("recorde da série, desde 1996", 1290, 778, 36, CREAM, anims=fin(S(6, 1, .05))), src("Fonte: Cepea/Esalq-USP", 1.5)],
-  "camera": [[0, 800, 560, 1.0, 0], [S(6, 0, 6.5), 1150, 500, 1.12, 0], [S(7, 0), 1150, 500, 1.16, 0]], "post": WARM, "sfx_at": [["bell", 7.2]],
+  "camera": [[0, 800, 560, 1.0, 0], [W(6, 0, "arábica"), 1150, 500, 1.12, 0], [S(7, 0), 1150, 500, 1.16, 0]], "post": WARM, "sfx_at": [["bell", S(6, 1, -0.2)]],
   "why": "o número-recorde preso à saca: contador termina com o sino"},
  route_card(2, 2, "A BOLSA"),
  # ================= 2. A BOLSA =================

@@ -146,6 +146,13 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
         cb = sum(d for (nt, d) in cuts if nt <= x["start"])
         if x.get("words"):                      # gravação real (voz.py): blocos montados com os tempos de cada palavra
             ws = [(w["w"], w["start"] + cb, w["end"] + cb) for w in x["words"]]; cur = []
+            for k, v in sorted(spell.items(), key=lambda kv: -len(kv[0].split())):   # grafia: funde as palavras da expressão num token só
+                kk = k.split(); n = len(kk); i = 0
+                while i + n <= len(ws):
+                    seg = [re.sub(r"[,.:;!?…]+$", "", w[0]) for w in ws[i:i + n]]
+                    if seg == kk:
+                        tail = re.search(r"[,.:;!?…]+$", ws[i + n - 1][0]); ws[i:i + n] = [(v + (tail.group(0) if tail else ""), ws[i][1], ws[i + n - 1][2])]
+                    i += 1
             for i, (w, t0, t1) in enumerate(ws):
                 cur.append((w, t0, t1))
                 txt_ = " ".join(c[0] for c in cur)
