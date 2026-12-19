@@ -8,7 +8,7 @@
   "trans": "fadeblack",
   "why": "gancho: o mesmo pacote quase dobra de preço diante do espectador",
   "_t0": 0.0,
-  "dur": 8.655000000000001
+  "dur": 8.203
  },
  {
   "id": "02-queda",
@@ -18,8 +18,8 @@
   ],
   "trans": "cut",
   "why": "virada no mesmo enquadramento: agora o número desce",
-  "_t0": 8.655000000000001,
-  "dur": 4.454999999999998
+  "_t0": 8.203,
+  "dur": 4.156000000000001
  },
  {
   "id": "03-mesmo-pacote",
@@ -29,8 +29,8 @@
   ],
   "trans": "hblur",
   "why": "os pacotes iguais saem e revelam o caminho que estava atrás deles",
-  "_t0": 13.11,
-  "dur": 6.7620000000000005
+  "_t0": 12.359,
+  "dur": 6.404000000000002
  },
  {
   "id": "04-caminho",
@@ -40,8 +40,8 @@
   ],
   "trans": "cut",
   "why": "o mapa do vídeo: o grão percorre as 6 paradas enquanto a fala anuncia a viagem",
-  "_t0": 19.872,
-  "dur": 7.323
+  "_t0": 18.763,
+  "dur": 6.879999999999999
  },
  {
   "id": "05-elevador-escada",
@@ -51,15 +51,15 @@
   ],
   "trans": "cut",
   "why": "o gráfico-assinatura do episódio: alta em linha reta, queda em degraus",
-  "_t0": 27.195,
-  "dur": 5.7010000000000005
+  "_t0": 25.643,
+  "dur": 5.378
  },
  {
   "id": "cap1",
   "insert": 2.6,
   "trans": "smoothleft",
   "why": "vinheta: onde estamos no caminho do grão",
-  "_t0": 32.896,
+  "_t0": 31.021,
   "dur": 2.6700000000000017
  },
  {
@@ -70,8 +70,8 @@
   ],
   "trans": "dissolve",
   "why": "estabelecimento: travelling lateral pela lavoura na luz da manhã",
-  "_t0": 35.566,
-  "dur": 3.2590000000000003
+  "_t0": 33.691,
+  "dur": 3.0050000000000026
  },
  {
   "id": "07-planeta",
@@ -81,8 +81,8 @@
   ],
   "trans": "cut",
   "why": "afasta do Brasil até o planeta: o impacto se espalha",
-  "_t0": 38.825,
-  "dur": 4.375
+  "_t0": 36.696000000000005,
+  "dur": 4.2309999999999945
  },
  {
   "id": "08-seca",
@@ -92,8 +92,8 @@
   ],
   "trans": "cut",
   "why": "corte seco para a seca: o termômetro sobe na frase do calor",
-  "_t0": 43.2,
-  "dur": 5.420999999999999
+  "_t0": 40.927,
+  "dur": 5.032000000000004
  },
  {
   "id": "09-florada",
@@ -103,8 +103,8 @@
   ],
   "trans": "dissolve",
   "why": "causa e efeito no tempo: a flor de hoje vira o fruto da próxima colheita",
-  "_t0": 48.621,
-  "dur": 5.7109999999999985
+  "_t0": 45.959,
+  "dur": 5.570999999999998
  },
  {
   "id": "10-vietna",
@@ -114,8 +114,8 @@
   ],
   "trans": "cut",
   "why": "a câmera atravessa o mapa do Brasil até o Vietnã",
-  "_t0": 54.332,
-  "dur": 4.703000000000003
+  "_t0": 51.53,
+  "dur": 4.360999999999997
  },
  {
   "id": "11-estoques",
@@ -125,8 +125,8 @@
   ],
   "trans": "cut",
   "why": "dolly até a porta do armazém mundial",
-  "_t0": 59.035000000000004,
-  "dur": 2.9540000000000006
+  "_t0": 55.891,
+  "dur": 2.8660000000000068
  },
  {
   "id": "12-oferta-consumo",
@@ -136,8 +136,8 @@
   ],
   "trans": "cut",
   "why": "oferta e demanda visível: as sacas somem, as xícaras ficam",
-  "_t0": 61.989000000000004,
-  "dur": 6.065999999999988
+  "_t0": 58.757000000000005,
+  "dur": 5.583999999999989
  },
  {
   "id": "13-recorde",
@@ -147,15 +147,15 @@
   ],
   "trans": "fadewhite",
   "why": "o número-recorde preso à saca: contador termina com o sino",
-  "_t0": 68.05499999999999,
-  "dur": 14.694000000000003
+  "_t0": 64.341,
+  "dur": 13.569000000000003
  },
  {
   "id": "cap2",
   "insert": 2.6,
   "trans": "smoothleft",
   "why": "vinheta: onde estamos no caminho do grão",
-  "_t0": 82.749,
+  "_t0": 77.91,
   "dur": 2.6700000000000017
  },
  {
@@ -166,8 +166,8 @@
   ],
   "trans": "dissolve",
   "why": "tilt do horizonte da cidade até o painel do pregão",
-  "_t0": 85.419,
-  "dur": 7.659000000000006
+  "_t0": 80.58,
+  "dur": 7.198999999999998
  },
  {
   "id": "15-contratos",
@@ -177,8 +177,8 @@
   ],
   "trans": "cut",
   "why": "contratos voam para a mesa; a notícia de seca entra e a seta sobe antes da colheita",
-  "_t0": 93.078,
-  "dur": 12.020999999999987
+  "_t0": 87.779,
+  "dur": 11.183999999999997
  },
  {
   "id": "16-cambio",
@@ -188,8 +188,8 @@
   ],
   "trans": "smoothleft",
   "why": "as duas moedas lado a lado; a do dólar cresce na frase do câmbio",
-  "_t0": 105.09899999999999,
-  "dur": 9.227000000000004
+  "_t0": 98.963,
+  "dur": 8.637
  },
  {
   "id": "17-exportacao",
@@ -199,15 +199,15 @@
   ],
   "trans": "cut",
   "why": "travelling acompanha o navio saindo; ficam duas sacas no cais",
-  "_t0": 114.326,
-  "dur": 10.561000000000007
+  "_t0": 107.6,
+  "dur": 9.88900000000001
  },
  {
   "id": "cap3",
   "insert": 2.6,
   "trans": "smoothleft",
   "why": "vinheta: onde estamos no caminho do grão",
-  "_t0": 124.887,
+  "_t0": 117.489,
   "dur": 2.6699999999999875
  },
  {
@@ -218,8 +218,8 @@
   ],
   "trans": "dissolve",
   "why": "pan pela linha de produção, parada por parada, no ritmo dos verbos",
-  "_t0": 127.55699999999999,
-  "dur": 8.946000000000026
+  "_t0": 120.15899999999999,
+  "dur": 8.530000000000001
  },
  {
   "id": "19-atraso",
@@ -229,8 +229,8 @@
   ],
   "trans": "cut",
   "why": "o atraso desenhado: a curva da prateleira repete a da bolsa meses depois",
-  "_t0": 136.50300000000001,
-  "dur": 10.036999999999978
+  "_t0": 128.689,
+  "dur": 9.442000000000007
  },
  {
   "id": "20-ipca",
@@ -240,8 +240,8 @@
   ],
   "trans": "cut",
   "why": "as barras crescem na hora em que cada ano é falado; a soma fecha o argumento",
-  "_t0": 146.54,
-  "dur": 17.426000000000016
+  "_t0": 138.131,
+  "dur": 16.04400000000001
  },
  {
   "id": "21-termometro",
@@ -251,8 +251,8 @@
   ],
   "trans": "cut",
   "why": "o termômetro enche até o pico, e o selo do recorde bate com a fala",
-  "_t0": 163.966,
-  "dur": 8.923000000000002
+  "_t0": 154.175,
+  "dur": 8.246999999999986
  },
  {
   "id": "22-blend",
@@ -262,15 +262,15 @@
   ],
   "trans": "dissolve",
   "why": "a balança oscila entre os dois grãos: a mistura acompanha o custo",
-  "_t0": 172.889,
-  "dur": 10.367999999999995
+  "_t0": 162.422,
+  "dur": 9.530000000000001
  },
  {
   "id": "cap4",
   "insert": 2.6,
   "trans": "smoothleft",
   "why": "vinheta: onde estamos no caminho do grão",
-  "_t0": 183.257,
+  "_t0": 171.952,
   "dur": 2.6699999999999875
  },
  {
@@ -281,8 +281,8 @@
   ],
   "trans": "dissolve",
   "why": "volta à lavoura, agora com chuva e câmera no sentido oposto",
-  "_t0": 185.927,
-  "dur": 13.74600000000001
+  "_t0": 174.62199999999999,
+  "dur": 12.680000000000007
  },
  {
   "id": "24-bolsa-cai",
@@ -292,8 +292,8 @@
   ],
   "trans": "cut",
   "why": "o mesmo painel do pregão, agora todo verde e para baixo",
-  "_t0": 199.673,
-  "dur": 9.323000000000008
+  "_t0": 187.302,
+  "dur": 8.661000000000001
  },
  {
   "id": "25-prateleira-cai",
@@ -303,8 +303,8 @@
   ],
   "trans": "smoothleft",
   "why": "rima com a abertura: o mesmo pacote, agora com a etiqueta verde",
-  "_t0": 208.996,
-  "dur": 13.11099999999999
+  "_t0": 195.963,
+  "dur": 12.097000000000008
  },
  {
   "id": "26-bh",
@@ -314,8 +314,8 @@
   ],
   "trans": "cut",
   "why": "zoom do Brasil até BH, o recorte local do episódio",
-  "_t0": 222.107,
-  "dur": 4.514999999999986
+  "_t0": 208.06,
+  "dur": 4.408999999999992
  },
  {
   "id": "27-armazem",
@@ -325,8 +325,8 @@
   ],
   "trans": "dissolve",
   "why": "dolly para fora: o armazém cheio é o outro lado da queda",
-  "_t0": 226.62199999999999,
-  "dur": 8.595000000000027
+  "_t0": 212.469,
+  "dur": 8.057999999999993
  },
  {
   "id": "28-resposta",
@@ -336,8 +336,8 @@
   ],
   "trans": "fadeblack",
   "why": "fundo escuro só aqui: a resposta em três cartas, uma por palavra",
-  "_t0": 235.217,
-  "dur": 12.778999999999996
+  "_t0": 220.527,
+  "dur": 11.800000000000011
  },
  {
   "id": "29-fila",
@@ -347,8 +347,8 @@
   ],
   "trans": "cut",
   "why": "volta o gráfico-assinatura; embaixo, a fila de estoques e contratos que explica a escada",
-  "_t0": 247.996,
-  "dur": 9.348999999999961
+  "_t0": 232.327,
+  "dur": 8.780000000000001
  },
  {
   "id": "30-xicara",
@@ -358,7 +358,7 @@
   ],
   "trans": "dissolve",
   "why": "crane-down do céu até a xícara: o fim da viagem do grão",
-  "_t0": 257.34499999999997,
-  "dur": 12.349376000000007
+  "_t0": 241.107,
+  "dur": 11.86243300000001
  }
 ]

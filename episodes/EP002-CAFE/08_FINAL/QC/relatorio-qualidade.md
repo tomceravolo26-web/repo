@@ -1,6 +1,6 @@
 # EP002: relatório de controle de qualidade (padrão 2.0)
 
-**Arquivo:** `EP002-por-que-o-cafe-ficou-tao-caro.mp4` · 4:30 · 1920×1080 · 30 fps · H.264 + AAC estéreo 48 kHz · 154 MB
+**Arquivo:** `EP002-por-que-o-cafe-ficou-tao-caro.mp4` · 4:13 · 1920×1080 · 30 fps · H.264 + AAC estéreo 48 kHz · 146 MB
 
 ## Técnico (medido): APROVADO
 - Loudness −14,0 LUFS · pico −1,5 dBTP
@@ -17,7 +17,7 @@
 |---|---|---|
 | Roteiro | 8 | Números conferidos na pesquisa (19 fontes) |
 | Gancho (0–15 s) | 8 | Pacote crescendo + contador +99,5%, depois virada para −17,2% |
-| Narração | 6–7 (estimada) | Kokoro pm_alex. **Eu não consigo ouvir**: ouça antes de publicar, principalmente "Cepéa", "IBGE" e "Nova Iórque" |
+| Narração | 6–7 (estimada) | Kokoro pf_dora (voz escolhida pelo Tom). **Eu não consigo ouvir**: ouça antes de publicar, principalmente "Cepéa", "IBGE" e "Nova Iórque" |
 | Visual | 8 | Ilustração própria coerente; não é fotográfico |
 | Câmera/movimento | 8 | 34 cenas com dolly, travelling lateral, pan pelo mapa, tilt, crane-down e cortes de enquadramento |
 | Motion design | 8 | Grão percorrendo a rota, barras do IPCA em escala real, termômetro, curvas de atraso |

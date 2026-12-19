@@ -12,11 +12,11 @@ Entre 2024 e meados de 2025 o café no Brasil praticamente dobrou de preço. Em 
 
 Capítulos
 0:00 O pacote que quase dobrou
-0:33 1. O campo
-1:23 2. A bolsa
-2:05 3. A prateleira
-3:03 4. A virada
-3:55 A resposta
+0:31 1. O campo
+1:18 2. A bolsa
+1:57 3. A prateleira
+2:52 4. A virada
+3:40 A resposta
 
 Principais números
 • Café moído no IPCA: +39,6% em 2024, +35,65% em 2025 (+89,4% no biênio), +82,24% em 12 meses até maio/2025, −17,2% em 12 meses até jul/2026 (IBGE)
