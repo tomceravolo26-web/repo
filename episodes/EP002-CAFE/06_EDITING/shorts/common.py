@@ -8,7 +8,7 @@ CX, CY = 540, 960
 def subs(n):
     return {"font": "DM Sans", "size": 66, "bold": -1, "primary": "&H00D3E7F3", "accent": "&H006FA9F0", "outline": "&H28121A2B",
             "back": "&H00000000", "border_style": 3, "outline_w": 14, "shadow": 0, "spacing": 0.2, "margin_v": 680, "margin_lr": 150,
-            "max_chars": 20, "karaoke": True, "active": "&H0080D8FF", "music_db": -14, "tail": 1.2, "audio_dir": f"03_AUDIO/short0{n}", "tag": f"_short0{n}",
+            "max_chars": 20, "karaoke": True, "active": "&H0080D8FF", "music_db": -14, "tail": 1.2, "audio_dir": f"03_AUDIO/clone_tom/short0{n}", "tag": f"_tomshort0{n}",
             "keywords": r"((?:\b(?:dobrou|sobe|subiu|caro|recorde|bolsa|dólar|queda|caiu|elevador|escada|seca|BH)\b)|(?:R\$ ?[\d.]+)|(?:\d+(?:,\d+)?%))",
             "spell": {"Nova Iórque": "Nova York", "bê agá": "BH", "dois mil setecentos e sessenta e nove reais": "2.769 reais",
                       "dois mil e vinte e quatro": "2024", "dois mil e vinte e cinco": "2025", "dois mil e vinte e seis": "2026",

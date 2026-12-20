@@ -6,3 +6,5 @@ assets/tts_models/
 episodes/*/04_VISUALS/
 __pycache__/
 assets/asr/
+assets/chatterbox/
+assets/chatterbox-ptbr/
