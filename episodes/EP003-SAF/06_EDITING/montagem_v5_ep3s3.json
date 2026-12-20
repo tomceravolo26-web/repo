@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 3.914
+ },
+ {
+  "id": "b-lei",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a lei",
+  "_t0": 3.914,
+  "dur": 7.565000000000001
+ },
+ {
+  "id": "c-empresa",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o mecanismo",
+  "_t0": 11.479000000000001,
+  "dur": 6.537000000000001
+ },
+ {
+  "id": "d-acoes",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "as ações",
+  "_t0": 18.016000000000002,
+  "dur": 7.1229999999999976
+ },
+ {
+  "id": "e-socio",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "o clube antigo e o convite",
+  "_t0": 25.139,
+  "dur": 11.754417
+ }
+]

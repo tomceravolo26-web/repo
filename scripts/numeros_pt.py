@@ -11,11 +11,11 @@ def para_algarismos(t):
     while i < len(toks):
         w = toks[i].strip(",.")
         if w in U or (w == "mil" and i + 1 < len(toks)):
-            tot = 0; cur = 0; j = i
+            tot = 0; cur = 0; j = i; dec = bool(out) and out[-1] == 'vírgula'   # parte decimal: o multiplicador fica para depois
             while j < len(toks):
                 x = toks[j].strip(",."); 
                 if x in U: cur += U[x]
-                elif x in M: tot += max(cur, 1) * M[x]; cur = 0
+                elif x in M and not dec: tot += max(cur, 1) * M[x]; cur = 0
                 elif x == "e" and j + 1 < len(toks) and (toks[j + 1].strip(",.") in U): pass
                 else: break
                 j += 1

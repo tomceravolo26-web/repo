@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 2.772
+ },
+ {
+  "id": "b-vasco",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a compra",
+  "_t0": 2.772,
+  "dur": 10.926
+ },
+ {
+  "id": "c-parcelas",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "como pagaria",
+  "_t0": 13.698,
+  "dur": 5.2010000000000005
+ },
+ {
+  "id": "d-liminar",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a reviravolta",
+  "_t0": 18.899,
+  "dur": 13.133000000000003
+ },
+ {
+  "id": "e-dono",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "a lição e o convite",
+  "_t0": 32.032000000000004,
+  "dur": 9.787208
+ }
+]

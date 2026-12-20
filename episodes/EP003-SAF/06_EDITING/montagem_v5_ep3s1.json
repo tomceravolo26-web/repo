@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 8.284
+ },
+ {
+  "id": "b-cruzeiro",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o clube endividado",
+  "_t0": 8.284,
+  "dur": 7.950000000000001
+ },
+ {
+  "id": "c-90-400",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "a compra",
+  "_t0": 16.234,
+  "dur": 8.497
+ },
+ {
+  "id": "d-600",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a venda",
+  "_t0": 24.731,
+  "dur": 9.515999999999998
+ },
+ {
+  "id": "e-saf",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "a palavra-chave e o convite",
+  "_t0": 34.247,
+  "dur": 12.240125000000006
+ }
+]

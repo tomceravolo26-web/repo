@@ -12,7 +12,7 @@ while i < len(sys.argv):
     if sys.argv[i] in opts: opts[sys.argv[i]] = sys.argv[i + 1]; i += 2
     else: pos.append(sys.argv[i]); i += 1
 roteiro, saida = pos[:2]; exag, cfg = float(opts["--exag"]), float(opts["--cfg"])
-import torch, librosa; torch.set_num_threads(os.cpu_count() or 2)
+import gc, torch, librosa; torch.set_num_threads(os.cpu_count() or 2)
 from chatterbox.models.s3gen import S3Gen
 _o = S3Gen.load_state_dict                        # o decodificador v3 do pacote pt-BR não traz 2 buffers que o código recalcula
 S3Gen.load_state_dict = lambda self, sd, strict=True, **k: _o(self, sd, strict=False, **k)
@@ -30,7 +30,7 @@ def parecido(ouvido, roteiro):
     n = lambda t: [voz.norm(x) for x in re.sub(r"[\d.,%$R]+", " ", para_algarismos(t)).split() if voz.norm(x)]
     return difflib.SequenceMatcher(None, n(ouvido), n(roteiro)).ratio()
 paras = [p.strip() for p in open(roteiro).read().split("\n\n") if p.strip()]
-out = []; log = []
+out = []; log = []; novas = 0; MAXN = int(os.environ.get('CLONE_MAX_NOVAS', '10'))   # reinicia o processo a cada N frases novas (o modelo vaza memória em CPU)
 for i, p in enumerate(paras):
     frases = [f for f in re.split(r"(?<=[.!?…])\s+", p) if f.strip()]
     for j, f in enumerate(frases):
@@ -38,6 +38,7 @@ for i, p in enumerate(paras):
         if os.path.exists(cache):                    # frase já gerada: reaproveita se ainda passa na conferência
             w0, _ = sf.read(cache, dtype="float32"); r0 = parecido(ouvir(w0), f)
             if r0 >= 0.85: melhor = (w0, r0)
+        if not melhor and novas >= MAXN: print('reiniciando para liberar memória', flush=True); sys.exit(3)
         ntent = 0
         for tent in range(0 if melhor else 4):
             ntent += 1
@@ -45,8 +46,10 @@ for i, p in enumerate(paras):
             r = parecido(ouvir(w), f)
             if melhor is None or r > melhor[1]: melhor = (w, r)
             if r >= 0.85: break
+        novas += 1 if ntent else 0
         w, r = melhor; os.makedirs(os.path.dirname(cache), exist_ok=True); sf.write(cache, w, m.sr)
         if r < 0.85: log.append(f"ATENÇÃO [{i}.{j}] conferência baixa ({r:.2f}): revisar esta frase")
+        gc.collect()
         out += [w, np.zeros(int(m.sr * (0.30 if j < len(frases) - 1 else 0.55)), np.float32)]
         log.append(f"[{i}.{j}] {len(w)/m.sr:.1f}s conferência {r:.2f} tentativas {ntent}: {f}"); print(log[-1], flush=True)
 sf.write(saida, np.concatenate(out), m.sr)

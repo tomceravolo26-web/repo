@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 4.556
+ },
+ {
+  "id": "b-fila",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o nome da ferramenta",
+  "_t0": 4.556,
+  "dur": 5.175
+ },
+ {
+  "id": "c-20",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "quanto paga",
+  "_t0": 9.731,
+  "dur": 8.866999999999999
+ },
+ {
+  "id": "d-prazo",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o prazo",
+  "_t0": 18.598,
+  "dur": 8.411000000000001
+ },
+ {
+  "id": "e-lock",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "a proteção e o convite",
+  "_t0": 27.009,
+  "dur": 13.810417000000001
+ }
+]

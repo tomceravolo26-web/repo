@@ -60,7 +60,8 @@ def timeline(scenes, timing, narr_dur, tail=2.5):
             x = sent[(p, q)]; base = mark(p, q)
             alvo = _n(palavra)
             for w in x.get("words", []):
-                if _n(w["w"]).startswith(alvo) or alvo.startswith(_n(w["w"]) or "#"): return base + (w["start"] - x["start"])
+                nw = _n(w["w"])
+                if nw.startswith(alvo) or (len(nw) >= 4 and alvo.startswith(nw)): return base + (w["start"] - x["start"])
             txt = x["text"]; i = _n(txt.replace(" ", "|")).find(alvo)   # voz sintética: estimativa pela posição no texto
             frac = (len(_n(txt[:max(0, txt.lower().find(palavra.lower()))])) / max(1, len(_n(txt)))) if palavra.lower() in txt.lower() else 0
             return base + frac * (x["end"] - x["start"])

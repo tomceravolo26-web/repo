@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 5.525
+ },
+ {
+  "id": "b-cem",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tamanho",
+  "_t0": 5.525,
+  "dur": 8.975
+ },
+ {
+  "id": "c-serie-a",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "12 de 20",
+  "_t0": 14.5,
+  "dur": 11.523
+ },
+ {
+  "id": "d-pergunta",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a pergunta",
+  "_t0": 26.023,
+  "dur": 7.702999999999999
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 33.726,
+  "dur": 4.465042000000004
+ }
+]

@@ -1,0 +1,295 @@
+[
+ {
+  "id": "a-cruzeiro-2021",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho: o clube endividado vendido para um ídolo, tudo desenhado na hora",
+  "_t0": 0.0,
+  "dur": 13.305
+ },
+ {
+  "id": "b-90-400-600",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a conta de compra e venda, do jeito que um treinador anota no quadro",
+  "_t0": 13.305,
+  "dur": 14.499000000000002
+ },
+ {
+  "id": "c-clube-empresa",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "a transformação central do vídeo em uma seta",
+  "_t0": 27.804000000000002,
+  "dur": 13.437999999999995
+ },
+ {
+  "id": "d-perguntas",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "promessa do vídeo: as 3 perguntas que vamos responder",
+  "_t0": 41.242,
+  "dur": 10.686
+ },
+ {
+  "id": "cap1",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que parte da jogada estamos",
+  "_t0": 51.928,
+  "dur": 2.6700000000000017
+ },
+ {
+  "id": "e-associacao",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "o modelo antigo: dono nenhum, presidente que muda",
+  "_t0": 54.598,
+  "dur": 15.909999999999982
+ },
+ {
+  "id": "f-divida-passa",
+  "start": [
+   5,
+   0
+  ],
+  "trans": "cut",
+  "why": "a dívida passa de mão em mão e engorda",
+  "_t0": 70.50799999999998,
+  "dur": 18.39
+ },
+ {
+  "id": "g-bilionarias",
+  "start": [
+   6,
+   0
+  ],
+  "trans": "cut",
+  "why": "a consequência em uma curva",
+  "_t0": 88.89799999999998,
+  "dur": 4.966000000000008
+ },
+ {
+  "id": "cap2",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que parte da jogada estamos",
+  "_t0": 93.86399999999999,
+  "dur": 2.6700000000000017
+ },
+ {
+  "id": "h-lei",
+  "start": [
+   7,
+   0
+  ],
+  "trans": "cut",
+  "why": "o nome do jogo: a lei e a sigla",
+  "_t0": 96.53399999999999,
+  "dur": 9.030000000000001
+ },
+ {
+  "id": "i-como-funciona",
+  "start": [
+   8,
+   0
+  ],
+  "trans": "cut",
+  "why": "o mecanismo inteiro desenhado como uma jogada: clube → empresa → ações → investidor",
+  "_t0": 105.564,
+  "dur": 15.781000000000006
+ },
+ {
+  "id": "j-duas-ferramentas",
+  "start": [
+   9,
+   0
+  ],
+  "trans": "cut",
+  "why": "o clube não some e a lei dá dois incentivos",
+  "_t0": 121.345,
+  "dur": 10.206999999999994
+ },
+ {
+  "id": "k-imposto",
+  "start": [
+   10,
+   0
+  ],
+  "trans": "cut",
+  "why": "ferramenta 1: imposto único sobre a receita",
+  "_t0": 131.552,
+  "dur": 9.639999999999986
+ },
+ {
+  "id": "l-fila",
+  "start": [
+   11,
+   0
+  ],
+  "trans": "cut",
+  "why": "ferramenta 2: a fila das dívidas, paga com parte da receita",
+  "_t0": 141.19199999999998,
+  "dur": 16.455000000000013
+ },
+ {
+  "id": "cap3",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que parte da jogada estamos",
+  "_t0": 157.647,
+  "dur": 2.670000000000016
+ },
+ {
+  "id": "m-vasco-compra",
+  "start": [
+   12,
+   0
+  ],
+  "trans": "cut",
+  "why": "o primeiro grande cheque estrangeiro",
+  "_t0": 160.317,
+  "dur": 15.786000000000001
+ },
+ {
+  "id": "n-atletico",
+  "start": [
+   13,
+   0
+  ],
+  "trans": "cut",
+  "why": "o caso mineiro, com o número anunciado",
+  "_t0": 176.103,
+  "dur": 17.790999999999997
+ },
+ {
+  "id": "o-dinheiro-novo",
+  "start": [
+   14,
+   0
+  ],
+  "trans": "cut",
+  "why": "o detalhe que quase ninguém conta: nem tudo era dinheiro novo",
+  "_t0": 193.894,
+  "dur": 10.943000000000012
+ },
+ {
+  "id": "cap4",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que parte da jogada estamos",
+  "_t0": 204.83700000000002,
+  "dur": 2.6699999999999875
+ },
+ {
+  "id": "p-muda-de-dono",
+  "start": [
+   15,
+   0
+  ],
+  "trans": "cut",
+  "why": "a virada: apagar não funciona, a dívida só troca de mãos",
+  "_t0": 207.507,
+  "dur": 6.008999999999986
+ },
+ {
+  "id": "q-atletico-divida",
+  "start": [
+   16,
+   0
+  ],
+  "trans": "cut",
+  "why": "o número que mostra que SAF não é varinha mágica",
+  "_t0": 213.516,
+  "dur": 19.238
+ },
+ {
+  "id": "r-vasco-liminar",
+  "start": [
+   17,
+   0
+  ],
+  "trans": "cut",
+  "why": "o lado em que dá errado",
+  "_t0": 232.754,
+  "dur": 20.13100000000003
+ },
+ {
+  "id": "cap5",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que parte da jogada estamos",
+  "_t0": 252.88500000000002,
+  "dur": 2.6699999999999875
+ },
+ {
+  "id": "s-cem-safs",
+  "start": [
+   18,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tamanho do movimento",
+  "_t0": 255.555,
+  "dur": 9.009999999999991
+ },
+ {
+  "id": "t-serie-a",
+  "start": [
+   19,
+   0
+  ],
+  "trans": "cut",
+  "why": "quem ainda não entrou: as maiores torcidas",
+  "_t0": 264.565,
+  "dur": 13.048999999999978
+ },
+ {
+  "id": "u-nem-milagre",
+  "start": [
+   20,
+   0
+  ],
+  "trans": "cut",
+  "why": "conclusão equilibrada",
+  "_t0": 277.614,
+  "dur": 6.961999999999989
+ },
+ {
+  "id": "v-antes-agora",
+  "start": [
+   21,
+   0
+  ],
+  "trans": "cut",
+  "why": "a pergunta que muda",
+  "_t0": 284.57599999999996,
+  "dur": 8.978000000000009
+ },
+ {
+  "id": "w-final",
+  "start": [
+   22,
+   0
+  ],
+  "trans": "fade",
+  "why": "fecho: o dinheiro quer voltar",
+  "_t0": 293.554,
+  "dur": 9.696000000000026
+ }
+]

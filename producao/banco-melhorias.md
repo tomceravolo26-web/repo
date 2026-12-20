@@ -16,4 +16,9 @@ Status: aberto · implementado · funcionou · não funcionou.
 | 9 | Médio | Trilha genérica → trilha composta para o corte final: picos nas revelações, silêncio antes do dado-virada | music.py | aberto | — |
 | 10 | Médio | Legenda com emendas visíveis entre palavras destacadas (caixa por trecho) | render_v5 (ASS) | aberto | quadros do EP002 |
 | 11 | Baixo | Gancho do Short 2 do café com painel pequeno | short02 | aberto | — |
+| 13 | Crítico | O Tom não quer gravar sempre → voz clonada dele (Chatterbox pt-BR, MIT, local) | scripts/voz_clone.py | funcionou | semelhança 0,91 (real 0,96, Dora 0,69); 7 Shorts EP002 |
+| 14 | Crítico | Clone pode errar número → conferência Whisper com números exatos e até 4 tentativas | voz_clone.py + numeros_pt.py | funcionou | pegou 2.779 no lugar de 2.769 |
+| 15 | Alto | Legenda com erro do reconhecimento de fala → texto do roteiro com tempos reais (exceto frases realmente faladas diferente) | legenda_roteiro.py | funcionou | EP002 longo |
+| 16 | Alto | Números por extenso na legenda (caminho por palavra) → expressões fundidas em algarismos | render_v5.py | funcionou | conferido no .srt |
+| 17 | Médio | Clone e Whisper juntos estouram a memória → um processo por vez | fluxo | adotado | — |
 | 12 | Baixo | Teste da HyperFrames: motor HTML com bons efeitos, mas exige reescrever a fábrica | testes/ | avaliado: não adotado | relatório de 19/12 |
