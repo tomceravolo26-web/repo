@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 6.708
+ },
+ {
+  "id": "b-recordes",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "os dois recordes",
+  "_t0": 6.708,
+  "dur": 13.007
+ },
+ {
+  "id": "c-valor",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o maior dia em valor",
+  "_t0": 19.715,
+  "dur": 9.541
+ },
+ {
+  "id": "d-99",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "disponibilidade",
+  "_t0": 29.256,
+  "dur": 10.719999999999999
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 39.976,
+  "dur": 5.862333000000007
+ }
+]

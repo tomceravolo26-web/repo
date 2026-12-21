@@ -1,0 +1,51 @@
+Você aperta confirmar. Poucos segundos depois, o dinheiro já está na conta de outra pessoa, em outro banco, do outro lado do país.
+
+Parece simples. Mas, nesses segundos, a sua ordem passa pelo seu banco, pelo banco de quem recebe e por dois sistemas que ficam dentro do Banco Central.
+
+Em dois mil e vinte e cinco, isso aconteceu quase oitenta bilhões de vezes. Neste vídeo, você vai ver o caminho de um Pix, passo a passo, e quem paga essa conta.
+
+Tudo começa com a chave. CPF, celular, e-mail ou uma chave aleatória.
+
+Quando você digita a chave, o seu banco ainda não sabe quem está do outro lado. Então ele consulta um catálogo gigante, mantido pelo Banco Central: o diretório de chaves.
+
+No fim de dois mil e vinte e cinco, esse catálogo tinha mais de novecentos e vinte milhões de chaves. Em dois mil e vinte e seis, passou de um bilhão.
+
+A resposta volta com o nome de quem vai receber e o banco dele. É por isso que o aplicativo mostra o nome antes de você confirmar. E a regra é que, em noventa e nove por cento dos casos, essa consulta leve menos de dois segundos.
+
+Você confere e aperta confirmar. A partir daqui, o relógio está correndo.
+
+O seu banco checa o saldo, o limite e se a operação parece golpe. Depois, monta uma mensagem num formato padrão, com o valor, a conta de origem e a conta de destino.
+
+Essa mensagem viaja por uma rede fechada, a Rede do Sistema Financeiro Nacional, até o coração do Pix: o Sistema de Pagamentos Instantâneos, que roda no Banco Central.
+
+Antes de mexer no dinheiro, o sistema pergunta ao banco de quem recebe se a conta existe e pode receber. A meta é que metade dessas respostas saia em um vírgula quatro segundo.
+
+Com o sim, acontece o detalhe que quase ninguém conhece. Cada banco que participa direto do Pix tem uma conta dentro do próprio Banco Central.
+
+O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe. Nada de dinheiro viajando: são dois lançamentos, um de cada lado.
+
+E isso acontece um Pix por vez, na hora, sem esperar o fim do dia. A regra é que noventa e nove por cento dos Pix passem por esse sistema em menos de quatro vírgula seis segundos. Depois disso, a transação é irrevogável.
+
+O último passo é avisar. O banco de quem recebe credita a conta, e o seu banco mostra o comprovante.
+
+Quanto tempo leva tudo isso? O Banco Central mede esse tempo. A meta é que metade dos Pix termine em até seis segundos, do confirmar ao comprovante. E noventa e nove por cento, em até dez.
+
+E existe um limite duro. Se o Pix não for liquidado em quarenta segundos, ele é rejeitado. O dinheiro nem sai da conta.
+
+O sistema também não pode parar. Em dezembro de dois mil e vinte e cinco, ele ficou disponível noventa e nove vírgula noventa e oito por cento do tempo.
+
+E ele aguenta picos enormes. No dia cinco de dezembro de dois mil e vinte e cinco, foram mais de trezentos e treze milhões de Pix. Em novembro de dois mil e vinte e seis, o recorde subiu para quase trezentos e vinte milhões.
+
+E quem paga tudo isso? Para pessoa física, mandar Pix é de graça. É uma regra do Banco Central desde o lançamento, em novembro de dois mil e vinte.
+
+Quem paga são os bancos. O Banco Central cobra deles uma tarifa: um centavo a cada dez Pix que recebem.
+
+Com um custo tão baixo, o Pix tomou conta do país. Em dois mil e vinte e cinco, foram quase oitenta bilhões de transações, que somaram mais de trinta e cinco trilhões de reais.
+
+Em outubro de dois mil e vinte e seis, cento e cinquenta e quatro milhões de pessoas usavam o Pix. Quase nove em cada dez adultos do país.
+
+Mas a mesma velocidade que encanta também atrai golpista. Por isso vieram regras novas: a devolução especial em caso de golpe, e limites de duzentos reais por Pix e mil reais por dia em celular não cadastrado.
+
+Então, da próxima vez que você mandar um Pix, lembre. Em poucos segundos, a sua ordem consultou um catálogo de um bilhão de chaves. Viajou por uma rede fechada. E trocou de conta dentro do Banco Central.
+
+Tudo isso antes de você guardar o celular no bolso.

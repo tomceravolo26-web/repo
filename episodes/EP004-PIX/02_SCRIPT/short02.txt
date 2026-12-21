@@ -1,0 +1,9 @@
+Quando você faz um Pix, nenhum dinheiro sai do lugar.
+
+Cada banco que participa direto do Pix tem uma conta dentro do Banco Central.
+
+O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe. São dois lançamentos, um de cada lado.
+
+E isso acontece um Pix por vez, na hora, sem esperar o fim do dia. Depois disso, a transação é irrevogável.
+
+O caminho completo de um Pix está no vídeo do canal.

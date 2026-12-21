@@ -1,0 +1,46 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro: o prazo",
+  "_t0": 0.0,
+  "dur": 8.540000000000001
+ },
+ {
+  "id": "b-metas",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "as metas de ponta a ponta",
+  "_t0": 8.540000000000001,
+  "dur": 16.186999999999998
+ },
+ {
+  "id": "c-spi",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tempo dentro do Banco Central",
+  "_t0": 24.727,
+  "dur": 10.806000000000001
+ },
+ {
+  "id": "d-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 35.533,
+  "dur": 6.379375000000003
+ }
+]

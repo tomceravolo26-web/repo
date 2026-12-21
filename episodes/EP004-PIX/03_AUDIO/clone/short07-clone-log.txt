@@ -1,0 +1,7 @@
+[0.0] 2.1s conferência 1.00 tentativas 0: Celular novo?
+[0.1] 3.9s conferência 0.88 tentativas 0: O seu Pix pode ter limite de duzentos reais.
+[1.0] 11.8s conferência 0.89 tentativas 0: Desde novembro de dois mil e vinte e quatro, Pix feito de um aparelho não cadastrado tem limite de duzentos reais por transação e mil reais por dia.
+[2.0] 2.8s conferência 1.00 tentativas 0: O motivo é o golpe.
+[2.1] 6.2s conferência 0.92 tentativas 2: A mesma velocidade que faz o Pix chegar em segundos também atrai golpista.
+[3.0] 8.1s conferência 1.00 tentativas 1: Por isso existe a devolução especial, o mecanismo para tentar recuperar o dinheiro em caso de golpe.
+[4.0] 4.8s conferência 1.00 tentativas 1: Como um Pix funciona por dentro está no vídeo do canal.

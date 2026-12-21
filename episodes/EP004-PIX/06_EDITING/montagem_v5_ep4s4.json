@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 7.352
+ },
+ {
+  "id": "b-regra",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a regra",
+  "_t0": 7.352,
+  "dur": 8.876000000000001
+ },
+ {
+  "id": "c-tarifa",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "1 centavo a cada 10",
+  "_t0": 16.228,
+  "dur": 11.306999999999999
+ },
+ {
+  "id": "d-80bi",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a escala",
+  "_t0": 27.535,
+  "dur": 7.272000000000002
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 34.807,
+  "dur": 6.586333000000003
+ }
+]

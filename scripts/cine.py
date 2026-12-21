@@ -42,6 +42,8 @@ def text_rgba(text, size, color="#F4F1EA", font="mont", weight="ExtraBold", trac
     VAR = {"mont": "Montserrat[wght].ttf", "bitter": "Bitter[wght].ttf", "dmsans": "DMSans[opsz,wght].ttf"}   # fontes variáveis por episódio
     if font in VAR:
         f = ImageFont.truetype(os.path.join(FONTS, VAR[font]), size); f.set_variation_by_name(weight)
+    elif font == "mono":                                   # EP004: cronômetro e valores (DejaVu Sans Mono, livre)
+        f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", size)
     else:
         f = ImageFont.truetype(os.path.join(FONTS, {"Regular": "Inter-Regular.otf", "SemiBold": "Inter-SemiBold.otf", "Bold": "Inter-Bold.otf"}[weight]), size)
     widths = [f.getlength(ch) + tracking for ch in text]

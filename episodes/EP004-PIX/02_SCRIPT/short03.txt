@@ -1,0 +1,9 @@
+Todo Pix tem um prazo: quarenta segundos. Se não for liquidado nesse tempo, ele é rejeitado.
+
+Mas a meta é muito mais curta. O Banco Central quer que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.
+
+E noventa e nove por cento, em até dez segundos.
+
+Só a passagem pelo sistema do Banco Central tem que levar menos de quatro vírgula seis segundos, em noventa e nove por cento dos casos.
+
+O que acontece em cada um desses segundos está no vídeo do canal.

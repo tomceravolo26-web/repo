@@ -1,0 +1,464 @@
+1
+00:00:00,000 --> 00:00:02,100
+Você aperta confirmar.
+
+2
+00:00:02,593 --> 00:00:04,174
+Poucos segundos depois,
+
+3
+00:00:04,174 --> 00:00:07,950
+o dinheiro já está na conta de outra pessoa,
+
+4
+00:00:07,950 --> 00:00:09,208
+em outro banco,
+
+5
+00:00:09,208 --> 00:00:11,259
+do outro lado do país.
+
+6
+00:00:12,028 --> 00:00:13,070
+Parece simples.
+
+7
+00:00:13,070 --> 00:00:15,602
+Mas, nesses segundos,
+
+8
+00:00:15,602 --> 00:00:17,894
+a sua ordem passa pelo seu banco,
+
+9
+00:00:17,894 --> 00:00:21,291
+pelo banco de quem recebe e por dois sistemas
+
+10
+00:00:21,291 --> 00:00:23,815
+que ficam dentro do Banco Central.
+
+11
+00:00:24,396 --> 00:00:28,070
+Em 2025, isso aconteceu quase 80 bilhões de
+
+12
+00:00:28,070 --> 00:00:28,658
+vezes.
+
+13
+00:00:28,658 --> 00:00:32,622
+Neste vídeo, você vai ver o caminho de um
+
+14
+00:00:32,622 --> 00:00:34,350
+Pix, passo a passo,
+
+15
+00:00:34,350 --> 00:00:37,406
+e quem paga essa conta.
+
+16
+00:00:40,837 --> 00:00:43,587
+Tudo começa com a chave.
+
+17
+00:00:43,587 --> 00:00:47,957
+CPF, celular, e-mail ou uma chave aleatória.
+
+18
+00:00:48,977 --> 00:00:50,768
+Quando você digita a chave,
+
+19
+00:00:50,768 --> 00:00:53,603
+o seu banco ainda não sabe quem está do outro
+
+20
+00:00:53,603 --> 00:00:53,947
+lado.
+
+21
+00:00:54,844 --> 00:00:58,187
+Então ele consulta um catálogo gigante,
+
+22
+00:00:58,187 --> 00:01:00,300
+mantido pelo Banco Central:
+
+23
+00:01:00,300 --> 00:01:02,155
+o diretório de chaves.
+
+24
+00:01:02,864 --> 00:01:05,144
+No fim de 2025,
+
+25
+00:01:05,164 --> 00:01:10,353
+esse catálogo tinha mais de 920 milhões de
+
+26
+00:01:10,353 --> 00:01:11,078
+chaves.
+
+27
+00:01:11,078 --> 00:01:15,512
+Em 2026, passou de 1 bilhão.
+
+28
+00:01:16,232 --> 00:01:19,652
+A resposta volta com o nome de quem vai receber
+
+29
+00:01:19,652 --> 00:01:21,052
+e o banco dele.
+
+30
+00:01:21,812 --> 00:01:25,698
+É por isso que o aplicativo mostra o nome
+
+31
+00:01:25,698 --> 00:01:28,561
+antes de você confirmar.
+
+32
+00:01:28,561 --> 00:01:30,298
+E a regra é que,
+
+33
+00:01:30,298 --> 00:01:31,512
+em 99% dos casos,
+
+34
+00:01:31,512 --> 00:01:35,212
+essa consulta leve menos de 2 segundos.
+
+35
+00:01:38,783 --> 00:01:41,832
+Você confere e aperta confirmar.
+
+36
+00:01:42,326 --> 00:01:43,283
+A partir daqui,
+
+37
+00:01:43,283 --> 00:01:45,006
+o relógio está correndo.
+
+38
+00:01:46,161 --> 00:01:48,218
+O seu banco checa o saldo,
+
+39
+00:01:48,218 --> 00:01:53,295
+o limite e se a operação parece golpe.
+
+40
+00:01:53,295 --> 00:01:56,972
+Depois, monta uma mensagem num formato padrão,
+
+41
+00:01:56,972 --> 00:01:57,659
+com o valor,
+
+42
+00:01:57,659 --> 00:02:01,737
+a conta de origem e a conta de destino.
+
+43
+00:02:02,427 --> 00:02:05,707
+Essa mensagem viaja por uma rede fechada,
+
+44
+00:02:05,707 --> 00:02:08,689
+a Rede do Sistema Financeiro Nacional,
+
+45
+00:02:08,689 --> 00:02:11,024
+até o coração do Pix:
+
+46
+00:02:11,024 --> 00:02:14,363
+o Sistema de Pagamentos Instantâneos,
+
+47
+00:02:14,363 --> 00:02:15,907
+que roda no Banco Central.
+
+48
+00:02:19,475 --> 00:02:21,338
+Antes de mexer no dinheiro,
+
+49
+00:02:21,338 --> 00:02:24,745
+o sistema pergunta ao banco de quem recebe
+
+50
+00:02:24,745 --> 00:02:27,676
+se a conta existe e pode receber.
+
+51
+00:02:28,563 --> 00:02:32,433
+A meta é que metade dessas respostas saia
+
+52
+00:02:32,433 --> 00:02:33,943
+em 1,4 segundo.
+
+53
+00:02:34,963 --> 00:02:35,555
+Com o sim,
+
+54
+00:02:35,555 --> 00:02:39,114
+acontece o detalhe que quase ninguém conhece.
+
+55
+00:02:39,114 --> 00:02:42,856
+Cada banco que participa direto do Pix tem
+
+56
+00:02:42,856 --> 00:02:45,503
+uma conta dentro do próprio Banco Central.
+
+57
+00:02:46,211 --> 00:02:50,558
+O sistema tira o valor da conta do seu banco
+
+58
+00:02:50,558 --> 00:02:54,055
+e coloca na conta do banco de quem recebe.
+
+59
+00:02:54,055 --> 00:02:55,933
+Nada de dinheiro viajando:
+
+60
+00:02:55,933 --> 00:02:57,132
+são dois lançamentos,
+
+61
+00:02:57,132 --> 00:02:58,561
+um de cada lado.
+
+62
+00:02:59,556 --> 00:03:02,256
+E isso acontece um Pix por vez,
+
+63
+00:03:02,256 --> 00:03:06,255
+na hora, sem esperar o fim do dia.
+
+64
+00:03:06,765 --> 00:03:11,347
+A regra é que 99% dos Pix passem por esse
+
+65
+00:03:11,347 --> 00:03:14,575
+sistema em menos de 4,6 segundos.
+
+66
+00:03:15,233 --> 00:03:19,957
+Depois disso, a transação é irrevogável.
+
+67
+00:03:20,537 --> 00:03:23,711
+O último passo é avisar.
+
+68
+00:03:23,711 --> 00:03:26,945
+O banco de quem recebe credita a conta,
+
+69
+00:03:26,945 --> 00:03:30,125
+e o seu banco mostra o comprovante.
+
+70
+00:03:33,302 --> 00:03:35,043
+Quanto tempo leva tudo isso?
+
+71
+00:03:35,733 --> 00:03:39,492
+O Banco Central mede esse tempo.
+
+72
+00:03:39,987 --> 00:03:43,758
+A meta é que metade dos Pix termine em até
+
+73
+00:03:43,758 --> 00:03:46,258
+6 segundos, do confirmar ao comprovante.
+
+74
+00:03:46,963 --> 00:03:51,015
+E 99%, em até 10.
+
+75
+00:03:51,593 --> 00:03:53,394
+E existe um limite duro.
+
+76
+00:03:54,252 --> 00:03:57,289
+Se o Pix não for liquidado em 40 segundos,
+
+77
+00:03:57,289 --> 00:03:58,752
+ele é rejeitado.
+
+78
+00:03:59,432 --> 00:04:03,245
+O dinheiro nem sai da conta.
+
+79
+00:04:03,825 --> 00:04:06,504
+O sistema também não pode parar.
+
+80
+00:04:07,205 --> 00:04:10,094
+Em dezembro de 2025,
+
+81
+00:04:10,115 --> 00:04:16,504
+ele ficou disponível 99,98% do tempo.
+
+82
+00:04:17,154 --> 00:04:21,457
+E ele aguenta picos enormes.
+
+83
+00:04:21,457 --> 00:04:24,263
+No dia 5 de dezembro de 2025,
+
+84
+00:04:24,283 --> 00:04:28,450
+foram mais de 313 milhões de Pix.
+
+85
+00:04:28,450 --> 00:04:30,314
+Em novembro de 2026,
+
+86
+00:04:30,334 --> 00:04:34,804
+o recorde subiu para quase 320 milhões.
+
+87
+00:04:37,982 --> 00:04:39,781
+E quem paga tudo isso?
+
+88
+00:04:40,523 --> 00:04:42,290
+Para pessoa física,
+
+89
+00:04:42,290 --> 00:04:45,346
+mandar Pix é de graça.
+
+90
+00:04:45,346 --> 00:04:50,605
+É uma regra do Banco Central desde o lançamento,
+
+91
+00:04:50,605 --> 00:04:52,117
+em novembro de 2020.
+
+92
+00:04:52,615 --> 00:04:54,875
+Quem paga são os bancos.
+
+93
+00:04:55,596 --> 00:05:00,161
+O Banco Central cobra deles uma tarifa:
+
+94
+00:05:00,161 --> 00:05:04,646
+1 centavo a cada 10 Pix que recebem.
+
+95
+00:05:05,230 --> 00:05:07,369
+Com um custo tão baixo,
+
+96
+00:05:07,369 --> 00:05:10,819
+o Pix tomou conta do país.
+
+97
+00:05:10,819 --> 00:05:15,341
+Em 2025, foram quase 80 bilhões de transações,
+
+98
+00:05:15,341 --> 00:05:18,654
+que somaram mais de R$ 35 trilhões.
+
+99
+00:05:19,233 --> 00:05:21,660
+Em outubro de 2026,
+
+100
+00:05:21,660 --> 00:05:25,423
+154 milhões de pessoas usavam o Pix.
+
+101
+00:05:25,423 --> 00:05:30,144
+Quase 9 em cada 10 adultos do país.
+
+102
+00:05:31,043 --> 00:05:33,894
+Mas a mesma velocidade que encanta também
+
+103
+00:05:33,894 --> 00:05:35,052
+atrai golpista.
+
+104
+00:05:35,790 --> 00:05:37,752
+Por isso vieram regras novas:
+
+105
+00:05:37,752 --> 00:05:41,694
+a devolução especial em caso de golpe,
+
+106
+00:05:41,694 --> 00:05:44,550
+e limites de R$ 200 por Pix e R$ 1.000 por
+
+107
+00:05:44,550 --> 00:05:46,970
+dia em celular não cadastrado.
+
+108
+00:05:47,903 --> 00:05:51,098
+Então, da próxima vez que você mandar um Pix,
+
+109
+00:05:51,098 --> 00:05:52,221
+lembre.
+
+110
+00:05:52,221 --> 00:05:54,194
+Em poucos segundos,
+
+111
+00:05:54,194 --> 00:05:57,742
+a sua ordem consultou um catálogo de 1 bilhão
+
+112
+00:05:57,742 --> 00:05:59,139
+de chaves.
+
+113
+00:05:59,139 --> 00:06:01,776
+Viajou por uma rede fechada.
+
+114
+00:06:02,321 --> 00:06:05,230
+E trocou de conta dentro do Banco Central.
+
+115
+00:06:06,271 --> 00:06:09,588
+Tudo isso antes de você guardar o celular
+
+116
+00:06:09,588 --> 00:06:10,300
+no bolso.
+

@@ -1,0 +1,504 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 40.193,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 3.872,
+   "text": "Para você, o Pix é de graça.",
+   "roteiro": "Para você, o Pix é de graça.",
+   "words": [
+    {
+     "w": "Para",
+     "start": 0.0,
+     "end": 0.6
+    },
+    {
+     "w": "você,",
+     "start": 0.6,
+     "end": 1.281
+    },
+    {
+     "w": "o",
+     "start": 1.281,
+     "end": 1.581
+    },
+    {
+     "w": "Pix",
+     "start": 1.581,
+     "end": 1.881
+    },
+    {
+     "w": "é",
+     "start": 1.881,
+     "end": 2.181
+    },
+    {
+     "w": "de",
+     "start": 2.181,
+     "end": 2.481
+    },
+    {
+     "w": "graça.",
+     "start": 2.481,
+     "end": 3.872
+    }
+   ]
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.872,
+   "end": 6.863,
+   "text": "Mas alguém paga essa conta.",
+   "roteiro": "Mas alguém paga essa conta.",
+   "words": [
+    {
+     "w": "Mas",
+     "start": 3.872,
+     "end": 4.172
+    },
+    {
+     "w": "alguém",
+     "start": 4.172,
+     "end": 5.062
+    },
+    {
+     "w": "paga",
+     "start": 5.062,
+     "end": 5.663
+    },
+    {
+     "w": "essa",
+     "start": 5.663,
+     "end": 6.263
+    },
+    {
+     "w": "conta.",
+     "start": 6.263,
+     "end": 6.863
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 7.532,
+   "end": 15.901,
+   "text": "Desde o lançamento, em dois mil e vinte, a regra geral do Banco Central é que pessoa física não paga para mandar Pix.",
+   "roteiro": "Desde o lançamento, em dois mil e vinte, a regra geral do Banco Central é que pessoa física não paga para mandar Pix.",
+   "words": [
+    {
+     "w": "Desde",
+     "start": 7.532,
+     "end": 7.963
+    },
+    {
+     "w": "o",
+     "start": 7.963,
+     "end": 8.178
+    },
+    {
+     "w": "lançamento,",
+     "start": 8.178,
+     "end": 9.419
+    },
+    {
+     "w": "em",
+     "start": 9.419,
+     "end": 9.634
+    },
+    {
+     "w": "dois",
+     "start": 9.634,
+     "end": 9.698
+    },
+    {
+     "w": "mil",
+     "start": 9.698,
+     "end": 9.762
+    },
+    {
+     "w": "e",
+     "start": 9.762,
+     "end": 9.826
+    },
+    {
+     "w": "vinte,",
+     "start": 9.826,
+     "end": 9.954
+    },
+    {
+     "w": "a",
+     "start": 9.849,
+     "end": 10.065
+    },
+    {
+     "w": "regra",
+     "start": 10.065,
+     "end": 10.495
+    },
+    {
+     "w": "geral",
+     "start": 10.495,
+     "end": 11.366
+    },
+    {
+     "w": "do",
+     "start": 11.366,
+     "end": 11.581
+    },
+    {
+     "w": "Banco",
+     "start": 11.581,
+     "end": 12.012
+    },
+    {
+     "w": "Central",
+     "start": 12.012,
+     "end": 12.442
+    },
+    {
+     "w": "é",
+     "start": 12.442,
+     "end": 12.657
+    },
+    {
+     "w": "que",
+     "start": 12.657,
+     "end": 12.873
+    },
+    {
+     "w": "pessoa",
+     "start": 12.873,
+     "end": 13.413
+    },
+    {
+     "w": "física",
+     "start": 13.413,
+     "end": 14.059
+    },
+    {
+     "w": "não",
+     "start": 14.059,
+     "end": 14.274
+    },
+    {
+     "w": "paga",
+     "start": 14.274,
+     "end": 14.705
+    },
+    {
+     "w": "para",
+     "start": 14.705,
+     "end": 15.135
+    },
+    {
+     "w": "mandar",
+     "start": 15.135,
+     "end": 15.686
+    },
+    {
+     "w": "Pix.",
+     "start": 15.686,
+     "end": 15.901
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 16.408,
+   "end": 18.676,
+   "text": "Quem paga são os bancos.",
+   "roteiro": "Quem paga são os bancos.",
+   "words": [
+    {
+     "w": "Quem",
+     "start": 16.408,
+     "end": 16.989
+    },
+    {
+     "w": "paga",
+     "start": 16.989,
+     "end": 17.452
+    },
+    {
+     "w": "são",
+     "start": 17.452,
+     "end": 17.683
+    },
+    {
+     "w": "os",
+     "start": 17.683,
+     "end": 17.914
+    },
+    {
+     "w": "bancos.",
+     "start": 17.914,
+     "end": 18.676
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 18.676,
+   "end": 27.21,
+   "text": "O Banco Central cobra deles uma tarifa de um centavo a cada dez Pix que recebem.",
+   "roteiro": "O Banco Central cobra deles uma tarifa de um centavo a cada dez Pix que recebem.",
+   "words": [
+    {
+     "w": "O",
+     "start": 18.676,
+     "end": 19.978
+    },
+    {
+     "w": "Banco",
+     "start": 19.978,
+     "end": 20.44
+    },
+    {
+     "w": "Central",
+     "start": 20.44,
+     "end": 20.902
+    },
+    {
+     "w": "cobra",
+     "start": 20.902,
+     "end": 21.365
+    },
+    {
+     "w": "deles",
+     "start": 21.365,
+     "end": 21.827
+    },
+    {
+     "w": "uma",
+     "start": 21.827,
+     "end": 22.29
+    },
+    {
+     "w": "tarifa",
+     "start": 22.29,
+     "end": 22.983
+    },
+    {
+     "w": "de",
+     "start": 22.983,
+     "end": 23.214
+    },
+    {
+     "w": "um",
+     "start": 23.214,
+     "end": 23.446
+    },
+    {
+     "w": "centavo",
+     "start": 23.446,
+     "end": 24.139
+    },
+    {
+     "w": "a",
+     "start": 24.139,
+     "end": 24.371
+    },
+    {
+     "w": "cada",
+     "start": 24.371,
+     "end": 24.973
+    },
+    {
+     "w": "dez",
+     "start": 24.973,
+     "end": 25.204
+    },
+    {
+     "w": "Pix",
+     "start": 25.204,
+     "end": 25.435
+    },
+    {
+     "w": "que",
+     "start": 25.435,
+     "end": 25.667
+    },
+    {
+     "w": "recebem.",
+     "start": 25.667,
+     "end": 27.21
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 27.715,
+   "end": 33.985,
+   "text": "Com um custo tão baixo, foram quase oitenta bilhões de Pix em dois mil e vinte e cinco.",
+   "roteiro": "Com um custo tão baixo, foram quase oitenta bilhões de Pix em dois mil e vinte e cinco.",
+   "words": [
+    {
+     "w": "Com",
+     "start": 27.715,
+     "end": 28.024
+    },
+    {
+     "w": "um",
+     "start": 28.024,
+     "end": 28.422
+    },
+    {
+     "w": "custo",
+     "start": 28.422,
+     "end": 29.169
+    },
+    {
+     "w": "tão",
+     "start": 29.169,
+     "end": 29.477
+    },
+    {
+     "w": "baixo,",
+     "start": 29.477,
+     "end": 30.184
+    },
+    {
+     "w": "foram",
+     "start": 30.184,
+     "end": 30.91
+    },
+    {
+     "w": "quase",
+     "start": 30.91,
+     "end": 31.527
+    },
+    {
+     "w": "oitenta",
+     "start": 31.527,
+     "end": 32.055
+    },
+    {
+     "w": "bilhões",
+     "start": 32.055,
+     "end": 32.752
+    },
+    {
+     "w": "de",
+     "start": 32.752,
+     "end": 33.06
+    },
+    {
+     "w": "Pix",
+     "start": 33.06,
+     "end": 33.369
+    },
+    {
+     "w": "em",
+     "start": 33.369,
+     "end": 33.677
+    },
+    {
+     "w": "dois",
+     "start": 33.677,
+     "end": 33.737
+    },
+    {
+     "w": "mil",
+     "start": 33.737,
+     "end": 33.797
+    },
+    {
+     "w": "e",
+     "start": 33.797,
+     "end": 33.857
+    },
+    {
+     "w": "vinte",
+     "start": 33.857,
+     "end": 33.977
+    },
+    {
+     "w": "e",
+     "start": 33.977,
+     "end": 34.037
+    },
+    {
+     "w": "cinco.",
+     "start": 34.037,
+     "end": 34.157
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 34.987,
+   "end": 39.603,
+   "text": "Como o sistema funciona por dentro está no vídeo do canal.",
+   "roteiro": "Como o sistema funciona por dentro está no vídeo do canal.",
+   "words": [
+    {
+     "w": "Como",
+     "start": 34.987,
+     "end": 35.413
+    },
+    {
+     "w": "o",
+     "start": 35.413,
+     "end": 35.886
+    },
+    {
+     "w": "sistema",
+     "start": 35.886,
+     "end": 36.524
+    },
+    {
+     "w": "funciona",
+     "start": 36.524,
+     "end": 37.162
+    },
+    {
+     "w": "por",
+     "start": 37.162,
+     "end": 37.375
+    },
+    {
+     "w": "dentro",
+     "start": 37.375,
+     "end": 37.801
+    },
+    {
+     "w": "está",
+     "start": 37.801,
+     "end": 38.226
+    },
+    {
+     "w": "no",
+     "start": 38.226,
+     "end": 38.439
+    },
+    {
+     "w": "vídeo",
+     "start": 38.439,
+     "end": 38.864
+    },
+    {
+     "w": "do",
+     "start": 38.864,
+     "end": 39.077
+    },
+    {
+     "w": "canal.",
+     "start": 39.077,
+     "end": 39.603
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

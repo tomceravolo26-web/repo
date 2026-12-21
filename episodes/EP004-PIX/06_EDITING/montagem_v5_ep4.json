@@ -1,0 +1,328 @@
+[
+ {
+  "id": "a-confirmar",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho: o gesto que todo mundo faz, e o dinheiro chegando do outro lado",
+  "_t0": 0.0,
+  "dur": 11.849
+ },
+ {
+  "id": "b-quatro-paradas",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a promessa: um trajeto escondido com 4 paradas",
+  "_t0": 11.849,
+  "dur": 12.367
+ },
+ {
+  "id": "c-80-bilhoes",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "escala + as duas perguntas do vídeo",
+  "_t0": 24.216,
+  "dur": 13.771
+ },
+ {
+  "id": "cap1",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que estação do caminho estamos",
+  "_t0": 37.987,
+  "dur": 2.6700000000000017
+ },
+ {
+  "id": "d-chaves",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "os 4 tipos de chave, um por palavra",
+  "_t0": 40.657000000000004,
+  "dur": 8.14
+ },
+ {
+  "id": "e-diretorio",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "a 1ª parada: o catálogo do Banco Central",
+  "_t0": 48.797000000000004,
+  "dur": 13.887
+ },
+ {
+  "id": "f-920-milhoes",
+  "start": [
+   5,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tamanho do catálogo",
+  "_t0": 62.684000000000005,
+  "dur": 13.368999999999978
+ },
+ {
+  "id": "g-nome-2s",
+  "start": [
+   6,
+   0
+  ],
+  "trans": "cut",
+  "why": "por que o nome aparece antes; a meta de tempo da consulta",
+  "_t0": 76.05299999999998,
+  "dur": 19.88000000000001
+ },
+ {
+  "id": "cap2",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que estação do caminho estamos",
+  "_t0": 95.93299999999999,
+  "dur": 2.6700000000000017
+ },
+ {
+  "id": "h-relogio-corre",
+  "start": [
+   7,
+   0
+  ],
+  "trans": "cut",
+  "why": "começa a contagem",
+  "_t0": 98.603,
+  "dur": 7.378
+ },
+ {
+  "id": "i-checa-monta",
+  "start": [
+   8,
+   0
+  ],
+  "trans": "cut",
+  "why": "o que o banco faz antes de soltar a ordem",
+  "_t0": 105.981,
+  "dur": 16.266999999999996
+ },
+ {
+  "id": "j-rede-spi",
+  "start": [
+   9,
+   0
+  ],
+  "trans": "cut",
+  "why": "a viagem pela rede até o coração do Pix (travelling acompanha o pulso)",
+  "_t0": 122.24799999999999,
+  "dur": 14.377999999999986
+ },
+ {
+  "id": "cap3",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que estação do caminho estamos",
+  "_t0": 136.62599999999998,
+  "dur": 2.670000000000016
+ },
+ {
+  "id": "k-pergunta-recebedor",
+  "start": [
+   10,
+   0
+  ],
+  "trans": "cut",
+  "why": "a 3ª parada: o banco recebedor diz sim",
+  "_t0": 139.296,
+  "dur": 15.487000000000023
+ },
+ {
+  "id": "l-conta-no-bc",
+  "start": [
+   11,
+   0
+  ],
+  "trans": "cut",
+  "why": "a revelação: o dinheiro não viaja, os bancos têm conta no BC",
+  "_t0": 154.78300000000002,
+  "dur": 11.24799999999999
+ },
+ {
+  "id": "m-lancamentos",
+  "start": [
+   12,
+   0
+  ],
+  "trans": "cut",
+  "why": "os livros-razão: menos de um lado, mais do outro",
+  "_t0": 166.031,
+  "dur": 13.344999999999999
+ },
+ {
+  "id": "n-lbtr",
+  "start": [
+   13,
+   0
+  ],
+  "trans": "cut",
+  "why": "liquidação um a um, a meta do SPI e o ponto sem volta",
+  "_t0": 179.376,
+  "dur": 20.980999999999995
+ },
+ {
+  "id": "o-comprovante",
+  "start": [
+   14,
+   0
+  ],
+  "trans": "cut",
+  "why": "última parada: a linha completa acende e o comprovante aparece",
+  "_t0": 200.357,
+  "dur": 10.096000000000004
+ },
+ {
+  "id": "cap4",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que estação do caminho estamos",
+  "_t0": 210.453,
+  "dur": 2.6699999999999875
+ },
+ {
+  "id": "p-meta-6-10",
+  "start": [
+   15,
+   0
+  ],
+  "trans": "cut",
+  "why": "as metas de ponta a ponta",
+  "_t0": 213.123,
+  "dur": 18.290999999999997
+ },
+ {
+  "id": "q-40s",
+  "start": [
+   16,
+   0
+  ],
+  "trans": "cut",
+  "why": "o prazo de 40 s e o que acontece se estourar",
+  "_t0": 231.414,
+  "dur": 12.231000000000023
+ },
+ {
+  "id": "r-disponivel",
+  "start": [
+   17,
+   0
+  ],
+  "trans": "cut",
+  "why": "disponibilidade",
+  "_t0": 243.645,
+  "dur": 13.329999999999956
+ },
+ {
+  "id": "s-recordes",
+  "start": [
+   18,
+   0
+  ],
+  "trans": "cut",
+  "why": "os recordes de um dia",
+  "_t0": 256.97499999999997,
+  "dur": 18.15700000000004
+ },
+ {
+  "id": "cap5",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que estação do caminho estamos",
+  "_t0": 275.132,
+  "dur": 2.670000000000016
+ },
+ {
+  "id": "t-gratis",
+  "start": [
+   19,
+   0
+  ],
+  "trans": "cut",
+  "why": "a resposta curta: para você, é grátis",
+  "_t0": 277.802,
+  "dur": 14.633999999999958
+ },
+ {
+  "id": "u-tarifa",
+  "start": [
+   20,
+   0
+  ],
+  "trans": "cut",
+  "why": "quem paga de verdade: a tarifa de 1 centavo",
+  "_t0": 292.436,
+  "dur": 12.615000000000009
+ },
+ {
+  "id": "v-escala",
+  "start": [
+   21,
+   0
+  ],
+  "trans": "cut",
+  "why": "o resultado do custo baixo",
+  "_t0": 305.051,
+  "dur": 14.002999999999986
+ },
+ {
+  "id": "w-154mi",
+  "start": [
+   22,
+   0
+  ],
+  "trans": "cut",
+  "why": "quantas pessoas usam",
+  "_t0": 319.054,
+  "dur": 11.809000000000026
+ },
+ {
+  "id": "x-golpe",
+  "start": [
+   23,
+   0
+  ],
+  "trans": "cut",
+  "why": "o outro lado da velocidade e as regras novas",
+  "_t0": 330.863,
+  "dur": 16.860000000000014
+ },
+ {
+  "id": "y-recap",
+  "start": [
+   24,
+   0
+  ],
+  "trans": "cut",
+  "why": "recapitulação: o trajeto inteiro numa linha só (travelling)",
+  "_t0": 347.723,
+  "dur": 18.367999999999995
+ },
+ {
+  "id": "z-bolso",
+  "start": [
+   25,
+   0
+  ],
+  "trans": "fade",
+  "why": "fecho: tudo isso antes de guardar o celular",
+  "_t0": 366.091,
+  "dur": 7.528999999999996
+ }
+]

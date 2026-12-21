@@ -1,0 +1,59 @@
+[0.0] 2.2s conferência 1.00 tentativas 0: Você aperta confirmar.
+[0.1] 8.9s conferência 1.00 tentativas 0: Poucos segundos depois, o dinheiro já está na conta de outra pessoa, em outro banco, do outro lado do país.
+[1.0] 2.3s conferência 1.00 tentativas 0: Parece simples.
+[1.1] 9.2s conferência 1.00 tentativas 1: Mas, nesses segundos, a sua ordem passa pelo seu banco, pelo banco de quem recebe e por dois sistemas que ficam dentro do Banco Central.
+[2.0] 5.8s conferência 0.92 tentativas 0: Em dois mil e vinte e cinco, isso aconteceu quase oitenta bilhões de vezes.
+[2.1] 7.0s conferência 1.00 tentativas 0: Neste vídeo, você vai ver o caminho de um Pix, passo a passo, e quem paga essa conta.
+[3.0] 2.3s conferência 1.00 tentativas 0: Tudo começa com a chave.
+[3.1] 5.1s conferência 0.86 tentativas 0: CPF, celular, e-mail ou uma chave aleatória.
+[4.0] 5.5s conferência 1.00 tentativas 0: Quando você digita a chave, o seu banco ainda não sabe quem está do outro lado.
+[4.1] 7.5s conferência 0.92 tentativas 0: Então ele consulta um catálogo gigante, mantido pelo Banco Central: o diretório de chaves.
+[5.0] 8.4s conferência 0.95 tentativas 0: No fim de dois mil e vinte e cinco, esse catálogo tinha mais de novecentos e vinte milhões de chaves.
+[5.1] 4.2s conferência 1.00 tentativas 0: Em dois mil e vinte e seis, passou de um bilhão.
+[6.0] 5.3s conferência 1.00 tentativas 0: A resposta volta com o nome de quem vai receber e o banco dele.
+[6.1] 5.4s conferência 1.00 tentativas 0: É por isso que o aplicativo mostra o nome antes de você confirmar.
+[6.2] 8.1s conferência 1.00 tentativas 0: E a regra é que, em noventa e nove por cento dos casos, essa consulta leve menos de dois segundos.
+[7.0] 3.2s conferência 1.00 tentativas 0: Você confere e aperta confirmar.
+[7.1] 3.3s conferência 1.00 tentativas 0: A partir daqui, o relógio está correndo.
+[8.0] 5.9s conferência 1.00 tentativas 0: O seu banco checa o saldo, o limite e se a operação parece golpe.
+[8.1] 9.4s conferência 0.97 tentativas 0: Depois, monta uma mensagem num formato padrão, com o valor, a conta de origem e a conta de destino.
+[9.0] 14.0s conferência 0.93 tentativas 0: Essa mensagem viaja por uma rede fechada, a Rede do Sistema Financeiro Nacional, até o coração do Pix: o Sistema de Pagamentos Instantâneos, que roda no Banco Central.
+[10.0] 8.7s conferência 1.00 tentativas 0: Antes de mexer no dinheiro, o sistema pergunta ao banco de quem recebe se a conta existe e pode receber.
+[10.1] 6.0s conferência 0.90 tentativas 0: A meta é que metade dessas respostas saia em um vírgula quatro segundo.
+[11.0] 4.5s conferência 1.00 tentativas 0: Com o sim, acontece o detalhe que quase ninguém conhece.
+[11.1] 6.7s conferência 1.00 tentativas 0: Cada banco que participa direto do Pix tem uma conta dentro do próprio Banco Central.
+[12.0] 6.3s conferência 1.00 tentativas 0: O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.
+[12.1] 5.4s conferência 1.00 tentativas 0: Nada de dinheiro viajando: são dois lançamentos, um de cada lado.
+[13.0] 6.9s conferência 0.93 tentativas 0: E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.
+[13.1] 8.2s conferência 0.86 tentativas 0: A regra é que noventa e nove por cento dos Pix passem por esse sistema em menos de quatro vírgula seis segundos.
+[13.2] 4.8s conferência 1.00 tentativas 0: Depois disso, a transação é irrevogável.
+[14.0] 2.8s conferência 1.00 tentativas 0: O último passo é avisar.
+[14.1] 6.5s conferência 0.93 tentativas 0: O banco de quem recebe credita a conta, e o seu banco mostra o comprovante.
+[15.0] 3.0s conferência 1.00 tentativas 0: Quanto tempo leva tudo isso?
+[15.1] 3.1s conferência 1.00 tentativas 0: O Banco Central mede esse tempo.
+[15.2] 6.7s conferência 0.87 tentativas 0: A meta é que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.
+[15.3] 4.1s conferência 1.00 tentativas 0: E noventa e nove por cento, em até dez.
+[16.0] 2.4s conferência 1.00 tentativas 0: E existe um limite duro.
+[16.1] 4.9s conferência 0.91 tentativas 0: Se o Pix não for liquidado em quarenta segundos, ele é rejeitado.
+[16.2] 3.8s conferência 1.00 tentativas 0: O dinheiro nem sai da conta.
+[17.0] 3.1s conferência 1.00 tentativas 0: O sistema também não pode parar.
+[17.1] 9.4s conferência 1.00 tentativas 0: Em dezembro de dois mil e vinte e cinco, ele ficou disponível noventa e nove vírgula noventa e oito por cento do tempo.
+[18.0] 2.8s conferência 1.00 tentativas 0: E ele aguenta picos enormes.
+[18.1] 7.2s conferência 0.86 tentativas 0: No dia cinco de dezembro de dois mil e vinte e cinco, foram mais de trezentos e treze milhões de Pix.
+[18.2] 7.1s conferência 0.94 tentativas 0: Em novembro de dois mil e vinte e seis, o recorde subiu para quase trezentos e vinte milhões.
+[19.0] 2.2s conferência 1.00 tentativas 0: E quem paga tudo isso?
+[19.1] 5.0s conferência 0.88 tentativas 0: Para pessoa física, mandar Pix é de graça.
+[19.2] 6.2s conferência 1.00 tentativas 0: É uma regra do Banco Central desde o lançamento, em novembro de dois mil e vinte.
+[20.0] 2.7s conferência 1.00 tentativas 0: Quem paga são os bancos.
+[20.1] 9.1s conferência 0.92 tentativas 0: O Banco Central cobra deles uma tarifa: um centavo a cada dez Pix que recebem.
+[21.0] 4.3s conferência 1.00 tentativas 0: Com um custo tão baixo, o Pix tomou conta do país.
+[21.1] 8.8s conferência 0.96 tentativas 0: Em dois mil e vinte e cinco, foram quase oitenta bilhões de transações, que somaram mais de trinta e cinco trilhões de reais.
+[22.0] 7.2s conferência 0.94 tentativas 0: Em outubro de dois mil e vinte e seis, cento e cinquenta e quatro milhões de pessoas usavam o Pix.
+[22.1] 3.7s conferência 1.00 tentativas 0: Quase nove em cada dez adultos do país.
+[23.0] 4.4s conferência 1.00 tentativas 0: Mas a mesma velocidade que encanta também atrai golpista.
+[23.1] 11.6s conferência 0.88 tentativas 0: Por isso vieram regras novas: a devolução especial em caso de golpe, e limites de duzentos reais por Pix e mil reais por dia em celular não cadastrado.
+[24.0] 4.5s conferência 1.00 tentativas 0: Então, da próxima vez que você mandar um Pix, lembre.
+[24.1] 5.8s conferência 1.00 tentativas 0: Em poucos segundos, a sua ordem consultou um catálogo de um bilhão de chaves.
+[24.2] 3.2s conferência 1.00 tentativas 0: Viajou por uma rede fechada.
+[24.3] 3.4s conferência 1.00 tentativas 0: E trocou de conta dentro do Banco Central.
+[25.0] 4.4s conferência 1.00 tentativas 0: Tudo isso antes de você guardar o celular no bolso.

@@ -1,0 +1,9 @@
+Um Pix leva poucos segundos. E, nesse tempo, ele passa por quatro paradas.
+
+Primeira: o seu banco consulta o diretório de chaves do Banco Central e descobre quem vai receber.
+
+Segunda: a ordem viaja por uma rede fechada até o Sistema de Pagamentos Instantâneos.
+
+Terceira: o banco de quem recebe confirma que a conta existe. Quarta: o Banco Central troca o saldo entre os dois bancos, e o comprovante aparece.
+
+O caminho completo, passo a passo, está no vídeo do canal.

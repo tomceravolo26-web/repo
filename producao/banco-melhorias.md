@@ -22,3 +22,9 @@ Status: aberto · implementado · funcionou · não funcionou.
 | 16 | Alto | Números por extenso na legenda (caminho por palavra) → expressões fundidas em algarismos | render_v5.py | funcionou | conferido no .srt |
 | 17 | Médio | Clone e Whisper juntos estouram a memória → um processo por vez | fluxo | adotado | — |
 | 12 | Baixo | Teste da HyperFrames: motor HTML com bons efeitos, mas exige reescrever a fábrica | testes/ | avaliado: não adotado | relatório de 19/12 |
+| 18 | Alto | Cena abre vazia esperando a palavra-chave → cenário entra no início da cena; só o número entra na palavra | spec EP004 | funcionou | EP004: 5 cenas corrigidas, conferido nas folhas |
+| 19 | Alto | Contador animado mostra número errado no 1º quadro ("≈ 200 mi", "< 0 s") → número fixo quando o valor é a mensagem | spec | funcionou | Shorts 3, 5 e 6 do EP004 |
+| 20 | Alto | Shorts: câmera com centro fora de 960 empurra o conteúdo para a legenda → câmera sempre em y 960 nos Shorts | shorts/common | funcionou | EP004 Shorts |
+| 21 | Médio | Âncora W("mil") casa com "dois mil e…" → ancorar em palavra única da frase | spec | funcionou | Short 7 do EP004 |
+| 22 | Médio | Clone estoura memória com 6+ frases novas ou frase de 25+ palavras → 4 frases por processo e frases curtas | voz_clone (fluxo) | adotado | EP004 |
+| 23 | Baixo | Render final do longo em "medium" passa de 10 min → FINAL_PRESET=veryfast quando preciso | render_v5.py | adotado | EP004: 7 min, 88,9 MB |

@@ -1,0 +1,629 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 44.638,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 6.0,
+   "text": "Em um só dia, quase trezentos e vinte milhões de Pix foram feitos no Brasil.",
+   "roteiro": "Em um só dia, quase trezentos e vinte milhões de Pix foram feitos no Brasil.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 0.0,
+     "end": 0.321
+    },
+    {
+     "w": "um",
+     "start": 0.321,
+     "end": 0.642
+    },
+    {
+     "w": "só",
+     "start": 0.642,
+     "end": 0.963
+    },
+    {
+     "w": "dia,",
+     "start": 0.963,
+     "end": 1.284
+    },
+    {
+     "w": "quase",
+     "start": 1.284,
+     "end": 2.067
+    },
+    {
+     "w": "trezentos",
+     "start": 2.067,
+     "end": 2.228
+    },
+    {
+     "w": "e",
+     "start": 2.228,
+     "end": 2.281
+    },
+    {
+     "w": "vinte",
+     "start": 2.281,
+     "end": 2.388
+    },
+    {
+     "w": "milhões",
+     "start": 2.388,
+     "end": 3.03
+    },
+    {
+     "w": "de",
+     "start": 3.03,
+     "end": 3.351
+    },
+    {
+     "w": "Pix",
+     "start": 3.351,
+     "end": 3.672
+    },
+    {
+     "w": "foram",
+     "start": 3.672,
+     "end": 4.394
+    },
+    {
+     "w": "feitos",
+     "start": 4.394,
+     "end": 5.037
+    },
+    {
+     "w": "no",
+     "start": 5.037,
+     "end": 5.358
+    },
+    {
+     "w": "Brasil.",
+     "start": 5.358,
+     "end": 6.0
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.888,
+   "end": 12.748,
+   "text": "Foi em novembro de dois mil e vinte e seis, o novo recorde.",
+   "roteiro": "Foi em novembro de dois mil e vinte e seis, o novo recorde.",
+   "words": [
+    {
+     "w": "Foi",
+     "start": 6.888,
+     "end": 7.248
+    },
+    {
+     "w": "em",
+     "start": 7.248,
+     "end": 7.607
+    },
+    {
+     "w": "novembro",
+     "start": 7.607,
+     "end": 8.685
+    },
+    {
+     "w": "de",
+     "start": 8.685,
+     "end": 9.044
+    },
+    {
+     "w": "dois",
+     "start": 9.044,
+     "end": 9.113
+    },
+    {
+     "w": "mil",
+     "start": 9.113,
+     "end": 9.181
+    },
+    {
+     "w": "e",
+     "start": 9.181,
+     "end": 9.25
+    },
+    {
+     "w": "vinte",
+     "start": 9.25,
+     "end": 9.387
+    },
+    {
+     "w": "e",
+     "start": 9.387,
+     "end": 9.455
+    },
+    {
+     "w": "seis,",
+     "start": 9.455,
+     "end": 9.524
+    },
+    {
+     "w": "o",
+     "start": 9.403,
+     "end": 9.762
+    },
+    {
+     "w": "novo",
+     "start": 9.762,
+     "end": 10.651
+    },
+    {
+     "w": "recorde.",
+     "start": 10.651,
+     "end": 12.748
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 12.748,
+   "end": 19.295,
+   "text": "O anterior era de dezembro de dois mil e vinte e cinco: mais de trezentos e treze milhões.",
+   "roteiro": "O anterior era de dezembro de dois mil e vinte e cinco: mais de trezentos e treze milhões.",
+   "words": [
+    {
+     "w": "O",
+     "start": 12.748,
+     "end": 13.108
+    },
+    {
+     "w": "anterior",
+     "start": 13.108,
+     "end": 14.185
+    },
+    {
+     "w": "era",
+     "start": 14.185,
+     "end": 14.904
+    },
+    {
+     "w": "de",
+     "start": 14.904,
+     "end": 15.263
+    },
+    {
+     "w": "dezembro",
+     "start": 15.263,
+     "end": 16.34
+    },
+    {
+     "w": "de",
+     "start": 16.34,
+     "end": 17.14
+    },
+    {
+     "w": "dois",
+     "start": 17.14,
+     "end": 17.2
+    },
+    {
+     "w": "mil",
+     "start": 17.2,
+     "end": 17.26
+    },
+    {
+     "w": "e",
+     "start": 17.26,
+     "end": 17.32
+    },
+    {
+     "w": "vinte",
+     "start": 17.32,
+     "end": 17.44
+    },
+    {
+     "w": "e",
+     "start": 17.44,
+     "end": 17.5
+    },
+    {
+     "w": "cinco:",
+     "start": 17.5,
+     "end": 17.62
+    },
+    {
+     "w": "mais",
+     "start": 17.499,
+     "end": 17.858
+    },
+    {
+     "w": "de",
+     "start": 17.858,
+     "end": 18.217
+    },
+    {
+     "w": "trezentos",
+     "start": 18.217,
+     "end": 18.397
+    },
+    {
+     "w": "e",
+     "start": 18.397,
+     "end": 18.457
+    },
+    {
+     "w": "treze",
+     "start": 18.457,
+     "end": 18.577
+    },
+    {
+     "w": "milhões.",
+     "start": 18.577,
+     "end": 19.295
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 19.895,
+   "end": 28.927,
+   "text": "Em valor, o maior dia foi dezenove de dezembro de dois mil e vinte e cinco: mais de cento e noventa e três bilhões de reais.",
+   "roteiro": "Em valor, o maior dia foi dezenove de dezembro de dois mil e vinte e cinco: mais de cento e noventa e três bilhões de reais.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 19.895,
+     "end": 20.311
+    },
+    {
+     "w": "valor,",
+     "start": 20.311,
+     "end": 21.725
+    },
+    {
+     "w": "o",
+     "start": 21.725,
+     "end": 22.142
+    },
+    {
+     "w": "maior",
+     "start": 22.142,
+     "end": 22.559
+    },
+    {
+     "w": "dia",
+     "start": 22.559,
+     "end": 22.976
+    },
+    {
+     "w": "foi",
+     "start": 22.976,
+     "end": 23.393
+    },
+    {
+     "w": "dezenove",
+     "start": 23.393,
+     "end": 23.81
+    },
+    {
+     "w": "de",
+     "start": 23.81,
+     "end": 24.227
+    },
+    {
+     "w": "dezembro",
+     "start": 24.227,
+     "end": 25.478
+    },
+    {
+     "w": "de",
+     "start": 25.478,
+     "end": 26.425
+    },
+    {
+     "w": "dois",
+     "start": 26.425,
+     "end": 26.485
+    },
+    {
+     "w": "mil",
+     "start": 26.485,
+     "end": 26.545
+    },
+    {
+     "w": "e",
+     "start": 26.545,
+     "end": 26.605
+    },
+    {
+     "w": "vinte",
+     "start": 26.605,
+     "end": 26.725
+    },
+    {
+     "w": "e",
+     "start": 26.725,
+     "end": 26.785
+    },
+    {
+     "w": "cinco:",
+     "start": 26.785,
+     "end": 26.905
+    },
+    {
+     "w": "mais",
+     "start": 26.842,
+     "end": 27.259
+    },
+    {
+     "w": "de",
+     "start": 27.259,
+     "end": 27.676
+    },
+    {
+     "w": "cento",
+     "start": 27.676,
+     "end": 27.78
+    },
+    {
+     "w": "e",
+     "start": 27.78,
+     "end": 27.832
+    },
+    {
+     "w": "noventa",
+     "start": 27.832,
+     "end": 27.989
+    },
+    {
+     "w": "e",
+     "start": 27.989,
+     "end": 28.041
+    },
+    {
+     "w": "três",
+     "start": 28.041,
+     "end": 28.093
+    },
+    {
+     "w": "bilhões",
+     "start": 28.093,
+     "end": 28.927
+    },
+    {
+     "w": "de",
+     "start": 28.927,
+     "end": 29.007
+    },
+    {
+     "w": "reais.",
+     "start": 29.007,
+     "end": 29.087
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 29.436,
+   "end": 31.236,
+   "text": "E o sistema não pode parar.",
+   "roteiro": "E o sistema não pode parar.",
+   "words": [
+    {
+     "w": "E",
+     "start": 29.436,
+     "end": 29.608
+    },
+    {
+     "w": "o",
+     "start": 29.608,
+     "end": 29.78
+    },
+    {
+     "w": "sistema",
+     "start": 29.78,
+     "end": 30.296
+    },
+    {
+     "w": "não",
+     "start": 30.296,
+     "end": 30.468
+    },
+    {
+     "w": "pode",
+     "start": 30.468,
+     "end": 30.812
+    },
+    {
+     "w": "parar.",
+     "start": 30.812,
+     "end": 31.236
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 31.975,
+   "end": 39.468,
+   "text": "Em dezembro de dois mil e vinte e cinco, ficou disponível noventa e nove vírgula noventa e oito por cento do tempo.",
+   "roteiro": "Em dezembro de dois mil e vinte e cinco, ficou disponível noventa e nove vírgula noventa e oito por cento do tempo.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 31.975,
+     "end": 32.37
+    },
+    {
+     "w": "dezembro",
+     "start": 32.37,
+     "end": 33.553
+    },
+    {
+     "w": "de",
+     "start": 33.553,
+     "end": 33.947
+    },
+    {
+     "w": "dois",
+     "start": 33.947,
+     "end": 34.007
+    },
+    {
+     "w": "mil",
+     "start": 34.007,
+     "end": 34.067
+    },
+    {
+     "w": "e",
+     "start": 34.067,
+     "end": 34.127
+    },
+    {
+     "w": "vinte",
+     "start": 34.127,
+     "end": 34.247
+    },
+    {
+     "w": "e",
+     "start": 34.247,
+     "end": 34.307
+    },
+    {
+     "w": "cinco,",
+     "start": 34.307,
+     "end": 34.427
+    },
+    {
+     "w": "ficou",
+     "start": 34.341,
+     "end": 35.54
+    },
+    {
+     "w": "disponível",
+     "start": 35.54,
+     "end": 37.117
+    },
+    {
+     "w": "noventa",
+     "start": 37.117,
+     "end": 37.248
+    },
+    {
+     "w": "e",
+     "start": 37.248,
+     "end": 37.292
+    },
+    {
+     "w": "nove",
+     "start": 37.292,
+     "end": 37.38
+    },
+    {
+     "w": "vírgula",
+     "start": 37.38,
+     "end": 37.511
+    },
+    {
+     "w": "noventa",
+     "start": 37.511,
+     "end": 37.642
+    },
+    {
+     "w": "e",
+     "start": 37.642,
+     "end": 37.686
+    },
+    {
+     "w": "oito",
+     "start": 37.686,
+     "end": 37.774
+    },
+    {
+     "w": "por",
+     "start": 37.774,
+     "end": 37.817
+    },
+    {
+     "w": "cento",
+     "start": 37.817,
+     "end": 37.905
+    },
+    {
+     "w": "do",
+     "start": 37.905,
+     "end": 38.43
+    },
+    {
+     "w": "tempo.",
+     "start": 38.43,
+     "end": 39.468
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 40.156,
+   "end": 43.916,
+   "text": "Como ele aguenta tudo isso está no vídeo do canal.",
+   "roteiro": "Como ele aguenta tudo isso está no vídeo do canal.",
+   "words": [
+    {
+     "w": "Como",
+     "start": 40.156,
+     "end": 40.809
+    },
+    {
+     "w": "ele",
+     "start": 40.809,
+     "end": 41.151
+    },
+    {
+     "w": "aguenta",
+     "start": 41.151,
+     "end": 41.794
+    },
+    {
+     "w": "tudo",
+     "start": 41.794,
+     "end": 42.136
+    },
+    {
+     "w": "isso",
+     "start": 42.136,
+     "end": 42.478
+    },
+    {
+     "w": "está",
+     "start": 42.478,
+     "end": 42.89
+    },
+    {
+     "w": "no",
+     "start": 42.89,
+     "end": 43.061
+    },
+    {
+     "w": "vídeo",
+     "start": 43.061,
+     "end": 43.403
+    },
+    {
+     "w": "do",
+     "start": 43.403,
+     "end": 43.574
+    },
+    {
+     "w": "canal.",
+     "start": 43.574,
+     "end": 43.916
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

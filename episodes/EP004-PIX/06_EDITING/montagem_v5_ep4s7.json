@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 6.206
+ },
+ {
+  "id": "b-regra",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a regra",
+  "_t0": 6.206,
+  "dur": 11.464000000000002
+ },
+ {
+  "id": "c-golpe",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o porquê",
+  "_t0": 17.67,
+  "dur": 9.059999999999999
+ },
+ {
+  "id": "d-med",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o mecanismo de devolução",
+  "_t0": 26.73,
+  "dur": 7.979000000000003
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 34.709,
+  "dur": 6.27675
+ }
+]

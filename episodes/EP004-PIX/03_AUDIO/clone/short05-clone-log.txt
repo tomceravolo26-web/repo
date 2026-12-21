@@ -1,0 +1,8 @@
+[0.0] 4.3s conferência 0.94 tentativas 0: Existe um catálogo com mais de um bilhão de chaves Pix.
+[0.1] 3.4s conferência 1.00 tentativas 0: E ele fica no Banco Central.
+[1.0] 5.7s conferência 0.92 tentativas 0: No fim de dois mil e vinte e cinco, eram novecentos e vinte milhões de chaves.
+[1.1] 4.7s conferência 0.91 tentativas 0: Em dois mil e vinte e seis, o número passou de um bilhão.
+[2.0] 5.5s conferência 1.00 tentativas 1: Quando você digita uma chave, o seu banco consulta esse diretório.
+[2.1] 5.2s conferência 1.00 tentativas 1: A resposta traz o nome de quem recebe e o banco dele.
+[3.0] 7.2s conferência 0.96 tentativas 1: Por regra, em noventa e nove por cento dos casos, essa consulta tem que levar menos de dois segundos.
+[4.0] 4.4s conferência 0.91 tentativas 1: O resto do caminho de um Pix está no vídeo do canal.

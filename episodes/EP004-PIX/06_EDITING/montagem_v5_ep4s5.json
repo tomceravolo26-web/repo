@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 7.756
+ },
+ {
+  "id": "b-numeros",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "os números",
+  "_t0": 7.756,
+  "dur": 10.418
+ },
+ {
+  "id": "c-consulta",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "a consulta devolve o nome",
+  "_t0": 18.174,
+  "dur": 10.719000000000001
+ },
+ {
+  "id": "d-2s",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a meta de tempo",
+  "_t0": 28.893,
+  "dur": 7.2209999999999965
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 36.114,
+  "dur": 5.780083000000005
+ }
+]

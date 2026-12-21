@@ -1,0 +1,582 @@
+[
+{
+"t": 0.0,
+"texto": "Você aperta confirmar.",
+"posicao": "baixo"
+},
+{
+"t": 2.59,
+"texto": "Poucos segundos depois,",
+"posicao": "baixo"
+},
+{
+"t": 4.17,
+"texto": "o dinheiro já está na conta de outra pessoa,",
+"posicao": "baixo"
+},
+{
+"t": 7.95,
+"texto": "em outro banco,",
+"posicao": "baixo"
+},
+{
+"t": 9.21,
+"texto": "do outro lado do país.",
+"posicao": "baixo"
+},
+{
+"t": 12.03,
+"texto": "Parece simples.",
+"posicao": "baixo"
+},
+{
+"t": 13.07,
+"texto": "Mas, nesses segundos,",
+"posicao": "baixo"
+},
+{
+"t": 15.6,
+"texto": "a sua ordem passa pelo seu banco,",
+"posicao": "baixo"
+},
+{
+"t": 17.89,
+"texto": "pelo banco de quem recebe e por dois sistemas",
+"posicao": "baixo"
+},
+{
+"t": 21.29,
+"texto": "que ficam dentro do Banco Central.",
+"posicao": "baixo"
+},
+{
+"t": 24.4,
+"texto": "Em 2025, isso aconteceu quase 80 bilhões de",
+"posicao": "baixo"
+},
+{
+"t": 28.07,
+"texto": "vezes.",
+"posicao": "baixo"
+},
+{
+"t": 28.66,
+"texto": "Neste vídeo, você vai ver o caminho de um",
+"posicao": "baixo"
+},
+{
+"t": 32.62,
+"texto": "Pix, passo a passo,",
+"posicao": "baixo"
+},
+{
+"t": 34.35,
+"texto": "e quem paga essa conta.",
+"posicao": "baixo"
+},
+{
+"t": 40.84,
+"texto": "Tudo começa com a chave.",
+"posicao": "baixo"
+},
+{
+"t": 43.59,
+"texto": "CPF, celular, e-mail ou uma chave aleatória.",
+"posicao": "baixo"
+},
+{
+"t": 48.98,
+"texto": "Quando você digita a chave,",
+"posicao": "baixo"
+},
+{
+"t": 50.77,
+"texto": "o seu banco ainda não sabe quem está do outro",
+"posicao": "baixo"
+},
+{
+"t": 53.6,
+"texto": "lado.",
+"posicao": "baixo"
+},
+{
+"t": 54.84,
+"texto": "Então ele consulta um catálogo gigante,",
+"posicao": "baixo"
+},
+{
+"t": 58.19,
+"texto": "mantido pelo Banco Central:",
+"posicao": "baixo"
+},
+{
+"t": 60.3,
+"texto": "o diretório de chaves.",
+"posicao": "baixo"
+},
+{
+"t": 62.86,
+"texto": "No fim de 2025,",
+"posicao": "baixo"
+},
+{
+"t": 65.16,
+"texto": "esse catálogo tinha mais de 920 milhões de",
+"posicao": "baixo"
+},
+{
+"t": 70.35,
+"texto": "chaves.",
+"posicao": "baixo"
+},
+{
+"t": 71.08,
+"texto": "Em 2026, passou de 1 bilhão.",
+"posicao": "baixo"
+},
+{
+"t": 76.23,
+"texto": "A resposta volta com o nome de quem vai receber",
+"posicao": "baixo"
+},
+{
+"t": 79.65,
+"texto": "e o banco dele.",
+"posicao": "baixo"
+},
+{
+"t": 81.81,
+"texto": "É por isso que o aplicativo mostra o nome",
+"posicao": "baixo"
+},
+{
+"t": 85.7,
+"texto": "antes de você confirmar.",
+"posicao": "baixo"
+},
+{
+"t": 88.56,
+"texto": "E a regra é que,",
+"posicao": "baixo"
+},
+{
+"t": 90.3,
+"texto": "em 99% dos casos,",
+"posicao": "baixo"
+},
+{
+"t": 91.51,
+"texto": "essa consulta leve menos de 2 segundos.",
+"posicao": "baixo"
+},
+{
+"t": 98.78,
+"texto": "Você confere e aperta confirmar.",
+"posicao": "baixo"
+},
+{
+"t": 102.33,
+"texto": "A partir daqui,",
+"posicao": "baixo"
+},
+{
+"t": 103.28,
+"texto": "o relógio está correndo.",
+"posicao": "baixo"
+},
+{
+"t": 106.16,
+"texto": "O seu banco checa o saldo,",
+"posicao": "baixo"
+},
+{
+"t": 108.22,
+"texto": "o limite e se a operação parece golpe.",
+"posicao": "baixo"
+},
+{
+"t": 113.3,
+"texto": "Depois, monta uma mensagem num formato padrão,",
+"posicao": "baixo"
+},
+{
+"t": 116.97,
+"texto": "com o valor,",
+"posicao": "baixo"
+},
+{
+"t": 117.66,
+"texto": "a conta de origem e a conta de destino.",
+"posicao": "baixo"
+},
+{
+"t": 122.43,
+"texto": "Essa mensagem viaja por uma rede fechada,",
+"posicao": "baixo"
+},
+{
+"t": 125.71,
+"texto": "a Rede do Sistema Financeiro Nacional,",
+"posicao": "baixo"
+},
+{
+"t": 128.69,
+"texto": "até o coração do Pix:",
+"posicao": "baixo"
+},
+{
+"t": 131.02,
+"texto": "o Sistema de Pagamentos Instantâneos,",
+"posicao": "baixo"
+},
+{
+"t": 134.36,
+"texto": "que roda no Banco Central.",
+"posicao": "baixo"
+},
+{
+"t": 139.48,
+"texto": "Antes de mexer no dinheiro,",
+"posicao": "baixo"
+},
+{
+"t": 141.34,
+"texto": "o sistema pergunta ao banco de quem recebe",
+"posicao": "baixo"
+},
+{
+"t": 144.75,
+"texto": "se a conta existe e pode receber.",
+"posicao": "baixo"
+},
+{
+"t": 148.56,
+"texto": "A meta é que metade dessas respostas saia",
+"posicao": "baixo"
+},
+{
+"t": 152.43,
+"texto": "em 1,4 segundo.",
+"posicao": "baixo"
+},
+{
+"t": 154.96,
+"texto": "Com o sim,",
+"posicao": "baixo"
+},
+{
+"t": 155.56,
+"texto": "acontece o detalhe que quase ninguém conhece.",
+"posicao": "baixo"
+},
+{
+"t": 159.11,
+"texto": "Cada banco que participa direto do Pix tem",
+"posicao": "baixo"
+},
+{
+"t": 162.86,
+"texto": "uma conta dentro do próprio Banco Central.",
+"posicao": "baixo"
+},
+{
+"t": 166.21,
+"texto": "O sistema tira o valor da conta do seu banco",
+"posicao": "baixo"
+},
+{
+"t": 170.56,
+"texto": "e coloca na conta do banco de quem recebe.",
+"posicao": "baixo"
+},
+{
+"t": 174.06,
+"texto": "Nada de dinheiro viajando:",
+"posicao": "baixo"
+},
+{
+"t": 175.93,
+"texto": "são dois lançamentos,",
+"posicao": "baixo"
+},
+{
+"t": 177.13,
+"texto": "um de cada lado.",
+"posicao": "baixo"
+},
+{
+"t": 179.56,
+"texto": "E isso acontece um Pix por vez,",
+"posicao": "baixo"
+},
+{
+"t": 182.26,
+"texto": "na hora, sem esperar o fim do dia.",
+"posicao": "baixo"
+},
+{
+"t": 186.77,
+"texto": "A regra é que 99% dos Pix passem por esse",
+"posicao": "baixo"
+},
+{
+"t": 191.35,
+"texto": "sistema em menos de 4,6 segundos.",
+"posicao": "baixo"
+},
+{
+"t": 195.23,
+"texto": "Depois disso, a transação é irrevogável.",
+"posicao": "baixo"
+},
+{
+"t": 200.54,
+"texto": "O último passo é avisar.",
+"posicao": "baixo"
+},
+{
+"t": 203.71,
+"texto": "O banco de quem recebe credita a conta,",
+"posicao": "baixo"
+},
+{
+"t": 206.95,
+"texto": "e o seu banco mostra o comprovante.",
+"posicao": "baixo"
+},
+{
+"t": 213.3,
+"texto": "Quanto tempo leva tudo isso?",
+"posicao": "baixo"
+},
+{
+"t": 215.73,
+"texto": "O Banco Central mede esse tempo.",
+"posicao": "baixo"
+},
+{
+"t": 219.99,
+"texto": "A meta é que metade dos Pix termine em até",
+"posicao": "baixo"
+},
+{
+"t": 223.76,
+"texto": "6 segundos, do confirmar ao comprovante.",
+"posicao": "baixo"
+},
+{
+"t": 226.96,
+"texto": "E 99%, em até 10.",
+"posicao": "baixo"
+},
+{
+"t": 231.59,
+"texto": "E existe um limite duro.",
+"posicao": "baixo"
+},
+{
+"t": 234.25,
+"texto": "Se o Pix não for liquidado em 40 segundos,",
+"posicao": "baixo"
+},
+{
+"t": 237.29,
+"texto": "ele é rejeitado.",
+"posicao": "baixo"
+},
+{
+"t": 239.43,
+"texto": "O dinheiro nem sai da conta.",
+"posicao": "baixo"
+},
+{
+"t": 243.83,
+"texto": "O sistema também não pode parar.",
+"posicao": "baixo"
+},
+{
+"t": 247.21,
+"texto": "Em dezembro de 2025,",
+"posicao": "baixo"
+},
+{
+"t": 250.12,
+"texto": "ele ficou disponível 99,98% do tempo.",
+"posicao": "baixo"
+},
+{
+"t": 257.15,
+"texto": "E ele aguenta picos enormes.",
+"posicao": "baixo"
+},
+{
+"t": 261.46,
+"texto": "No dia 5 de dezembro de 2025,",
+"posicao": "baixo"
+},
+{
+"t": 264.28,
+"texto": "foram mais de 313 milhões de Pix.",
+"posicao": "baixo"
+},
+{
+"t": 268.45,
+"texto": "Em novembro de 2026,",
+"posicao": "baixo"
+},
+{
+"t": 270.33,
+"texto": "o recorde subiu para quase 320 milhões.",
+"posicao": "baixo"
+},
+{
+"t": 277.98,
+"texto": "E quem paga tudo isso?",
+"posicao": "baixo"
+},
+{
+"t": 280.52,
+"texto": "Para pessoa física,",
+"posicao": "baixo"
+},
+{
+"t": 282.29,
+"texto": "mandar Pix é de graça.",
+"posicao": "baixo"
+},
+{
+"t": 285.35,
+"texto": "É uma regra do Banco Central desde o lançamento,",
+"posicao": "baixo"
+},
+{
+"t": 290.61,
+"texto": "em novembro de 2020.",
+"posicao": "baixo"
+},
+{
+"t": 292.62,
+"texto": "Quem paga são os bancos.",
+"posicao": "baixo"
+},
+{
+"t": 295.6,
+"texto": "O Banco Central cobra deles uma tarifa:",
+"posicao": "baixo"
+},
+{
+"t": 300.16,
+"texto": "1 centavo a cada 10 Pix que recebem.",
+"posicao": "baixo"
+},
+{
+"t": 305.23,
+"texto": "Com um custo tão baixo,",
+"posicao": "baixo"
+},
+{
+"t": 307.37,
+"texto": "o Pix tomou conta do país.",
+"posicao": "baixo"
+},
+{
+"t": 310.82,
+"texto": "Em 2025, foram quase 80 bilhões de transações,",
+"posicao": "baixo"
+},
+{
+"t": 315.34,
+"texto": "que somaram mais de R$ 35 trilhões.",
+"posicao": "baixo"
+},
+{
+"t": 319.23,
+"texto": "Em outubro de 2026,",
+"posicao": "baixo"
+},
+{
+"t": 321.66,
+"texto": "154 milhões de pessoas usavam o Pix.",
+"posicao": "baixo"
+},
+{
+"t": 325.42,
+"texto": "Quase 9 em cada 10 adultos do país.",
+"posicao": "baixo"
+},
+{
+"t": 331.04,
+"texto": "Mas a mesma velocidade que encanta também",
+"posicao": "baixo"
+},
+{
+"t": 333.89,
+"texto": "atrai golpista.",
+"posicao": "baixo"
+},
+{
+"t": 335.79,
+"texto": "Por isso vieram regras novas:",
+"posicao": "baixo"
+},
+{
+"t": 337.75,
+"texto": "a devolução especial em caso de golpe,",
+"posicao": "baixo"
+},
+{
+"t": 341.69,
+"texto": "e limites de R$ 200 por Pix e R$ 1.000 por",
+"posicao": "baixo"
+},
+{
+"t": 344.55,
+"texto": "dia em celular não cadastrado.",
+"posicao": "baixo"
+},
+{
+"t": 347.9,
+"texto": "Então, da próxima vez que você mandar um Pix,",
+"posicao": "baixo"
+},
+{
+"t": 351.1,
+"texto": "lembre.",
+"posicao": "baixo"
+},
+{
+"t": 352.22,
+"texto": "Em poucos segundos,",
+"posicao": "baixo"
+},
+{
+"t": 354.19,
+"texto": "a sua ordem consultou um catálogo de 1 bilhão",
+"posicao": "baixo"
+},
+{
+"t": 357.74,
+"texto": "de chaves.",
+"posicao": "baixo"
+},
+{
+"t": 359.14,
+"texto": "Viajou por uma rede fechada.",
+"posicao": "baixo"
+},
+{
+"t": 362.32,
+"texto": "E trocou de conta dentro do Banco Central.",
+"posicao": "baixo"
+},
+{
+"t": 366.27,
+"texto": "Tudo isso antes de você guardar o celular",
+"posicao": "baixo"
+},
+{
+"t": 369.59,
+"texto": "no bolso.",
+"posicao": "baixo"
+}
+]

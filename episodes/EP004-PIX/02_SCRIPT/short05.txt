@@ -1,0 +1,9 @@
+Existe um catálogo com mais de um bilhão de chaves Pix. E ele fica no Banco Central.
+
+No fim de dois mil e vinte e cinco, eram novecentos e vinte milhões de chaves. Em dois mil e vinte e seis, o número passou de um bilhão.
+
+Quando você digita uma chave, o seu banco consulta esse diretório. A resposta traz o nome de quem recebe e o banco dele.
+
+Por regra, em noventa e nove por cento dos casos, essa consulta tem que levar menos de dois segundos.
+
+O resto do caminho de um Pix está no vídeo do canal.

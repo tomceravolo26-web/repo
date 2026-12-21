@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:02,904
+Um Pix leva poucos segundos.
+
+2
+00:00:02,904 --> 00:00:04,472
+E, nesse tempo,
+
+3
+00:00:04,472 --> 00:00:07,344
+ele passa por 4 paradas.
+
+4
+00:00:08,015 --> 00:00:10,044
+Primeira: o seu banco
+
+5
+00:00:10,044 --> 00:00:11,881
+consulta o diretório de
+
+6
+00:00:11,881 --> 00:00:13,310
+chaves do Banco Central
+
+7
+00:00:13,310 --> 00:00:15,967
+e descobre quem vai receber.
+
+8
+00:00:16,533 --> 00:00:18,426
+Segunda: a ordem viaja
+
+9
+00:00:18,426 --> 00:00:20,614
+por uma rede fechada até
+
+10
+00:00:20,614 --> 00:00:22,806
+o Sistema de Pagamentos
+
+11
+00:00:22,806 --> 00:00:23,593
+Instantâneos.
+
+12
+00:00:24,548 --> 00:00:26,099
+Terceira: o banco de quem
+
+13
+00:00:26,099 --> 00:00:27,727
+recebe confirma que a
+
+14
+00:00:27,727 --> 00:00:28,743
+conta existe.
+
+15
+00:00:28,743 --> 00:00:31,015
+Quarta: o Banco Central
+
+16
+00:00:31,015 --> 00:00:32,713
+troca o saldo entre os
+
+17
+00:00:32,713 --> 00:00:34,734
+dois bancos, e o comprovante
+
+18
+00:00:34,734 --> 00:00:35,548
+aparece.
+
+19
+00:00:36,076 --> 00:00:37,814
+O caminho completo,
+
+20
+00:00:37,814 --> 00:00:38,838
+passo a passo,
+
+21
+00:00:38,838 --> 00:00:40,377
+está no vídeo do canal.
+

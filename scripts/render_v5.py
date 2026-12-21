@@ -226,7 +226,7 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
             pos = "" if p_ == "baixo" else "\\an2\\pos(" + f"{cine.W // 2},{cands['cima']}" + ")"
             fh.write(f"Dialogue: 0,{tass(a)},{tass(b)},D,,0,0,0,,{{{pos}\\fad(90,60)\\blur0.6}}{t_}\n")
     sh(["ffmpeg", "-y", "-v", "error", "-i", f"{work}/video.mp4", "-i", f"{work}/audio.m4a", "-vf", f"ass={ass}", "-map", "0:v", "-map", "1:a",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-movflags", "+faststart", "-t", f"{total:.3f}", outbase + ".mp4"])
+        "-c:v", "libx264", "-preset", os.environ.get("FINAL_PRESET", "medium"), "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "copy", "-movflags", "+faststart", "-t", f"{total:.3f}", outbase + ".mp4"])
     json.dump([{k: v for k, v in s.items() if k in ("id", "_t0", "dur", "trans", "why", "start", "insert")} for s in scenes],
               open(os.path.join(ep, "06_EDITING", f"montagem_v5{TAG}.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps({"out": outbase + ".mp4", "dur": round(total, 2), "cenas": len(scenes)}))

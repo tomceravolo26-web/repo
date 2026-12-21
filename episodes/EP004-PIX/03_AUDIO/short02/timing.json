@@ -1,0 +1,489 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 34.452,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 4.44,
+   "text": "Quando você faz um Pix, nenhum dinheiro sai do lugar.",
+   "roteiro": "Quando você faz um Pix, nenhum dinheiro sai do lugar.",
+   "words": [
+    {
+     "w": "Quando",
+     "start": 0.0,
+     "end": 0.495
+    },
+    {
+     "w": "você",
+     "start": 0.495,
+     "end": 1.22
+    },
+    {
+     "w": "faz",
+     "start": 1.22,
+     "end": 1.468
+    },
+    {
+     "w": "um",
+     "start": 1.468,
+     "end": 1.715
+    },
+    {
+     "w": "Pix,",
+     "start": 1.715,
+     "end": 2.083
+    },
+    {
+     "w": "nenhum",
+     "start": 2.083,
+     "end": 2.708
+    },
+    {
+     "w": "dinheiro",
+     "start": 2.708,
+     "end": 3.45
+    },
+    {
+     "w": "sai",
+     "start": 3.45,
+     "end": 3.698
+    },
+    {
+     "w": "do",
+     "start": 3.698,
+     "end": 3.945
+    },
+    {
+     "w": "lugar.",
+     "start": 3.945,
+     "end": 4.44
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.07,
+   "end": 9.79,
+   "text": "Cada banco que participa direto do Pix tem uma conta dentro do Banco Central.",
+   "roteiro": "Cada banco que participa direto do Pix tem uma conta dentro do Banco Central.",
+   "words": [
+    {
+     "w": "Cada",
+     "start": 5.07,
+     "end": 5.412
+    },
+    {
+     "w": "banco",
+     "start": 5.412,
+     "end": 5.754
+    },
+    {
+     "w": "que",
+     "start": 5.754,
+     "end": 5.924
+    },
+    {
+     "w": "participa",
+     "start": 5.924,
+     "end": 6.607
+    },
+    {
+     "w": "direto",
+     "start": 6.607,
+     "end": 7.12
+    },
+    {
+     "w": "do",
+     "start": 7.12,
+     "end": 7.36
+    },
+    {
+     "w": "Pix",
+     "start": 7.36,
+     "end": 7.611
+    },
+    {
+     "w": "tem",
+     "start": 7.611,
+     "end": 7.912
+    },
+    {
+     "w": "uma",
+     "start": 7.912,
+     "end": 8.254
+    },
+    {
+     "w": "conta",
+     "start": 8.254,
+     "end": 8.595
+    },
+    {
+     "w": "dentro",
+     "start": 8.595,
+     "end": 8.937
+    },
+    {
+     "w": "do",
+     "start": 8.937,
+     "end": 9.107
+    },
+    {
+     "w": "Banco",
+     "start": 9.107,
+     "end": 9.449
+    },
+    {
+     "w": "Central.",
+     "start": 9.449,
+     "end": 9.79
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.807,
+   "end": 17.572,
+   "text": "O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
+   "roteiro": "O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
+   "words": [
+    {
+     "w": "O",
+     "start": 10.807,
+     "end": 10.992
+    },
+    {
+     "w": "sistema",
+     "start": 10.992,
+     "end": 11.626
+    },
+    {
+     "w": "tira",
+     "start": 11.626,
+     "end": 11.995
+    },
+    {
+     "w": "o",
+     "start": 11.995,
+     "end": 12.18
+    },
+    {
+     "w": "valor",
+     "start": 12.18,
+     "end": 12.549
+    },
+    {
+     "w": "da",
+     "start": 12.549,
+     "end": 12.844
+    },
+    {
+     "w": "conta",
+     "start": 12.844,
+     "end": 13.213
+    },
+    {
+     "w": "do",
+     "start": 13.213,
+     "end": 13.398
+    },
+    {
+     "w": "seu",
+     "start": 13.398,
+     "end": 13.583
+    },
+    {
+     "w": "banco",
+     "start": 13.583,
+     "end": 13.952
+    },
+    {
+     "w": "e",
+     "start": 13.952,
+     "end": 14.136
+    },
+    {
+     "w": "coloca",
+     "start": 14.136,
+     "end": 14.69
+    },
+    {
+     "w": "na",
+     "start": 14.69,
+     "end": 14.965
+    },
+    {
+     "w": "conta",
+     "start": 14.965,
+     "end": 15.334
+    },
+    {
+     "w": "do",
+     "start": 15.334,
+     "end": 15.519
+    },
+    {
+     "w": "banco",
+     "start": 15.519,
+     "end": 15.888
+    },
+    {
+     "w": "de",
+     "start": 15.888,
+     "end": 16.073
+    },
+    {
+     "w": "quem",
+     "start": 16.073,
+     "end": 16.258
+    },
+    {
+     "w": "recebe.",
+     "start": 16.258,
+     "end": 17.572
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 17.572,
+   "end": 20.007,
+   "text": "São dois lançamentos, um de cada lado.",
+   "roteiro": "São dois lançamentos, um de cada lado.",
+   "words": [
+    {
+     "w": "São",
+     "start": 17.572,
+     "end": 17.756
+    },
+    {
+     "w": "dois",
+     "start": 17.756,
+     "end": 17.941
+    },
+    {
+     "w": "lançamentos,",
+     "start": 17.941,
+     "end": 18.679
+    },
+    {
+     "w": "um",
+     "start": 18.679,
+     "end": 19.084
+    },
+    {
+     "w": "de",
+     "start": 19.084,
+     "end": 19.269
+    },
+    {
+     "w": "cada",
+     "start": 19.269,
+     "end": 19.638
+    },
+    {
+     "w": "lado.",
+     "start": 19.638,
+     "end": 20.007
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 20.847,
+   "end": 25.467,
+   "text": "E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.",
+   "roteiro": "E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.",
+   "words": [
+    {
+     "w": "E",
+     "start": 20.847,
+     "end": 21.045
+    },
+    {
+     "w": "isso",
+     "start": 21.045,
+     "end": 21.442
+    },
+    {
+     "w": "acontece",
+     "start": 21.442,
+     "end": 22.315
+    },
+    {
+     "w": "um",
+     "start": 22.315,
+     "end": 22.513
+    },
+    {
+     "w": "Pix",
+     "start": 22.513,
+     "end": 22.791
+    },
+    {
+     "w": "por",
+     "start": 22.791,
+     "end": 22.989
+    },
+    {
+     "w": "vez,",
+     "start": 22.989,
+     "end": 23.187
+    },
+    {
+     "w": "na",
+     "start": 23.187,
+     "end": 23.385
+    },
+    {
+     "w": "hora,",
+     "start": 23.385,
+     "end": 23.782
+    },
+    {
+     "w": "sem",
+     "start": 23.782,
+     "end": 24.08
+    },
+    {
+     "w": "esperar",
+     "start": 24.08,
+     "end": 24.675
+    },
+    {
+     "w": "o",
+     "start": 24.675,
+     "end": 24.873
+    },
+    {
+     "w": "fim",
+     "start": 24.873,
+     "end": 25.071
+    },
+    {
+     "w": "do",
+     "start": 25.071,
+     "end": 25.269
+    },
+    {
+     "w": "dia.",
+     "start": 25.269,
+     "end": 25.467
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 26.161,
+   "end": 29.561,
+   "text": "Depois disso, a transação é irrevogável.",
+   "roteiro": "Depois disso, a transação é irrevogável.",
+   "words": [
+    {
+     "w": "Depois",
+     "start": 26.161,
+     "end": 26.918
+    },
+    {
+     "w": "disso,",
+     "start": 26.918,
+     "end": 27.345
+    },
+    {
+     "w": "a",
+     "start": 27.345,
+     "end": 27.559
+    },
+    {
+     "w": "transação",
+     "start": 27.559,
+     "end": 28.2
+    },
+    {
+     "w": "é",
+     "start": 28.2,
+     "end": 28.413
+    },
+    {
+     "w": "irrevogável.",
+     "start": 28.413,
+     "end": 29.561
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 30.407,
+   "end": 33.707,
+   "text": "O caminho completo de um Pix está no vídeo do canal.",
+   "roteiro": "O caminho completo de um Pix está no vídeo do canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 30.407,
+     "end": 30.566
+    },
+    {
+     "w": "caminho",
+     "start": 30.566,
+     "end": 31.045
+    },
+    {
+     "w": "completo",
+     "start": 31.045,
+     "end": 31.523
+    },
+    {
+     "w": "de",
+     "start": 31.523,
+     "end": 31.682
+    },
+    {
+     "w": "um",
+     "start": 31.682,
+     "end": 31.842
+    },
+    {
+     "w": "Pix",
+     "start": 31.842,
+     "end": 32.251
+    },
+    {
+     "w": "está",
+     "start": 32.251,
+     "end": 32.75
+    },
+    {
+     "w": "no",
+     "start": 32.75,
+     "end": 32.909
+    },
+    {
+     "w": "vídeo",
+     "start": 32.909,
+     "end": 33.228
+    },
+    {
+     "w": "do",
+     "start": 33.228,
+     "end": 33.388
+    },
+    {
+     "w": "canal.",
+     "start": 33.388,
+     "end": 33.707
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

@@ -1,0 +1,7 @@
+[0.0] 4.8s conferência 1.00 tentativas 0: Para você, o Pix é de graça.
+[0.1] 2.4s conferência 1.00 tentativas 0: Mas alguém paga essa conta.
+[1.0] 9.0s conferência 0.95 tentativas 0: Desde o lançamento, em dois mil e vinte, a regra geral do Banco Central é que pessoa física não paga para mandar Pix.
+[2.0] 3.1s conferência 1.00 tentativas 0: Quem paga são os bancos.
+[2.1] 8.2s conferência 0.92 tentativas 1: O Banco Central cobra deles uma tarifa de um centavo a cada dez Pix que recebem.
+[3.0] 7.2s conferência 0.95 tentativas 3: Com um custo tão baixo, foram quase oitenta bilhões de Pix em dois mil e vinte e cinco.
+[4.0] 5.2s conferência 1.00 tentativas 1: Como o sistema funciona por dentro está no vídeo do canal.

@@ -1,0 +1,7 @@
+[0.0] 4.9s conferência 1.00 tentativas 0: Quando você faz um Pix, nenhum dinheiro sai do lugar.
+[1.0] 5.6s conferência 1.00 tentativas 0: Cada banco que participa direto do Pix tem uma conta dentro do Banco Central.
+[2.0] 6.4s conferência 1.00 tentativas 0: O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.
+[2.1] 3.6s conferência 1.00 tentativas 0: São dois lançamentos, um de cada lado.
+[3.0] 5.4s conferência 0.86 tentativas 1: E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.
+[3.1] 4.0s conferência 1.00 tentativas 3: Depois disso, a transação é irrevogável.
+[4.0] 3.9s conferência 0.90 tentativas 2: O caminho completo de um Pix está no vídeo do canal.

@@ -1,0 +1,589 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 40.694,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 4.722,
+   "text": "Existe um catálogo com mais de um bilhão de chaves Pix.",
+   "roteiro": "Existe um catálogo com mais de um bilhão de chaves Pix.",
+   "words": [
+    {
+     "w": "Existe",
+     "start": 0.0,
+     "end": 0.649
+    },
+    {
+     "w": "um",
+     "start": 0.649,
+     "end": 0.865
+    },
+    {
+     "w": "catálogo",
+     "start": 0.865,
+     "end": 1.73
+    },
+    {
+     "w": "com",
+     "start": 1.73,
+     "end": 1.946
+    },
+    {
+     "w": "mais",
+     "start": 1.946,
+     "end": 2.162
+    },
+    {
+     "w": "de",
+     "start": 2.162,
+     "end": 2.378
+    },
+    {
+     "w": "um",
+     "start": 2.378,
+     "end": 2.594
+    },
+    {
+     "w": "bilhão",
+     "start": 2.594,
+     "end": 3.027
+    },
+    {
+     "w": "de",
+     "start": 3.027,
+     "end": 3.243
+    },
+    {
+     "w": "chaves",
+     "start": 3.243,
+     "end": 3.805
+    },
+    {
+     "w": "Pix.",
+     "start": 3.805,
+     "end": 4.722
+    }
+   ]
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 4.722,
+   "end": 7.424,
+   "text": "E ele fica no Banco Central.",
+   "roteiro": "E ele fica no Banco Central.",
+   "words": [
+    {
+     "w": "E",
+     "start": 4.722,
+     "end": 4.938
+    },
+    {
+     "w": "ele",
+     "start": 4.938,
+     "end": 5.37
+    },
+    {
+     "w": "fica",
+     "start": 5.37,
+     "end": 5.803
+    },
+    {
+     "w": "no",
+     "start": 5.803,
+     "end": 6.019
+    },
+    {
+     "w": "Banco",
+     "start": 6.019,
+     "end": 6.991
+    },
+    {
+     "w": "Central.",
+     "start": 6.991,
+     "end": 7.424
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 7.936,
+   "end": 12.281,
+   "text": "No fim de dois mil e vinte e cinco, eram novecentos e vinte milhões de chaves.",
+   "roteiro": "No fim de dois mil e vinte e cinco, eram novecentos e vinte milhões de chaves.",
+   "words": [
+    {
+     "w": "No",
+     "start": 7.936,
+     "end": 8.285
+    },
+    {
+     "w": "fim",
+     "start": 8.285,
+     "end": 8.634
+    },
+    {
+     "w": "de",
+     "start": 8.634,
+     "end": 8.982
+    },
+    {
+     "w": "dois",
+     "start": 8.982,
+     "end": 9.042
+    },
+    {
+     "w": "mil",
+     "start": 9.042,
+     "end": 9.102
+    },
+    {
+     "w": "e",
+     "start": 9.102,
+     "end": 9.162
+    },
+    {
+     "w": "vinte",
+     "start": 9.162,
+     "end": 9.282
+    },
+    {
+     "w": "e",
+     "start": 9.282,
+     "end": 9.342
+    },
+    {
+     "w": "cinco,",
+     "start": 9.342,
+     "end": 9.462
+    },
+    {
+     "w": "eram",
+     "start": 9.331,
+     "end": 10.029
+    },
+    {
+     "w": "novecentos",
+     "start": 10.029,
+     "end": 10.319
+    },
+    {
+     "w": "e",
+     "start": 10.319,
+     "end": 10.392
+    },
+    {
+     "w": "vinte",
+     "start": 10.392,
+     "end": 10.537
+    },
+    {
+     "w": "milhões",
+     "start": 10.537,
+     "end": 11.235
+    },
+    {
+     "w": "de",
+     "start": 11.235,
+     "end": 11.584
+    },
+    {
+     "w": "chaves.",
+     "start": 11.584,
+     "end": 12.281
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 12.281,
+   "end": 17.426,
+   "text": "Em dois mil e vinte e seis, o número passou de um bilhão.",
+   "roteiro": "Em dois mil e vinte e seis, o número passou de um bilhão.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 12.281,
+     "end": 12.63
+    },
+    {
+     "w": "dois",
+     "start": 12.63,
+     "end": 12.699
+    },
+    {
+     "w": "mil",
+     "start": 12.699,
+     "end": 12.767
+    },
+    {
+     "w": "e",
+     "start": 12.767,
+     "end": 12.836
+    },
+    {
+     "w": "vinte",
+     "start": 12.836,
+     "end": 12.973
+    },
+    {
+     "w": "e",
+     "start": 12.973,
+     "end": 13.041
+    },
+    {
+     "w": "seis,",
+     "start": 13.041,
+     "end": 13.11
+    },
+    {
+     "w": "o",
+     "start": 12.979,
+     "end": 14.167
+    },
+    {
+     "w": "número",
+     "start": 14.167,
+     "end": 15.214
+    },
+    {
+     "w": "passou",
+     "start": 15.214,
+     "end": 16.031
+    },
+    {
+     "w": "de",
+     "start": 16.031,
+     "end": 16.38
+    },
+    {
+     "w": "um",
+     "start": 16.38,
+     "end": 16.729
+    },
+    {
+     "w": "bilhão.",
+     "start": 16.729,
+     "end": 17.426
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 18.354,
+   "end": 23.134,
+   "text": "Quando você digita uma chave, o seu banco consulta esse diretório.",
+   "roteiro": "Quando você digita uma chave, o seu banco consulta esse diretório.",
+   "words": [
+    {
+     "w": "Quando",
+     "start": 18.354,
+     "end": 18.735
+    },
+    {
+     "w": "você",
+     "start": 18.735,
+     "end": 19.115
+    },
+    {
+     "w": "digita",
+     "start": 19.115,
+     "end": 19.687
+    },
+    {
+     "w": "uma",
+     "start": 19.687,
+     "end": 20.067
+    },
+    {
+     "w": "chave,",
+     "start": 20.067,
+     "end": 20.448
+    },
+    {
+     "w": "o",
+     "start": 20.448,
+     "end": 20.639
+    },
+    {
+     "w": "seu",
+     "start": 20.639,
+     "end": 21.039
+    },
+    {
+     "w": "banco",
+     "start": 21.039,
+     "end": 21.42
+    },
+    {
+     "w": "consulta",
+     "start": 21.42,
+     "end": 21.991
+    },
+    {
+     "w": "esse",
+     "start": 21.991,
+     "end": 22.372
+    },
+    {
+     "w": "diretório.",
+     "start": 22.372,
+     "end": 23.134
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 23.743,
+   "end": 28.231,
+   "text": "A resposta traz o nome de quem recebe e o banco dele.",
+   "roteiro": "A resposta traz o nome de quem recebe e o banco dele.",
+   "words": [
+    {
+     "w": "A",
+     "start": 23.743,
+     "end": 23.955
+    },
+    {
+     "w": "resposta",
+     "start": 23.955,
+     "end": 24.671
+    },
+    {
+     "w": "traz",
+     "start": 24.671,
+     "end": 24.883
+    },
+    {
+     "w": "o",
+     "start": 24.883,
+     "end": 25.095
+    },
+    {
+     "w": "nome",
+     "start": 25.095,
+     "end": 25.519
+    },
+    {
+     "w": "de",
+     "start": 25.519,
+     "end": 25.731
+    },
+    {
+     "w": "quem",
+     "start": 25.731,
+     "end": 25.943
+    },
+    {
+     "w": "recebe",
+     "start": 25.943,
+     "end": 26.579
+    },
+    {
+     "w": "e",
+     "start": 26.579,
+     "end": 26.791
+    },
+    {
+     "w": "o",
+     "start": 26.791,
+     "end": 27.003
+    },
+    {
+     "w": "banco",
+     "start": 27.003,
+     "end": 27.427
+    },
+    {
+     "w": "dele.",
+     "start": 27.427,
+     "end": 28.231
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 29.073,
+   "end": 35.333,
+   "text": "Por regra, em noventa e nove por cento dos casos, essa consulta tem que levar menos de dois segundos.",
+   "roteiro": "Por regra, em noventa e nove por cento dos casos, essa consulta tem que levar menos de dois segundos.",
+   "words": [
+    {
+     "w": "Por",
+     "start": 29.073,
+     "end": 29.294
+    },
+    {
+     "w": "regra,",
+     "start": 29.294,
+     "end": 29.737
+    },
+    {
+     "w": "em",
+     "start": 29.737,
+     "end": 30.228
+    },
+    {
+     "w": "noventa",
+     "start": 30.228,
+     "end": 30.361
+    },
+    {
+     "w": "e",
+     "start": 30.361,
+     "end": 30.406
+    },
+    {
+     "w": "nove",
+     "start": 30.406,
+     "end": 30.495
+    },
+    {
+     "w": "por",
+     "start": 30.495,
+     "end": 30.539
+    },
+    {
+     "w": "cento",
+     "start": 30.539,
+     "end": 30.628
+    },
+    {
+     "w": "dos",
+     "start": 30.449,
+     "end": 30.671
+    },
+    {
+     "w": "casos,",
+     "start": 30.671,
+     "end": 31.213
+    },
+    {
+     "w": "essa",
+     "start": 31.213,
+     "end": 31.936
+    },
+    {
+     "w": "consulta",
+     "start": 31.936,
+     "end": 32.789
+    },
+    {
+     "w": "tem",
+     "start": 32.789,
+     "end": 33.011
+    },
+    {
+     "w": "que",
+     "start": 33.011,
+     "end": 33.232
+    },
+    {
+     "w": "levar",
+     "start": 33.232,
+     "end": 33.674
+    },
+    {
+     "w": "menos",
+     "start": 33.674,
+     "end": 34.117
+    },
+    {
+     "w": "de",
+     "start": 34.117,
+     "end": 34.338
+    },
+    {
+     "w": "dois",
+     "start": 34.338,
+     "end": 34.559
+    },
+    {
+     "w": "segundos.",
+     "start": 34.559,
+     "end": 35.333
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 36.294,
+   "end": 40.227,
+   "text": "O resto do caminho de um Pix está no vídeo do canal.",
+   "roteiro": "O resto do caminho de um Pix está no vídeo do canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 36.294,
+     "end": 36.471
+    },
+    {
+     "w": "resto",
+     "start": 36.471,
+     "end": 37.116
+    },
+    {
+     "w": "do",
+     "start": 37.116,
+     "end": 37.294
+    },
+    {
+     "w": "caminho",
+     "start": 37.294,
+     "end": 37.827
+    },
+    {
+     "w": "de",
+     "start": 37.827,
+     "end": 38.004
+    },
+    {
+     "w": "um",
+     "start": 38.004,
+     "end": 38.182
+    },
+    {
+     "w": "Pix",
+     "start": 38.182,
+     "end": 38.617
+    },
+    {
+     "w": "está",
+     "start": 38.617,
+     "end": 38.972
+    },
+    {
+     "w": "no",
+     "start": 38.972,
+     "end": 39.149
+    },
+    {
+     "w": "vídeo",
+     "start": 39.149,
+     "end": 39.504
+    },
+    {
+     "w": "do",
+     "start": 39.504,
+     "end": 39.682
+    },
+    {
+     "w": "canal.",
+     "start": 39.682,
+     "end": 40.227
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

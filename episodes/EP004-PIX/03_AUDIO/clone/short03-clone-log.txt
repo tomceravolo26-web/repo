@@ -1,0 +1,7 @@
+[0.0] 3.7s conferência 1.00 tentativas 0: Todo Pix tem um prazo: quarenta segundos.
+[0.1] 4.8s conferência 1.00 tentativas 0: Se não for liquidado nesse tempo, ele é rejeitado.
+[1.0] 2.8s conferência 1.00 tentativas 0: Mas a meta é muito mais curta.
+[1.1] 8.5s conferência 0.94 tentativas 0: O Banco Central quer que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.
+[2.0] 4.8s conferência 1.00 tentativas 1: E noventa e nove por cento, em até dez segundos.
+[3.0] 11.1s conferência 1.00 tentativas 2: Só a passagem pelo sistema do Banco Central tem que levar menos de quatro vírgula seis segundos, em noventa e nove por cento dos casos.
+[4.0] 4.9s conferência 1.00 tentativas 1: O que acontece em cada um desses segundos está no vídeo do canal.

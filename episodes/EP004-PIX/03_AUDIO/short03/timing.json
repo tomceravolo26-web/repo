@@ -1,0 +1,519 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 40.712,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 3.293,
+   "text": "Todo Pix tem um prazo: quarenta segundos.",
+   "roteiro": "Todo Pix tem um prazo: quarenta segundos.",
+   "words": [
+    {
+     "w": "Todo",
+     "start": 0.0,
+     "end": 0.537
+    },
+    {
+     "w": "Pix",
+     "start": 0.537,
+     "end": 0.805
+    },
+    {
+     "w": "tem",
+     "start": 0.805,
+     "end": 1.074
+    },
+    {
+     "w": "um",
+     "start": 1.074,
+     "end": 1.342
+    },
+    {
+     "w": "prazo:",
+     "start": 1.342,
+     "end": 2.119
+    },
+    {
+     "w": "quarenta",
+     "start": 2.119,
+     "end": 2.388
+    },
+    {
+     "w": "segundos.",
+     "start": 2.388,
+     "end": 3.293
+    }
+   ]
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.797,
+   "end": 8.203,
+   "text": "Se não for liquidado nesse tempo, ele é rejeitado.",
+   "roteiro": "Se não for liquidado nesse tempo, ele é rejeitado.",
+   "words": [
+    {
+     "w": "Se",
+     "start": 3.797,
+     "end": 4.011
+    },
+    {
+     "w": "não",
+     "start": 4.011,
+     "end": 4.224
+    },
+    {
+     "w": "for",
+     "start": 4.224,
+     "end": 4.438
+    },
+    {
+     "w": "liquidado",
+     "start": 4.438,
+     "end": 5.293
+    },
+    {
+     "w": "nesse",
+     "start": 5.293,
+     "end": 5.72
+    },
+    {
+     "w": "tempo,",
+     "start": 5.72,
+     "end": 6.147
+    },
+    {
+     "w": "ele",
+     "start": 6.147,
+     "end": 6.815
+    },
+    {
+     "w": "é",
+     "start": 6.815,
+     "end": 7.029
+    },
+    {
+     "w": "rejeitado.",
+     "start": 7.029,
+     "end": 8.203
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 8.72,
+   "end": 10.85,
+   "text": "Mas a meta é muito mais curta.",
+   "roteiro": "Mas a meta é muito mais curta.",
+   "words": [
+    {
+     "w": "Mas",
+     "start": 8.72,
+     "end": 8.915
+    },
+    {
+     "w": "a",
+     "start": 8.915,
+     "end": 9.11
+    },
+    {
+     "w": "meta",
+     "start": 9.11,
+     "end": 9.5
+    },
+    {
+     "w": "é",
+     "start": 9.5,
+     "end": 9.695
+    },
+    {
+     "w": "muito",
+     "start": 9.695,
+     "end": 10.085
+    },
+    {
+     "w": "mais",
+     "start": 10.085,
+     "end": 10.35
+    },
+    {
+     "w": "curta.",
+     "start": 10.35,
+     "end": 10.85
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 11.591,
+   "end": 19.461,
+   "text": "O Banco Central quer que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.",
+   "roteiro": "O Banco Central quer que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.",
+   "words": [
+    {
+     "w": "O",
+     "start": 11.591,
+     "end": 11.81
+    },
+    {
+     "w": "Banco",
+     "start": 11.81,
+     "end": 12.247
+    },
+    {
+     "w": "Central",
+     "start": 12.247,
+     "end": 12.683
+    },
+    {
+     "w": "quer",
+     "start": 12.683,
+     "end": 12.902
+    },
+    {
+     "w": "que",
+     "start": 12.902,
+     "end": 13.12
+    },
+    {
+     "w": "metade",
+     "start": 13.12,
+     "end": 13.865
+    },
+    {
+     "w": "dos",
+     "start": 13.865,
+     "end": 14.204
+    },
+    {
+     "w": "Pix",
+     "start": 14.204,
+     "end": 14.502
+    },
+    {
+     "w": "termine",
+     "start": 14.502,
+     "end": 15.157
+    },
+    {
+     "w": "em",
+     "start": 15.157,
+     "end": 15.445
+    },
+    {
+     "w": "até",
+     "start": 15.445,
+     "end": 15.882
+    },
+    {
+     "w": "seis",
+     "start": 15.882,
+     "end": 16.101
+    },
+    {
+     "w": "segundos,",
+     "start": 16.101,
+     "end": 16.756
+    },
+    {
+     "w": "do",
+     "start": 16.756,
+     "end": 16.974
+    },
+    {
+     "w": "confirmar",
+     "start": 16.974,
+     "end": 17.629
+    },
+    {
+     "w": "ao",
+     "start": 17.629,
+     "end": 17.848
+    },
+    {
+     "w": "comprovante.",
+     "start": 17.848,
+     "end": 19.461
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 20.111,
+   "end": 24.382,
+   "text": "E noventa e nove por cento, em até dez segundos.",
+   "roteiro": "E noventa e nove por cento, em até dez segundos.",
+   "words": [
+    {
+     "w": "E",
+     "start": 20.111,
+     "end": 20.567
+    },
+    {
+     "w": "noventa",
+     "start": 20.567,
+     "end": 20.719
+    },
+    {
+     "w": "e",
+     "start": 20.719,
+     "end": 20.769
+    },
+    {
+     "w": "nove",
+     "start": 20.769,
+     "end": 20.87
+    },
+    {
+     "w": "por",
+     "start": 20.87,
+     "end": 20.921
+    },
+    {
+     "w": "cento,",
+     "start": 20.921,
+     "end": 21.022
+    },
+    {
+     "w": "em",
+     "start": 21.022,
+     "end": 21.478
+    },
+    {
+     "w": "até",
+     "start": 21.478,
+     "end": 22.389
+    },
+    {
+     "w": "dez",
+     "start": 22.389,
+     "end": 23.015
+    },
+    {
+     "w": "segundos.",
+     "start": 23.015,
+     "end": 24.382
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.907,
+   "end": 34.897,
+   "text": "Só a passagem pelo sistema do Banco Central tem que levar menos de quatro vírgula seis segundos, em noventa e nove por cento dos casos.",
+   "roteiro": "Só a passagem pelo sistema do Banco Central tem que levar menos de quatro vírgula seis segundos, em noventa e nove por cento dos casos.",
+   "words": [
+    {
+     "w": "Só",
+     "start": 24.907,
+     "end": 25.193
+    },
+    {
+     "w": "a",
+     "start": 25.193,
+     "end": 25.478
+    },
+    {
+     "w": "passagem",
+     "start": 25.478,
+     "end": 26.406
+    },
+    {
+     "w": "pelo",
+     "start": 26.406,
+     "end": 26.977
+    },
+    {
+     "w": "sistema",
+     "start": 26.977,
+     "end": 27.905
+    },
+    {
+     "w": "do",
+     "start": 27.905,
+     "end": 28.191
+    },
+    {
+     "w": "Banco",
+     "start": 28.191,
+     "end": 29.212
+    },
+    {
+     "w": "Central",
+     "start": 29.212,
+     "end": 29.784
+    },
+    {
+     "w": "tem",
+     "start": 29.784,
+     "end": 30.07
+    },
+    {
+     "w": "que",
+     "start": 30.07,
+     "end": 30.356
+    },
+    {
+     "w": "levar",
+     "start": 30.356,
+     "end": 30.927
+    },
+    {
+     "w": "menos",
+     "start": 30.927,
+     "end": 31.579
+    },
+    {
+     "w": "de",
+     "start": 31.579,
+     "end": 31.865
+    },
+    {
+     "w": "quatro",
+     "start": 31.865,
+     "end": 32.06
+    },
+    {
+     "w": "vírgula",
+     "start": 32.06,
+     "end": 32.353
+    },
+    {
+     "w": "seis",
+     "start": 32.353,
+     "end": 32.45
+    },
+    {
+     "w": "segundos,",
+     "start": 32.45,
+     "end": 33.308
+    },
+    {
+     "w": "em",
+     "start": 33.308,
+     "end": 33.664
+    },
+    {
+     "w": "noventa",
+     "start": 33.664,
+     "end": 33.797
+    },
+    {
+     "w": "e",
+     "start": 33.797,
+     "end": 33.842
+    },
+    {
+     "w": "nove",
+     "start": 33.842,
+     "end": 33.931
+    },
+    {
+     "w": "por",
+     "start": 33.931,
+     "end": 33.975
+    },
+    {
+     "w": "cento",
+     "start": 33.975,
+     "end": 34.064
+    },
+    {
+     "w": "dos",
+     "start": 33.949,
+     "end": 34.235
+    },
+    {
+     "w": "casos.",
+     "start": 34.235,
+     "end": 34.897
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 35.713,
+   "end": 39.883,
+   "text": "O que acontece em cada um desses segundos está no vídeo do canal.",
+   "roteiro": "O que acontece em cada um desses segundos está no vídeo do canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 35.713,
+     "end": 35.875
+    },
+    {
+     "w": "que",
+     "start": 35.875,
+     "end": 36.116
+    },
+    {
+     "w": "acontece",
+     "start": 36.116,
+     "end": 36.761
+    },
+    {
+     "w": "em",
+     "start": 36.761,
+     "end": 37.052
+    },
+    {
+     "w": "cada",
+     "start": 37.052,
+     "end": 37.375
+    },
+    {
+     "w": "um",
+     "start": 37.375,
+     "end": 37.536
+    },
+    {
+     "w": "desses",
+     "start": 37.536,
+     "end": 38.019
+    },
+    {
+     "w": "segundos",
+     "start": 38.019,
+     "end": 38.503
+    },
+    {
+     "w": "está",
+     "start": 38.503,
+     "end": 38.915
+    },
+    {
+     "w": "no",
+     "start": 38.915,
+     "end": 39.077
+    },
+    {
+     "w": "vídeo",
+     "start": 39.077,
+     "end": 39.399
+    },
+    {
+     "w": "do",
+     "start": 39.399,
+     "end": 39.561
+    },
+    {
+     "w": "canal.",
+     "start": 39.561,
+     "end": 39.883
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

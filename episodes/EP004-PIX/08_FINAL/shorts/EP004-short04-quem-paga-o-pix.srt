@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:02,480
+Para você, o Pix é de
+
+2
+00:00:02,480 --> 00:00:03,871
+graça.
+
+3
+00:00:03,871 --> 00:00:06,863
+Mas alguém paga essa conta.
+
+4
+00:00:07,532 --> 00:00:09,419
+Desde o lançamento,
+
+5
+00:00:09,419 --> 00:00:11,365
+em 2020, a regra geral
+
+6
+00:00:11,365 --> 00:00:12,872
+do Banco Central é que
+
+7
+00:00:12,872 --> 00:00:14,705
+pessoa física não paga
+
+8
+00:00:14,705 --> 00:00:15,900
+para mandar Pix.
+
+9
+00:00:16,408 --> 00:00:18,675
+Quem paga são os bancos.
+
+10
+00:00:18,675 --> 00:00:21,364
+O Banco Central cobra
+
+11
+00:00:21,364 --> 00:00:24,138
+deles uma tarifa de 1 centavo
+
+12
+00:00:24,138 --> 00:00:27,210
+a cada 10 Pix que recebem.
+
+13
+00:00:27,714 --> 00:00:30,184
+Com um custo tão baixo,
+
+14
+00:00:30,184 --> 00:00:32,752
+foram quase 80 bilhões
+
+15
+00:00:32,752 --> 00:00:34,156
+de Pix em 2025.
+
+16
+00:00:34,987 --> 00:00:37,161
+Como o sistema funciona
+
+17
+00:00:37,161 --> 00:00:38,863
+por dentro está no vídeo
+
+18
+00:00:38,863 --> 00:00:39,603
+do canal.
+

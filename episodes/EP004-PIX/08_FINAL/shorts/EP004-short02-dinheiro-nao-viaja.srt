@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:02,083
+Quando você faz um Pix,
+
+2
+00:00:02,083 --> 00:00:03,944
+nenhum dinheiro sai do
+
+3
+00:00:03,944 --> 00:00:04,440
+lugar.
+
+4
+00:00:05,070 --> 00:00:06,607
+Cada banco que participa
+
+5
+00:00:06,607 --> 00:00:08,253
+direto do Pix tem uma
+
+6
+00:00:08,253 --> 00:00:09,448
+conta dentro do Banco
+
+7
+00:00:09,448 --> 00:00:09,789
+Central.
+
+8
+00:00:10,807 --> 00:00:12,548
+O sistema tira o valor
+
+9
+00:00:12,548 --> 00:00:13,952
+da conta do seu banco
+
+10
+00:00:13,952 --> 00:00:15,887
+e coloca na conta do banco
+
+11
+00:00:15,887 --> 00:00:17,571
+de quem recebe.
+
+12
+00:00:17,571 --> 00:00:18,678
+São dois lançamentos,
+
+13
+00:00:18,678 --> 00:00:20,007
+um de cada lado.
+
+14
+00:00:20,847 --> 00:00:22,791
+E isso acontece um Pix
+
+15
+00:00:22,791 --> 00:00:23,782
+por vez, na hora,
+
+16
+00:00:23,782 --> 00:00:25,466
+sem esperar o fim do dia.
+
+17
+00:00:26,161 --> 00:00:28,199
+Depois disso, a transação
+
+18
+00:00:28,199 --> 00:00:29,561
+é irrevogável.
+
+19
+00:00:30,407 --> 00:00:31,681
+O caminho completo de
+
+20
+00:00:31,681 --> 00:00:33,387
+um Pix está no vídeo do
+
+21
+00:00:33,387 --> 00:00:33,707
+canal.
+

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro: contraintuitivo",
+  "_t0": 0.0,
+  "dur": 4.890000000000001
+ },
+ {
+  "id": "b-conta-bc",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "os bancos têm conta no BC",
+  "_t0": 4.890000000000001,
+  "dur": 5.737
+ },
+ {
+  "id": "c-lancamentos",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "menos de um lado, mais do outro",
+  "_t0": 10.627,
+  "dur": 10.040000000000001
+ },
+ {
+  "id": "d-irrevogavel",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "liquidação um a um, sem volta",
+  "_t0": 20.667,
+  "dur": 9.559999999999999
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 30.227,
+  "dur": 5.4254169999999995
+ }
+]

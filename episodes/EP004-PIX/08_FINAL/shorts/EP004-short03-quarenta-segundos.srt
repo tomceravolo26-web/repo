@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:02,119
+Todo Pix tem um prazo:
+
+2
+00:00:02,119 --> 00:00:03,293
+40 segundos.
+
+3
+00:00:03,797 --> 00:00:05,719
+Se não for liquidado nesse
+
+4
+00:00:05,719 --> 00:00:08,202
+tempo, ele é rejeitado.
+
+5
+00:00:08,720 --> 00:00:10,349
+Mas a meta é muito mais
+
+6
+00:00:10,349 --> 00:00:10,849
+curta.
+
+7
+00:00:11,590 --> 00:00:13,119
+O Banco Central quer que
+
+8
+00:00:13,119 --> 00:00:15,157
+metade dos Pix termine
+
+9
+00:00:15,157 --> 00:00:16,756
+em até 6 segundos,
+
+10
+00:00:16,756 --> 00:00:19,460
+do confirmar ao comprovante.
+
+11
+00:00:20,111 --> 00:00:24,382
+E 99%, em até 10 segundos.
+
+12
+00:00:24,907 --> 00:00:27,905
+Só a passagem pelo sistema
+
+13
+00:00:27,905 --> 00:00:30,356
+do Banco Central tem que
+
+14
+00:00:30,356 --> 00:00:33,307
+levar menos de 4,6 segundos,
+
+15
+00:00:33,307 --> 00:00:34,896
+em 99% dos casos.
+
+16
+00:00:35,713 --> 00:00:37,375
+O que acontece em cada
+
+17
+00:00:37,375 --> 00:00:38,914
+um desses segundos está
+
+18
+00:00:38,914 --> 00:00:39,883
+no vídeo do canal.
+
