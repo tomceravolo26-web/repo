@@ -27,6 +27,14 @@ Regras da fila:
 | 14 | 4fc245d1-3989-48f0-8523-3936dd1ced54 | 8eb85914 | 01/01 12h | R$ 913 milhões… mas só 600 eram dinheiro novo | 20/12 |
 | 15 | cb3ee8cb-83f4-49c9-ac09-72728d5da417 | 0b381986 | 02/01 12h | Quando a SAF dá errado | 20/12 |
 | 16 | 39faba21-00bf-407a-b081-a9513a68003b | b93c8b61 | 03/01 12h | Flamengo, Corinthians, São Paulo e Palmeiras não são SAF | 20/12 |
+| 17 | 252a7c38-c6d5-43d4-9e98-349109dcecff | 70cfc974 | 03/01 18h | O que acontece nos segundos de um Pix? (EP004 longo) | 23/12 |
+| 18 | 156ea920-2ff2-40ed-b269-0991d539959c | fc911b01 | 04/01 12h | As 4 paradas de um Pix | 23/12 |
+| 19 | 6a37629a-d2b3-4f2e-b736-c86d0970b30a | 9e6c45c0 | 05/01 12h | No Pix, seu dinheiro não viaja | 23/12 |
+| 20 | 006e0ab8-3417-4a0b-85d9-c9307e851640 | 670db432 | 06/01 12h | Todo Pix tem 40 segundos. Depois disso… | 23/12 |
+| 21 | ccb1435a-4cd6-476e-ac0f-5e5963689175 | 038d0872 | 07/01 12h | O Pix é de graça. Então quem paga? | 23/12 |
+| 22 | ea562584-46b5-44bb-a24b-3fcd350c5a0e | c1eaa28c | 08/01 12h | O catálogo de 1 bilhão de chaves Pix | 23/12 |
+| 23 | f87a7a7e-16c4-4e97-a903-cbe215a30e27 | 2bb5dd2f | 09/01 12h | Quase 320 milhões de Pix em um só dia | 23/12 |
+| 24 | ed0fb687-7a54-4b2d-bc67-d2c4ba80242e | c2cefca7 | 10/01 12h | Celular novo? Seu Pix pode ter limite de R$ 200 | 23/12 |
 
 ## Calendário dos próximos episódios
 - Vídeo longo: sábado 18h. Shorts: 1 por dia às 12h, do domingo ao sábado seguinte.
