@@ -84,3 +84,6 @@ Ordem obrigatória. Nenhuma etapa pula a anterior.
 5. **Finalização:** `render_v5.py`. A legenda vem do que foi falado, em karaokê com os tempos reais e posição adaptativa (sobe quando há conteúdo embaixo); sai também o `.srt`.
 6. **Controle de qualidade (3 etapas):** técnica (`validate_video.py`) → audiovisual (`revisao_completa.py` no vídeo inteiro + olhar TODAS as folhas + `QC/critica.md` com 5 problemas) → como espectador (`QC/revisao-espectador.md`, 9 perguntas). Problema encontrado = corrigir e renderizar de novo.
 7. **Aprendizado:** atualizar `producao/historico-producao.md`, `banco-melhorias.md`, `padrao-qualidade.md` (se o padrão mudou), `banco-referencias.md` e `producao/evolucao/<EP>-relatorio-evolucao.md`. Todo problema vira mudança concreta no processo; não repetir erro já registrado.
+
+## Conferência do pacote (obrigatória, antes de criar os rascunhos no vidIQ)
+`python3 scripts/checa_pacote.py <EP>` confere títulos, descrição, capítulos, tags e legendas. Só siga com 0 ERRO; leia cada AVISO e corrija ou registre o motivo de aceitar.

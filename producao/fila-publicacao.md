@@ -37,7 +37,7 @@ Regras da fila:
 | 24 | ed0fb687-7a54-4b2d-bc67-d2c4ba80242e | c2cefca7 | 10/01 12h | Celular novo? Seu Pix pode ter limite de R$ 200 | 23/12 |
 
 ## Calendário dos próximos episódios
-- Vídeo longo: sábado 18h. Shorts: 1 por dia às 12h, do domingo ao sábado seguinte.
-- EP004: longo sáb 03/01/2027 18h; Shorts 04/01 a 10/01 12h.
-- EP005: longo sáb 10/01 18h; Shorts 11/01 a 17/01 12h.
-- EP006: longo sáb 17/01 18h; Shorts 18/01 a 24/01 12h.
+- Vídeo longo: domingo 18h (as datas abaixo caem em domingo). Shorts: 1 por dia às 12h, da segunda ao domingo seguinte.
+- EP004: longo dom 03/01/2027 18h; Shorts 04/01 a 10/01 12h.
+- EP005: longo dom 10/01 18h; Shorts 11/01 a 17/01 12h.
+- EP006: longo dom 17/01 18h; Shorts 18/01 a 24/01 12h.
