@@ -47,3 +47,8 @@ Antes de entregar, assista ao vídeo (folha de contato + quadros nos cortes) com
 - Cada palavra importante da narração muda algo na tela (número, ícone, corte, destaque)?
 - Algum trecho pode sair sem perder o sentido? Se pode, sai.
 - Shorts: nada de texto fora de y 288–1248 / x 120–888.
+
+---
+# Pacote de postagem (automático, 27/12/2026)
+Antes de criar os rascunhos no vidIQ, rode `python3 scripts/checa_pacote.py <EP>`: títulos, descrição, capítulos, tags e legendas.
+- [ ] 0 ERRO. Cada AVISO foi lido e corrigido ou aceito com motivo.

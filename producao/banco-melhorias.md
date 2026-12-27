@@ -28,3 +28,4 @@ Status: aberto · implementado · funcionou · não funcionou.
 | 21 | Médio | Âncora W("mil") casa com "dois mil e…" → ancorar em palavra única da frase | spec | funcionou | Short 7 do EP004 |
 | 22 | Médio | Clone estoura memória com 6+ frases novas ou frase de 25+ palavras → 4 frases por processo e frases curtas | voz_clone (fluxo) | adotado | EP004 |
 | 23 | Baixo | Render final do longo em "medium" passa de 10 min → FINAL_PRESET=veryfast quando preciso | render_v5.py | adotado | EP004: 7 min, 88,9 MB |
+| 24 | Médio | Títulos, descrição, capítulos e .srt eram conferidos à mão → conferência automática do pacote | scripts/checa_pacote.py | implementado (27/12) | rodou em EP002 a EP004; em um episódio de teste com defeitos plantados, pegou todos |

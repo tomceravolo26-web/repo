@@ -26,7 +26,7 @@ Principais números
 • Belo Horizonte: −23,51% em 12 meses até jul/2026
 
 Fontes
-IBGE (IPCA), Cepea/Esalq-USP, Conab, Organização Internacional do Café (OIC), Cecafé. A lista completa com links está em fontes-e-pesquisa.md; cole aqui os links que quiser exibir.
+IBGE (IPCA), Cepea/Esalq-USP, Conab, Organização Internacional do Café (OIC), Cecafé.
 
 Narração gerada por IA (voz sintética) e ilustrações originais do canal. Este vídeo é informativo e não é recomendação de investimento.
 

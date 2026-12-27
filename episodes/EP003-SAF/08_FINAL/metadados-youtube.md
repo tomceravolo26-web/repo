@@ -36,7 +36,7 @@ Os exemplos são Cruzeiro, Atlético-MG e Vasco.
 - Vasco × 777 Partners (contrato de 2022 e liminar de maio/2024): Lance!, NetVasco/ge
 - Número de SAFs (117 até o fim de 2025, IBESAF) e Série A 2026: CNN Brasil, Máquina do Esporte
 
-Este vídeo é informativo e não é recomendação de investimento. Os clubes aparecem só pelo nome, sem uso de marcas.
+Narração feita com a voz do criador do canal, clonada por IA com o consentimento dele. Este vídeo é informativo e não é recomendação de investimento. Os clubes aparecem só pelo nome, sem uso de marcas.
 
 #SAF #futebol #Cruzeiro #Atletico #Vasco #economia
 
