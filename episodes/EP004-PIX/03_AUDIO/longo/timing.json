@@ -1,4360 +1,4435 @@
 {
  "voice": "voz do Tom (gravação original)",
  "speed": 1.0,
- "total": 358.12,
+ "total": 248.092,
  "sentences": [
   {
    "para": 0,
    "sent": 0,
    "start": 0.0,
-   "end": 2.1,
+   "end": 1.344,
    "text": "Você aperta confirmar.",
    "roteiro": "Você aperta confirmar.",
    "words": [
     {
      "w": "Você",
      "start": 0.0,
-     "end": 0.475
+     "end": 0.319
     },
     {
      "w": "aperta",
-     "start": 0.475,
-     "end": 1.188
+     "start": 0.319,
+     "end": 0.866
     },
     {
      "w": "confirmar.",
-     "start": 1.188,
-     "end": 2.1
+     "start": 0.866,
+     "end": 1.344
     }
    ]
   },
   {
    "para": 0,
    "sent": 1,
-   "start": 2.593,
-   "end": 11.259,
+   "start": 1.344,
+   "end": 7.681,
    "text": "Poucos segundos depois, o dinheiro já está na conta de outra pessoa, em outro banco, do outro lado do país.",
    "roteiro": "Poucos segundos depois, o dinheiro já está na conta de outra pessoa, em outro banco, do outro lado do país.",
    "words": [
     {
      "w": "Poucos",
-     "start": 2.593,
-     "end": 3.045
+     "start": 1.344,
+     "end": 1.943
     },
     {
      "w": "segundos",
-     "start": 3.045,
-     "end": 3.722
+     "start": 1.943,
+     "end": 2.421
     },
     {
      "w": "depois,",
-     "start": 3.722,
-     "end": 4.174
+     "start": 2.421,
+     "end": 2.839
     },
     {
      "w": "o",
-     "start": 4.174,
-     "end": 4.399
+     "start": 2.839,
+     "end": 3.099
     },
     {
      "w": "dinheiro",
-     "start": 4.399,
-     "end": 5.207
+     "start": 3.099,
+     "end": 3.577
     },
     {
      "w": "já",
-     "start": 5.207,
-     "end": 5.432
+     "start": 3.577,
+     "end": 3.736
     },
     {
      "w": "está",
-     "start": 5.432,
-     "end": 5.884
+     "start": 3.736,
+     "end": 4.055
     },
     {
      "w": "na",
-     "start": 5.884,
-     "end": 6.22
+     "start": 4.055,
+     "end": 4.214
     },
     {
      "w": "conta",
-     "start": 6.22,
-     "end": 6.741
+     "start": 4.214,
+     "end": 4.532
     },
     {
      "w": "de",
-     "start": 6.741,
-     "end": 6.967
+     "start": 4.532,
+     "end": 4.692
     },
     {
      "w": "outra",
-     "start": 6.967,
-     "end": 7.498
+     "start": 4.692,
+     "end": 5.08
     },
     {
      "w": "pessoa,",
-     "start": 7.498,
-     "end": 7.95
+     "start": 5.08,
+     "end": 5.769
     },
     {
      "w": "em",
-     "start": 7.95,
-     "end": 8.306
+     "start": 5.769,
+     "end": 5.928
     },
     {
      "w": "outro",
-     "start": 8.306,
-     "end": 8.757
+     "start": 5.928,
+     "end": 6.247
     },
     {
      "w": "banco,",
-     "start": 8.757,
-     "end": 9.208
+     "start": 6.247,
+     "end": 6.565
     },
     {
      "w": "do",
-     "start": 9.208,
-     "end": 9.584
+     "start": 6.565,
+     "end": 6.725
     },
     {
      "w": "outro",
-     "start": 9.584,
-     "end": 10.036
+     "start": 6.725,
+     "end": 7.043
     },
     {
      "w": "lado",
-     "start": 10.036,
-     "end": 10.567
+     "start": 7.043,
+     "end": 7.362
     },
     {
      "w": "do",
-     "start": 10.567,
-     "end": 10.793
+     "start": 7.362,
+     "end": 7.521
     },
     {
      "w": "país.",
-     "start": 10.793,
-     "end": 11.259
+     "start": 7.521,
+     "end": 7.681
     }
    ]
   },
   {
    "para": 1,
    "sent": 0,
-   "start": 12.029,
-   "end": 13.071,
-   "text": "Parece simples.",
-   "roteiro": "Parece simples.",
+   "start": 7.681,
+   "end": 8.906,
+   "text": "Parece simples, né?",
+   "roteiro": "Parece simples, né?",
    "words": [
     {
      "w": "Parece",
-     "start": 12.029,
-     "end": 12.655
+     "start": 7.681,
+     "end": 8.428
     },
     {
-     "w": "simples.",
-     "start": 12.655,
-     "end": 13.071
+     "w": "simples,",
+     "start": 8.428,
+     "end": 8.747
+    },
+    {
+     "w": "né?",
+     "start": 8.747,
+     "end": 8.906
     }
    ]
   },
   {
    "para": 1,
    "sent": 1,
-   "start": 13.071,
-   "end": 23.815,
-   "text": "Mas, nesses segundos, a sua ordem passa pelo seu banco, pelo banco de quem recebe e por dois sistemas que ficam dentro do Banco Central.",
-   "roteiro": "Mas, nesses segundos, a sua ordem passa pelo seu banco, pelo banco de quem recebe e por dois sistemas que ficam dentro do Banco Central.",
+   "start": 8.906,
+   "end": 16.806,
+   "text": "Só que, nesses segundos, a sua ordem passa pelo seu banco, pelo banco de quem recebe e por dois sistemas que ficam dentro do Banco Central.",
+   "roteiro": "Só que, nesses segundos, a sua ordem passa pelo seu banco, pelo banco de quem recebe e por dois sistemas que ficam dentro do Banco Central.",
    "words": [
     {
-     "w": "Mas,",
-     "start": 13.071,
-     "end": 13.72
+     "w": "Só",
+     "start": 8.906,
+     "end": 9.606
+    },
+    {
+     "w": "que,",
+     "start": 9.606,
+     "end": 9.765
     },
     {
      "w": "nesses",
-     "start": 13.72,
-     "end": 14.977
+     "start": 9.765,
+     "end": 10.084
     },
     {
      "w": "segundos,",
-     "start": 14.977,
-     "end": 15.602
+     "start": 10.084,
+     "end": 10.561
     },
     {
      "w": "a",
-     "start": 15.602,
-     "end": 15.81
+     "start": 10.561,
+     "end": 10.721
     },
     {
      "w": "sua",
-     "start": 15.81,
-     "end": 16.019
+     "start": 10.721,
+     "end": 10.95
     },
     {
      "w": "ordem",
-     "start": 16.019,
-     "end": 16.436
+     "start": 10.95,
+     "end": 11.269
     },
     {
      "w": "passa",
-     "start": 16.436,
-     "end": 16.852
+     "start": 11.269,
+     "end": 11.587
     },
     {
      "w": "pelo",
-     "start": 16.852,
-     "end": 17.269
+     "start": 11.587,
+     "end": 11.906
     },
     {
      "w": "seu",
-     "start": 17.269,
-     "end": 17.478
+     "start": 11.906,
+     "end": 12.065
     },
     {
      "w": "banco,",
-     "start": 17.478,
-     "end": 17.895
+     "start": 12.065,
+     "end": 12.384
     },
     {
      "w": "pelo",
-     "start": 17.895,
-     "end": 18.311
+     "start": 12.384,
+     "end": 12.982
     },
     {
      "w": "banco",
-     "start": 18.311,
-     "end": 18.998
+     "start": 12.982,
+     "end": 13.301
     },
     {
      "w": "de",
-     "start": 18.998,
-     "end": 19.207
+     "start": 13.301,
+     "end": 13.46
     },
     {
      "w": "quem",
-     "start": 19.207,
-     "end": 19.415
+     "start": 13.46,
+     "end": 13.62
     },
     {
      "w": "recebe",
-     "start": 19.415,
-     "end": 20.04
+     "start": 13.62,
+     "end": 14.097
     },
     {
      "w": "e",
-     "start": 20.04,
-     "end": 20.249
+     "start": 14.097,
+     "end": 14.417
     },
     {
      "w": "por",
-     "start": 20.249,
-     "end": 20.457
+     "start": 14.417,
+     "end": 14.576
     },
     {
      "w": "dois",
-     "start": 20.457,
-     "end": 20.666
+     "start": 14.576,
+     "end": 14.735
     },
     {
      "w": "sistemas",
-     "start": 20.666,
-     "end": 21.291
+     "start": 14.735,
+     "end": 15.213
     },
     {
      "w": "que",
-     "start": 21.291,
-     "end": 21.499
+     "start": 15.213,
+     "end": 15.373
     },
     {
      "w": "ficam",
-     "start": 21.499,
-     "end": 21.916
+     "start": 15.373,
+     "end": 15.691
     },
     {
      "w": "dentro",
-     "start": 21.916,
-     "end": 22.333
+     "start": 15.691,
+     "end": 16.01
     },
     {
      "w": "do",
-     "start": 22.333,
-     "end": 22.541
+     "start": 16.01,
+     "end": 16.169
     },
     {
      "w": "Banco",
-     "start": 22.541,
-     "end": 22.958
+     "start": 16.169,
+     "end": 16.488
     },
     {
      "w": "Central.",
-     "start": 22.958,
-     "end": 23.815
+     "start": 16.488,
+     "end": 16.806
     }
    ]
   },
   {
    "para": 2,
    "sent": 0,
-   "start": 24.396,
-   "end": 28.659,
+   "start": 17.168,
+   "end": 20.707,
    "text": "Em dois mil e vinte e cinco, isso aconteceu quase oitenta bilhões de vezes.",
    "roteiro": "Em dois mil e vinte e cinco, isso aconteceu quase oitenta bilhões de vezes.",
    "words": [
     {
      "w": "Em",
-     "start": 24.396,
-     "end": 24.646
+     "start": 17.168,
+     "end": 17.626
     },
     {
      "w": "dois",
-     "start": 24.646,
-     "end": 24.706
+     "start": 17.626,
+     "end": 17.686
     },
     {
      "w": "mil",
-     "start": 24.706,
-     "end": 24.766
+     "start": 17.686,
+     "end": 17.746
     },
     {
      "w": "e",
-     "start": 24.766,
-     "end": 24.826
+     "start": 17.746,
+     "end": 17.806
     },
     {
      "w": "vinte",
-     "start": 24.826,
-     "end": 24.946
+     "start": 17.806,
+     "end": 17.926
     },
     {
      "w": "e",
-     "start": 24.946,
-     "end": 25.006
+     "start": 17.926,
+     "end": 17.986
     },
     {
      "w": "cinco,",
-     "start": 25.006,
-     "end": 25.126
+     "start": 17.986,
+     "end": 18.106
     },
     {
      "w": "isso",
-     "start": 24.896,
-     "end": 25.395
+     "start": 17.813,
+     "end": 18.188
     },
     {
      "w": "aconteceu",
-     "start": 25.395,
-     "end": 26.393
+     "start": 18.188,
+     "end": 18.938
     },
     {
      "w": "quase",
-     "start": 26.393,
-     "end": 27.002
+     "start": 18.938,
+     "end": 19.583
     },
     {
      "w": "oitenta",
-     "start": 27.002,
-     "end": 27.252
+     "start": 19.583,
+     "end": 19.77
     },
     {
      "w": "bilhões",
-     "start": 27.252,
-     "end": 27.751
+     "start": 19.77,
+     "end": 20.145
     },
     {
      "w": "de",
-     "start": 27.751,
-     "end": 28.07
+     "start": 20.145,
+     "end": 20.332
     },
     {
      "w": "vezes.",
-     "start": 28.07,
-     "end": 28.659
+     "start": 20.332,
+     "end": 20.707
     }
    ]
   },
   {
    "para": 2,
    "sent": 1,
-   "start": 28.659,
-   "end": 37.407,
-   "text": "Neste vídeo, você vai ver o caminho de um Pix, passo a passo, e quem paga essa conta.",
-   "roteiro": "Neste vídeo, você vai ver o caminho de um Pix, passo a passo, e quem paga essa conta.",
+   "start": 20.707,
+   "end": 27.47,
+   "text": "Neste vídeo, você vai ver o caminho de um Pix, passo a passo, e quem é que paga essa conta.",
+   "roteiro": "Neste vídeo, você vai ver o caminho de um Pix, passo a passo, e quem é que paga essa conta.",
    "words": [
     {
      "w": "Neste",
-     "start": 28.659,
-     "end": 29.158
+     "start": 20.707,
+     "end": 21.082
     },
     {
      "w": "vídeo,",
-     "start": 29.158,
-     "end": 29.658
+     "start": 21.082,
+     "end": 21.457
     },
     {
      "w": "você",
-     "start": 29.658,
-     "end": 30.627
+     "start": 21.457,
+     "end": 21.832
     },
     {
      "w": "vai",
-     "start": 30.627,
-     "end": 30.876
+     "start": 21.832,
+     "end": 22.619
     },
     {
      "w": "ver",
-     "start": 30.876,
-     "end": 31.126
+     "start": 22.619,
+     "end": 22.807
     },
     {
      "w": "o",
-     "start": 31.126,
-     "end": 31.375
+     "start": 22.807,
+     "end": 22.994
     },
     {
      "w": "caminho",
-     "start": 31.375,
-     "end": 32.124
+     "start": 22.994,
+     "end": 23.626
     },
     {
      "w": "de",
-     "start": 32.124,
-     "end": 32.374
+     "start": 23.626,
+     "end": 23.814
     },
     {
      "w": "um",
-     "start": 32.374,
-     "end": 32.623
+     "start": 23.814,
+     "end": 24.001
     },
     {
      "w": "Pix,",
-     "start": 32.623,
-     "end": 32.873
+     "start": 24.001,
+     "end": 24.189
     },
     {
      "w": "passo",
-     "start": 32.873,
-     "end": 33.372
+     "start": 24.189,
+     "end": 24.564
     },
     {
      "w": "a",
-     "start": 33.372,
-     "end": 33.721
+     "start": 24.564,
+     "end": 24.751
     },
     {
      "w": "passo,",
-     "start": 33.721,
-     "end": 34.35
+     "start": 24.751,
+     "end": 25.356
     },
     {
      "w": "e",
-     "start": 34.35,
-     "end": 34.6
+     "start": 25.356,
+     "end": 25.543
     },
     {
      "w": "quem",
-     "start": 34.6,
-     "end": 34.85
+     "start": 25.543,
+     "end": 25.731
+    },
+    {
+     "w": "é",
+     "start": 25.731,
+     "end": 26.018
+    },
+    {
+     "w": "que",
+     "start": 26.018,
+     "end": 26.346
     },
     {
      "w": "paga",
-     "start": 34.85,
-     "end": 35.729
+     "start": 26.346,
+     "end": 26.72
     },
     {
      "w": "essa",
-     "start": 35.729,
-     "end": 36.228
+     "start": 26.72,
+     "end": 27.095
     },
     {
      "w": "conta.",
-     "start": 36.228,
-     "end": 37.407
+     "start": 27.095,
+     "end": 27.47
     }
    ]
   },
   {
    "para": 3,
    "sent": 0,
-   "start": 38.237,
-   "end": 40.987,
+   "start": 27.47,
+   "end": 29.827,
    "text": "Tudo começa com a chave.",
    "roteiro": "Tudo começa com a chave.",
    "words": [
     {
      "w": "Tudo",
-     "start": 38.237,
-     "end": 38.777
+     "start": 27.47,
+     "end": 28.325
     },
     {
      "w": "começa",
-     "start": 38.777,
-     "end": 39.587
+     "start": 28.325,
+     "end": 28.887
     },
     {
      "w": "com",
-     "start": 39.587,
-     "end": 39.857
+     "start": 28.887,
+     "end": 29.075
     },
     {
      "w": "a",
-     "start": 39.857,
-     "end": 40.127
+     "start": 29.075,
+     "end": 29.262
     },
     {
      "w": "chave.",
-     "start": 40.127,
-     "end": 40.987
+     "start": 29.262,
+     "end": 29.827
     }
    ]
   },
   {
    "para": 3,
    "sent": 1,
-   "start": 40.987,
-   "end": 45.357,
+   "start": 29.827,
+   "end": 33.038,
    "text": "CPF, celular, e-mail ou uma chave aleatória.",
    "roteiro": "CPF, celular, e-mail ou uma chave aleatória.",
    "words": [
     {
      "w": "CPF,",
-     "start": 40.987,
-     "end": 41.257
+     "start": 29.827,
+     "end": 30.014
     },
     {
      "w": "celular,",
-     "start": 41.257,
-     "end": 42.067
+     "start": 30.014,
+     "end": 30.577
     },
     {
      "w": "e-mail",
-     "start": 42.067,
-     "end": 42.607
+     "start": 30.577,
+     "end": 30.952
     },
     {
      "w": "ou",
-     "start": 42.607,
-     "end": 42.957
+     "start": 30.952,
+     "end": 31.379
     },
     {
      "w": "uma",
-     "start": 42.957,
-     "end": 43.497
+     "start": 31.379,
+     "end": 31.914
     },
     {
      "w": "chave",
-     "start": 43.497,
-     "end": 44.197
+     "start": 31.914,
+     "end": 32.289
     },
     {
      "w": "aleatória.",
-     "start": 44.197,
-     "end": 45.357
+     "start": 32.289,
+     "end": 33.038
     }
    ]
   },
   {
    "para": 4,
    "sent": 0,
-   "start": 46.377,
-   "end": 51.347,
+   "start": 33.963,
+   "end": 39.539,
    "text": "Quando você digita a chave, o seu banco ainda não sabe quem está do outro lado.",
    "roteiro": "Quando você digita a chave, o seu banco ainda não sabe quem está do outro lado.",
    "words": [
     {
      "w": "Quando",
-     "start": 46.377,
-     "end": 46.722
+     "start": 33.963,
+     "end": 34.311
     },
     {
      "w": "você",
-     "start": 46.722,
-     "end": 47.136
+     "start": 34.311,
+     "end": 34.66
     },
     {
      "w": "digita",
-     "start": 47.136,
-     "end": 47.653
+     "start": 34.66,
+     "end": 35.183
     },
     {
      "w": "a",
-     "start": 47.653,
-     "end": 47.825
+     "start": 35.183,
+     "end": 35.357
     },
     {
      "w": "chave,",
-     "start": 47.825,
-     "end": 48.169
+     "start": 35.357,
+     "end": 35.706
     },
     {
      "w": "o",
-     "start": 48.169,
-     "end": 48.472
+     "start": 35.706,
+     "end": 36.25
     },
     {
      "w": "seu",
-     "start": 48.472,
-     "end": 48.644
+     "start": 36.25,
+     "end": 36.424
     },
     {
      "w": "banco",
-     "start": 48.644,
-     "end": 48.988
+     "start": 36.424,
+     "end": 36.773
     },
     {
      "w": "ainda",
-     "start": 48.988,
-     "end": 49.333
+     "start": 36.773,
+     "end": 37.121
     },
     {
      "w": "não",
-     "start": 49.333,
-     "end": 49.505
+     "start": 37.121,
+     "end": 37.296
     },
     {
      "w": "sabe",
-     "start": 49.505,
-     "end": 49.849
+     "start": 37.296,
+     "end": 37.644
     },
     {
      "w": "quem",
-     "start": 49.849,
-     "end": 50.022
+     "start": 37.644,
+     "end": 37.819
     },
     {
      "w": "está",
-     "start": 50.022,
-     "end": 50.486
+     "start": 37.819,
+     "end": 38.167
     },
     {
      "w": "do",
-     "start": 50.486,
-     "end": 50.658
+     "start": 38.167,
+     "end": 38.342
     },
     {
      "w": "outro",
-     "start": 50.658,
-     "end": 51.003
+     "start": 38.342,
+     "end": 39.19
     },
     {
      "w": "lado.",
-     "start": 51.003,
-     "end": 51.347
+     "start": 39.19,
+     "end": 39.539
     }
    ]
   },
   {
    "para": 4,
    "sent": 1,
-   "start": 52.245,
-   "end": 59.555,
-   "text": "Então ele consulta um catálogo gigante, mantido pelo Banco Central: o diretório de chaves.",
-   "roteiro": "Então ele consulta um catálogo gigante, mantido pelo Banco Central: o diretório de chaves.",
+   "start": 39.539,
+   "end": 45.852,
+   "text": "Aí ele consulta um catálogo gigante, mantido pelo Banco Central: o diretório de chaves.",
+   "roteiro": "Aí ele consulta um catálogo gigante, mantido pelo Banco Central: o diretório de chaves.",
    "words": [
     {
-     "w": "Então",
-     "start": 52.245,
-     "end": 52.681
+     "w": "Aí",
+     "start": 39.539,
+     "end": 39.713
     },
     {
      "w": "ele",
-     "start": 52.681,
-     "end": 53.118
+     "start": 39.713,
+     "end": 40.062
     },
     {
      "w": "consulta",
-     "start": 53.118,
-     "end": 53.842
+     "start": 40.062,
+     "end": 40.584
     },
     {
      "w": "um",
-     "start": 53.842,
-     "end": 54.06
+     "start": 40.584,
+     "end": 40.759
     },
     {
      "w": "catálogo",
-     "start": 54.06,
-     "end": 54.933
+     "start": 40.759,
+     "end": 41.826
     },
     {
      "w": "gigante,",
-     "start": 54.933,
-     "end": 55.587
+     "start": 41.826,
+     "end": 42.349
     },
     {
      "w": "mantido",
-     "start": 55.587,
-     "end": 56.391
+     "start": 42.349,
+     "end": 43.062
     },
     {
      "w": "pelo",
-     "start": 56.391,
-     "end": 56.828
+     "start": 43.062,
+     "end": 43.41
     },
     {
      "w": "Banco",
-     "start": 56.828,
-     "end": 57.264
+     "start": 43.41,
+     "end": 43.759
     },
     {
      "w": "Central:",
-     "start": 57.264,
-     "end": 57.7
+     "start": 43.759,
+     "end": 44.107
     },
     {
      "w": "o",
-     "start": 57.7,
-     "end": 58.028
+     "start": 44.107,
+     "end": 44.632
     },
     {
      "w": "diretório",
-     "start": 58.028,
-     "end": 58.901
+     "start": 44.632,
+     "end": 45.329
     },
     {
      "w": "de",
-     "start": 58.901,
-     "end": 59.119
+     "start": 45.329,
+     "end": 45.503
     },
     {
      "w": "chaves.",
-     "start": 59.119,
-     "end": 59.555
+     "start": 45.503,
+     "end": 45.852
     }
    ]
   },
   {
    "para": 5,
    "sent": 0,
-   "start": 60.264,
-   "end": 68.479,
+   "start": 45.852,
+   "end": 50.188,
    "text": "No fim de dois mil e vinte e cinco, esse catálogo tinha mais de novecentos e vinte milhões de chaves.",
    "roteiro": "No fim de dois mil e vinte e cinco, esse catálogo tinha mais de novecentos e vinte milhões de chaves.",
    "words": [
     {
      "w": "No",
-     "start": 60.264,
-     "end": 61.476
+     "start": 45.852,
+     "end": 46.026
     },
     {
      "w": "fim",
-     "start": 61.476,
-     "end": 61.839
+     "start": 46.026,
+     "end": 46.32
     },
     {
      "w": "de",
-     "start": 61.839,
-     "end": 62.202
+     "start": 46.32,
+     "end": 46.495
     },
     {
      "w": "dois",
-     "start": 62.202,
-     "end": 62.262
+     "start": 46.495,
+     "end": 46.555
     },
     {
      "w": "mil",
-     "start": 62.262,
-     "end": 62.322
+     "start": 46.555,
+     "end": 46.615
     },
     {
      "w": "e",
-     "start": 62.322,
-     "end": 62.382
+     "start": 46.615,
+     "end": 46.675
     },
     {
      "w": "vinte",
-     "start": 62.382,
-     "end": 62.502
+     "start": 46.675,
+     "end": 46.795
     },
     {
      "w": "e",
-     "start": 62.502,
-     "end": 62.562
+     "start": 46.795,
+     "end": 46.855
     },
     {
      "w": "cinco,",
-     "start": 62.562,
-     "end": 62.682
+     "start": 46.855,
+     "end": 46.975
     },
     {
      "w": "esse",
-     "start": 62.565,
-     "end": 63.29
+     "start": 46.669,
+     "end": 47.017
     },
     {
      "w": "catálogo",
-     "start": 63.29,
-     "end": 64.851
+     "start": 47.017,
+     "end": 47.715
     },
     {
      "w": "tinha",
-     "start": 64.851,
-     "end": 65.577
+     "start": 47.715,
+     "end": 48.063
     },
     {
      "w": "mais",
-     "start": 65.577,
-     "end": 65.94
+     "start": 48.063,
+     "end": 48.238
     },
     {
      "w": "de",
-     "start": 65.94,
-     "end": 66.303
+     "start": 48.238,
+     "end": 48.412
     },
     {
      "w": "novecentos",
-     "start": 66.303,
-     "end": 66.51
+     "start": 48.412,
+     "end": 48.549
     },
     {
      "w": "e",
-     "start": 66.51,
-     "end": 66.562
+     "start": 48.549,
+     "end": 48.583
     },
     {
      "w": "vinte",
-     "start": 66.562,
-     "end": 66.665
+     "start": 48.583,
+     "end": 48.652
     },
     {
      "w": "milhões",
-     "start": 66.665,
-     "end": 67.391
+     "start": 48.586,
+     "end": 49.475
     },
     {
      "w": "de",
-     "start": 67.391,
-     "end": 67.754
+     "start": 49.475,
+     "end": 49.649
     },
     {
      "w": "chaves.",
-     "start": 67.754,
-     "end": 68.479
+     "start": 49.649,
+     "end": 50.188
     }
    ]
   },
   {
    "para": 5,
    "sent": 1,
-   "start": 68.479,
-   "end": 72.912,
-   "text": "Em dois mil e vinte e seis, passou de um bilhão.",
-   "roteiro": "Em dois mil e vinte e seis, passou de um bilhão.",
+   "start": 50.188,
+   "end": 51.856,
+   "text": "E, em dois mil e vinte e seis, passou de um bilhão.",
+   "roteiro": "E, em dois mil e vinte e seis, passou de um bilhão.",
    "words": [
     {
-     "w": "Em",
-     "start": 68.479,
-     "end": 69.182
+     "w": "E,",
+     "start": 50.188,
+     "end": 50.362
+    },
+    {
+     "w": "em",
+     "start": 50.362,
+     "end": 50.536
     },
     {
      "w": "dois",
-     "start": 69.182,
-     "end": 69.251
+     "start": 50.536,
+     "end": 50.605
     },
     {
      "w": "mil",
-     "start": 69.251,
-     "end": 69.319
+     "start": 50.605,
+     "end": 50.673
     },
     {
      "w": "e",
-     "start": 69.319,
-     "end": 69.388
+     "start": 50.673,
+     "end": 50.742
     },
     {
      "w": "vinte",
-     "start": 69.388,
-     "end": 69.525
+     "start": 50.742,
+     "end": 50.879
     },
     {
      "w": "e",
-     "start": 69.525,
-     "end": 69.593
+     "start": 50.879,
+     "end": 50.947
     },
     {
      "w": "seis,",
-     "start": 69.593,
-     "end": 69.662
+     "start": 50.947,
+     "end": 51.016
     },
     {
      "w": "passou",
-     "start": 69.545,
-     "end": 70.27
+     "start": 50.71,
+     "end": 51.159
     },
     {
      "w": "de",
-     "start": 70.27,
-     "end": 70.733
+     "start": 51.159,
+     "end": 51.333
     },
     {
      "w": "um",
-     "start": 70.733,
-     "end": 71.096
+     "start": 51.333,
+     "end": 51.508
     },
     {
      "w": "bilhão.",
-     "start": 71.096,
-     "end": 72.912
+     "start": 51.508,
+     "end": 51.856
     }
    ]
   },
   {
    "para": 6,
    "sent": 0,
-   "start": 73.633,
-   "end": 78.453,
+   "start": 52.235,
+   "end": 56.398,
    "text": "A resposta volta com o nome de quem vai receber e o banco dele.",
    "roteiro": "A resposta volta com o nome de quem vai receber e o banco dele.",
    "words": [
     {
      "w": "A",
-     "start": 73.633,
-     "end": 73.837
+     "start": 52.235,
+     "end": 52.388
     },
     {
      "w": "resposta",
-     "start": 73.837,
-     "end": 74.528
+     "start": 52.388,
+     "end": 52.846
     },
     {
      "w": "volta",
-     "start": 74.528,
-     "end": 75.015
+     "start": 52.846,
+     "end": 53.152
     },
     {
      "w": "com",
-     "start": 75.015,
-     "end": 75.219
+     "start": 53.152,
+     "end": 53.305
     },
     {
      "w": "o",
-     "start": 75.219,
-     "end": 75.423
+     "start": 53.305,
+     "end": 53.458
     },
     {
      "w": "nome",
-     "start": 75.423,
-     "end": 75.83
+     "start": 53.458,
+     "end": 53.763
     },
     {
      "w": "de",
-     "start": 75.83,
-     "end": 76.034
+     "start": 53.763,
+     "end": 53.916
     },
     {
      "w": "quem",
-     "start": 76.034,
-     "end": 76.237
+     "start": 53.916,
+     "end": 54.069
     },
     {
      "w": "vai",
-     "start": 76.237,
-     "end": 76.441
+     "start": 54.069,
+     "end": 54.222
     },
     {
      "w": "receber",
-     "start": 76.441,
-     "end": 77.052
+     "start": 54.222,
+     "end": 54.68
     },
     {
      "w": "e",
-     "start": 77.052,
-     "end": 77.255
+     "start": 54.68,
+     "end": 54.903
     },
     {
      "w": "o",
-     "start": 77.255,
-     "end": 77.639
+     "start": 54.903,
+     "end": 55.056
     },
     {
      "w": "banco",
-     "start": 77.639,
-     "end": 78.046
+     "start": 55.056,
+     "end": 55.362
     },
     {
      "w": "dele.",
-     "start": 78.046,
-     "end": 78.453
+     "start": 55.362,
+     "end": 56.398
     }
    ]
   },
   {
    "para": 6,
    "sent": 1,
-   "start": 79.213,
-   "end": 85.962,
+   "start": 56.398,
+   "end": 60.566,
    "text": "É por isso que o aplicativo mostra o nome antes de você confirmar.",
    "roteiro": "É por isso que o aplicativo mostra o nome antes de você confirmar.",
    "words": [
     {
      "w": "É",
-     "start": 79.213,
-     "end": 79.456
+     "start": 56.398,
+     "end": 56.55
     },
     {
      "w": "por",
-     "start": 79.456,
-     "end": 79.699
+     "start": 56.55,
+     "end": 56.703
     },
     {
      "w": "isso",
-     "start": 79.699,
-     "end": 80.185
+     "start": 56.703,
+     "end": 57.009
     },
     {
      "w": "que",
-     "start": 80.185,
-     "end": 80.427
+     "start": 57.009,
+     "end": 57.162
     },
     {
      "w": "o",
-     "start": 80.427,
-     "end": 80.67
+     "start": 57.162,
+     "end": 57.315
     },
     {
      "w": "aplicativo",
-     "start": 80.67,
-     "end": 81.885
+     "start": 57.315,
+     "end": 58.079
     },
     {
      "w": "mostra",
-     "start": 81.885,
-     "end": 82.37
+     "start": 58.079,
+     "end": 58.385
     },
     {
      "w": "o",
-     "start": 82.37,
-     "end": 82.613
+     "start": 58.385,
+     "end": 58.538
     },
     {
      "w": "nome",
-     "start": 82.613,
-     "end": 83.099
+     "start": 58.538,
+     "end": 58.843
     },
     {
      "w": "antes",
-     "start": 83.099,
-     "end": 83.585
+     "start": 58.843,
+     "end": 59.149
     },
     {
      "w": "de",
-     "start": 83.585,
-     "end": 83.827
+     "start": 59.149,
+     "end": 59.302
     },
     {
      "w": "você",
-     "start": 83.827,
-     "end": 85.233
+     "start": 59.302,
+     "end": 60.108
     },
     {
      "w": "confirmar.",
-     "start": 85.233,
-     "end": 85.962
+     "start": 60.108,
+     "end": 60.566
     }
    ]
   },
   {
    "para": 6,
    "sent": 2,
-   "start": 85.962,
-   "end": 92.613,
+   "start": 60.566,
+   "end": 65.028,
    "text": "E a regra é que, em noventa e nove por cento dos casos, essa consulta leve menos de dois segundos.",
    "roteiro": "E a regra é que, em noventa e nove por cento dos casos, essa consulta leve menos de dois segundos.",
    "words": [
     {
      "w": "E",
-     "start": 85.962,
-     "end": 86.315
+     "start": 60.566,
+     "end": 60.719
     },
     {
      "w": "a",
-     "start": 86.315,
-     "end": 86.637
+     "start": 60.719,
+     "end": 60.872
     },
     {
      "w": "regra",
-     "start": 86.637,
-     "end": 87.123
+     "start": 60.872,
+     "end": 61.448
     },
     {
      "w": "é",
-     "start": 87.123,
-     "end": 87.366
+     "start": 61.448,
+     "end": 61.6
     },
     {
      "w": "que,",
-     "start": 87.366,
-     "end": 87.699
+     "start": 61.6,
+     "end": 61.753
     },
     {
      "w": "em",
-     "start": 87.699,
-     "end": 87.942
+     "start": 61.753,
+     "end": 61.906
     },
     {
      "w": "noventa",
-     "start": 87.942,
-     "end": 88.075
+     "start": 61.906,
+     "end": 62.039
     },
     {
      "w": "e",
-     "start": 88.075,
-     "end": 88.12
+     "start": 62.039,
+     "end": 62.084
     },
     {
      "w": "nove",
-     "start": 88.12,
-     "end": 88.209
+     "start": 62.084,
+     "end": 62.173
     },
     {
      "w": "por",
-     "start": 88.209,
-     "end": 88.253
+     "start": 62.173,
+     "end": 62.217
     },
     {
      "w": "cento",
-     "start": 88.253,
-     "end": 88.342
+     "start": 62.217,
+     "end": 62.306
     },
     {
      "w": "dos",
-     "start": 88.185,
-     "end": 88.427
+     "start": 62.059,
+     "end": 62.212
     },
     {
      "w": "casos,",
-     "start": 88.427,
-     "end": 88.913
+     "start": 62.212,
+     "end": 62.518
     },
     {
      "w": "essa",
-     "start": 88.913,
-     "end": 89.699
+     "start": 62.518,
+     "end": 62.823
     },
     {
      "w": "consulta",
-     "start": 89.699,
-     "end": 90.427
+     "start": 62.823,
+     "end": 63.652
     },
     {
      "w": "leve",
-     "start": 90.427,
-     "end": 90.913
+     "start": 63.652,
+     "end": 63.958
     },
     {
      "w": "menos",
-     "start": 90.913,
-     "end": 91.399
+     "start": 63.958,
+     "end": 64.263
     },
     {
      "w": "de",
-     "start": 91.399,
-     "end": 91.642
+     "start": 64.263,
+     "end": 64.416
     },
     {
      "w": "dois",
-     "start": 91.642,
-     "end": 91.885
+     "start": 64.416,
+     "end": 64.569
     },
     {
      "w": "segundos.",
-     "start": 91.885,
-     "end": 92.613
+     "start": 64.569,
+     "end": 65.028
     }
    ]
   },
   {
    "para": 7,
    "sent": 0,
-   "start": 93.583,
-   "end": 96.632,
+   "start": 65.028,
+   "end": 67.332,
    "text": "Você confere e aperta confirmar.",
    "roteiro": "Você confere e aperta confirmar.",
    "words": [
     {
      "w": "Você",
-     "start": 93.583,
-     "end": 94.143
+     "start": 65.028,
+     "end": 65.333
     },
     {
      "w": "confere",
-     "start": 94.143,
-     "end": 94.757
+     "start": 65.333,
+     "end": 66.262
     },
     {
      "w": "e",
-     "start": 94.757,
-     "end": 94.962
+     "start": 66.262,
+     "end": 66.415
     },
     {
      "w": "aperta",
-     "start": 94.962,
-     "end": 95.687
+     "start": 66.415,
+     "end": 66.873
     },
     {
      "w": "confirmar.",
-     "start": 95.687,
-     "end": 96.632
+     "start": 66.873,
+     "end": 67.332
     }
    ]
   },
   {
    "para": 7,
    "sent": 1,
-   "start": 97.126,
-   "end": 99.806,
+   "start": 67.332,
+   "end": 70.572,
    "text": "A partir daqui, o relógio está correndo.",
    "roteiro": "A partir daqui, o relógio está correndo.",
    "words": [
     {
      "w": "A",
-     "start": 97.126,
-     "end": 97.318
+     "start": 67.332,
+     "end": 67.485
     },
     {
      "w": "partir",
-     "start": 97.318,
-     "end": 97.701
+     "start": 67.485,
+     "end": 68.631
     },
     {
      "w": "daqui,",
-     "start": 97.701,
-     "end": 98.083
+     "start": 68.631,
+     "end": 68.936
     },
     {
      "w": "o",
-     "start": 98.083,
-     "end": 98.275
+     "start": 68.936,
+     "end": 69.089
     },
     {
      "w": "relógio",
-     "start": 98.275,
-     "end": 98.849
+     "start": 69.089,
+     "end": 69.808
     },
     {
      "w": "está",
-     "start": 98.849,
-     "end": 99.232
+     "start": 69.808,
+     "end": 70.113
     },
     {
      "w": "correndo.",
-     "start": 99.232,
-     "end": 99.806
+     "start": 70.113,
+     "end": 70.572
     }
    ]
   },
   {
    "para": 8,
    "sent": 0,
-   "start": 100.961,
-   "end": 108.095,
+   "start": 70.915,
+   "end": 74.988,
    "text": "O seu banco checa o saldo, o limite e se a operação parece golpe.",
    "roteiro": "O seu banco checa o saldo, o limite e se a operação parece golpe.",
    "words": [
     {
      "w": "O",
-     "start": 100.961,
-     "end": 101.19
+     "start": 70.915,
+     "end": 71.21
     },
     {
      "w": "seu",
-     "start": 101.19,
-     "end": 101.418
+     "start": 71.21,
+     "end": 71.355
     },
     {
      "w": "banco",
-     "start": 101.418,
-     "end": 101.875
+     "start": 71.355,
+     "end": 71.645
     },
     {
      "w": "checa",
-     "start": 101.875,
-     "end": 102.332
+     "start": 71.645,
+     "end": 71.934
     },
     {
      "w": "o",
-     "start": 102.332,
-     "end": 102.561
+     "start": 71.934,
+     "end": 72.079
     },
     {
      "w": "saldo,",
-     "start": 102.561,
-     "end": 103.018
+     "start": 72.079,
+     "end": 72.369
     },
     {
      "w": "o",
-     "start": 103.018,
-     "end": 103.247
+     "start": 72.369,
+     "end": 72.514
     },
     {
      "w": "limite",
-     "start": 103.247,
-     "end": 104.022
+     "start": 72.514,
+     "end": 73.139
     },
     {
      "w": "e",
-     "start": 104.022,
-     "end": 104.251
+     "start": 73.139,
+     "end": 73.284
     },
     {
      "w": "se",
-     "start": 104.251,
-     "end": 104.479
+     "start": 73.284,
+     "end": 73.539
     },
     {
      "w": "a",
-     "start": 104.479,
-     "end": 104.708
+     "start": 73.539,
+     "end": 73.684
     },
     {
      "w": "operação",
-     "start": 104.708,
-     "end": 105.622
+     "start": 73.684,
+     "end": 74.263
     },
     {
      "w": "parece",
-     "start": 105.622,
-     "end": 106.308
+     "start": 74.263,
+     "end": 74.698
     },
     {
      "w": "golpe.",
-     "start": 106.308,
-     "end": 108.095
+     "start": 74.698,
+     "end": 74.988
     }
    ]
   },
   {
    "para": 8,
    "sent": 1,
-   "start": 108.095,
-   "end": 116.537,
+   "start": 74.988,
+   "end": 81.225,
    "text": "Depois, monta uma mensagem num formato padrão, com o valor, a conta de origem e a conta de destino.",
    "roteiro": "Depois, monta uma mensagem num formato padrão, com o valor, a conta de origem e a conta de destino.",
    "words": [
     {
      "w": "Depois,",
-     "start": 108.095,
-     "end": 108.702
+     "start": 74.988,
+     "end": 75.678
     },
     {
      "w": "monta",
-     "start": 108.702,
-     "end": 109.159
+     "start": 75.678,
+     "end": 76.187
     },
     {
      "w": "uma",
-     "start": 109.159,
-     "end": 109.616
+     "start": 76.187,
+     "end": 76.477
     },
     {
      "w": "mensagem",
-     "start": 109.616,
-     "end": 110.302
+     "start": 76.477,
+     "end": 76.912
     },
     {
      "w": "num",
-     "start": 110.302,
-     "end": 110.53
+     "start": 76.912,
+     "end": 77.057
     },
     {
      "w": "formato",
-     "start": 110.53,
-     "end": 111.316
+     "start": 77.057,
+     "end": 77.492
     },
     {
      "w": "padrão,",
-     "start": 111.316,
-     "end": 111.773
+     "start": 77.492,
+     "end": 77.782
     },
     {
      "w": "com",
-     "start": 111.773,
-     "end": 112.002
+     "start": 77.782,
+     "end": 78.216
     },
     {
      "w": "o",
-     "start": 112.002,
-     "end": 112.082
+     "start": 78.216,
+     "end": 78.361
     },
     {
      "w": "valor,",
-     "start": 112.002,
-     "end": 112.459
+     "start": 78.361,
+     "end": 78.651
     },
     {
      "w": "a",
-     "start": 112.459,
-     "end": 112.767
+     "start": 78.651,
+     "end": 79.006
     },
     {
      "w": "conta",
-     "start": 112.767,
-     "end": 113.224
+     "start": 79.006,
+     "end": 79.296
     },
     {
      "w": "de",
-     "start": 113.224,
-     "end": 113.453
+     "start": 79.296,
+     "end": 79.441
     },
     {
      "w": "origem",
-     "start": 113.453,
-     "end": 114.139
+     "start": 79.441,
+     "end": 79.876
     },
     {
      "w": "e",
-     "start": 114.139,
-     "end": 114.367
+     "start": 79.876,
+     "end": 80.21
     },
     {
      "w": "a",
-     "start": 114.367,
-     "end": 114.596
+     "start": 80.21,
+     "end": 80.355
     },
     {
      "w": "conta",
-     "start": 114.596,
-     "end": 115.053
+     "start": 80.355,
+     "end": 80.645
     },
     {
      "w": "de",
-     "start": 115.053,
-     "end": 115.711
+     "start": 80.645,
+     "end": 80.79
     },
     {
      "w": "destino.",
-     "start": 115.711,
-     "end": 116.537
+     "start": 80.79,
+     "end": 81.225
     }
    ]
   },
   {
    "para": 9,
    "sent": 0,
-   "start": 117.228,
-   "end": 130.708,
+   "start": 81.515,
+   "end": 91.751,
    "text": "Essa mensagem viaja por uma rede fechada, a Rede do Sistema Financeiro Nacional, até o coração do Pix: o Sistema de Pagamentos Instantâneos, que roda no Banco Central.",
    "roteiro": "Essa mensagem viaja por uma rede fechada, a Rede do Sistema Financeiro Nacional, até o coração do Pix: o Sistema de Pagamentos Instantâneos, que roda no Banco Central.",
    "words": [
     {
      "w": "Essa",
-     "start": 117.228,
-     "end": 117.614
+     "start": 81.515,
+     "end": 81.818
     },
     {
      "w": "mensagem",
-     "start": 117.614,
-     "end": 118.303
+     "start": 81.818,
+     "end": 82.272
     },
     {
      "w": "viaja",
-     "start": 118.303,
-     "end": 118.882
+     "start": 82.272,
+     "end": 82.575
     },
     {
      "w": "por",
-     "start": 118.882,
-     "end": 119.075
+     "start": 82.575,
+     "end": 82.727
     },
     {
      "w": "uma",
-     "start": 119.075,
-     "end": 119.542
+     "start": 82.727,
+     "end": 83.03
     },
     {
      "w": "rede",
-     "start": 119.542,
-     "end": 119.928
+     "start": 83.03,
+     "end": 83.333
     },
     {
      "w": "fechada,",
-     "start": 119.928,
-     "end": 120.507
+     "start": 83.333,
+     "end": 83.787
     },
     {
      "w": "a",
-     "start": 120.507,
-     "end": 120.7
+     "start": 83.787,
+     "end": 84.179
     },
     {
      "w": "Rede",
-     "start": 120.7,
-     "end": 121.286
+     "start": 84.179,
+     "end": 84.482
     },
     {
      "w": "do",
-     "start": 121.286,
-     "end": 121.479
+     "start": 84.482,
+     "end": 84.633
     },
     {
      "w": "Sistema",
-     "start": 121.479,
-     "end": 122.138
+     "start": 84.633,
+     "end": 85.088
     },
     {
      "w": "Financeiro",
-     "start": 122.138,
-     "end": 122.91
+     "start": 85.088,
+     "end": 85.694
     },
     {
      "w": "Nacional,",
-     "start": 122.91,
-     "end": 123.49
+     "start": 85.694,
+     "end": 86.508
     },
     {
      "w": "até",
-     "start": 123.49,
-     "end": 124.406
+     "start": 86.508,
+     "end": 86.811
     },
     {
      "w": "o",
-     "start": 124.406,
-     "end": 124.599
+     "start": 86.811,
+     "end": 86.963
     },
     {
      "w": "coração",
-     "start": 124.599,
-     "end": 125.268
+     "start": 86.963,
+     "end": 87.417
     },
     {
      "w": "do",
-     "start": 125.268,
-     "end": 125.541
+     "start": 87.417,
+     "end": 87.909
     },
     {
      "w": "Pix:",
-     "start": 125.541,
-     "end": 125.824
+     "start": 87.909,
+     "end": 88.06
     },
     {
      "w": "o",
-     "start": 125.824,
-     "end": 126.367
+     "start": 88.06,
+     "end": 88.212
     },
     {
      "w": "Sistema",
-     "start": 126.367,
-     "end": 126.946
+     "start": 88.212,
+     "end": 88.666
     },
     {
      "w": "de",
-     "start": 126.946,
-     "end": 127.209
+     "start": 88.666,
+     "end": 88.818
     },
     {
      "w": "Pagamentos",
-     "start": 127.209,
-     "end": 127.981
+     "start": 88.818,
+     "end": 89.423
     },
     {
      "w": "Instantâneos,",
-     "start": 127.981,
-     "end": 129.164
+     "start": 89.423,
+     "end": 90.029
     },
     {
      "w": "que",
-     "start": 129.164,
-     "end": 129.357
+     "start": 90.029,
+     "end": 90.181
     },
     {
      "w": "roda",
-     "start": 129.357,
-     "end": 129.743
+     "start": 90.181,
+     "end": 90.484
     },
     {
      "w": "no",
-     "start": 129.743,
-     "end": 129.936
+     "start": 90.484,
+     "end": 90.635
     },
     {
      "w": "Banco",
-     "start": 129.936,
-     "end": 130.322
+     "start": 90.635,
+     "end": 91.448
     },
     {
      "w": "Central.",
-     "start": 130.322,
-     "end": 130.708
+     "start": 91.448,
+     "end": 91.751
     }
    ]
   },
   {
    "para": 10,
    "sent": 0,
-   "start": 131.676,
-   "end": 139.876,
+   "start": 91.751,
+   "end": 98.167,
    "text": "Antes de mexer no dinheiro, o sistema pergunta ao banco de quem recebe se a conta existe e pode receber.",
    "roteiro": "Antes de mexer no dinheiro, o sistema pergunta ao banco de quem recebe se a conta existe e pode receber.",
    "words": [
     {
      "w": "Antes",
-     "start": 131.676,
-     "end": 132.09
+     "start": 91.751,
+     "end": 92.054
     },
     {
      "w": "de",
-     "start": 132.09,
-     "end": 132.297
+     "start": 92.054,
+     "end": 92.206
     },
     {
      "w": "mexer",
-     "start": 132.297,
-     "end": 132.711
+     "start": 92.206,
+     "end": 92.509
     },
     {
      "w": "no",
-     "start": 132.711,
-     "end": 132.918
+     "start": 92.509,
+     "end": 92.66
     },
     {
      "w": "dinheiro,",
-     "start": 132.918,
-     "end": 133.539
+     "start": 92.66,
+     "end": 93.265
     },
     {
      "w": "o",
-     "start": 133.539,
-     "end": 133.746
+     "start": 93.265,
+     "end": 93.416
     },
     {
      "w": "sistema",
-     "start": 133.746,
-     "end": 134.597
+     "start": 93.416,
+     "end": 93.871
     },
     {
      "w": "pergunta",
-     "start": 134.597,
-     "end": 135.288
+     "start": 93.871,
+     "end": 94.325
     },
     {
      "w": "ao",
-     "start": 135.288,
-     "end": 135.495
+     "start": 94.325,
+     "end": 94.477
     },
     {
      "w": "banco",
-     "start": 135.495,
-     "end": 135.91
+     "start": 94.477,
+     "end": 94.78
     },
     {
      "w": "de",
-     "start": 135.91,
-     "end": 136.117
+     "start": 94.78,
+     "end": 94.931
     },
     {
      "w": "quem",
-     "start": 136.117,
-     "end": 136.324
+     "start": 94.931,
+     "end": 95.083
     },
     {
      "w": "recebe",
-     "start": 136.324,
-     "end": 136.945
+     "start": 95.083,
+     "end": 95.537
     },
     {
      "w": "se",
-     "start": 136.945,
-     "end": 137.152
+     "start": 95.537,
+     "end": 95.689
     },
     {
      "w": "a",
-     "start": 137.152,
-     "end": 137.359
+     "start": 95.689,
+     "end": 95.84
     },
     {
      "w": "conta",
-     "start": 137.359,
-     "end": 137.873
+     "start": 95.84,
+     "end": 96.223
     },
     {
      "w": "existe",
-     "start": 137.873,
-     "end": 138.494
+     "start": 96.223,
+     "end": 96.678
     },
     {
      "w": "e",
-     "start": 138.494,
-     "end": 138.701
+     "start": 96.678,
+     "end": 96.829
     },
     {
      "w": "pode",
-     "start": 138.701,
-     "end": 139.185
+     "start": 96.829,
+     "end": 97.712
     },
     {
      "w": "receber.",
-     "start": 139.185,
-     "end": 139.876
+     "start": 97.712,
+     "end": 98.167
     }
    ]
   },
   {
    "para": 10,
    "sent": 1,
-   "start": 140.763,
-   "end": 146.143,
+   "start": 98.167,
+   "end": 101.125,
    "text": "A meta é que metade dessas respostas saia em um vírgula quatro segundo.",
    "roteiro": "A meta é que metade dessas respostas saia em um vírgula quatro segundo.",
    "words": [
     {
      "w": "A",
-     "start": 140.763,
-     "end": 141.013
+     "start": 98.167,
+     "end": 98.318
     },
     {
      "w": "meta",
-     "start": 141.013,
-     "end": 141.593
+     "start": 98.318,
+     "end": 98.621
     },
     {
      "w": "é",
-     "start": 141.593,
-     "end": 141.843
+     "start": 98.621,
+     "end": 98.773
     },
     {
      "w": "que",
-     "start": 141.843,
-     "end": 142.183
+     "start": 98.773,
+     "end": 98.924
     },
     {
      "w": "metade",
-     "start": 142.183,
-     "end": 143.133
+     "start": 98.924,
+     "end": 99.458
     },
     {
      "w": "dessas",
-     "start": 143.133,
-     "end": 143.633
+     "start": 99.458,
+     "end": 99.761
     },
     {
      "w": "respostas",
-     "start": 143.633,
-     "end": 144.383
+     "start": 99.761,
+     "end": 100.216
     },
     {
      "w": "saia",
-     "start": 144.383,
-     "end": 144.633
+     "start": 100.216,
+     "end": 100.367
     },
     {
      "w": "em",
-     "start": 144.633,
-     "end": 145.063
+     "start": 100.367,
+     "end": 100.519
     },
     {
      "w": "um",
-     "start": 145.063,
-     "end": 145.183
+     "start": 100.519,
+     "end": 100.586
     },
     {
      "w": "vírgula",
-     "start": 145.183,
-     "end": 145.543
+     "start": 100.586,
+     "end": 100.788
     },
     {
      "w": "quatro",
-     "start": 145.543,
-     "end": 145.783
+     "start": 100.788,
+     "end": 100.923
     },
     {
      "w": "segundo.",
-     "start": 145.783,
-     "end": 146.143
+     "start": 100.923,
+     "end": 101.125
     }
    ]
   },
   {
    "para": 11,
    "sent": 0,
-   "start": 147.163,
-   "end": 151.314,
-   "text": "Com o sim, acontece o detalhe que quase ninguém conhece.",
-   "roteiro": "Com o sim, acontece o detalhe que quase ninguém conhece.",
+   "start": 101.272,
+   "end": 104.618,
+   "text": "Com o sim, aí acontece o detalhe que quase ninguém conhece.",
+   "roteiro": "Com o sim, aí acontece o detalhe que quase ninguém conhece.",
    "words": [
     {
      "w": "Com",
-     "start": 147.163,
-     "end": 147.36
+     "start": 101.272,
+     "end": 101.424
     },
     {
      "w": "o",
-     "start": 147.36,
-     "end": 147.558
+     "start": 101.424,
+     "end": 101.576
     },
     {
      "w": "sim,",
-     "start": 147.558,
-     "end": 147.755
+     "start": 101.576,
+     "end": 101.729
+    },
+    {
+     "w": "aí",
+     "start": 101.729,
+     "end": 101.881
     },
     {
      "w": "acontece",
-     "start": 147.755,
-     "end": 148.665
+     "start": 101.881,
+     "end": 102.79
     },
     {
      "w": "o",
-     "start": 148.665,
-     "end": 148.863
+     "start": 102.79,
+     "end": 102.943
     },
     {
      "w": "detalhe",
-     "start": 148.863,
-     "end": 149.545
+     "start": 102.943,
+     "end": 103.4
     },
     {
      "w": "que",
-     "start": 149.545,
-     "end": 149.742
+     "start": 103.4,
+     "end": 103.552
     },
     {
      "w": "quase",
-     "start": 149.742,
-     "end": 150.257
+     "start": 103.552,
+     "end": 103.857
     },
     {
      "w": "ninguém",
-     "start": 150.257,
-     "end": 150.652
+     "start": 103.857,
+     "end": 104.161
     },
     {
      "w": "conhece.",
-     "start": 150.652,
-     "end": 151.314
+     "start": 104.161,
+     "end": 104.618
     }
    ]
   },
   {
    "para": 11,
    "sent": 1,
-   "start": 151.314,
-   "end": 157.703,
+   "start": 104.618,
+   "end": 109.694,
    "text": "Cada banco que participa direto do Pix tem uma conta dentro do próprio Banco Central.",
    "roteiro": "Cada banco que participa direto do Pix tem uma conta dentro do próprio Banco Central.",
    "words": [
     {
      "w": "Cada",
-     "start": 151.314,
-     "end": 152.129
+     "start": 104.618,
+     "end": 105.363
     },
     {
      "w": "banco",
-     "start": 152.129,
-     "end": 152.524
+     "start": 105.363,
+     "end": 105.668
     },
     {
      "w": "que",
-     "start": 152.524,
-     "end": 152.822
+     "start": 105.668,
+     "end": 105.82
     },
     {
      "w": "participa",
-     "start": 152.822,
-     "end": 153.702
+     "start": 105.82,
+     "end": 106.429
     },
     {
      "w": "direto",
-     "start": 153.702,
-     "end": 154.394
+     "start": 106.429,
+     "end": 106.886
     },
     {
      "w": "do",
-     "start": 154.394,
-     "end": 154.661
+     "start": 106.886,
+     "end": 107.039
     },
     {
      "w": "Pix",
-     "start": 154.661,
-     "end": 154.859
+     "start": 107.039,
+     "end": 107.191
     },
     {
      "w": "tem",
-     "start": 154.859,
-     "end": 155.056
+     "start": 107.191,
+     "end": 107.343
     },
     {
      "w": "uma",
-     "start": 155.056,
-     "end": 155.451
+     "start": 107.343,
+     "end": 107.648
     },
     {
      "w": "conta",
-     "start": 155.451,
-     "end": 155.846
+     "start": 107.648,
+     "end": 107.953
     },
     {
      "w": "dentro",
-     "start": 155.846,
-     "end": 156.241
+     "start": 107.953,
+     "end": 108.257
     },
     {
      "w": "do",
-     "start": 156.241,
-     "end": 156.518
+     "start": 108.257,
+     "end": 108.41
     },
     {
      "w": "próprio",
-     "start": 156.518,
-     "end": 156.913
+     "start": 108.41,
+     "end": 108.714
     },
     {
      "w": "Banco",
-     "start": 156.913,
-     "end": 157.308
+     "start": 108.714,
+     "end": 109.019
     },
     {
      "w": "Central.",
-     "start": 157.308,
-     "end": 157.703
+     "start": 109.019,
+     "end": 109.694
     }
    ]
   },
   {
    "para": 12,
    "sent": 0,
-   "start": 158.411,
-   "end": 166.255,
-   "text": "O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
-   "roteiro": "O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
+   "start": 109.694,
+   "end": 115.381,
+   "text": "Então o sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
+   "roteiro": "Então o sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
    "words": [
     {
-     "w": "O",
-     "start": 158.411,
-     "end": 159.211
-    },
-    {
-     "w": "sistema",
-     "start": 159.211,
-     "end": 160.36
-    },
-    {
-     "w": "tira",
-     "start": 160.36,
-     "end": 160.76
+     "w": "Então",
+     "start": 109.694,
+     "end": 109.998
     },
     {
      "w": "o",
-     "start": 160.76,
-     "end": 160.96
+     "start": 109.998,
+     "end": 110.151
+    },
+    {
+     "w": "sistema",
+     "start": 110.151,
+     "end": 110.608
+    },
+    {
+     "w": "tira",
+     "start": 110.608,
+     "end": 110.912
+    },
+    {
+     "w": "o",
+     "start": 110.912,
+     "end": 111.065
     },
     {
      "w": "valor",
-     "start": 160.96,
-     "end": 161.359
+     "start": 111.065,
+     "end": 111.369
     },
     {
      "w": "da",
-     "start": 161.359,
-     "end": 161.559
+     "start": 111.369,
+     "end": 111.522
     },
     {
      "w": "conta",
-     "start": 161.559,
-     "end": 161.959
+     "start": 111.522,
+     "end": 111.826
     },
     {
      "w": "do",
-     "start": 161.959,
-     "end": 162.159
+     "start": 111.826,
+     "end": 111.979
     },
     {
      "w": "seu",
-     "start": 162.159,
-     "end": 162.358
+     "start": 111.979,
+     "end": 112.131
     },
     {
      "w": "banco",
-     "start": 162.358,
-     "end": 162.758
+     "start": 112.131,
+     "end": 112.516
     },
     {
      "w": "e",
-     "start": 162.758,
-     "end": 162.958
+     "start": 112.516,
+     "end": 112.668
     },
     {
      "w": "coloca",
-     "start": 162.958,
-     "end": 163.557
+     "start": 112.668,
+     "end": 113.125
     },
     {
      "w": "na",
-     "start": 163.557,
-     "end": 163.757
+     "start": 113.125,
+     "end": 113.277
     },
     {
      "w": "conta",
-     "start": 163.757,
-     "end": 164.157
+     "start": 113.277,
+     "end": 113.582
     },
     {
      "w": "do",
-     "start": 164.157,
-     "end": 164.356
+     "start": 113.582,
+     "end": 113.734
     },
     {
      "w": "banco",
-     "start": 164.356,
-     "end": 164.756
+     "start": 113.734,
+     "end": 114.039
     },
     {
      "w": "de",
-     "start": 164.756,
-     "end": 164.956
+     "start": 114.039,
+     "end": 114.191
     },
     {
      "w": "quem",
-     "start": 164.956,
-     "end": 165.156
+     "start": 114.191,
+     "end": 114.344
     },
     {
      "w": "recebe.",
-     "start": 165.156,
-     "end": 166.255
+     "start": 114.344,
+     "end": 115.381
     }
    ]
   },
   {
    "para": 12,
    "sent": 1,
-   "start": 166.255,
-   "end": 170.761,
-   "text": "Nada de dinheiro viajando: são dois lançamentos, um de cada lado.",
-   "roteiro": "Nada de dinheiro viajando: são dois lançamentos, um de cada lado.",
+   "start": 115.381,
+   "end": 119.152,
+   "text": "Nada de dinheiro viajando: são só dois lançamentos, um de cada lado.",
+   "roteiro": "Nada de dinheiro viajando: são só dois lançamentos, um de cada lado.",
    "words": [
     {
      "w": "Nada",
-     "start": 166.255,
-     "end": 166.655
+     "start": 115.381,
+     "end": 115.685
     },
     {
      "w": "de",
-     "start": 166.655,
-     "end": 166.854
+     "start": 115.685,
+     "end": 115.838
     },
     {
      "w": "dinheiro",
-     "start": 166.854,
-     "end": 167.454
+     "start": 115.838,
+     "end": 116.295
     },
     {
      "w": "viajando:",
-     "start": 167.454,
-     "end": 168.133
+     "start": 116.295,
+     "end": 117.072
     },
     {
      "w": "são",
-     "start": 168.133,
-     "end": 168.333
+     "start": 117.072,
+     "end": 117.224
+    },
+    {
+     "w": "só",
+     "start": 117.224,
+     "end": 117.376
     },
     {
      "w": "dois",
-     "start": 168.333,
-     "end": 168.533
+     "start": 117.376,
+     "end": 117.528
     },
     {
      "w": "lançamentos,",
-     "start": 168.533,
-     "end": 169.332
+     "start": 117.528,
+     "end": 118.138
     },
     {
      "w": "um",
-     "start": 169.332,
-     "end": 169.682
+     "start": 118.138,
+     "end": 118.39
     },
     {
      "w": "de",
-     "start": 169.682,
-     "end": 169.882
+     "start": 118.39,
+     "end": 118.542
     },
     {
      "w": "cada",
-     "start": 169.882,
-     "end": 170.281
+     "start": 118.542,
+     "end": 118.847
     },
     {
      "w": "lado.",
-     "start": 170.281,
-     "end": 170.761
+     "start": 118.847,
+     "end": 119.152
     }
    ]
   },
   {
    "para": 13,
    "sent": 0,
-   "start": 171.756,
-   "end": 178.455,
+   "start": 119.454,
+   "end": 123.829,
    "text": "E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.",
    "roteiro": "E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.",
    "words": [
     {
      "w": "E",
-     "start": 171.756,
-     "end": 172.147
+     "start": 119.454,
+     "end": 119.534
     },
     {
      "w": "isso",
-     "start": 172.147,
-     "end": 172.609
+     "start": 119.454,
+     "end": 119.801
     },
     {
      "w": "acontece",
-     "start": 172.609,
-     "end": 173.532
+     "start": 119.801,
+     "end": 120.575
     },
     {
      "w": "um",
-     "start": 173.532,
-     "end": 173.763
+     "start": 120.575,
+     "end": 120.749
     },
     {
      "w": "Pix",
-     "start": 173.763,
-     "end": 173.994
+     "start": 120.749,
+     "end": 120.923
     },
     {
      "w": "por",
-     "start": 173.994,
-     "end": 174.225
+     "start": 120.923,
+     "end": 121.096
     },
     {
      "w": "vez,",
-     "start": 174.225,
-     "end": 174.456
+     "start": 121.096,
+     "end": 121.27
     },
     {
      "w": "na",
-     "start": 174.456,
-     "end": 174.686
+     "start": 121.27,
+     "end": 121.443
     },
     {
      "w": "hora,",
-     "start": 174.686,
-     "end": 175.148
+     "start": 121.443,
+     "end": 121.791
     },
     {
      "w": "sem",
-     "start": 175.148,
-     "end": 175.379
+     "start": 121.791,
+     "end": 122.154
     },
     {
      "w": "esperar",
-     "start": 175.379,
-     "end": 176.072
+     "start": 122.154,
+     "end": 122.675
     },
     {
      "w": "o",
-     "start": 176.072,
-     "end": 176.302
+     "start": 122.675,
+     "end": 122.848
     },
     {
      "w": "fim",
-     "start": 176.302,
-     "end": 177.083
+     "start": 122.848,
+     "end": 123.022
     },
     {
      "w": "do",
-     "start": 177.083,
-     "end": 177.314
+     "start": 123.022,
+     "end": 123.196
     },
     {
      "w": "dia.",
-     "start": 177.314,
-     "end": 178.455
+     "start": 123.196,
+     "end": 123.829
     }
    ]
   },
   {
    "para": 13,
    "sent": 1,
-   "start": 178.965,
-   "end": 186.775,
+   "start": 123.829,
+   "end": 128.175,
    "text": "A regra é que noventa e nove por cento dos Pix passem por esse sistema em menos de quatro vírgula seis segundos.",
    "roteiro": "A regra é que noventa e nove por cento dos Pix passem por esse sistema em menos de quatro vírgula seis segundos.",
    "words": [
     {
      "w": "A",
-     "start": 178.965,
-     "end": 179.227
+     "start": 123.829,
+     "end": 124.003
     },
     {
      "w": "regra",
-     "start": 179.227,
-     "end": 179.95
+     "start": 124.003,
+     "end": 124.35
     },
     {
      "w": "é",
-     "start": 179.95,
-     "end": 180.212
+     "start": 124.35,
+     "end": 124.523
     },
     {
      "w": "que",
-     "start": 180.212,
-     "end": 180.473
+     "start": 124.523,
+     "end": 124.697
     },
     {
      "w": "noventa",
-     "start": 180.473,
-     "end": 180.606
+     "start": 124.697,
+     "end": 124.83
     },
     {
      "w": "e",
-     "start": 180.606,
-     "end": 180.651
+     "start": 124.83,
+     "end": 124.875
     },
     {
      "w": "nove",
-     "start": 180.651,
-     "end": 180.74
+     "start": 124.875,
+     "end": 124.964
     },
     {
      "w": "por",
-     "start": 180.74,
-     "end": 180.784
+     "start": 124.964,
+     "end": 125.008
     },
     {
      "w": "cento",
-     "start": 180.784,
-     "end": 180.873
+     "start": 125.008,
+     "end": 125.097
     },
     {
      "w": "dos",
-     "start": 180.735,
-     "end": 180.997
+     "start": 124.871,
+     "end": 125.044
     },
     {
      "w": "Pix",
-     "start": 180.997,
-     "end": 181.322
+     "start": 125.044,
+     "end": 125.218
     },
     {
      "w": "passem",
-     "start": 181.322,
-     "end": 181.972
+     "start": 125.218,
+     "end": 125.565
     },
     {
      "w": "por",
-     "start": 181.972,
-     "end": 182.733
+     "start": 125.565,
+     "end": 125.739
     },
     {
      "w": "esse",
-     "start": 182.733,
-     "end": 183.547
+     "start": 125.739,
+     "end": 126.266
     },
     {
      "w": "sistema",
-     "start": 183.547,
-     "end": 184.542
+     "start": 126.266,
+     "end": 126.786
     },
     {
      "w": "em",
-     "start": 184.542,
-     "end": 184.803
+     "start": 126.786,
+     "end": 126.96
     },
     {
      "w": "menos",
-     "start": 184.803,
-     "end": 185.327
+     "start": 126.96,
+     "end": 127.307
     },
     {
      "w": "de",
-     "start": 185.327,
-     "end": 185.588
+     "start": 127.307,
+     "end": 127.481
     },
     {
      "w": "quatro",
-     "start": 185.588,
-     "end": 185.722
+     "start": 127.481,
+     "end": 127.561
     },
     {
      "w": "vírgula",
-     "start": 185.722,
-     "end": 185.923
+     "start": 127.561,
+     "end": 127.681
     },
     {
      "w": "seis",
-     "start": 185.923,
-     "end": 185.99
+     "start": 127.681,
+     "end": 127.721
     },
     {
      "w": "segundos.",
-     "start": 185.99,
-     "end": 186.775
+     "start": 127.654,
+     "end": 128.175
     }
    ]
   },
   {
    "para": 13,
    "sent": 2,
-   "start": 187.433,
-   "end": 192.158,
+   "start": 128.175,
+   "end": 131.272,
    "text": "Depois disso, a transação é irrevogável.",
    "roteiro": "Depois disso, a transação é irrevogável.",
    "words": [
     {
      "w": "Depois",
-     "start": 187.433,
-     "end": 188.549
+     "start": 128.175,
+     "end": 128.522
     },
     {
      "w": "disso,",
-     "start": 188.549,
-     "end": 189.326
+     "start": 128.522,
+     "end": 128.869
     },
     {
      "w": "a",
-     "start": 189.326,
-     "end": 189.579
+     "start": 128.869,
+     "end": 129.043
     },
     {
      "w": "transação",
-     "start": 189.579,
-     "end": 190.339
+     "start": 129.043,
+     "end": 130.104
     },
     {
      "w": "é",
-     "start": 190.339,
-     "end": 190.592
+     "start": 130.104,
+     "end": 130.277
     },
     {
      "w": "irrevogável.",
-     "start": 190.592,
-     "end": 192.158
+     "start": 130.277,
+     "end": 131.272
     }
    ]
   },
   {
    "para": 14,
    "sent": 0,
-   "start": 192.737,
-   "end": 195.911,
+   "start": 131.272,
+   "end": 133.467,
    "text": "O último passo é avisar.",
    "roteiro": "O último passo é avisar.",
    "words": [
     {
      "w": "O",
-     "start": 192.737,
-     "end": 193.194
+     "start": 131.272,
+     "end": 131.445
     },
     {
      "w": "último",
-     "start": 193.194,
-     "end": 193.817
+     "start": 131.445,
+     "end": 131.966
     },
     {
      "w": "passo",
-     "start": 193.817,
-     "end": 194.232
+     "start": 131.966,
+     "end": 132.773
     },
     {
      "w": "é",
-     "start": 194.232,
-     "end": 194.439
+     "start": 132.773,
+     "end": 132.947
     },
     {
      "w": "avisar.",
-     "start": 194.439,
-     "end": 195.911
+     "start": 132.947,
+     "end": 133.467
     }
    ]
   },
   {
    "para": 14,
    "sent": 1,
-   "start": 195.911,
-   "end": 202.325,
+   "start": 133.467,
+   "end": 138.954,
    "text": "O banco de quem recebe credita a conta, e o seu banco mostra o comprovante.",
    "roteiro": "O banco de quem recebe credita a conta, e o seu banco mostra o comprovante.",
    "words": [
     {
      "w": "O",
-     "start": 195.911,
-     "end": 196.449
+     "start": 133.467,
+     "end": 133.721
     },
     {
      "w": "banco",
-     "start": 196.449,
-     "end": 196.864
+     "start": 133.721,
+     "end": 134.068
     },
     {
      "w": "de",
-     "start": 196.864,
-     "end": 197.071
+     "start": 134.068,
+     "end": 134.242
     },
     {
      "w": "quem",
-     "start": 197.071,
-     "end": 197.279
+     "start": 134.242,
+     "end": 135.035
     },
     {
      "w": "recebe",
-     "start": 197.279,
-     "end": 197.901
+     "start": 135.035,
+     "end": 135.556
     },
     {
      "w": "credita",
-     "start": 197.901,
-     "end": 198.523
+     "start": 135.556,
+     "end": 136.25
     },
     {
      "w": "a",
-     "start": 198.523,
-     "end": 198.731
+     "start": 136.25,
+     "end": 136.424
     },
     {
      "w": "conta,",
-     "start": 198.731,
-     "end": 199.146
+     "start": 136.424,
+     "end": 136.771
     },
     {
      "w": "e",
-     "start": 199.146,
-     "end": 199.353
+     "start": 136.771,
+     "end": 136.945
     },
     {
      "w": "o",
-     "start": 199.353,
-     "end": 199.561
+     "start": 136.945,
+     "end": 137.118
     },
     {
      "w": "seu",
-     "start": 199.561,
-     "end": 199.768
+     "start": 137.118,
+     "end": 137.392
     },
     {
      "w": "banco",
-     "start": 199.768,
-     "end": 200.183
+     "start": 137.392,
+     "end": 137.739
     },
     {
      "w": "mostra",
-     "start": 200.183,
-     "end": 200.598
+     "start": 137.739,
+     "end": 138.086
     },
     {
      "w": "o",
-     "start": 200.598,
-     "end": 200.805
+     "start": 138.086,
+     "end": 138.26
     },
     {
      "w": "comprovante.",
-     "start": 200.805,
-     "end": 202.325
+     "start": 138.26,
+     "end": 138.954
     }
    ]
   },
   {
    "para": 15,
    "sent": 0,
-   "start": 202.903,
-   "end": 204.643,
+   "start": 139.105,
+   "end": 141.5,
    "text": "Quanto tempo leva tudo isso?",
    "roteiro": "Quanto tempo leva tudo isso?",
    "words": [
     {
      "w": "Quanto",
-     "start": 202.903,
-     "end": 203.233
+     "start": 139.105,
+     "end": 139.656
     },
     {
      "w": "tempo",
-     "start": 203.233,
-     "end": 203.653
+     "start": 139.656,
+     "end": 140.007
     },
     {
      "w": "leva",
-     "start": 203.653,
-     "end": 203.983
+     "start": 140.007,
+     "end": 140.358
     },
     {
      "w": "tudo",
-     "start": 203.983,
-     "end": 204.313
+     "start": 140.358,
+     "end": 140.709
     },
     {
      "w": "isso?",
-     "start": 204.313,
-     "end": 204.643
+     "start": 140.709,
+     "end": 141.5
     }
    ]
   },
   {
    "para": 15,
    "sent": 1,
-   "start": 205.333,
-   "end": 209.093,
+   "start": 141.5,
+   "end": 144.121,
    "text": "O Banco Central mede esse tempo.",
    "roteiro": "O Banco Central mede esse tempo.",
    "words": [
     {
      "w": "O",
-     "start": 205.333,
-     "end": 205.618
+     "start": 141.5,
+     "end": 141.676
     },
     {
      "w": "Banco",
-     "start": 205.618,
-     "end": 206.739
+     "start": 141.676,
+     "end": 142.027
     },
     {
      "w": "Central",
-     "start": 206.739,
-     "end": 207.31
+     "start": 142.027,
+     "end": 142.378
     },
     {
      "w": "mede",
-     "start": 207.31,
-     "end": 207.881
+     "start": 142.378,
+     "end": 142.809
     },
     {
      "w": "esse",
-     "start": 207.881,
-     "end": 208.452
+     "start": 142.809,
+     "end": 143.77
     },
     {
      "w": "tempo.",
-     "start": 208.452,
-     "end": 209.093
+     "start": 143.77,
+     "end": 144.121
     }
    ]
   },
   {
    "para": 15,
    "sent": 2,
-   "start": 209.588,
-   "end": 215.858,
+   "start": 144.121,
+   "end": 149.96,
    "text": "A meta é que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.",
    "roteiro": "A meta é que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.",
    "words": [
     {
      "w": "A",
-     "start": 209.588,
-     "end": 209.78
+     "start": 144.121,
+     "end": 144.296
     },
     {
      "w": "meta",
-     "start": 209.78,
-     "end": 210.165
+     "start": 144.296,
+     "end": 144.717
     },
     {
      "w": "é",
-     "start": 210.165,
-     "end": 210.357
+     "start": 144.717,
+     "end": 144.993
     },
     {
      "w": "que",
-     "start": 210.357,
-     "end": 210.63
+     "start": 144.993,
+     "end": 145.168
     },
     {
      "w": "metade",
-     "start": 210.63,
-     "end": 211.317
+     "start": 145.168,
+     "end": 145.695
     },
     {
      "w": "dos",
-     "start": 211.317,
-     "end": 211.509
+     "start": 145.695,
+     "end": 145.87
     },
     {
      "w": "Pix",
-     "start": 211.509,
-     "end": 211.809
+     "start": 145.87,
+     "end": 146.046
     },
     {
      "w": "termine",
-     "start": 211.809,
-     "end": 212.711
+     "start": 146.046,
+     "end": 146.572
     },
     {
      "w": "em",
-     "start": 212.711,
-     "end": 212.973
+     "start": 146.572,
+     "end": 146.748
     },
     {
      "w": "até",
-     "start": 212.973,
-     "end": 213.358
+     "start": 146.748,
+     "end": 147.329
     },
     {
      "w": "seis",
-     "start": 213.358,
-     "end": 213.55
+     "start": 147.329,
+     "end": 147.504
     },
     {
      "w": "segundos,",
-     "start": 213.55,
-     "end": 214.127
+     "start": 147.504,
+     "end": 148.031
     },
     {
      "w": "do",
-     "start": 214.127,
-     "end": 214.319
+     "start": 148.031,
+     "end": 148.206
     },
     {
      "w": "confirmar",
-     "start": 214.319,
-     "end": 214.896
+     "start": 148.206,
+     "end": 149.083
     },
     {
      "w": "ao",
-     "start": 214.896,
-     "end": 215.089
+     "start": 149.083,
+     "end": 149.258
     },
     {
      "w": "comprovante.",
-     "start": 215.089,
-     "end": 215.858
+     "start": 149.258,
+     "end": 149.96
     }
    ]
   },
   {
    "para": 15,
    "sent": 3,
-   "start": 216.564,
-   "end": 220.615,
+   "start": 149.96,
+   "end": 151.083,
    "text": "E noventa e nove por cento, em até dez.",
    "roteiro": "E noventa e nove por cento, em até dez.",
    "words": [
     {
      "w": "E",
-     "start": 216.564,
-     "end": 217.867
+     "start": 149.96,
+     "end": 150.136
     },
     {
      "w": "noventa",
-     "start": 217.867,
-     "end": 218.035
+     "start": 150.136,
+     "end": 150.269
     },
     {
      "w": "e",
-     "start": 218.035,
-     "end": 218.091
+     "start": 150.269,
+     "end": 150.314
     },
     {
      "w": "nove",
-     "start": 218.091,
-     "end": 218.203
+     "start": 150.314,
+     "end": 150.403
     },
     {
      "w": "por",
-     "start": 218.203,
-     "end": 218.259
+     "start": 150.403,
+     "end": 150.447
     },
     {
      "w": "cento,",
-     "start": 218.259,
-     "end": 218.371
+     "start": 150.447,
+     "end": 150.536
     },
     {
      "w": "em",
-     "start": 218.371,
-     "end": 218.875
+     "start": 150.381,
+     "end": 150.556
     },
     {
      "w": "até",
-     "start": 218.875,
-     "end": 220.112
+     "start": 150.556,
+     "end": 150.907
     },
     {
      "w": "dez.",
-     "start": 220.112,
-     "end": 220.615
+     "start": 150.907,
+     "end": 151.083
     }
    ]
   },
   {
    "para": 16,
    "sent": 0,
-   "start": 221.194,
-   "end": 222.994,
-   "text": "E existe um limite duro.",
-   "roteiro": "E existe um limite duro.",
+   "start": 151.38,
+   "end": 153.632,
+   "text": "E tem um limite duro.",
+   "roteiro": "E tem um limite duro.",
    "words": [
     {
      "w": "E",
-     "start": 221.194,
-     "end": 221.374
+     "start": 151.38,
+     "end": 151.584
     },
     {
-     "w": "existe",
-     "start": 221.374,
-     "end": 221.914
+     "w": "tem",
+     "start": 151.584,
+     "end": 151.788
     },
     {
      "w": "um",
-     "start": 221.914,
-     "end": 222.094
+     "start": 151.788,
+     "end": 151.992
     },
     {
      "w": "limite",
-     "start": 222.094,
-     "end": 222.634
+     "start": 151.992,
+     "end": 153.224
     },
     {
      "w": "duro.",
-     "start": 222.634,
-     "end": 222.994
+     "start": 153.224,
+     "end": 153.632
     }
    ]
   },
   {
    "para": 16,
    "sent": 1,
-   "start": 223.852,
-   "end": 228.352,
+   "start": 153.632,
+   "end": 158.507,
    "text": "Se o Pix não for liquidado em quarenta segundos, ele é rejeitado.",
    "roteiro": "Se o Pix não for liquidado em quarenta segundos, ele é rejeitado.",
    "words": [
     {
      "w": "Se",
-     "start": 223.852,
-     "end": 224.037
+     "start": 153.632,
+     "end": 153.836
     },
     {
      "w": "o",
-     "start": 224.037,
-     "end": 224.221
+     "start": 153.836,
+     "end": 154.04
     },
     {
      "w": "Pix",
-     "start": 224.221,
-     "end": 224.79
+     "start": 154.04,
+     "end": 154.244
     },
     {
      "w": "não",
-     "start": 224.79,
-     "end": 224.975
+     "start": 154.244,
+     "end": 154.448
     },
     {
      "w": "for",
-     "start": 224.975,
-     "end": 225.159
+     "start": 154.448,
+     "end": 154.652
     },
     {
      "w": "liquidado",
-     "start": 225.159,
-     "end": 225.897
+     "start": 154.652,
+     "end": 155.468
     },
     {
      "w": "em",
-     "start": 225.897,
-     "end": 226.082
+     "start": 155.468,
+     "end": 155.673
     },
     {
      "w": "quarenta",
-     "start": 226.082,
-     "end": 226.267
+     "start": 155.673,
+     "end": 155.877
     },
     {
      "w": "segundos,",
-     "start": 226.267,
-     "end": 226.89
+     "start": 155.877,
+     "end": 156.489
     },
     {
      "w": "ele",
-     "start": 226.89,
-     "end": 227.359
+     "start": 156.489,
+     "end": 157.377
     },
     {
      "w": "é",
-     "start": 227.359,
-     "end": 227.544
+     "start": 157.377,
+     "end": 157.691
     },
     {
      "w": "rejeitado.",
-     "start": 227.544,
-     "end": 228.352
+     "start": 157.691,
+     "end": 158.507
     }
    ]
   },
   {
    "para": 16,
    "sent": 2,
-   "start": 229.033,
-   "end": 232.845,
-   "text": "O dinheiro nem sai da conta.",
-   "roteiro": "O dinheiro nem sai da conta.",
+   "start": 158.507,
+   "end": 161.357,
+   "text": "E o dinheiro nem sai da conta.",
+   "roteiro": "E o dinheiro nem sai da conta.",
    "words": [
     {
-     "w": "O",
-     "start": 229.033,
-     "end": 229.758
+     "w": "E",
+     "start": 158.507,
+     "end": 158.711
+    },
+    {
+     "w": "o",
+     "start": 158.711,
+     "end": 158.915
     },
     {
      "w": "dinheiro",
-     "start": 229.758,
-     "end": 230.672
+     "start": 158.915,
+     "end": 160.177
     },
     {
      "w": "nem",
-     "start": 230.672,
-     "end": 230.976
+     "start": 160.177,
+     "end": 160.381
     },
     {
      "w": "sai",
-     "start": 230.976,
-     "end": 231.281
+     "start": 160.381,
+     "end": 160.745
     },
     {
      "w": "da",
-     "start": 231.281,
-     "end": 231.966
+     "start": 160.745,
+     "end": 160.949
     },
     {
      "w": "conta.",
-     "start": 231.966,
-     "end": 232.845
+     "start": 160.949,
+     "end": 161.357
     }
    ]
   },
   {
    "para": 17,
    "sent": 0,
-   "start": 233.425,
-   "end": 236.105,
-   "text": "O sistema também não pode parar.",
-   "roteiro": "O sistema também não pode parar.",
+   "start": 161.357,
+   "end": 164.579,
+   "text": "Outra coisa: o sistema não pode parar.",
+   "roteiro": "Outra coisa: o sistema não pode parar.",
    "words": [
     {
-     "w": "O",
-     "start": 233.425,
-     "end": 233.62
+     "w": "Outra",
+     "start": 161.357,
+     "end": 161.765
+    },
+    {
+     "w": "coisa:",
+     "start": 161.765,
+     "end": 162.533
+    },
+    {
+     "w": "o",
+     "start": 162.533,
+     "end": 162.737
     },
     {
      "w": "sistema",
-     "start": 233.62,
-     "end": 234.207
-    },
-    {
-     "w": "também",
-     "start": 234.207,
-     "end": 234.598
+     "start": 162.737,
+     "end": 163.349
     },
     {
      "w": "não",
-     "start": 234.598,
-     "end": 234.793
+     "start": 163.349,
+     "end": 163.553
     },
     {
      "w": "pode",
-     "start": 234.793,
-     "end": 235.284
+     "start": 163.553,
+     "end": 163.961
     },
     {
      "w": "parar.",
-     "start": 235.284,
-     "end": 236.105
+     "start": 163.961,
+     "end": 164.579
     }
    ]
   },
   {
    "para": 17,
    "sent": 1,
-   "start": 236.805,
-   "end": 246.105,
+   "start": 164.579,
+   "end": 168.332,
    "text": "Em dezembro de dois mil e vinte e cinco, ele ficou disponível noventa e nove vírgula noventa e oito por cento do tempo.",
    "roteiro": "Em dezembro de dois mil e vinte e cinco, ele ficou disponível noventa e nove vírgula noventa e oito por cento do tempo.",
    "words": [
     {
      "w": "Em",
-     "start": 236.805,
-     "end": 237.26
+     "start": 164.579,
+     "end": 164.784
     },
     {
      "w": "dezembro",
-     "start": 237.26,
-     "end": 238.805
+     "start": 164.784,
+     "end": 165.396
     },
     {
      "w": "de",
-     "start": 238.805,
-     "end": 239.26
+     "start": 165.396,
+     "end": 165.6
     },
     {
      "w": "dois",
-     "start": 239.26,
-     "end": 239.32
+     "start": 165.6,
+     "end": 165.66
     },
     {
      "w": "mil",
-     "start": 239.32,
-     "end": 239.38
+     "start": 165.66,
+     "end": 165.72
     },
     {
      "w": "e",
-     "start": 239.38,
-     "end": 239.44
+     "start": 165.72,
+     "end": 165.78
     },
     {
      "w": "vinte",
-     "start": 239.44,
-     "end": 239.56
+     "start": 165.78,
+     "end": 165.9
     },
     {
      "w": "e",
-     "start": 239.56,
-     "end": 239.62
+     "start": 165.9,
+     "end": 165.96
     },
     {
      "w": "cinco,",
-     "start": 239.62,
-     "end": 239.74
+     "start": 165.96,
+     "end": 166.08
     },
     {
      "w": "ele",
-     "start": 239.715,
-     "end": 240.695
+     "start": 165.804,
+     "end": 166.212
     },
     {
      "w": "ficou",
-     "start": 240.695,
-     "end": 241.695
+     "start": 166.212,
+     "end": 166.62
     },
     {
      "w": "disponível",
-     "start": 241.695,
-     "end": 243.515
+     "start": 166.62,
+     "end": 167.516
     },
     {
      "w": "noventa",
-     "start": 243.515,
-     "end": 243.635
+     "start": 167.516,
+     "end": 167.636
     },
     {
      "w": "e",
-     "start": 243.635,
-     "end": 243.675
+     "start": 167.636,
+     "end": 167.676
     },
     {
      "w": "nove",
-     "start": 243.675,
-     "end": 243.755
+     "start": 167.676,
+     "end": 167.756
     },
     {
      "w": "vírgula",
-     "start": 243.755,
-     "end": 243.875
+     "start": 167.756,
+     "end": 167.876
     },
     {
      "w": "noventa",
-     "start": 243.875,
-     "end": 243.995
+     "start": 167.876,
+     "end": 167.996
     },
     {
      "w": "e",
-     "start": 243.995,
-     "end": 244.035
+     "start": 167.996,
+     "end": 168.036
     },
     {
      "w": "oito",
-     "start": 244.035,
-     "end": 244.115
+     "start": 168.036,
+     "end": 168.116
     },
     {
      "w": "por",
-     "start": 244.115,
-     "end": 244.155
+     "start": 168.116,
+     "end": 168.156
     },
     {
      "w": "cento",
-     "start": 244.155,
-     "end": 244.235
+     "start": 168.156,
+     "end": 168.236
     },
     {
      "w": "do",
-     "start": 243.97,
-     "end": 244.525
+     "start": 167.72,
+     "end": 167.924
     },
     {
      "w": "tempo.",
-     "start": 244.525,
-     "end": 246.105
+     "start": 167.924,
+     "end": 168.332
     }
    ]
   },
   {
    "para": 18,
    "sent": 0,
-   "start": 246.755,
-   "end": 251.058,
+   "start": 168.73,
+   "end": 171.86,
    "text": "E ele aguenta picos enormes.",
    "roteiro": "E ele aguenta picos enormes.",
    "words": [
     {
      "w": "E",
-     "start": 246.755,
-     "end": 247.069
+     "start": 168.73,
+     "end": 168.96
     },
     {
      "w": "ele",
-     "start": 247.069,
-     "end": 247.697
+     "start": 168.96,
+     "end": 169.42
     },
     {
      "w": "aguenta",
-     "start": 247.697,
-     "end": 248.718
+     "start": 169.42,
+     "end": 170.22
     },
     {
      "w": "picos",
-     "start": 248.718,
-     "end": 250.116
+     "start": 170.22,
+     "end": 170.68
     },
     {
      "w": "enormes.",
-     "start": 250.116,
-     "end": 251.058
+     "start": 170.68,
+     "end": 171.86
     }
    ]
   },
   {
    "para": 18,
    "sent": 1,
-   "start": 251.058,
-   "end": 258.051,
+   "start": 171.86,
+   "end": 176.62,
    "text": "No dia cinco de dezembro de dois mil e vinte e cinco, foram mais de trezentos e treze milhões de Pix.",
    "roteiro": "No dia cinco de dezembro de dois mil e vinte e cinco, foram mais de trezentos e treze milhões de Pix.",
    "words": [
     {
      "w": "No",
-     "start": 251.058,
-     "end": 251.372
+     "start": 171.86,
+     "end": 172.09
     },
     {
      "w": "dia",
-     "start": 251.372,
-     "end": 251.685
+     "start": 172.09,
+     "end": 172.32
     },
     {
      "w": "cinco",
-     "start": 251.685,
-     "end": 251.999
+     "start": 172.32,
+     "end": 172.55
     },
     {
      "w": "de",
-     "start": 251.999,
-     "end": 252.313
+     "start": 172.55,
+     "end": 172.78
     },
     {
      "w": "dezembro",
-     "start": 252.313,
-     "end": 253.255
+     "start": 172.78,
+     "end": 173.47
     },
     {
      "w": "de",
-     "start": 253.255,
-     "end": 253.569
+     "start": 173.47,
+     "end": 173.7
     },
     {
      "w": "dois",
-     "start": 253.569,
-     "end": 253.629
+     "start": 173.7,
+     "end": 173.76
     },
     {
      "w": "mil",
-     "start": 253.629,
-     "end": 253.689
+     "start": 173.76,
+     "end": 173.82
     },
     {
      "w": "e",
-     "start": 253.689,
-     "end": 253.749
+     "start": 173.82,
+     "end": 173.88
     },
     {
      "w": "vinte",
-     "start": 253.749,
-     "end": 253.869
+     "start": 173.88,
+     "end": 174.0
     },
     {
      "w": "e",
-     "start": 253.869,
-     "end": 253.929
+     "start": 174.0,
+     "end": 174.06
     },
     {
      "w": "cinco,",
-     "start": 253.929,
-     "end": 254.049
+     "start": 174.06,
+     "end": 174.18
     },
     {
      "w": "foram",
-     "start": 253.883,
-     "end": 254.51
+     "start": 173.93,
+     "end": 174.6
     },
     {
      "w": "mais",
-     "start": 254.51,
-     "end": 254.894
+     "start": 174.6,
+     "end": 174.83
     },
     {
      "w": "de",
-     "start": 254.894,
-     "end": 255.208
+     "start": 174.83,
+     "end": 175.06
     },
     {
      "w": "trezentos",
-     "start": 255.208,
-     "end": 255.365
+     "start": 175.06,
+     "end": 175.18
     },
     {
      "w": "e",
-     "start": 255.365,
-     "end": 255.417
+     "start": 175.18,
+     "end": 175.22
     },
     {
      "w": "treze",
-     "start": 255.417,
-     "end": 255.522
+     "start": 175.22,
+     "end": 175.3
     },
     {
      "w": "milhões",
-     "start": 255.522,
-     "end": 256.22
+     "start": 175.29,
+     "end": 175.75
     },
     {
      "w": "de",
-     "start": 256.22,
-     "end": 256.534
+     "start": 175.75,
+     "end": 175.98
     },
     {
      "w": "Pix.",
-     "start": 256.534,
-     "end": 258.051
+     "start": 175.98,
+     "end": 176.62
     }
    ]
   },
   {
    "para": 18,
    "sent": 2,
-   "start": 258.051,
-   "end": 264.405,
+   "start": 176.78,
+   "end": 180.592,
    "text": "Em novembro de dois mil e vinte e seis, o recorde subiu para quase trezentos e vinte milhões.",
    "roteiro": "Em novembro de dois mil e vinte e seis, o recorde subiu para quase trezentos e vinte milhões.",
    "words": [
     {
      "w": "Em",
-     "start": 258.051,
-     "end": 258.365
+     "start": 176.78,
+     "end": 176.967
     },
     {
      "w": "novembro",
-     "start": 258.365,
-     "end": 259.307
+     "start": 176.967,
+     "end": 177.53
     },
     {
      "w": "de",
-     "start": 259.307,
-     "end": 259.621
+     "start": 177.53,
+     "end": 177.717
     },
     {
      "w": "dois",
-     "start": 259.621,
-     "end": 259.69
+     "start": 177.717,
+     "end": 177.786
     },
     {
      "w": "mil",
-     "start": 259.69,
-     "end": 259.758
+     "start": 177.786,
+     "end": 177.854
     },
     {
      "w": "e",
-     "start": 259.758,
-     "end": 259.827
+     "start": 177.854,
+     "end": 177.923
     },
     {
      "w": "vinte",
-     "start": 259.827,
-     "end": 259.964
+     "start": 177.923,
+     "end": 178.06
     },
     {
      "w": "e",
-     "start": 259.964,
-     "end": 260.032
+     "start": 178.06,
+     "end": 178.128
     },
     {
      "w": "seis,",
-     "start": 260.032,
-     "end": 260.101
+     "start": 178.128,
+     "end": 178.197
     },
     {
      "w": "o",
-     "start": 259.935,
-     "end": 260.248
+     "start": 177.905,
+     "end": 178.092
     },
     {
      "w": "recorde",
-     "start": 260.248,
-     "end": 261.31
+     "start": 178.092,
+     "end": 178.655
     },
     {
      "w": "subiu",
-     "start": 261.31,
-     "end": 262.098
+     "start": 178.655,
+     "end": 179.28
     },
     {
      "w": "para",
-     "start": 262.098,
-     "end": 262.726
+     "start": 179.28,
+     "end": 179.654
     },
     {
      "w": "quase",
-     "start": 262.726,
-     "end": 263.353
+     "start": 179.654,
+     "end": 180.029
     },
     {
      "w": "trezentos",
-     "start": 263.353,
-     "end": 263.51
+     "start": 180.029,
+     "end": 180.149
     },
     {
      "w": "e",
-     "start": 263.51,
-     "end": 263.562
+     "start": 180.149,
+     "end": 180.189
     },
     {
      "w": "vinte",
-     "start": 263.562,
-     "end": 263.667
+     "start": 180.189,
+     "end": 180.269
     },
     {
      "w": "milhões.",
-     "start": 263.667,
-     "end": 264.405
+     "start": 180.217,
+     "end": 180.592
     }
    ]
   },
   {
    "para": 19,
    "sent": 0,
-   "start": 264.982,
-   "end": 266.782,
+   "start": 180.592,
+   "end": 182.521,
    "text": "E quem paga tudo isso?",
    "roteiro": "E quem paga tudo isso?",
    "words": [
     {
      "w": "E",
-     "start": 264.982,
-     "end": 265.478
+     "start": 180.592,
+     "end": 180.779
     },
     {
      "w": "quem",
-     "start": 265.478,
-     "end": 265.665
+     "start": 180.779,
+     "end": 180.967
     },
     {
      "w": "paga",
-     "start": 265.665,
-     "end": 266.037
+     "start": 180.967,
+     "end": 181.342
     },
     {
      "w": "tudo",
-     "start": 266.037,
-     "end": 266.41
+     "start": 181.342,
+     "end": 181.717
     },
     {
      "w": "isso?",
-     "start": 266.41,
-     "end": 266.782
+     "start": 181.717,
+     "end": 182.521
     }
    ]
   },
   {
    "para": 19,
    "sent": 1,
-   "start": 267.523,
-   "end": 272.347,
+   "start": 182.521,
+   "end": 185.743,
    "text": "Para pessoa física, mandar Pix é de graça.",
    "roteiro": "Para pessoa física, mandar Pix é de graça.",
    "words": [
     {
      "w": "Para",
-     "start": 267.523,
-     "end": 267.999
+     "start": 182.521,
+     "end": 182.896
     },
     {
      "w": "pessoa",
-     "start": 267.999,
-     "end": 268.476
+     "start": 183.084,
+     "end": 183.759
     },
     {
      "w": "física,",
-     "start": 268.476,
-     "end": 269.29
+     "start": 183.759,
+     "end": 184.321
     },
     {
      "w": "mandar",
-     "start": 269.29,
-     "end": 269.846
+     "start": 184.321,
+     "end": 184.696
     },
     {
      "w": "Pix",
-     "start": 269.846,
-     "end": 270.085
+     "start": 184.696,
+     "end": 184.884
     },
     {
      "w": "é",
-     "start": 270.085,
-     "end": 270.323
+     "start": 184.884,
+     "end": 185.071
     },
     {
      "w": "de",
-     "start": 270.323,
-     "end": 270.561
+     "start": 185.071,
+     "end": 185.368
     },
     {
      "w": "graça.",
-     "start": 270.561,
-     "end": 272.347
+     "start": 185.368,
+     "end": 185.743
     }
    ]
   },
   {
    "para": 19,
    "sent": 2,
-   "start": 272.347,
-   "end": 279.035,
+   "start": 185.743,
+   "end": 190.805,
    "text": "É uma regra do Banco Central desde o lançamento, em novembro de dois mil e vinte.",
    "roteiro": "É uma regra do Banco Central desde o lançamento, em novembro de dois mil e vinte.",
    "words": [
     {
      "w": "É",
-     "start": 272.347,
-     "end": 273.565
+     "start": 185.743,
+     "end": 185.931
     },
     {
      "w": "uma",
-     "start": 273.565,
-     "end": 274.042
+     "start": 185.931,
+     "end": 186.756
     },
     {
      "w": "regra",
-     "start": 274.042,
-     "end": 274.518
+     "start": 186.756,
+     "end": 187.131
     },
     {
      "w": "do",
-     "start": 274.518,
-     "end": 274.756
+     "start": 187.131,
+     "end": 187.318
     },
     {
      "w": "Banco",
-     "start": 274.756,
-     "end": 275.233
+     "start": 187.318,
+     "end": 187.693
     },
     {
      "w": "Central",
-     "start": 275.233,
-     "end": 275.709
+     "start": 187.693,
+     "end": 188.068
     },
     {
      "w": "desde",
-     "start": 275.709,
-     "end": 276.185
+     "start": 188.068,
+     "end": 188.443
     },
     {
      "w": "o",
-     "start": 276.185,
-     "end": 276.423
+     "start": 188.443,
+     "end": 188.63
     },
     {
      "w": "lançamento,",
-     "start": 276.423,
-     "end": 277.606
+     "start": 188.63,
+     "end": 189.68
     },
     {
      "w": "em",
-     "start": 277.606,
-     "end": 277.844
+     "start": 189.68,
+     "end": 189.868
     },
     {
      "w": "novembro",
-     "start": 277.844,
-     "end": 278.559
+     "start": 189.868,
+     "end": 190.43
     },
     {
      "w": "de",
-     "start": 278.559,
-     "end": 278.797
+     "start": 190.43,
+     "end": 190.618
     },
     {
      "w": "dois",
-     "start": 278.797,
-     "end": 278.861
+     "start": 190.618,
+     "end": 190.682
     },
     {
      "w": "mil",
-     "start": 278.861,
-     "end": 278.925
+     "start": 190.682,
+     "end": 190.746
     },
     {
      "w": "e",
-     "start": 278.925,
-     "end": 278.989
+     "start": 190.746,
+     "end": 190.81
     },
     {
      "w": "vinte.",
-     "start": 278.989,
-     "end": 279.117
+     "start": 190.81,
+     "end": 190.938
     }
    ]
   },
   {
    "para": 20,
    "sent": 0,
-   "start": 279.616,
-   "end": 281.876,
+   "start": 191.148,
+   "end": 192.639,
    "text": "Quem paga são os bancos.",
    "roteiro": "Quem paga são os bancos.",
    "words": [
     {
      "w": "Quem",
-     "start": 279.616,
-     "end": 279.929
+     "start": 191.148,
+     "end": 191.464
     },
     {
      "w": "paga",
-     "start": 279.929,
-     "end": 280.625
+     "start": 191.464,
+     "end": 191.856
     },
     {
      "w": "são",
-     "start": 280.625,
-     "end": 280.937
+     "start": 191.856,
+     "end": 192.052
     },
     {
      "w": "os",
-     "start": 280.937,
-     "end": 281.25
+     "start": 192.052,
+     "end": 192.247
     },
     {
      "w": "bancos.",
-     "start": 281.25,
-     "end": 281.876
+     "start": 192.247,
+     "end": 192.639
     }
    ]
   },
   {
    "para": 20,
    "sent": 1,
-   "start": 282.597,
-   "end": 291.647,
+   "start": 192.639,
+   "end": 198.998,
    "text": "O Banco Central cobra deles uma tarifa: um centavo a cada dez Pix que recebem.",
    "roteiro": "O Banco Central cobra deles uma tarifa: um centavo a cada dez Pix que recebem.",
    "words": [
     {
      "w": "O",
-     "start": 282.597,
-     "end": 282.874
+     "start": 192.639,
+     "end": 192.835
     },
     {
      "w": "Banco",
-     "start": 282.874,
-     "end": 283.549
+     "start": 192.835,
+     "end": 193.777
     },
     {
      "w": "Central",
-     "start": 283.549,
-     "end": 284.104
+     "start": 193.777,
+     "end": 194.169
     },
     {
      "w": "cobra",
-     "start": 284.104,
-     "end": 284.759
+     "start": 194.169,
+     "end": 194.63
     },
     {
      "w": "deles",
-     "start": 284.759,
-     "end": 285.314
+     "start": 194.63,
+     "end": 195.022
     },
     {
      "w": "uma",
-     "start": 285.314,
-     "end": 285.869
+     "start": 195.022,
+     "end": 195.414
     },
     {
      "w": "tarifa:",
-     "start": 285.869,
-     "end": 287.162
+     "start": 195.414,
+     "end": 196.002
     },
     {
      "w": "um",
-     "start": 287.162,
-     "end": 287.439
+     "start": 196.002,
+     "end": 196.557
     },
     {
      "w": "centavo",
-     "start": 287.439,
-     "end": 288.272
+     "start": 196.557,
+     "end": 197.145
     },
     {
      "w": "a",
-     "start": 288.272,
-     "end": 288.549
+     "start": 197.145,
+     "end": 197.341
     },
     {
      "w": "cada",
-     "start": 288.549,
-     "end": 289.214
+     "start": 197.341,
+     "end": 197.733
     },
     {
      "w": "dez",
-     "start": 289.214,
-     "end": 289.875
+     "start": 197.733,
+     "end": 197.974
     },
     {
      "w": "Pix",
-     "start": 289.875,
-     "end": 290.537
+     "start": 197.974,
+     "end": 198.214
     },
     {
      "w": "que",
-     "start": 290.537,
-     "end": 290.815
+     "start": 198.214,
+     "end": 198.41
     },
     {
      "w": "recebem.",
-     "start": 290.815,
-     "end": 291.647
+     "start": 198.41,
+     "end": 198.998
     }
    ]
   },
   {
    "para": 21,
    "sent": 0,
-   "start": 292.231,
-   "end": 297.82,
-   "text": "Com um custo tão baixo, o Pix tomou conta do país.",
-   "roteiro": "Com um custo tão baixo, o Pix tomou conta do país.",
+   "start": 199.198,
+   "end": 204.738,
+   "text": "Com um custo tão baixo, não deu outra: o Pix tomou conta do país.",
+   "roteiro": "Com um custo tão baixo, não deu outra: o Pix tomou conta do país.",
    "words": [
     {
      "w": "Com",
-     "start": 292.231,
-     "end": 292.525
+     "start": 199.198,
+     "end": 199.438
     },
     {
      "w": "um",
-     "start": 292.525,
-     "end": 292.819
+     "start": 199.438,
+     "end": 199.678
     },
     {
      "w": "custo",
-     "start": 292.819,
-     "end": 293.407
+     "start": 199.678,
+     "end": 200.158
     },
     {
      "w": "tão",
-     "start": 293.407,
-     "end": 293.701
+     "start": 200.158,
+     "end": 200.398
     },
     {
      "w": "baixo,",
-     "start": 293.701,
-     "end": 294.369
+     "start": 200.398,
+     "end": 200.878
+    },
+    {
+     "w": "não",
+     "start": 200.878,
+     "end": 201.118
+    },
+    {
+     "w": "deu",
+     "start": 201.118,
+     "end": 201.358
+    },
+    {
+     "w": "outra:",
+     "start": 201.358,
+     "end": 202.338
     },
     {
      "w": "o",
-     "start": 294.369,
-     "end": 294.773
+     "start": 202.338,
+     "end": 202.578
     },
     {
      "w": "Pix",
-     "start": 294.773,
-     "end": 295.147
+     "start": 202.578,
+     "end": 202.818
     },
     {
      "w": "tomou",
-     "start": 295.147,
-     "end": 295.884
+     "start": 202.818,
+     "end": 203.298
     },
     {
      "w": "conta",
-     "start": 295.884,
-     "end": 297.232
+     "start": 203.298,
+     "end": 203.778
     },
     {
      "w": "do",
-     "start": 297.232,
-     "end": 297.526
+     "start": 203.778,
+     "end": 204.498
     },
     {
      "w": "país.",
-     "start": 297.526,
-     "end": 297.82
+     "start": 204.498,
+     "end": 204.738
     }
    ]
   },
   {
    "para": 21,
    "sent": 1,
-   "start": 297.82,
-   "end": 305.655,
+   "start": 204.738,
+   "end": 211.238,
    "text": "Em dois mil e vinte e cinco, foram quase oitenta bilhões de transações, que somaram mais de trinta e cinco trilhões de reais.",
    "roteiro": "Em dois mil e vinte e cinco, foram quase oitenta bilhões de transações, que somaram mais de trinta e cinco trilhões de reais.",
    "words": [
     {
      "w": "Em",
-     "start": 297.82,
-     "end": 298.114
+     "start": 204.738,
+     "end": 204.978
     },
     {
      "w": "dois",
-     "start": 298.114,
-     "end": 298.174
+     "start": 204.978,
+     "end": 205.038
     },
     {
      "w": "mil",
-     "start": 298.174,
-     "end": 298.234
+     "start": 205.038,
+     "end": 205.098
     },
     {
      "w": "e",
-     "start": 298.234,
-     "end": 298.294
+     "start": 205.098,
+     "end": 205.158
     },
     {
      "w": "vinte",
-     "start": 298.294,
-     "end": 298.414
+     "start": 205.158,
+     "end": 205.278
     },
     {
      "w": "e",
-     "start": 298.414,
-     "end": 298.474
+     "start": 205.278,
+     "end": 205.338
     },
     {
      "w": "cinco,",
-     "start": 298.474,
-     "end": 298.594
+     "start": 205.338,
+     "end": 205.458
     },
     {
      "w": "foram",
-     "start": 298.408,
-     "end": 299.126
+     "start": 205.218,
+     "end": 205.828
     },
     {
      "w": "quase",
-     "start": 299.126,
-     "end": 299.864
+     "start": 205.828,
+     "end": 206.308
     },
     {
      "w": "oitenta",
-     "start": 299.864,
-     "end": 300.158
+     "start": 206.308,
+     "end": 206.628
     },
     {
      "w": "bilhões",
-     "start": 300.158,
-     "end": 300.746
+     "start": 206.628,
+     "end": 207.108
     },
     {
      "w": "de",
-     "start": 300.746,
-     "end": 301.04
+     "start": 207.108,
+     "end": 207.348
     },
     {
      "w": "transações,",
-     "start": 301.04,
-     "end": 302.342
+     "start": 207.348,
+     "end": 208.068
     },
     {
      "w": "que",
-     "start": 302.342,
-     "end": 302.636
+     "start": 208.068,
+     "end": 208.838
     },
     {
      "w": "somaram",
-     "start": 302.636,
-     "end": 303.517
+     "start": 208.838,
+     "end": 209.558
     },
     {
      "w": "mais",
-     "start": 303.517,
-     "end": 303.811
+     "start": 209.558,
+     "end": 209.798
     },
     {
      "w": "de",
-     "start": 303.811,
-     "end": 304.185
+     "start": 209.798,
+     "end": 210.038
     },
     {
      "w": "trinta",
-     "start": 304.185,
-     "end": 304.303
+     "start": 210.038,
+     "end": 210.134
     },
     {
      "w": "e",
-     "start": 304.303,
-     "end": 304.361
+     "start": 210.134,
+     "end": 210.182
     },
     {
      "w": "cinco",
-     "start": 304.361,
-     "end": 304.479
+     "start": 210.182,
+     "end": 210.278
     },
     {
      "w": "trilhões",
-     "start": 304.479,
-     "end": 305.067
+     "start": 210.278,
+     "end": 210.758
     },
     {
      "w": "de",
-     "start": 305.067,
-     "end": 305.361
+     "start": 210.758,
+     "end": 210.998
     },
     {
      "w": "reais.",
-     "start": 305.361,
-     "end": 305.655
+     "start": 210.998,
+     "end": 211.238
     }
    ]
   },
   {
    "para": 22,
    "sent": 0,
-   "start": 306.234,
-   "end": 312.424,
+   "start": 211.348,
+   "end": 214.695,
    "text": "Em outubro de dois mil e vinte e seis, cento e cinquenta e quatro milhões de pessoas usavam o Pix.",
    "roteiro": "Em outubro de dois mil e vinte e seis, cento e cinquenta e quatro milhões de pessoas usavam o Pix.",
    "words": [
     {
      "w": "Em",
-     "start": 306.234,
-     "end": 306.568
+     "start": 211.348,
+     "end": 211.528
     },
     {
      "w": "outubro",
-     "start": 306.568,
-     "end": 307.941
+     "start": 211.528,
+     "end": 212.067
     },
     {
      "w": "de",
-     "start": 307.941,
-     "end": 308.275
+     "start": 212.067,
+     "end": 212.247
     },
     {
      "w": "dois",
-     "start": 308.275,
-     "end": 308.33
+     "start": 212.247,
+     "end": 212.302
     },
     {
      "w": "mil",
-     "start": 308.33,
-     "end": 308.385
+     "start": 212.302,
+     "end": 212.357
     },
     {
      "w": "e",
-     "start": 308.385,
-     "end": 308.44
+     "start": 212.357,
+     "end": 212.412
     },
     {
      "w": "vinte",
-     "start": 308.44,
-     "end": 308.55
+     "start": 212.412,
+     "end": 212.522
     },
     {
      "w": "e",
-     "start": 308.55,
-     "end": 308.605
+     "start": 212.522,
+     "end": 212.577
     },
     {
      "w": "seis,",
-     "start": 308.605,
-     "end": 308.66
+     "start": 212.577,
+     "end": 212.632
     },
     {
      "w": "cento",
-     "start": 308.66,
-     "end": 308.77
+     "start": 212.632,
+     "end": 212.742
     },
     {
      "w": "e",
-     "start": 308.77,
-     "end": 308.825
+     "start": 212.742,
+     "end": 212.797
     },
     {
      "w": "cinquenta",
-     "start": 308.825,
-     "end": 308.99
+     "start": 212.797,
+     "end": 212.962
     },
     {
      "w": "e",
-     "start": 308.99,
-     "end": 309.045
+     "start": 212.962,
+     "end": 213.017
     },
     {
      "w": "quatro",
-     "start": 309.045,
-     "end": 309.155
+     "start": 213.017,
+     "end": 213.127
     },
     {
      "w": "milhões",
-     "start": 308.943,
-     "end": 309.611
+     "start": 212.607,
+     "end": 212.966
     },
     {
      "w": "de",
-     "start": 309.611,
-     "end": 309.945
+     "start": 212.966,
+     "end": 213.146
     },
     {
      "w": "pessoas",
-     "start": 309.945,
-     "end": 310.614
+     "start": 213.146,
+     "end": 213.506
     },
     {
      "w": "usavam",
-     "start": 310.614,
-     "end": 311.756
+     "start": 213.506,
+     "end": 214.335
     },
     {
      "w": "o",
-     "start": 311.756,
-     "end": 312.09
+     "start": 214.335,
+     "end": 214.515
     },
     {
      "w": "Pix.",
-     "start": 312.09,
-     "end": 312.424
+     "start": 214.515,
+     "end": 214.695
     }
    ]
   },
   {
    "para": 22,
    "sent": 1,
-   "start": 312.424,
-   "end": 317.144,
-   "text": "Quase nove em cada dez adultos do país.",
-   "roteiro": "Quase nove em cada dez adultos do país.",
+   "start": 214.695,
+   "end": 217.552,
+   "text": "É quase nove em cada dez adultos do país.",
+   "roteiro": "É quase nove em cada dez adultos do país.",
    "words": [
     {
-     "w": "Quase",
-     "start": 312.424,
-     "end": 313.323
+     "w": "É",
+     "start": 214.695,
+     "end": 214.875
+    },
+    {
+     "w": "quase",
+     "start": 214.875,
+     "end": 215.234
     },
     {
      "w": "nove",
-     "start": 313.323,
-     "end": 314.057
+     "start": 215.234,
+     "end": 215.414
     },
     {
      "w": "em",
-     "start": 314.057,
-     "end": 314.391
+     "start": 215.414,
+     "end": 215.594
     },
     {
      "w": "cada",
-     "start": 314.391,
-     "end": 315.059
+     "start": 215.594,
+     "end": 215.953
     },
     {
      "w": "dez",
-     "start": 315.059,
-     "end": 315.393
+     "start": 215.953,
+     "end": 216.213
     },
     {
      "w": "adultos",
-     "start": 315.393,
-     "end": 316.396
+     "start": 216.213,
+     "end": 216.753
     },
     {
      "w": "do",
-     "start": 316.396,
-     "end": 316.81
+     "start": 216.753,
+     "end": 216.933
     },
     {
      "w": "país.",
-     "start": 316.81,
-     "end": 317.144
+     "start": 216.933,
+     "end": 217.552
     }
    ]
   },
   {
    "para": 23,
    "sent": 0,
-   "start": 318.043,
-   "end": 322.053,
+   "start": 217.552,
+   "end": 221.629,
    "text": "Mas a mesma velocidade que encanta também atrai golpista.",
    "roteiro": "Mas a mesma velocidade que encanta também atrai golpista.",
    "words": [
     {
      "w": "Mas",
-     "start": 318.043,
-     "end": 318.214
+     "start": 217.552,
+     "end": 217.732
     },
     {
      "w": "a",
-     "start": 318.214,
-     "end": 318.386
+     "start": 217.732,
+     "end": 217.912
     },
     {
      "w": "mesma",
-     "start": 318.386,
-     "end": 318.729
+     "start": 217.912,
+     "end": 218.272
     },
     {
      "w": "velocidade",
-     "start": 318.729,
-     "end": 319.707
+     "start": 218.272,
+     "end": 219.171
     },
     {
      "w": "que",
-     "start": 319.707,
-     "end": 319.968
+     "start": 219.171,
+     "end": 219.351
     },
     {
      "w": "encanta",
-     "start": 319.968,
-     "end": 320.483
+     "start": 219.351,
+     "end": 220.37
     },
     {
      "w": "também",
-     "start": 320.483,
-     "end": 320.895
+     "start": 220.37,
+     "end": 220.73
     },
     {
      "w": "atrai",
-     "start": 320.895,
-     "end": 321.238
+     "start": 220.73,
+     "end": 221.089
     },
     {
      "w": "golpista.",
-     "start": 321.238,
-     "end": 322.053
+     "start": 221.089,
+     "end": 221.629
     }
    ]
   },
   {
    "para": 23,
    "sent": 1,
-   "start": 322.79,
-   "end": 333.97,
+   "start": 221.629,
+   "end": 231.12,
    "text": "Por isso vieram regras novas: a devolução especial em caso de golpe, e limites de duzentos reais por Pix e mil reais por dia em celular não cadastrado.",
    "roteiro": "Por isso vieram regras novas: a devolução especial em caso de golpe, e limites de duzentos reais por Pix e mil reais por dia em celular não cadastrado.",
    "words": [
     {
      "w": "Por",
-     "start": 322.79,
-     "end": 323.008
+     "start": 221.629,
+     "end": 221.808
     },
     {
      "w": "isso",
-     "start": 323.008,
-     "end": 323.444
+     "start": 221.808,
+     "end": 222.168
     },
     {
      "w": "vieram",
-     "start": 323.444,
-     "end": 323.88
+     "start": 222.168,
+     "end": 222.528
     },
     {
      "w": "regras",
-     "start": 323.88,
-     "end": 324.316
+     "start": 222.528,
+     "end": 223.377
     },
     {
      "w": "novas:",
-     "start": 324.316,
-     "end": 324.752
+     "start": 223.377,
+     "end": 223.737
     },
     {
      "w": "a",
-     "start": 324.752,
-     "end": 324.97
+     "start": 223.737,
+     "end": 223.917
     },
     {
      "w": "devolução",
-     "start": 324.97,
-     "end": 326.252
+     "start": 223.917,
+     "end": 224.636
     },
     {
      "w": "especial",
-     "start": 326.252,
-     "end": 327.016
+     "start": 224.636,
+     "end": 225.485
     },
     {
      "w": "em",
-     "start": 327.016,
-     "end": 327.234
+     "start": 225.485,
+     "end": 225.665
     },
     {
      "w": "caso",
-     "start": 327.234,
-     "end": 327.67
+     "start": 225.665,
+     "end": 226.025
     },
     {
      "w": "de",
-     "start": 327.67,
-     "end": 327.888
+     "start": 226.025,
+     "end": 226.205
     },
     {
      "w": "golpe,",
-     "start": 327.888,
-     "end": 328.694
+     "start": 226.205,
+     "end": 226.564
     },
     {
      "w": "e",
-     "start": 328.694,
-     "end": 328.774
+     "start": 226.564,
+     "end": 226.824
     },
     {
      "w": "limites",
-     "start": 328.694,
-     "end": 329.348
+     "start": 226.824,
+     "end": 227.474
     },
     {
      "w": "de",
-     "start": 329.348,
-     "end": 329.566
+     "start": 227.474,
+     "end": 227.653
     },
     {
      "w": "duzentos",
-     "start": 329.566,
-     "end": 329.893
+     "start": 227.653,
+     "end": 227.833
     },
     {
      "w": "reais",
-     "start": 329.893,
-     "end": 330.002
+     "start": 227.833,
+     "end": 228.013
     },
     {
      "w": "por",
-     "start": 330.002,
-     "end": 330.22
+     "start": 228.013,
+     "end": 228.193
     },
     {
      "w": "Pix",
-     "start": 330.22,
-     "end": 330.528
+     "start": 228.193,
+     "end": 228.443
     },
     {
      "w": "e",
-     "start": 330.528,
-     "end": 330.826
+     "start": 228.443,
+     "end": 228.622
     },
     {
      "w": "mil",
-     "start": 330.826,
-     "end": 331.079
+     "start": 228.622,
+     "end": 228.892
     },
     {
      "w": "reais",
-     "start": 331.079,
-     "end": 331.332
+     "start": 228.892,
+     "end": 229.072
     },
     {
      "w": "por",
-     "start": 331.332,
-     "end": 331.55
+     "start": 229.072,
+     "end": 229.252
     },
     {
      "w": "dia",
-     "start": 331.55,
-     "end": 331.898
+     "start": 229.252,
+     "end": 229.502
     },
     {
      "w": "em",
-     "start": 331.898,
-     "end": 332.116
+     "start": 229.502,
+     "end": 229.681
     },
     {
      "w": "celular",
-     "start": 332.116,
-     "end": 332.77
+     "start": 229.681,
+     "end": 230.221
     },
     {
      "w": "não",
-     "start": 332.77,
-     "end": 332.988
+     "start": 230.221,
+     "end": 230.401
     },
     {
      "w": "cadastrado.",
-     "start": 332.988,
-     "end": 333.97
+     "start": 230.401,
+     "end": 231.12
     }
    ]
   },
   {
    "para": 24,
    "sent": 0,
-   "start": 334.903,
-   "end": 339.222,
-   "text": "Então, da próxima vez que você mandar um Pix, lembre.",
-   "roteiro": "Então, da próxima vez que você mandar um Pix, lembre.",
+   "start": 231.461,
+   "end": 234.623,
+   "text": "Então, da próxima vez que você mandar um Pix, lembra disso.",
+   "roteiro": "Então, da próxima vez que você mandar um Pix, lembra disso.",
    "words": [
     {
      "w": "Então,",
-     "start": 334.903,
-     "end": 335.347
+     "start": 231.461,
+     "end": 231.795
     },
     {
      "w": "da",
-     "start": 335.347,
-     "end": 335.569
+     "start": 231.795,
+     "end": 231.961
     },
     {
      "w": "próxima",
-     "start": 335.569,
-     "end": 336.234
+     "start": 231.961,
+     "end": 232.462
     },
     {
      "w": "vez",
-     "start": 336.234,
-     "end": 336.456
+     "start": 232.462,
+     "end": 232.629
     },
     {
      "w": "que",
-     "start": 336.456,
-     "end": 336.678
+     "start": 232.629,
+     "end": 232.795
     },
     {
      "w": "você",
-     "start": 336.678,
-     "end": 337.121
+     "start": 232.795,
+     "end": 233.129
     },
     {
      "w": "mandar",
-     "start": 337.121,
-     "end": 337.655
+     "start": 233.129,
+     "end": 233.533
     },
     {
      "w": "um",
-     "start": 337.655,
-     "end": 337.877
+     "start": 233.533,
+     "end": 233.699
     },
     {
      "w": "Pix,",
-     "start": 337.877,
-     "end": 338.099
+     "start": 233.699,
+     "end": 233.866
     },
     {
-     "w": "lembre.",
-     "start": 338.099,
-     "end": 339.222
+     "w": "lembra",
+     "start": 233.866,
+     "end": 234.29
+    },
+    {
+     "w": "disso.",
+     "start": 234.29,
+     "end": 234.623
     }
    ]
   },
   {
    "para": 24,
    "sent": 1,
-   "start": 339.222,
-   "end": 346.139,
+   "start": 234.623,
+   "end": 239.654,
    "text": "Em poucos segundos, a sua ordem consultou um catálogo de um bilhão de chaves.",
    "roteiro": "Em poucos segundos, a sua ordem consultou um catálogo de um bilhão de chaves.",
    "words": [
     {
      "w": "Em",
-     "start": 339.222,
-     "end": 340.084
+     "start": 234.623,
+     "end": 234.79
     },
     {
      "w": "poucos",
-     "start": 340.084,
-     "end": 340.528
+     "start": 234.79,
+     "end": 235.984
     },
     {
      "w": "segundos,",
-     "start": 340.528,
-     "end": 341.194
+     "start": 235.984,
+     "end": 236.484
     },
     {
      "w": "a",
-     "start": 341.194,
-     "end": 341.415
+     "start": 236.484,
+     "end": 236.651
     },
     {
      "w": "sua",
-     "start": 341.415,
-     "end": 341.637
+     "start": 236.651,
+     "end": 236.818
     },
     {
      "w": "ordem",
-     "start": 341.637,
-     "end": 342.081
+     "start": 236.818,
+     "end": 237.151
     },
     {
      "w": "consultou",
-     "start": 342.081,
-     "end": 342.746
+     "start": 237.151,
+     "end": 237.652
     },
     {
      "w": "um",
-     "start": 342.746,
-     "end": 342.968
+     "start": 237.652,
+     "end": 237.819
     },
     {
      "w": "catálogo",
-     "start": 342.968,
-     "end": 343.856
+     "start": 237.819,
+     "end": 238.486
     },
     {
      "w": "de",
-     "start": 343.856,
-     "end": 344.078
+     "start": 238.486,
+     "end": 238.653
     },
     {
      "w": "um",
-     "start": 344.078,
-     "end": 344.299
+     "start": 238.653,
+     "end": 238.82
     },
     {
      "w": "bilhão",
-     "start": 344.299,
-     "end": 344.743
+     "start": 238.82,
+     "end": 239.153
     },
     {
      "w": "de",
-     "start": 344.743,
-     "end": 344.965
+     "start": 239.153,
+     "end": 239.32
     },
     {
      "w": "chaves.",
-     "start": 344.965,
-     "end": 346.139
+     "start": 239.32,
+     "end": 239.654
     }
    ]
   },
   {
    "para": 24,
    "sent": 2,
-   "start": 346.139,
-   "end": 348.777,
+   "start": 239.654,
+   "end": 241.932,
    "text": "Viajou por uma rede fechada.",
    "roteiro": "Viajou por uma rede fechada.",
    "words": [
     {
      "w": "Viajou",
-     "start": 346.139,
-     "end": 346.822
+     "start": 239.654,
+     "end": 240.597
     },
     {
      "w": "por",
-     "start": 346.822,
-     "end": 347.044
+     "start": 240.597,
+     "end": 240.764
     },
     {
      "w": "uma",
-     "start": 347.044,
-     "end": 347.488
+     "start": 240.764,
+     "end": 241.098
     },
     {
      "w": "rede",
-     "start": 347.488,
-     "end": 347.931
+     "start": 241.098,
+     "end": 241.431
     },
     {
      "w": "fechada.",
-     "start": 347.931,
-     "end": 348.777
+     "start": 241.431,
+     "end": 241.932
     }
    ]
   },
   {
    "para": 24,
    "sent": 3,
-   "start": 349.321,
-   "end": 352.231,
+   "start": 241.932,
+   "end": 244.54,
    "text": "E trocou de conta dentro do Banco Central.",
    "roteiro": "E trocou de conta dentro do Banco Central.",
    "words": [
     {
      "w": "E",
-     "start": 349.321,
-     "end": 349.533
+     "start": 241.932,
+     "end": 242.098
     },
     {
      "w": "trocou",
-     "start": 349.533,
-     "end": 349.956
+     "start": 242.098,
+     "end": 242.872
     },
     {
      "w": "de",
-     "start": 349.956,
-     "end": 350.237
+     "start": 242.872,
+     "end": 243.039
     },
     {
      "w": "conta",
-     "start": 350.237,
-     "end": 350.66
+     "start": 243.039,
+     "end": 243.372
     },
     {
      "w": "dentro",
-     "start": 350.66,
-     "end": 351.083
+     "start": 243.372,
+     "end": 243.706
     },
     {
      "w": "do",
-     "start": 351.083,
-     "end": 351.295
+     "start": 243.706,
+     "end": 243.873
     },
     {
      "w": "Banco",
-     "start": 351.295,
-     "end": 351.718
+     "start": 243.873,
+     "end": 244.206
     },
     {
      "w": "Central.",
-     "start": 351.718,
-     "end": 352.231
+     "start": 244.206,
+     "end": 244.54
     }
    ]
   },
   {
    "para": 25,
    "sent": 0,
-   "start": 353.271,
-   "end": 357.301,
+   "start": 244.54,
+   "end": 248.092,
    "text": "Tudo isso antes de você guardar o celular no bolso.",
    "roteiro": "Tudo isso antes de você guardar o celular no bolso.",
    "words": [
     {
      "w": "Tudo",
-     "start": 353.271,
-     "end": 353.653
+     "start": 244.54,
+     "end": 245.424
     },
     {
      "w": "isso",
-     "start": 353.653,
-     "end": 354.035
+     "start": 245.424,
+     "end": 245.757
     },
     {
      "w": "antes",
-     "start": 354.035,
-     "end": 354.608
+     "start": 245.757,
+     "end": 246.091
     },
     {
      "w": "de",
-     "start": 354.608,
-     "end": 354.799
+     "start": 246.091,
+     "end": 246.258
     },
     {
      "w": "você",
-     "start": 354.799,
-     "end": 355.181
+     "start": 246.258,
+     "end": 246.591
     },
     {
      "w": "guardar",
-     "start": 355.181,
-     "end": 355.703
+     "start": 246.591,
+     "end": 246.925
     },
     {
      "w": "o",
-     "start": 355.703,
-     "end": 355.894
+     "start": 246.925,
+     "end": 247.092
     },
     {
      "w": "celular",
-     "start": 355.894,
-     "end": 356.588
+     "start": 247.092,
+     "end": 247.592
     },
     {
      "w": "no",
-     "start": 356.588,
-     "end": 356.779
+     "start": 247.592,
+     "end": 247.759
     },
     {
      "w": "bolso.",
-     "start": 356.779,
-     "end": 357.301
+     "start": 247.759,
+     "end": 248.092
     }
    ]
   }

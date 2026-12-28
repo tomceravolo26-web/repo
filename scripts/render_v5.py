@@ -137,7 +137,7 @@ def assemble(ep, spec_py, outbase, only=None, preview=False, skip_render=False):
     af += (f";[voz]asplit=2[v1][v2];[1]volume={mus_db}dB,atrim=0:{total:.3f}[m0];[m0][v2]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=700[md];"
            f"[v1][md]{''.join(labs)}amix=inputs={2+len(labs)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
     open(f"{work}/audio.txt", "w").write(af)
-    sh(["ffmpeg", "-y", "-v", "error"] + ain + ["-filter_complex_script", f"{work}/audio.txt", "-map", "[a]", "-t", f"{total:.3f}", "-c:a", "aac", "-b:a", "192k", f"{work}/audio.m4a"])
+    sh(["ffmpeg", "-y", "-v", "error"] + ain + ["-filter_complex_script", f"{work}/audio.txt", "-map", "[a]", "-t", f"{total:.3f}", "-ac", "2", "-c:a", "aac", "-b:a", "192k", f"{work}/audio.m4a"])
     # legendas: SRT + ASS elegante (Inter SemiBold grande, sombra suave, palavras-chave em dourado)
     spell = {"Méc Dónalds": "McDonald's", "Méc Dónald": "McDonald", "Rêi Cróc": "Ray Kroc", "Cróc": "Kroc", "Ríchard": "Richard", "Morís": "Maurice",
              "Dés Plêins": "Des Plaines", "Chicágo": "Chicago", "Réri Sónenbórn": "Harry Sonneborn", "róialtis": "royalties", "róialti": "royalty"}

@@ -168,7 +168,7 @@ scenes = [
    M("− R$ 50", 520, 810, 64, VERM, anims=popin(W(12, 0, "tira"))),
    L("ic_coin", 520, 640, 1e9, .45, anims={"slide": [W(12, 0, "coloca", -.2), W(12, 0, "recebe"), -880, 0], "fade": [W(12, 0, "tira"), W(12, 0, "tira", .2)]}),
    M("+ R$ 50", 1400, 810, 64, CIA, anims=popin(W(12, 0, "recebe"))),
-   T("2 LANÇAMENTOS", 960, 950, 76, AMB, anims=wipe(W(12, 1, "dois", -.1), .5)), Lb("nenhum dinheiro viaja", 960, 1030, 36, CINZA, anims=fin(W(12, 1, "viajando")))],
+   T("2 LANÇAMENTOS", 960, 950, 76, AMB, anims=wipe(W(12, 1, "dois", -.1), .5))],
   "camera": [[0, 760, 540, 1.04, 0], [W(12, 0, "coloca"), 1100, 540, 1.04, 0], [S(12, 1), 960, 600, 1.0, 0]], "post": POST,
   "sfx_at": [["drop", W(12, 0, "tira")], ["whoosh", W(12, 0, "coloca", -.2)], ["bell", W(12, 0, "recebe")], ["tick", W(12, 1, "dois")]], "why": "os livros-razão: menos de um lado, mais do outro"},
  {"id": "n-lbtr", "start": [13, 0], "trans": "cut", "bg": FUNDO, "layers": [BOARD,
