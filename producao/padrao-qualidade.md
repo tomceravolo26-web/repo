@@ -3,7 +3,8 @@
 Versão 3.1 · 19/12/2026
 
 ## Narração
-- Voz do Tom sempre que houver gravação; voz sintética (pf_dora) só como provisória ou quando ele não gravar. Nunca imitar ou recriar a voz dele.
+- Voz do Tom: gravada por ele ou gerada com `scripts/voz_natural.py` (autorizada em 19/12, versão escolhida em 28/12/2026). `pf_dora` e `voz_clone.py` aposentados.
+- Roteiro em tom de conversa e pausas variadas; ver "VOZ PADRÃO" na skill.
 - Tratamento leve (passa-alta, ruído, EQ, de-esser, compressão 2,5:1). Pausas de até 1,1 s ficam; as maiores viram 0,75 s. Respirações ficam.
 - Relatório `03_AUDIO/revisao-audio.md` com alertas de gravação e o que foi falado diferente do roteiro.
 

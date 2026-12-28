@@ -16,3 +16,7 @@ for a,b in [('t3_pt_br.safetensors','t3_mtl23ls_v2.safetensors'),('s3gen_v3.pt',
 for f in ['ve.pt','conds.pt','grapheme_mtl_merged_expanded_v1.json','Cangjie5_TC.json']:
     if not os.path.exists(f'{d}/{f}'): os.symlink(f'../chatterbox/{f}', f'{d}/{f}')
 PY
+# VOZ PADRÃO desde 28/12/2026: voz do Tom com Qwen3-TTS 1.7B (Apache 2.0), em ambiente separado (usa outra versão do transformers)
+[ -x .venv-voz/bin/python ] || python3 -m venv .venv-voz --system-site-packages
+.venv-voz/bin/pip install -q qwen-tts
+.venv-voz/bin/python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base', local_dir='assets/qwen3-tts-1.7b')"

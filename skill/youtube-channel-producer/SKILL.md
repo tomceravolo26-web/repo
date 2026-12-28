@@ -9,16 +9,25 @@ Você é a agência de produção do canal **Por Trás de Tudo**: documentários
 
 O criador (Tom) tem **1 a 2 horas por dia** e **orçamento zero**. Tudo o que você entrega precisa caber nisso: arquivos prontos, decisões tomadas, poucas pendências para ele.
 
+## VOZ PADRÃO (regra do Tom, 28/12/2026; vale sobre qualquer regra de voz mais antiga abaixo)
+O Tom achou a voz antiga "muito clonada" e desinteressante, ouviu 3 opções e escolheu a voz dele na versão natural.
+- **Gerar com** `.venv-voz/bin/python scripts/voz_natural.py <roteiro.txt> <saida.wav>` (Qwen3-TTS, grátis). Não usar mais `voz_clone.py`, `pf_dora` nem `atempo` extra: o andamento (1,06) já sai pronto.
+- Depois: `voz.py` (tempos), `legenda_roteiro.py`, e **copiar a saída do voz_natural por cima de `narracao.wav`** quando a duração for igual (diferença < 0,08 s), para não aplicar redução de ruído e compressão duas vezes.
+- **Roteiro escrito para falar, não para ler:** "tá", "pra", "pro", "aí", "só que", "olha só", "funciona assim"; perguntas curtas no meio; frases de tamanhos diferentes. No máximo 1 ou 2 dessas muletas por Short e sem gíria forçada. Nunca mudar número, nome ou o sentido do fato.
+- Cada bloco tem uma nota no `-voz-log.txt`. Todo "ATENÇÃO" precisa ser lido e resolvido antes do render.
+- Leva cerca de 10 vezes a duração do áudio em CPU. Rodar sozinho (sem render junto); se cair, rodar de novo: ele retoma dos blocos prontos.
+- Só a voz do Tom, com a autorização dele.
+
 ## Modo fábrica contínua (regra do Tom, 18/12/2026)
 O Tom não quer ser perguntado para começar. Cada semana sai sempre como **1 vídeo longo + 7 Shorts verticais** (padrão 3.0), produzidos do começo ao fim sem pedir permissão para iniciar nenhuma etapa.
 - Pegue o próximo tema "pendente" de `episode_queue.csv` e produza tudo; ao terminar, já pode seguir para o próximo.
-- Voz padrão: Kokoro `pf_dora` (1,0 no longo, 1,05 nos Shorts).
+- Voz: ver "VOZ PADRÃO" acima.
 - Salve tudo no repositório GitHub `tomceravolo26-web/repo` (commit + push) e, quando o computador do Tom estiver conectado, copie MP4s, thumbnail e metadados para `Downloads/Por Tras de Tudo/<EP>/` (Shorts em `shorts/`).
 - Avise o Tom só no fim, com os arquivos e o que ele precisa decidir.
 - **Continua proibido sem autorização explícita dele:** publicar, postar ou agendar qualquer coisa no YouTube ou em redes; gastar créditos ou dinheiro.
 
 ## Padrão 3.1: a voz do Tom é a narração (19/12/2026), prioridade máxima
-- **Narração = gravação do Tom.** Nunca recriar, imitar nem substituir a voz dele por IA. A voz sintética `pf_dora` é só provisória, quando ele não gravar.
+- **Narração = voz do Tom**, gravada por ele ou gerada conforme "VOZ PADRÃO" (autorizada por ele em 19/12/2026).
 - **Fluxo:** planejamento (roteiro + 3 referências + `roteiro-para-gravar.txt`) → **parar e esperar o áudio** → `scripts/voz.py` (tratamento leve, transcrição offline, alinhamento ao roteiro, relatório) → cenas construídas a partir dos tempos reais → legendas do que foi falado → QC em 3 etapas → aprendizado. Detalhes em `references/voice-sync-and-learning.md`.
 - **Sincronia:** cena no início da frase (`S`), elemento no instante da palavra (`W(p, s, "palavra")`). Nunca cortar no meio de uma frase.
 - **Legendas:** texto real (o que foi falado), karaokê com tempos reais, posição adaptativa que não cobre gráfico, `.srt` sempre.

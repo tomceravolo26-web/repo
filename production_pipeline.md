@@ -1,3 +1,5 @@
+> **Voz (28/12/2026):** use `scripts/voz_natural.py`, conforme "VOZ PADRÃO" em `skill/youtube-channel-producer/SKILL.md`. Isso substitui toda menção a Kokoro, pf_dora e voz_clone.py neste arquivo.
+
 # Pipeline de produção (um episódio por ciclo)
 
 ```
