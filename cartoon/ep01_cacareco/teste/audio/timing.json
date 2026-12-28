@@ -1,0 +1,42 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 10.636,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.64,
+   "text": "São Paulo, 1959."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.76,
+   "end": 5.135,
+   "text": "O apurador abre a urna, desdobra a cédula,"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 5.415,
+   "end": 6.163,
+   "text": "e trava."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 6.283,
+   "end": 8.569,
+   "text": "O candidato mais votado da cidade,"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "start": 8.849,
+   "end": 10.036,
+   "text": "é um rinoceronte."
+  }
+ ]
+}
