@@ -1,0 +1,16 @@
+{
+ "arquivo": "EP005-short03-19-empresas.mp4",
+ "resolucao": "1080x1920",
+ "fps": 30.0,
+ "duracao_s": 27.6,
+ "codec_video": "h264",
+ "audio": "aac",
+ "tamanho_MB": 7.9,
+ "trechos_pretos": [],
+ "trechos_congelados_3s": [],
+ "loudness_LUFS": -14.1,
+ "pico_real_dBTP": -4.4,
+ "silencios_2_5s": [],
+ "problemas": [],
+ "aprovado_tecnico": true
+}
