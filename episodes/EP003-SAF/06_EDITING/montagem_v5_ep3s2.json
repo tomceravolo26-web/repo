@@ -8,7 +8,7 @@
   "trans": "cut",
   "why": "gancho no 1º quadro",
   "_t0": 0.0,
-  "dur": 4.556
+  "dur": 2.432
  },
  {
   "id": "b-assoc",
@@ -18,8 +18,8 @@
   ],
   "trans": "cut",
   "why": "sem dono",
-  "_t0": 4.556,
-  "dur": 9.490000000000002
+  "_t0": 2.432,
+  "dur": 6.625
  },
  {
   "id": "c-presidente",
@@ -29,8 +29,8 @@
   ],
   "trans": "cut",
   "why": "quem manda",
-  "_t0": 14.046000000000001,
-  "dur": 7.293999999999999
+  "_t0": 9.057,
+  "dur": 6.099
  },
  {
   "id": "d-passa",
@@ -40,8 +40,8 @@
   ],
   "trans": "cut",
   "why": "a dívida passa",
-  "_t0": 21.34,
-  "dur": 9.777000000000001
+  "_t0": 15.156,
+  "dur": 6.978
  },
  {
   "id": "e-bilionarias",
@@ -51,7 +51,7 @@
   ],
   "trans": "cut",
   "why": "consequência e convite",
-  "_t0": 31.117,
-  "dur": 11.202957999999999
+  "_t0": 22.134,
+  "dur": 8.485707999999999
  }
 ]

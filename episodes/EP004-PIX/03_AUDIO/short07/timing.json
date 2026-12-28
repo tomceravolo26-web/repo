@@ -1,500 +1,525 @@
 {
  "voice": "voz do Tom (gravação original)",
  "speed": 1.0,
- "total": 39.786,
+ "total": 28.089,
  "sentences": [
   {
    "para": 0,
    "sent": 0,
    "start": 0.0,
-   "end": 1.395,
+   "end": 0.879,
    "text": "Celular novo?",
    "roteiro": "Celular novo?",
    "words": [
     {
      "w": "Celular",
      "start": 0.0,
-     "end": 0.837
+     "end": 0.527
     },
     {
      "w": "novo?",
-     "start": 0.837,
-     "end": 1.395
+     "start": 0.527,
+     "end": 0.879
     }
    ]
   },
   {
    "para": 0,
    "sent": 1,
-   "start": 1.395,
-   "end": 5.853,
+   "start": 0.879,
+   "end": 3.579,
    "text": "O seu Pix pode ter limite de duzentos reais.",
    "roteiro": "O seu Pix pode ter limite de duzentos reais.",
    "words": [
     {
      "w": "O",
-     "start": 1.395,
-     "end": 2.704
+     "start": 0.879,
+     "end": 1.455
     },
     {
      "w": "seu",
-     "start": 2.704,
-     "end": 2.983
+     "start": 1.455,
+     "end": 1.631
     },
     {
      "w": "Pix",
-     "start": 2.983,
-     "end": 3.262
+     "start": 1.631,
+     "end": 1.897
     },
     {
      "w": "pode",
-     "start": 3.262,
-     "end": 3.82
+     "start": 1.897,
+     "end": 2.348
     },
     {
      "w": "ter",
-     "start": 3.82,
-     "end": 4.099
+     "start": 2.348,
+     "end": 2.524
     },
     {
      "w": "limite",
-     "start": 4.099,
-     "end": 4.936
+     "start": 2.524,
+     "end": 3.052
     },
     {
      "w": "de",
-     "start": 4.936,
-     "end": 5.215
+     "start": 3.052,
+     "end": 3.227
     },
     {
      "w": "duzentos",
-     "start": 5.215,
-     "end": 5.694
+     "start": 3.227,
+     "end": 3.491
     },
     {
      "w": "reais.",
-     "start": 5.694,
-     "end": 5.853
+     "start": 3.491,
+     "end": 3.579
     }
    ]
   },
   {
    "para": 1,
    "sent": 0,
-   "start": 6.386,
-   "end": 17.165,
-   "text": "Desde novembro de dois mil e vinte e quatro, Pix feito de um aparelho não cadastrado tem limite de duzentos reais por transação e mil reais por dia.",
-   "roteiro": "Desde novembro de dois mil e vinte e quatro, Pix feito de um aparelho não cadastrado tem limite de duzentos reais por transação e mil reais por dia.",
+   "start": 3.579,
+   "end": 11.326,
+   "text": "É que, desde novembro de dois mil e vinte e quatro, Pix feito de um aparelho não cadastrado tem limite de duzentos reais por transação e mil reais por dia.",
+   "roteiro": "É que, desde novembro de dois mil e vinte e quatro, Pix feito de um aparelho não cadastrado tem limite de duzentos reais por transação e mil reais por dia.",
    "words": [
     {
-     "w": "Desde",
-     "start": 6.386,
-     "end": 6.895
+     "w": "É",
+     "start": 3.579,
+     "end": 3.755
+    },
+    {
+     "w": "que,",
+     "start": 3.755,
+     "end": 3.931
+    },
+    {
+     "w": "desde",
+     "start": 3.931,
+     "end": 4.672
     },
     {
      "w": "novembro",
-     "start": 6.895,
-     "end": 7.659
+     "start": 4.672,
+     "end": 5.27
     },
     {
      "w": "de",
-     "start": 7.659,
-     "end": 7.913
+     "start": 5.27,
+     "end": 5.446
     },
     {
      "w": "dois",
-     "start": 7.913,
-     "end": 7.973
+     "start": 5.446,
+     "end": 5.506
     },
     {
      "w": "mil",
-     "start": 7.973,
-     "end": 8.033
+     "start": 5.506,
+     "end": 5.566
     },
     {
      "w": "e",
-     "start": 8.033,
-     "end": 8.093
+     "start": 5.566,
+     "end": 5.626
     },
     {
      "w": "vinte",
-     "start": 8.093,
-     "end": 8.213
+     "start": 5.626,
+     "end": 5.746
     },
     {
      "w": "e",
-     "start": 8.213,
-     "end": 8.273
+     "start": 5.746,
+     "end": 5.806
     },
     {
      "w": "quatro,",
-     "start": 8.273,
-     "end": 8.393
+     "start": 5.806,
+     "end": 5.926
     },
     {
      "w": "Pix",
-     "start": 8.168,
-     "end": 8.422
+     "start": 5.621,
+     "end": 5.797
     },
     {
      "w": "feito",
-     "start": 8.422,
-     "end": 9.011
+     "start": 5.797,
+     "end": 6.149
     },
     {
      "w": "de",
-     "start": 9.011,
-     "end": 9.266
+     "start": 6.149,
+     "end": 6.325
     },
     {
      "w": "um",
-     "start": 9.266,
-     "end": 10.001
+     "start": 6.325,
+     "end": 6.501
     },
     {
      "w": "aparelho",
-     "start": 10.001,
-     "end": 11.089
+     "start": 6.501,
+     "end": 7.494
     },
     {
      "w": "não",
-     "start": 11.089,
-     "end": 11.343
+     "start": 7.494,
+     "end": 7.67
     },
     {
      "w": "cadastrado",
-     "start": 11.343,
-     "end": 12.462
+     "start": 7.67,
+     "end": 8.373
     },
     {
      "w": "tem",
-     "start": 12.462,
-     "end": 12.716
+     "start": 8.373,
+     "end": 8.549
     },
     {
      "w": "limite",
-     "start": 12.716,
-     "end": 13.48
+     "start": 8.549,
+     "end": 9.076
     },
     {
      "w": "de",
-     "start": 13.48,
-     "end": 13.735
+     "start": 9.076,
+     "end": 9.252
     },
     {
      "w": "duzentos",
-     "start": 13.735,
-     "end": 14.117
+     "start": 9.252,
+     "end": 9.516
     },
     {
      "w": "reais",
-     "start": 14.117,
-     "end": 14.244
+     "start": 9.516,
+     "end": 9.604
     },
     {
      "w": "por",
-     "start": 14.244,
-     "end": 14.568
+     "start": 9.604,
+     "end": 9.78
     },
     {
      "w": "transação",
-     "start": 14.568,
-     "end": 15.332
+     "start": 9.78,
+     "end": 10.307
     },
     {
      "w": "e",
-     "start": 15.332,
-     "end": 15.887
+     "start": 10.307,
+     "end": 10.483
     },
     {
      "w": "mil",
-     "start": 15.887,
-     "end": 16.191
+     "start": 10.483,
+     "end": 10.659
     },
     {
      "w": "reais",
-     "start": 16.191,
-     "end": 16.496
+     "start": 10.659,
+     "end": 10.835
     },
     {
      "w": "por",
-     "start": 16.496,
-     "end": 16.75
+     "start": 10.835,
+     "end": 11.15
     },
     {
      "w": "dia.",
-     "start": 16.75,
-     "end": 17.165
+     "start": 11.15,
+     "end": 11.326
     }
    ]
   },
   {
    "para": 2,
    "sent": 0,
-   "start": 17.85,
-   "end": 19.659,
+   "start": 11.326,
+   "end": 13.303,
    "text": "O motivo é o golpe.",
    "roteiro": "O motivo é o golpe.",
    "words": [
     {
      "w": "O",
-     "start": 17.85,
-     "end": 18.062
+     "start": 11.326,
+     "end": 11.502
     },
     {
      "w": "motivo",
-     "start": 18.062,
-     "end": 18.809
+     "start": 11.502,
+     "end": 12.03
     },
     {
      "w": "é",
-     "start": 18.809,
-     "end": 19.022
+     "start": 12.03,
+     "end": 12.205
     },
     {
      "w": "o",
-     "start": 19.022,
-     "end": 19.234
+     "start": 12.205,
+     "end": 12.451
     },
     {
      "w": "golpe.",
-     "start": 19.234,
-     "end": 19.659
+     "start": 12.451,
+     "end": 13.303
     }
    ]
   },
   {
    "para": 2,
    "sent": 1,
-   "start": 19.659,
-   "end": 25.99,
+   "start": 13.303,
+   "end": 18.408,
    "text": "A mesma velocidade que faz o Pix chegar em segundos também atrai golpista.",
    "roteiro": "A mesma velocidade que faz o Pix chegar em segundos também atrai golpista.",
    "words": [
     {
      "w": "A",
-     "start": 19.659,
-     "end": 19.872
+     "start": 13.303,
+     "end": 13.479
     },
     {
      "w": "mesma",
-     "start": 19.872,
-     "end": 21.246
+     "start": 13.479,
+     "end": 13.83
     },
     {
      "w": "velocidade",
-     "start": 21.246,
-     "end": 22.309
+     "start": 13.83,
+     "end": 15.349
     },
     {
      "w": "que",
-     "start": 22.309,
-     "end": 22.521
+     "start": 15.349,
+     "end": 15.525
     },
     {
      "w": "faz",
-     "start": 22.521,
-     "end": 22.733
+     "start": 15.525,
+     "end": 15.701
     },
     {
      "w": "o",
-     "start": 22.733,
-     "end": 22.946
+     "start": 15.701,
+     "end": 15.877
     },
     {
      "w": "Pix",
-     "start": 22.946,
-     "end": 23.158
+     "start": 15.877,
+     "end": 16.053
     },
     {
      "w": "chegar",
-     "start": 23.158,
-     "end": 23.653
+     "start": 16.053,
+     "end": 16.474
     },
     {
      "w": "em",
-     "start": 23.653,
-     "end": 23.866
+     "start": 16.474,
+     "end": 16.65
     },
     {
      "w": "segundos",
-     "start": 23.866,
-     "end": 24.503
+     "start": 16.65,
+     "end": 17.178
     },
     {
      "w": "também",
-     "start": 24.503,
-     "end": 24.928
+     "start": 17.178,
+     "end": 17.529
     },
     {
      "w": "atrai",
-     "start": 24.928,
-     "end": 25.353
+     "start": 17.529,
+     "end": 17.881
     },
     {
      "w": "golpista.",
-     "start": 25.353,
-     "end": 25.99
+     "start": 17.881,
+     "end": 18.408
     }
    ]
   },
   {
    "para": 3,
    "sent": 0,
-   "start": 26.91,
-   "end": 34.17,
-   "text": "Por isso existe a devolução especial, o mecanismo para tentar recuperar o dinheiro em caso de golpe.",
-   "roteiro": "Por isso existe a devolução especial, o mecanismo para tentar recuperar o dinheiro em caso de golpe.",
+   "start": 18.796,
+   "end": 24.475,
+   "text": "Por isso existe a devolução especial, um mecanismo pra tentar recuperar o dinheiro em caso de golpe.",
+   "roteiro": "Por isso existe a devolução especial, um mecanismo pra tentar recuperar o dinheiro em caso de golpe.",
    "words": [
     {
      "w": "Por",
-     "start": 26.91,
-     "end": 27.087
+     "start": 18.796,
+     "end": 18.937
     },
     {
      "w": "isso",
-     "start": 27.087,
-     "end": 27.83
+     "start": 18.937,
+     "end": 19.219
     },
     {
      "w": "existe",
-     "start": 27.83,
-     "end": 28.361
+     "start": 19.219,
+     "end": 19.641
     },
     {
      "w": "a",
-     "start": 28.361,
-     "end": 28.537
+     "start": 19.641,
+     "end": 19.782
     },
     {
      "w": "devolução",
-     "start": 28.537,
-     "end": 29.245
+     "start": 19.782,
+     "end": 20.345
     },
     {
      "w": "especial,",
-     "start": 29.245,
-     "end": 29.865
+     "start": 20.345,
+     "end": 20.767
     },
     {
-     "w": "o",
-     "start": 29.865,
-     "end": 30.042
+     "w": "um",
+     "start": 20.767,
+     "end": 21.378
     },
     {
      "w": "mecanismo",
-     "start": 30.042,
-     "end": 30.879
+     "start": 21.378,
+     "end": 21.941
     },
     {
-     "w": "para",
-     "start": 30.879,
-     "end": 31.232
+     "w": "pra",
+     "start": 21.941,
+     "end": 22.222
     },
     {
      "w": "tentar",
-     "start": 31.232,
-     "end": 31.586
+     "start": 22.222,
+     "end": 22.504
     },
     {
      "w": "recuperar",
-     "start": 31.586,
-     "end": 32.293
+     "start": 22.504,
+     "end": 23.067
     },
     {
      "w": "o",
-     "start": 32.293,
-     "end": 32.469
+     "start": 23.067,
+     "end": 23.208
     },
     {
      "w": "dinheiro",
-     "start": 32.469,
-     "end": 33.0
+     "start": 23.208,
+     "end": 23.63
     },
     {
      "w": "em",
-     "start": 33.0,
-     "end": 33.176
+     "start": 23.63,
+     "end": 23.771
     },
     {
      "w": "caso",
-     "start": 33.176,
-     "end": 33.53
+     "start": 23.771,
+     "end": 24.052
     },
     {
      "w": "de",
-     "start": 33.53,
-     "end": 33.707
+     "start": 24.052,
+     "end": 24.193
     },
     {
      "w": "golpe.",
-     "start": 33.707,
-     "end": 34.17
+     "start": 24.193,
+     "end": 24.475
     }
    ]
   },
   {
    "para": 4,
    "sent": 0,
-   "start": 34.889,
-   "end": 38.829,
-   "text": "Como um Pix funciona por dentro está no vídeo do canal.",
-   "roteiro": "Como um Pix funciona por dentro está no vídeo do canal.",
+   "start": 24.475,
+   "end": 26.593,
+   "text": "E como um Pix funciona por dentro?",
+   "roteiro": "E como um Pix funciona por dentro?",
    "words": [
     {
-     "w": "Como",
-     "start": 34.889,
-     "end": 35.297
+     "w": "E",
+     "start": 24.475,
+     "end": 24.616
+    },
+    {
+     "w": "como",
+     "start": 24.616,
+     "end": 25.467
     },
     {
      "w": "um",
-     "start": 35.297,
-     "end": 35.591
+     "start": 25.467,
+     "end": 25.608
     },
     {
      "w": "Pix",
-     "start": 35.591,
-     "end": 35.795
+     "start": 25.608,
+     "end": 25.749
     },
     {
      "w": "funciona",
-     "start": 35.795,
-     "end": 36.407
+     "start": 25.749,
+     "end": 26.171
     },
     {
      "w": "por",
-     "start": 36.407,
-     "end": 36.691
+     "start": 26.171,
+     "end": 26.312
     },
     {
-     "w": "dentro",
-     "start": 36.691,
-     "end": 37.098
-    },
+     "w": "dentro?",
+     "start": 26.312,
+     "end": 26.593
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 26.593,
+   "end": 28.089,
+   "text": "Tá no vídeo do canal.",
+   "roteiro": "Tá no vídeo do canal.",
+   "words": [
     {
-     "w": "está",
-     "start": 37.098,
-     "end": 37.606
+     "w": "Tá",
+     "start": 26.593,
+     "end": 27.245
     },
     {
      "w": "no",
-     "start": 37.606,
-     "end": 37.81
+     "start": 27.245,
+     "end": 27.386
     },
     {
      "w": "vídeo",
-     "start": 37.81,
-     "end": 38.218
+     "start": 27.386,
+     "end": 27.667
     },
     {
      "w": "do",
-     "start": 38.218,
-     "end": 38.422
+     "start": 27.667,
+     "end": 27.808
     },
     {
      "w": "canal.",
-     "start": 38.422,
-     "end": 38.829
+     "start": 27.808,
+     "end": 28.089
     }
    ]
   }

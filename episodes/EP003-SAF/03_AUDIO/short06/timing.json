@@ -1,0 +1,594 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 37.005,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 2.249,
+   "text": "E quando uma SAF dá errado?",
+   "roteiro": "E quando uma SAF dá errado?",
+   "words": [
+    {
+     "w": "E",
+     "start": 0.0,
+     "end": 0.189
+    },
+    {
+     "w": "quando",
+     "start": 0.189,
+     "end": 0.737
+    },
+    {
+     "w": "uma",
+     "start": 0.737,
+     "end": 1.115
+    },
+    {
+     "w": "SAF",
+     "start": 1.115,
+     "end": 1.493
+    },
+    {
+     "w": "dá",
+     "start": 1.493,
+     "end": 1.682
+    },
+    {
+     "w": "errado?",
+     "start": 1.682,
+     "end": 2.249
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 2.911,
+   "end": 13.258,
+   "text": "Em dois mil e vinte e dois, uma empresa americana, a 777 Partners, fechou a compra de setenta por cento do Vasco, por setecentos milhões de reais.",
+   "roteiro": "Em dois mil e vinte e dois, uma empresa americana, a 777 Partners, fechou a compra de setenta por cento do Vasco, por setecentos milhões de reais.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 2.911,
+     "end": 3.183
+    },
+    {
+     "w": "dois",
+     "start": 3.183,
+     "end": 3.252
+    },
+    {
+     "w": "mil",
+     "start": 3.252,
+     "end": 3.32
+    },
+    {
+     "w": "e",
+     "start": 3.32,
+     "end": 3.389
+    },
+    {
+     "w": "vinte",
+     "start": 3.389,
+     "end": 3.526
+    },
+    {
+     "w": "e",
+     "start": 3.526,
+     "end": 3.594
+    },
+    {
+     "w": "dois,",
+     "start": 3.594,
+     "end": 3.663
+    },
+    {
+     "w": "uma",
+     "start": 3.455,
+     "end": 3.998
+    },
+    {
+     "w": "empresa",
+     "start": 3.998,
+     "end": 5.003
+    },
+    {
+     "w": "americana,",
+     "start": 5.003,
+     "end": 6.712
+    },
+    {
+     "w": "a",
+     "start": 6.712,
+     "end": 7.054
+    },
+    {
+     "w": "777",
+     "start": 7.054,
+     "end": 7.326
+    },
+    {
+     "w": "Partners,",
+     "start": 7.326,
+     "end": 8.019
+    },
+    {
+     "w": "fechou",
+     "start": 8.019,
+     "end": 9.023
+    },
+    {
+     "w": "a",
+     "start": 9.023,
+     "end": 9.295
+    },
+    {
+     "w": "compra",
+     "start": 9.295,
+     "end": 9.938
+    },
+    {
+     "w": "de",
+     "start": 9.938,
+     "end": 10.21
+    },
+    {
+     "w": "setenta",
+     "start": 10.21,
+     "end": 10.346
+    },
+    {
+     "w": "por",
+     "start": 10.346,
+     "end": 10.391
+    },
+    {
+     "w": "cento",
+     "start": 10.391,
+     "end": 10.482
+    },
+    {
+     "w": "do",
+     "start": 10.482,
+     "end": 10.754
+    },
+    {
+     "w": "Vasco,",
+     "start": 10.754,
+     "end": 11.627
+    },
+    {
+     "w": "por",
+     "start": 11.627,
+     "end": 11.899
+    },
+    {
+     "w": "setecentos",
+     "start": 11.899,
+     "end": 12.171
+    },
+    {
+     "w": "milhões",
+     "start": 12.171,
+     "end": 12.714
+    },
+    {
+     "w": "de",
+     "start": 12.714,
+     "end": 12.986
+    },
+    {
+     "w": "reais.",
+     "start": 12.986,
+     "end": 13.258
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 13.683,
+   "end": 18.542,
+   "text": "Só que o dinheiro não vinha de uma vez: seria pago em parcelas, ao longo de três anos.",
+   "roteiro": "Só que o dinheiro não vinha de uma vez: seria pago em parcelas, ao longo de três anos.",
+   "words": [
+    {
+     "w": "Só",
+     "start": 13.683,
+     "end": 13.839
+    },
+    {
+     "w": "que",
+     "start": 13.839,
+     "end": 13.995
+    },
+    {
+     "w": "o",
+     "start": 13.995,
+     "end": 14.151
+    },
+    {
+     "w": "dinheiro",
+     "start": 14.151,
+     "end": 14.619
+    },
+    {
+     "w": "não",
+     "start": 14.619,
+     "end": 14.775
+    },
+    {
+     "w": "vinha",
+     "start": 14.775,
+     "end": 15.087
+    },
+    {
+     "w": "de",
+     "start": 15.087,
+     "end": 15.243
+    },
+    {
+     "w": "uma",
+     "start": 15.243,
+     "end": 15.555
+    },
+    {
+     "w": "vez:",
+     "start": 15.555,
+     "end": 15.991
+    },
+    {
+     "w": "seria",
+     "start": 15.991,
+     "end": 16.413
+    },
+    {
+     "w": "pago",
+     "start": 16.413,
+     "end": 16.726
+    },
+    {
+     "w": "em",
+     "start": 16.726,
+     "end": 16.882
+    },
+    {
+     "w": "parcelas,",
+     "start": 16.882,
+     "end": 17.45
+    },
+    {
+     "w": "ao",
+     "start": 17.45,
+     "end": 17.606
+    },
+    {
+     "w": "longo",
+     "start": 17.606,
+     "end": 17.918
+    },
+    {
+     "w": "de",
+     "start": 17.918,
+     "end": 18.074
+    },
+    {
+     "w": "três",
+     "start": 18.074,
+     "end": 18.23
+    },
+    {
+     "w": "anos.",
+     "start": 18.23,
+     "end": 18.542
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 18.91,
+   "end": 23.205,
+   "text": "Em maio de dois mil e vinte e quatro, o clube acusou a empresa de gestão temerária.",
+   "roteiro": "Em maio de dois mil e vinte e quatro, o clube acusou a empresa de gestão temerária.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 18.91,
+     "end": 19.095
+    },
+    {
+     "w": "maio",
+     "start": 19.095,
+     "end": 19.371
+    },
+    {
+     "w": "de",
+     "start": 19.371,
+     "end": 19.556
+    },
+    {
+     "w": "dois",
+     "start": 19.556,
+     "end": 19.616
+    },
+    {
+     "w": "mil",
+     "start": 19.616,
+     "end": 19.676
+    },
+    {
+     "w": "e",
+     "start": 19.676,
+     "end": 19.736
+    },
+    {
+     "w": "vinte",
+     "start": 19.736,
+     "end": 19.856
+    },
+    {
+     "w": "e",
+     "start": 19.856,
+     "end": 19.916
+    },
+    {
+     "w": "quatro,",
+     "start": 19.916,
+     "end": 20.036
+    },
+    {
+     "w": "o",
+     "start": 19.742,
+     "end": 19.927
+    },
+    {
+     "w": "clube",
+     "start": 19.927,
+     "end": 20.298
+    },
+    {
+     "w": "acusou",
+     "start": 20.298,
+     "end": 20.855
+    },
+    {
+     "w": "a",
+     "start": 20.855,
+     "end": 21.04
+    },
+    {
+     "w": "empresa",
+     "start": 21.04,
+     "end": 21.907
+    },
+    {
+     "w": "de",
+     "start": 21.907,
+     "end": 22.092
+    },
+    {
+     "w": "gestão",
+     "start": 22.092,
+     "end": 22.463
+    },
+    {
+     "w": "temerária.",
+     "start": 22.463,
+     "end": 23.205
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 23.205,
+   "end": 28.823,
+   "text": "E a Justiça devolveu o controle da SAF ao Vasco, numa decisão liminar.",
+   "roteiro": "E a Justiça devolveu o controle da SAF ao Vasco, numa decisão liminar.",
+   "words": [
+    {
+     "w": "E",
+     "start": 23.205,
+     "end": 23.391
+    },
+    {
+     "w": "a",
+     "start": 23.391,
+     "end": 23.576
+    },
+    {
+     "w": "Justiça",
+     "start": 23.576,
+     "end": 24.693
+    },
+    {
+     "w": "devolveu",
+     "start": 24.693,
+     "end": 25.379
+    },
+    {
+     "w": "o",
+     "start": 25.379,
+     "end": 25.565
+    },
+    {
+     "w": "controle",
+     "start": 25.565,
+     "end": 26.121
+    },
+    {
+     "w": "da",
+     "start": 26.121,
+     "end": 26.307
+    },
+    {
+     "w": "SAF",
+     "start": 26.307,
+     "end": 26.492
+    },
+    {
+     "w": "ao",
+     "start": 26.492,
+     "end": 26.678
+    },
+    {
+     "w": "Vasco,",
+     "start": 26.678,
+     "end": 27.049
+    },
+    {
+     "w": "numa",
+     "start": 27.049,
+     "end": 27.42
+    },
+    {
+     "w": "decisão",
+     "start": 27.42,
+     "end": 28.166
+    },
+    {
+     "w": "liminar.",
+     "start": 28.166,
+     "end": 28.823
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.823,
+   "end": 32.861,
+   "text": "Ou seja: comprar um clube não apaga a dívida.",
+   "roteiro": "Ou seja: comprar um clube não apaga a dívida.",
+   "words": [
+    {
+     "w": "Ou",
+     "start": 28.823,
+     "end": 29.008
+    },
+    {
+     "w": "seja:",
+     "start": 29.008,
+     "end": 29.379
+    },
+    {
+     "w": "comprar",
+     "start": 29.379,
+     "end": 30.38
+    },
+    {
+     "w": "um",
+     "start": 30.38,
+     "end": 30.566
+    },
+    {
+     "w": "clube",
+     "start": 30.566,
+     "end": 31.377
+    },
+    {
+     "w": "não",
+     "start": 31.377,
+     "end": 31.562
+    },
+    {
+     "w": "apaga",
+     "start": 31.562,
+     "end": 32.119
+    },
+    {
+     "w": "a",
+     "start": 32.119,
+     "end": 32.304
+    },
+    {
+     "w": "dívida.",
+     "start": 32.304,
+     "end": 32.861
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 32.861,
+   "end": 34.685,
+   "text": "Ela só muda de dono.",
+   "roteiro": "Ela só muda de dono.",
+   "words": [
+    {
+     "w": "Ela",
+     "start": 32.861,
+     "end": 33.232
+    },
+    {
+     "w": "só",
+     "start": 33.232,
+     "end": 33.757
+    },
+    {
+     "w": "muda",
+     "start": 33.757,
+     "end": 34.128
+    },
+    {
+     "w": "de",
+     "start": 34.128,
+     "end": 34.314
+    },
+    {
+     "w": "dono.",
+     "start": 34.314,
+     "end": 34.685
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 34.685,
+   "end": 37.005,
+   "text": "O vídeo completo tá no canal.",
+   "roteiro": "O vídeo completo tá no canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 34.685,
+     "end": 34.87
+    },
+    {
+     "w": "vídeo",
+     "start": 34.87,
+     "end": 35.521
+    },
+    {
+     "w": "completo",
+     "start": 35.521,
+     "end": 36.078
+    },
+    {
+     "w": "tá",
+     "start": 36.078,
+     "end": 36.449
+    },
+    {
+     "w": "no",
+     "start": 36.449,
+     "end": 36.634
+    },
+    {
+     "w": "canal.",
+     "start": 36.634,
+     "end": 37.005
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

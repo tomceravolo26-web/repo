@@ -1,515 +1,530 @@
 {
  "voice": "voz do Tom (gravação original)",
  "speed": 1.0,
- "total": 40.712,
+ "total": 31.129,
  "sentences": [
   {
    "para": 0,
    "sent": 0,
    "start": 0.0,
-   "end": 3.293,
+   "end": 2.372,
    "text": "Todo Pix tem um prazo: quarenta segundos.",
    "roteiro": "Todo Pix tem um prazo: quarenta segundos.",
    "words": [
     {
      "w": "Todo",
      "start": 0.0,
-     "end": 0.537
+     "end": 0.355
     },
     {
      "w": "Pix",
-     "start": 0.537,
-     "end": 0.805
+     "start": 0.533,
+     "end": 0.711
     },
     {
      "w": "tem",
-     "start": 0.805,
-     "end": 1.074
+     "start": 0.711,
+     "end": 0.888
     },
     {
      "w": "um",
-     "start": 1.074,
-     "end": 1.342
+     "start": 0.888,
+     "end": 1.066
     },
     {
      "w": "prazo:",
-     "start": 1.342,
-     "end": 2.119
+     "start": 1.066,
+     "end": 1.661
     },
     {
      "w": "quarenta",
-     "start": 2.119,
-     "end": 2.388
+     "start": 1.661,
+     "end": 1.839
     },
     {
      "w": "segundos.",
-     "start": 2.388,
-     "end": 3.293
+     "start": 1.839,
+     "end": 2.372
     }
    ]
   },
   {
    "para": 0,
    "sent": 1,
-   "start": 3.797,
-   "end": 8.203,
+   "start": 2.372,
+   "end": 6.16,
    "text": "Se não for liquidado nesse tempo, ele é rejeitado.",
    "roteiro": "Se não for liquidado nesse tempo, ele é rejeitado.",
    "words": [
     {
      "w": "Se",
-     "start": 3.797,
-     "end": 4.011
+     "start": 2.372,
+     "end": 2.55
     },
     {
      "w": "não",
-     "start": 4.011,
-     "end": 4.224
+     "start": 2.55,
+     "end": 2.727
     },
     {
      "w": "for",
-     "start": 4.224,
-     "end": 4.438
+     "start": 2.727,
+     "end": 3.495
     },
     {
      "w": "liquidado",
-     "start": 4.438,
-     "end": 5.293
+     "start": 3.495,
+     "end": 4.206
     },
     {
      "w": "nesse",
-     "start": 5.293,
-     "end": 5.72
+     "start": 4.206,
+     "end": 4.561
     },
     {
      "w": "tempo,",
-     "start": 5.72,
-     "end": 6.147
+     "start": 4.561,
+     "end": 4.916
     },
     {
      "w": "ele",
-     "start": 6.147,
-     "end": 6.815
+     "start": 4.916,
+     "end": 5.272
     },
     {
      "w": "é",
-     "start": 6.815,
-     "end": 7.029
+     "start": 5.272,
+     "end": 5.449
     },
     {
      "w": "rejeitado.",
-     "start": 7.029,
-     "end": 8.203
+     "start": 5.449,
+     "end": 6.16
     }
    ]
   },
   {
    "para": 1,
    "sent": 0,
-   "start": 8.72,
-   "end": 10.85,
-   "text": "Mas a meta é muito mais curta.",
-   "roteiro": "Mas a meta é muito mais curta.",
+   "start": 6.642,
+   "end": 9.269,
+   "text": "Mas a meta é bem mais curta.",
+   "roteiro": "Mas a meta é bem mais curta.",
    "words": [
     {
      "w": "Mas",
-     "start": 8.72,
-     "end": 8.915
+     "start": 6.642,
+     "end": 6.835
     },
     {
      "w": "a",
-     "start": 8.915,
-     "end": 9.11
+     "start": 6.835,
+     "end": 7.028
     },
     {
      "w": "meta",
-     "start": 9.11,
-     "end": 9.5
+     "start": 7.028,
+     "end": 7.494
     },
     {
      "w": "é",
-     "start": 9.5,
-     "end": 9.695
+     "start": 7.494,
+     "end": 7.687
     },
     {
-     "w": "muito",
-     "start": 9.695,
-     "end": 10.085
+     "w": "bem",
+     "start": 7.687,
+     "end": 7.88
     },
     {
      "w": "mais",
-     "start": 10.085,
-     "end": 10.35
+     "start": 7.88,
+     "end": 8.143
     },
     {
      "w": "curta.",
-     "start": 10.35,
-     "end": 10.85
+     "start": 8.143,
+     "end": 9.269
     }
    ]
   },
   {
    "para": 1,
    "sent": 1,
-   "start": 11.591,
-   "end": 19.461,
+   "start": 9.269,
+   "end": 15.671,
    "text": "O Banco Central quer que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.",
    "roteiro": "O Banco Central quer que metade dos Pix termine em até seis segundos, do confirmar ao comprovante.",
    "words": [
     {
      "w": "O",
-     "start": 11.591,
-     "end": 11.81
+     "start": 9.269,
+     "end": 9.462
     },
     {
      "w": "Banco",
-     "start": 11.81,
-     "end": 12.247
+     "start": 9.462,
+     "end": 9.849
     },
     {
      "w": "Central",
-     "start": 12.247,
-     "end": 12.683
+     "start": 9.849,
+     "end": 10.235
     },
     {
      "w": "quer",
-     "start": 12.683,
-     "end": 12.902
+     "start": 10.235,
+     "end": 10.428
     },
     {
      "w": "que",
-     "start": 12.902,
-     "end": 13.12
+     "start": 10.428,
+     "end": 10.621
     },
     {
      "w": "metade",
-     "start": 13.12,
-     "end": 13.865
+     "start": 10.621,
+     "end": 11.29
     },
     {
      "w": "dos",
-     "start": 13.865,
-     "end": 14.204
+     "start": 11.29,
+     "end": 11.483
     },
     {
      "w": "Pix",
-     "start": 14.204,
-     "end": 14.502
+     "start": 11.483,
+     "end": 11.637
     },
     {
      "w": "termine",
-     "start": 14.502,
-     "end": 15.157
+     "start": 11.637,
+     "end": 12.101
     },
     {
      "w": "em",
-     "start": 15.157,
-     "end": 15.445
+     "start": 12.101,
+     "end": 12.255
     },
     {
      "w": "até",
-     "start": 15.445,
-     "end": 15.882
+     "start": 12.255,
+     "end": 12.641
     },
     {
      "w": "seis",
-     "start": 15.882,
-     "end": 16.101
+     "start": 12.641,
+     "end": 12.834
     },
     {
      "w": "segundos,",
-     "start": 16.101,
-     "end": 16.756
+     "start": 12.834,
+     "end": 13.414
     },
     {
      "w": "do",
-     "start": 16.756,
-     "end": 16.974
+     "start": 13.414,
+     "end": 13.607
     },
     {
      "w": "confirmar",
-     "start": 16.974,
-     "end": 17.629
+     "start": 13.607,
+     "end": 14.186
     },
     {
      "w": "ao",
-     "start": 17.629,
-     "end": 17.848
+     "start": 14.186,
+     "end": 14.899
     },
     {
      "w": "comprovante.",
-     "start": 17.848,
-     "end": 19.461
+     "start": 14.899,
+     "end": 15.671
     }
    ]
   },
   {
    "para": 2,
    "sent": 0,
-   "start": 20.111,
-   "end": 24.382,
+   "start": 15.671,
+   "end": 17.409,
    "text": "E noventa e nove por cento, em até dez segundos.",
    "roteiro": "E noventa e nove por cento, em até dez segundos.",
    "words": [
     {
      "w": "E",
-     "start": 20.111,
-     "end": 20.567
+     "start": 15.671,
+     "end": 15.864
     },
     {
      "w": "noventa",
-     "start": 20.567,
-     "end": 20.719
+     "start": 15.864,
+     "end": 15.997
     },
     {
      "w": "e",
-     "start": 20.719,
-     "end": 20.769
+     "start": 15.997,
+     "end": 16.042
     },
     {
      "w": "nove",
-     "start": 20.769,
-     "end": 20.87
+     "start": 16.042,
+     "end": 16.131
     },
     {
      "w": "por",
-     "start": 20.87,
-     "end": 20.921
+     "start": 16.131,
+     "end": 16.175
     },
     {
      "w": "cento,",
-     "start": 20.921,
-     "end": 21.022
+     "start": 16.175,
+     "end": 16.264
     },
     {
      "w": "em",
-     "start": 21.022,
-     "end": 21.478
+     "start": 16.057,
+     "end": 16.25
     },
     {
      "w": "até",
-     "start": 21.478,
-     "end": 22.389
+     "start": 16.25,
+     "end": 16.636
     },
     {
      "w": "dez",
-     "start": 22.389,
-     "end": 23.015
+     "start": 16.636,
+     "end": 16.83
     },
     {
      "w": "segundos.",
-     "start": 23.015,
-     "end": 24.382
+     "start": 16.83,
+     "end": 17.409
     }
    ]
   },
   {
    "para": 3,
    "sent": 0,
-   "start": 24.907,
-   "end": 34.897,
+   "start": 17.812,
+   "end": 25.108,
    "text": "Só a passagem pelo sistema do Banco Central tem que levar menos de quatro vírgula seis segundos, em noventa e nove por cento dos casos.",
    "roteiro": "Só a passagem pelo sistema do Banco Central tem que levar menos de quatro vírgula seis segundos, em noventa e nove por cento dos casos.",
    "words": [
     {
      "w": "Só",
-     "start": 24.907,
-     "end": 25.193
+     "start": 17.812,
+     "end": 18.023
     },
     {
      "w": "a",
-     "start": 25.193,
-     "end": 25.478
+     "start": 18.023,
+     "end": 18.303
     },
     {
      "w": "passagem",
-     "start": 25.478,
-     "end": 26.406
+     "start": 18.303,
+     "end": 18.935
     },
     {
      "w": "pelo",
-     "start": 26.406,
-     "end": 26.977
+     "start": 18.935,
+     "end": 19.356
     },
     {
      "w": "sistema",
-     "start": 26.977,
-     "end": 27.905
+     "start": 19.356,
+     "end": 19.987
     },
     {
      "w": "do",
-     "start": 27.905,
-     "end": 28.191
+     "start": 19.987,
+     "end": 20.198
     },
     {
      "w": "Banco",
-     "start": 28.191,
-     "end": 29.212
+     "start": 20.198,
+     "end": 21.109
     },
     {
      "w": "Central",
-     "start": 29.212,
-     "end": 29.784
+     "start": 21.109,
+     "end": 21.53
     },
     {
      "w": "tem",
-     "start": 29.784,
-     "end": 30.07
+     "start": 21.53,
+     "end": 21.74
     },
     {
      "w": "que",
-     "start": 30.07,
-     "end": 30.356
+     "start": 21.74,
+     "end": 21.951
     },
     {
      "w": "levar",
-     "start": 30.356,
-     "end": 30.927
+     "start": 21.951,
+     "end": 22.372
     },
     {
      "w": "menos",
-     "start": 30.927,
-     "end": 31.579
+     "start": 22.372,
+     "end": 22.793
     },
     {
      "w": "de",
-     "start": 31.579,
-     "end": 31.865
+     "start": 22.793,
+     "end": 23.003
     },
     {
      "w": "quatro",
-     "start": 31.865,
-     "end": 32.06
+     "start": 23.003,
+     "end": 23.083
     },
     {
      "w": "vírgula",
-     "start": 32.06,
-     "end": 32.353
+     "start": 23.083,
+     "end": 23.203
     },
     {
      "w": "seis",
-     "start": 32.353,
-     "end": 32.45
+     "start": 23.203,
+     "end": 23.243
     },
     {
      "w": "segundos,",
-     "start": 32.45,
-     "end": 33.308
+     "start": 23.214,
+     "end": 23.845
     },
     {
      "w": "em",
-     "start": 33.308,
-     "end": 33.664
+     "start": 23.845,
+     "end": 24.056
     },
     {
      "w": "noventa",
-     "start": 33.664,
-     "end": 33.797
+     "start": 24.056,
+     "end": 24.196
     },
     {
      "w": "e",
-     "start": 33.797,
-     "end": 33.842
+     "start": 24.196,
+     "end": 24.243
     },
     {
      "w": "nove",
-     "start": 33.842,
-     "end": 33.931
+     "start": 24.243,
+     "end": 24.336
     },
     {
      "w": "por",
-     "start": 33.931,
-     "end": 33.975
+     "start": 24.336,
+     "end": 24.383
     },
     {
      "w": "cento",
-     "start": 33.975,
-     "end": 34.064
+     "start": 24.383,
+     "end": 24.476
     },
     {
      "w": "dos",
-     "start": 33.949,
-     "end": 34.235
+     "start": 24.476,
+     "end": 24.687
     },
     {
      "w": "casos.",
-     "start": 34.235,
-     "end": 34.897
+     "start": 24.687,
+     "end": 25.108
     }
    ]
   },
   {
    "para": 4,
    "sent": 0,
-   "start": 35.713,
-   "end": 39.883,
-   "text": "O que acontece em cada um desses segundos está no vídeo do canal.",
-   "roteiro": "O que acontece em cada um desses segundos está no vídeo do canal.",
+   "start": 25.108,
+   "end": 28.935,
+   "text": "E o que acontece em cada um desses segundos?",
+   "roteiro": "E o que acontece em cada um desses segundos?",
    "words": [
     {
-     "w": "O",
-     "start": 35.713,
-     "end": 35.875
+     "w": "E",
+     "start": 25.108,
+     "end": 25.318
+    },
+    {
+     "w": "o",
+     "start": 25.318,
+     "end": 25.529
     },
     {
      "w": "que",
-     "start": 35.875,
-     "end": 36.116
+     "start": 25.529,
+     "end": 25.739
     },
     {
      "w": "acontece",
-     "start": 36.116,
-     "end": 36.761
+     "start": 25.739,
+     "end": 27.041
     },
     {
      "w": "em",
-     "start": 36.761,
-     "end": 37.052
+     "start": 27.041,
+     "end": 27.252
     },
     {
      "w": "cada",
-     "start": 37.052,
-     "end": 37.375
+     "start": 27.252,
+     "end": 27.673
     },
     {
      "w": "um",
-     "start": 37.375,
-     "end": 37.536
+     "start": 27.673,
+     "end": 27.883
     },
     {
      "w": "desses",
-     "start": 37.536,
-     "end": 38.019
+     "start": 27.883,
+     "end": 28.304
     },
     {
-     "w": "segundos",
-     "start": 38.019,
-     "end": 38.503
-    },
+     "w": "segundos?",
+     "start": 28.304,
+     "end": 28.935
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 28.935,
+   "end": 31.129,
+   "text": "Tá no vídeo do canal.",
+   "roteiro": "Tá no vídeo do canal.",
+   "words": [
     {
-     "w": "está",
-     "start": 38.503,
-     "end": 38.915
+     "w": "Tá",
+     "start": 28.935,
+     "end": 29.356
     },
     {
      "w": "no",
-     "start": 38.915,
-     "end": 39.077
+     "start": 29.356,
+     "end": 30.077
     },
     {
      "w": "vídeo",
-     "start": 39.077,
-     "end": 39.399
+     "start": 30.077,
+     "end": 30.498
     },
     {
      "w": "do",
-     "start": 39.399,
-     "end": 39.561
+     "start": 30.498,
+     "end": 30.708
     },
     {
      "w": "canal.",
-     "start": 39.561,
-     "end": 39.883
+     "start": 30.708,
+     "end": 31.129
     }
    ]
   }

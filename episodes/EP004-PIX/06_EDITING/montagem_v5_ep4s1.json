@@ -8,7 +8,7 @@
   "trans": "cut",
   "why": "gancho no 1º quadro: 4 paradas",
   "_t0": 0.0,
-  "dur": 7.835000000000001
+  "dur": 4.279
  },
  {
   "id": "b-paradas",
@@ -18,8 +18,8 @@
   ],
   "trans": "cut",
   "why": "as 4 paradas numa linha vertical",
-  "_t0": 7.835000000000001,
-  "dur": 28.061999999999998
+  "_t0": 4.279,
+  "dur": 21.169
  },
  {
   "id": "c-fim",
@@ -29,7 +29,7 @@
   ],
   "trans": "cut",
   "why": "convite para o longo",
-  "_t0": 35.897,
-  "dur": 6.459542000000006
+  "_t0": 25.448,
+  "dur": 4.951708
  }
 ]

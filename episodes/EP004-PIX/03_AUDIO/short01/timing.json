@@ -1,480 +1,495 @@
 {
  "voice": "voz do Tom (gravação original)",
  "speed": 1.0,
- "total": 41.157,
+ "total": 29.2,
  "sentences": [
   {
    "para": 0,
    "sent": 0,
    "start": 0.0,
-   "end": 2.905,
+   "end": 1.47,
    "text": "Um Pix leva poucos segundos.",
    "roteiro": "Um Pix leva poucos segundos.",
    "words": [
     {
      "w": "Um",
      "start": 0.0,
-     "end": 0.257
+     "end": 0.163
     },
     {
      "w": "Pix",
-     "start": 0.257,
-     "end": 0.515
+     "start": 0.163,
+     "end": 0.327
     },
     {
      "w": "leva",
-     "start": 0.515,
-     "end": 1.029
+     "start": 0.327,
+     "end": 0.653
     },
     {
      "w": "poucos",
-     "start": 1.029,
-     "end": 1.544
+     "start": 0.653,
+     "end": 0.98
     },
     {
      "w": "segundos.",
-     "start": 1.544,
-     "end": 2.905
+     "start": 0.98,
+     "end": 1.47
     }
    ]
   },
   {
    "para": 0,
    "sent": 1,
-   "start": 2.905,
-   "end": 7.344,
+   "start": 1.47,
+   "end": 4.459,
    "text": "E, nesse tempo, ele passa por quatro paradas.",
    "roteiro": "E, nesse tempo, ele passa por quatro paradas.",
    "words": [
     {
      "w": "E,",
-     "start": 2.905,
-     "end": 3.443
+     "start": 1.47,
+     "end": 1.633
     },
     {
      "w": "nesse",
-     "start": 3.443,
-     "end": 3.957
+     "start": 1.633,
+     "end": 2.139
     },
     {
      "w": "tempo,",
-     "start": 3.957,
-     "end": 4.472
+     "start": 2.139,
+     "end": 2.466
     },
     {
      "w": "ele",
-     "start": 4.472,
-     "end": 4.986
+     "start": 2.466,
+     "end": 2.793
     },
     {
      "w": "passa",
-     "start": 4.986,
-     "end": 5.501
+     "start": 2.793,
+     "end": 3.119
     },
     {
      "w": "por",
-     "start": 5.501,
-     "end": 5.758
+     "start": 3.119,
+     "end": 3.643
     },
     {
      "w": "quatro",
-     "start": 5.758,
-     "end": 6.272
+     "start": 3.643,
+     "end": 3.969
     },
     {
      "w": "paradas.",
-     "start": 6.272,
-     "end": 7.344
+     "start": 3.969,
+     "end": 4.459
     }
    ]
   },
   {
    "para": 1,
    "sent": 0,
-   "start": 8.015,
-   "end": 15.967,
+   "start": 4.459,
+   "end": 10.514,
    "text": "Primeira: o seu banco consulta o diretório de chaves do Banco Central e descobre quem vai receber.",
    "roteiro": "Primeira: o seu banco consulta o diretório de chaves do Banco Central e descobre quem vai receber.",
    "words": [
     {
      "w": "Primeira:",
-     "start": 8.015,
-     "end": 8.627
+     "start": 4.459,
+     "end": 4.949
     },
     {
      "w": "o",
-     "start": 8.627,
-     "end": 9.431
+     "start": 4.949,
+     "end": 5.532
     },
     {
      "w": "seu",
-     "start": 9.431,
-     "end": 9.635
+     "start": 5.532,
+     "end": 5.695
     },
     {
      "w": "banco",
-     "start": 9.635,
-     "end": 10.044
+     "start": 5.695,
+     "end": 6.132
     },
     {
      "w": "consulta",
-     "start": 10.044,
-     "end": 10.656
+     "start": 6.132,
+     "end": 6.622
     },
     {
      "w": "o",
-     "start": 10.656,
-     "end": 10.86
+     "start": 6.622,
+     "end": 6.785
     },
     {
      "w": "diretório",
-     "start": 10.86,
-     "end": 11.677
+     "start": 6.785,
+     "end": 7.438
     },
     {
      "w": "de",
-     "start": 11.677,
-     "end": 11.881
+     "start": 7.438,
+     "end": 7.602
     },
     {
      "w": "chaves",
-     "start": 11.881,
-     "end": 12.289
+     "start": 7.602,
+     "end": 7.928
     },
     {
      "w": "do",
-     "start": 12.289,
-     "end": 12.494
+     "start": 7.928,
+     "end": 8.092
     },
     {
      "w": "Banco",
-     "start": 12.494,
-     "end": 12.902
+     "start": 8.092,
+     "end": 8.418
     },
     {
      "w": "Central",
-     "start": 12.902,
-     "end": 13.31
+     "start": 8.418,
+     "end": 8.745
     },
     {
      "w": "e",
-     "start": 13.31,
-     "end": 13.514
+     "start": 8.745,
+     "end": 8.908
     },
     {
      "w": "descobre",
-     "start": 13.514,
-     "end": 14.127
+     "start": 8.908,
+     "end": 9.698
     },
     {
      "w": "quem",
-     "start": 14.127,
-     "end": 14.331
+     "start": 9.698,
+     "end": 9.861
     },
     {
      "w": "vai",
-     "start": 14.331,
-     "end": 14.535
+     "start": 9.861,
+     "end": 10.024
     },
     {
      "w": "receber.",
-     "start": 14.535,
-     "end": 15.967
+     "start": 10.024,
+     "end": 10.514
     }
    ]
   },
   {
    "para": 2,
    "sent": 0,
-   "start": 16.533,
-   "end": 23.593,
-   "text": "Segunda: a ordem viaja por uma rede fechada até o Sistema de Pagamentos Instantâneos.",
-   "roteiro": "Segunda: a ordem viaja por uma rede fechada até o Sistema de Pagamentos Instantâneos.",
+   "start": 10.514,
+   "end": 16.736,
+   "text": "Segunda: a ordem viaja por uma rede fechada, até o Sistema de Pagamentos Instantâneos.",
+   "roteiro": "Segunda: a ordem viaja por uma rede fechada, até o Sistema de Pagamentos Instantâneos.",
    "words": [
     {
      "w": "Segunda:",
-     "start": 16.533,
-     "end": 17.283
+     "start": 10.514,
+     "end": 11.474
     },
     {
      "w": "a",
-     "start": 17.283,
-     "end": 17.48
+     "start": 11.474,
+     "end": 11.637
     },
     {
      "w": "ordem",
-     "start": 17.48,
-     "end": 18.034
+     "start": 11.637,
+     "end": 11.964
     },
     {
      "w": "viaja",
-     "start": 18.034,
-     "end": 18.427
+     "start": 11.964,
+     "end": 12.571
     },
     {
      "w": "por",
-     "start": 18.427,
-     "end": 18.624
+     "start": 12.571,
+     "end": 12.734
     },
     {
      "w": "uma",
-     "start": 18.624,
-     "end": 19.018
+     "start": 12.734,
+     "end": 13.06
     },
     {
      "w": "rede",
-     "start": 19.018,
-     "end": 19.541
+     "start": 13.06,
+     "end": 13.387
     },
     {
-     "w": "fechada",
-     "start": 19.541,
-     "end": 20.221
+     "w": "fechada,",
+     "start": 13.387,
+     "end": 13.877
     },
     {
      "w": "até",
-     "start": 20.221,
-     "end": 20.615
+     "start": 13.877,
+     "end": 14.204
     },
     {
      "w": "o",
-     "start": 20.615,
-     "end": 20.912
+     "start": 14.204,
+     "end": 14.777
     },
     {
      "w": "Sistema",
-     "start": 20.912,
-     "end": 21.602
+     "start": 14.777,
+     "end": 15.267
     },
     {
      "w": "de",
-     "start": 21.602,
-     "end": 21.919
+     "start": 15.267,
+     "end": 15.43
     },
     {
      "w": "Pagamentos",
-     "start": 21.919,
-     "end": 22.806
+     "start": 15.43,
+     "end": 16.083
     },
     {
      "w": "Instantâneos.",
-     "start": 22.806,
-     "end": 23.593
+     "start": 16.083,
+     "end": 16.736
     }
    ]
   },
   {
    "para": 3,
    "sent": 0,
-   "start": 24.549,
-   "end": 28.744,
+   "start": 17.115,
+   "end": 20.413,
    "text": "Terceira: o banco de quem recebe confirma que a conta existe.",
    "roteiro": "Terceira: o banco de quem recebe confirma que a conta existe.",
    "words": [
     {
      "w": "Terceira:",
-     "start": 24.549,
-     "end": 24.752
+     "start": 17.115,
+     "end": 17.523
     },
     {
      "w": "o",
-     "start": 24.752,
-     "end": 24.955
+     "start": 17.523,
+     "end": 17.659
     },
     {
      "w": "banco",
-     "start": 24.955,
-     "end": 25.362
+     "start": 17.659,
+     "end": 18.292
     },
     {
      "w": "de",
-     "start": 25.362,
-     "end": 25.566
+     "start": 18.292,
+     "end": 18.428
     },
     {
      "w": "quem",
-     "start": 25.566,
-     "end": 26.099
+     "start": 18.428,
+     "end": 18.564
     },
     {
      "w": "recebe",
-     "start": 26.099,
-     "end": 26.71
+     "start": 18.564,
+     "end": 19.052
     },
     {
      "w": "confirma",
-     "start": 26.71,
-     "end": 27.32
+     "start": 19.052,
+     "end": 19.46
     },
     {
      "w": "que",
-     "start": 27.32,
-     "end": 27.524
+     "start": 19.46,
+     "end": 19.596
     },
     {
      "w": "a",
-     "start": 27.524,
-     "end": 27.727
+     "start": 19.596,
+     "end": 19.733
     },
     {
      "w": "conta",
-     "start": 27.727,
-     "end": 28.134
+     "start": 19.733,
+     "end": 20.005
     },
     {
      "w": "existe.",
-     "start": 28.134,
-     "end": 28.744
+     "start": 20.005,
+     "end": 20.413
     }
    ]
   },
   {
    "para": 3,
    "sent": 1,
-   "start": 28.744,
-   "end": 35.548,
-   "text": "Quarta: o Banco Central troca o saldo entre os dois bancos, e o comprovante aparece.",
-   "roteiro": "Quarta: o Banco Central troca o saldo entre os dois bancos, e o comprovante aparece.",
+   "start": 20.413,
+   "end": 25.628,
+   "text": "E a quarta: o Banco Central troca o saldo entre os dois bancos, e pronto, o comprovante aparece.",
+   "roteiro": "E a quarta: o Banco Central troca o saldo entre os dois bancos, e pronto, o comprovante aparece.",
    "words": [
     {
-     "w": "Quarta:",
-     "start": 28.744,
-     "end": 28.948
+     "w": "E",
+     "start": 20.413,
+     "end": 20.549
+    },
+    {
+     "w": "a",
+     "start": 20.549,
+     "end": 20.685
+    },
+    {
+     "w": "quarta:",
+     "start": 20.685,
+     "end": 21.247
     },
     {
      "w": "o",
-     "start": 28.948,
-     "end": 29.771
+     "start": 21.247,
+     "end": 21.383
     },
     {
      "w": "Banco",
-     "start": 29.771,
-     "end": 30.278
+     "start": 21.383,
+     "end": 21.926
     },
     {
      "w": "Central",
-     "start": 30.278,
-     "end": 31.015
+     "start": 21.926,
+     "end": 22.198
     },
     {
      "w": "troca",
-     "start": 31.015,
-     "end": 31.422
+     "start": 22.198,
+     "end": 22.47
     },
     {
      "w": "o",
-     "start": 31.422,
-     "end": 31.626
+     "start": 22.47,
+     "end": 22.606
     },
     {
      "w": "saldo",
-     "start": 31.626,
-     "end": 32.103
+     "start": 22.606,
+     "end": 22.958
     },
     {
      "w": "entre",
-     "start": 32.103,
-     "end": 32.509
+     "start": 22.958,
+     "end": 23.23
     },
     {
      "w": "os",
-     "start": 32.509,
-     "end": 32.713
+     "start": 23.23,
+     "end": 23.367
     },
     {
      "w": "dois",
-     "start": 32.713,
-     "end": 32.916
+     "start": 23.367,
+     "end": 23.503
     },
     {
      "w": "bancos,",
-     "start": 32.916,
-     "end": 33.323
+     "start": 23.503,
+     "end": 23.775
     },
     {
      "w": "e",
-     "start": 33.323,
-     "end": 33.527
+     "start": 23.775,
+     "end": 23.911
+    },
+    {
+     "w": "pronto,",
+     "start": 23.911,
+     "end": 24.183
     },
     {
      "w": "o",
-     "start": 33.527,
-     "end": 33.73
+     "start": 24.183,
+     "end": 24.389
     },
     {
      "w": "comprovante",
-     "start": 33.73,
-     "end": 34.734
+     "start": 24.389,
+     "end": 25.084
     },
     {
      "w": "aparece.",
-     "start": 34.734,
-     "end": 35.548
+     "start": 25.084,
+     "end": 25.628
     }
    ]
   },
   {
    "para": 4,
    "sent": 0,
-   "start": 36.077,
-   "end": 40.377,
-   "text": "O caminho completo, passo a passo, está no vídeo do canal.",
-   "roteiro": "O caminho completo, passo a passo, está no vídeo do canal.",
+   "start": 25.628,
+   "end": 29.2,
+   "text": "O caminho completo, passo a passo, tá no vídeo do canal.",
+   "roteiro": "O caminho completo, passo a passo, tá no vídeo do canal.",
    "words": [
     {
      "w": "O",
-     "start": 36.077,
-     "end": 36.788
+     "start": 25.628,
+     "end": 25.764
     },
     {
      "w": "caminho",
-     "start": 36.788,
-     "end": 37.301
+     "start": 25.764,
+     "end": 26.642
     },
     {
      "w": "completo,",
-     "start": 37.301,
-     "end": 37.814
+     "start": 26.642,
+     "end": 27.121
     },
     {
      "w": "passo",
-     "start": 37.814,
-     "end": 38.326
+     "start": 27.121,
+     "end": 27.523
     },
     {
      "w": "a",
-     "start": 38.326,
-     "end": 38.497
+     "start": 27.523,
+     "end": 27.659
     },
     {
      "w": "passo,",
-     "start": 38.497,
-     "end": 38.839
+     "start": 27.659,
+     "end": 28.021
     },
     {
-     "w": "está",
-     "start": 38.839,
-     "end": 39.261
+     "w": "tá",
+     "start": 28.021,
+     "end": 28.383
     },
     {
      "w": "no",
-     "start": 39.261,
-     "end": 39.432
+     "start": 28.383,
+     "end": 28.519
     },
     {
      "w": "vídeo",
-     "start": 39.432,
-     "end": 39.774
+     "start": 28.519,
+     "end": 28.791
     },
     {
      "w": "do",
-     "start": 39.774,
-     "end": 39.945
+     "start": 28.791,
+     "end": 28.928
     },
     {
      "w": "canal.",
-     "start": 39.945,
-     "end": 40.377
+     "start": 28.928,
+     "end": 29.2
     }
    ]
   }

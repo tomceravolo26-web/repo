@@ -1,0 +1,614 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 35.114,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 2.743,
+   "text": "Ronaldo comprou um clube de futebol.",
+   "roteiro": "Ronaldo comprou um clube de futebol.",
+   "words": [
+    {
+     "w": "Ronaldo",
+     "start": 0.0,
+     "end": 0.581
+    },
+    {
+     "w": "comprou",
+     "start": 0.581,
+     "end": 0.968
+    },
+    {
+     "w": "um",
+     "start": 0.968,
+     "end": 1.162
+    },
+    {
+     "w": "clube",
+     "start": 1.162,
+     "end": 1.549
+    },
+    {
+     "w": "de",
+     "start": 1.549,
+     "end": 1.743
+    },
+    {
+     "w": "futebol.",
+     "start": 1.743,
+     "end": 2.743
+    }
+   ]
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.743,
+   "end": 5.43,
+   "text": "E, dois anos e meio depois, vendeu.",
+   "roteiro": "E, dois anos e meio depois, vendeu.",
+   "words": [
+    {
+     "w": "E,",
+     "start": 2.743,
+     "end": 2.937
+    },
+    {
+     "w": "dois",
+     "start": 2.937,
+     "end": 3.131
+    },
+    {
+     "w": "anos",
+     "start": 3.131,
+     "end": 3.518
+    },
+    {
+     "w": "e",
+     "start": 3.518,
+     "end": 3.712
+    },
+    {
+     "w": "meio",
+     "start": 3.712,
+     "end": 3.905
+    },
+    {
+     "w": "depois,",
+     "start": 3.905,
+     "end": 4.382
+    },
+    {
+     "w": "vendeu.",
+     "start": 4.382,
+     "end": 5.43
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.43,
+   "end": 12.669,
+   "text": "Olha a situação: em dezembro de dois mil e vinte e um, o Cruzeiro tava na Série B, e devia quase um bilhão de reais.",
+   "roteiro": "Olha a situação: em dezembro de dois mil e vinte e um, o Cruzeiro tava na Série B, e devia quase um bilhão de reais.",
+   "words": [
+    {
+     "w": "Olha",
+     "start": 5.43,
+     "end": 5.927
+    },
+    {
+     "w": "a",
+     "start": 5.927,
+     "end": 6.121
+    },
+    {
+     "w": "situação:",
+     "start": 6.121,
+     "end": 7.001
+    },
+    {
+     "w": "em",
+     "start": 7.001,
+     "end": 7.195
+    },
+    {
+     "w": "dezembro",
+     "start": 7.195,
+     "end": 7.776
+    },
+    {
+     "w": "de",
+     "start": 7.776,
+     "end": 7.97
+    },
+    {
+     "w": "dois",
+     "start": 7.97,
+     "end": 8.039
+    },
+    {
+     "w": "mil",
+     "start": 8.039,
+     "end": 8.107
+    },
+    {
+     "w": "e",
+     "start": 8.107,
+     "end": 8.176
+    },
+    {
+     "w": "vinte",
+     "start": 8.176,
+     "end": 8.313
+    },
+    {
+     "w": "e",
+     "start": 8.313,
+     "end": 8.381
+    },
+    {
+     "w": "um,",
+     "start": 8.381,
+     "end": 8.45
+    },
+    {
+     "w": "o",
+     "start": 8.163,
+     "end": 8.357
+    },
+    {
+     "w": "Cruzeiro",
+     "start": 8.357,
+     "end": 9.108
+    },
+    {
+     "w": "tava",
+     "start": 9.108,
+     "end": 9.688
+    },
+    {
+     "w": "na",
+     "start": 9.688,
+     "end": 9.882
+    },
+    {
+     "w": "Série",
+     "start": 9.882,
+     "end": 10.269
+    },
+    {
+     "w": "B,",
+     "start": 10.269,
+     "end": 10.733
+    },
+    {
+     "w": "e",
+     "start": 10.733,
+     "end": 10.927
+    },
+    {
+     "w": "devia",
+     "start": 10.927,
+     "end": 11.314
+    },
+    {
+     "w": "quase",
+     "start": 11.314,
+     "end": 11.701
+    },
+    {
+     "w": "um",
+     "start": 11.701,
+     "end": 11.895
+    },
+    {
+     "w": "bilhão",
+     "start": 11.895,
+     "end": 12.282
+    },
+    {
+     "w": "de",
+     "start": 12.282,
+     "end": 12.476
+    },
+    {
+     "w": "reais.",
+     "start": 12.476,
+     "end": 12.669
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 13.103,
+   "end": 19.661,
+   "text": "Aí o Ronaldo ficou com noventa por cento do futebol do clube, com o compromisso de colocar quatrocentos milhões de reais.",
+   "roteiro": "Aí o Ronaldo ficou com noventa por cento do futebol do clube, com o compromisso de colocar quatrocentos milhões de reais.",
+   "words": [
+    {
+     "w": "Aí",
+     "start": 13.103,
+     "end": 13.296
+    },
+    {
+     "w": "o",
+     "start": 13.296,
+     "end": 13.49
+    },
+    {
+     "w": "Ronaldo",
+     "start": 13.49,
+     "end": 14.07
+    },
+    {
+     "w": "ficou",
+     "start": 14.07,
+     "end": 14.457
+    },
+    {
+     "w": "com",
+     "start": 14.457,
+     "end": 14.651
+    },
+    {
+     "w": "noventa",
+     "start": 14.651,
+     "end": 14.782
+    },
+    {
+     "w": "por",
+     "start": 14.782,
+     "end": 14.826
+    },
+    {
+     "w": "cento",
+     "start": 14.826,
+     "end": 14.914
+    },
+    {
+     "w": "do",
+     "start": 14.914,
+     "end": 15.108
+    },
+    {
+     "w": "futebol",
+     "start": 15.108,
+     "end": 15.688
+    },
+    {
+     "w": "do",
+     "start": 15.688,
+     "end": 15.952
+    },
+    {
+     "w": "clube,",
+     "start": 15.952,
+     "end": 16.689
+    },
+    {
+     "w": "com",
+     "start": 16.689,
+     "end": 16.882
+    },
+    {
+     "w": "o",
+     "start": 16.882,
+     "end": 17.076
+    },
+    {
+     "w": "compromisso",
+     "start": 17.076,
+     "end": 17.85
+    },
+    {
+     "w": "de",
+     "start": 17.85,
+     "end": 18.113
+    },
+    {
+     "w": "colocar",
+     "start": 18.113,
+     "end": 18.694
+    },
+    {
+     "w": "quatrocentos",
+     "start": 18.694,
+     "end": 18.887
+    },
+    {
+     "w": "milhões",
+     "start": 18.887,
+     "end": 19.274
+    },
+    {
+     "w": "de",
+     "start": 19.274,
+     "end": 19.468
+    },
+    {
+     "w": "reais.",
+     "start": 19.468,
+     "end": 19.661
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 20.045,
+   "end": 25.968,
+   "text": "Em abril de dois mil e vinte e quatro, ele vendeu essa parte pro empresário Pedro Lourenço, por cerca de seiscentos milhões.",
+   "roteiro": "Em abril de dois mil e vinte e quatro, ele vendeu essa parte pro empresário Pedro Lourenço, por cerca de seiscentos milhões.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 20.045,
+     "end": 20.435
+    },
+    {
+     "w": "abril",
+     "start": 20.435,
+     "end": 20.774
+    },
+    {
+     "w": "de",
+     "start": 20.774,
+     "end": 20.943
+    },
+    {
+     "w": "dois",
+     "start": 20.943,
+     "end": 21.003
+    },
+    {
+     "w": "mil",
+     "start": 21.003,
+     "end": 21.063
+    },
+    {
+     "w": "e",
+     "start": 21.063,
+     "end": 21.123
+    },
+    {
+     "w": "vinte",
+     "start": 21.123,
+     "end": 21.243
+    },
+    {
+     "w": "e",
+     "start": 21.243,
+     "end": 21.303
+    },
+    {
+     "w": "quatro,",
+     "start": 21.303,
+     "end": 21.423
+    },
+    {
+     "w": "ele",
+     "start": 21.112,
+     "end": 21.451
+    },
+    {
+     "w": "vendeu",
+     "start": 21.451,
+     "end": 21.79
+    },
+    {
+     "w": "essa",
+     "start": 21.79,
+     "end": 22.129
+    },
+    {
+     "w": "parte",
+     "start": 22.129,
+     "end": 22.868
+    },
+    {
+     "w": "pro",
+     "start": 22.868,
+     "end": 23.037
+    },
+    {
+     "w": "empresário",
+     "start": 23.037,
+     "end": 23.715
+    },
+    {
+     "w": "Pedro",
+     "start": 23.715,
+     "end": 24.124
+    },
+    {
+     "w": "Lourenço,",
+     "start": 24.124,
+     "end": 24.632
+    },
+    {
+     "w": "por",
+     "start": 24.632,
+     "end": 24.801
+    },
+    {
+     "w": "cerca",
+     "start": 24.801,
+     "end": 25.14
+    },
+    {
+     "w": "de",
+     "start": 25.14,
+     "end": 25.46
+    },
+    {
+     "w": "seiscentos",
+     "start": 25.46,
+     "end": 25.629
+    },
+    {
+     "w": "milhões.",
+     "start": 25.629,
+     "end": 25.968
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 25.968,
+   "end": 30.675,
+   "text": "E isso só foi possível porque o Cruzeiro tinha virado uma SAF.",
+   "roteiro": "E isso só foi possível porque o Cruzeiro tinha virado uma SAF.",
+   "words": [
+    {
+     "w": "E",
+     "start": 25.968,
+     "end": 26.137
+    },
+    {
+     "w": "isso",
+     "start": 26.137,
+     "end": 26.476
+    },
+    {
+     "w": "só",
+     "start": 26.476,
+     "end": 26.646
+    },
+    {
+     "w": "foi",
+     "start": 26.646,
+     "end": 26.815
+    },
+    {
+     "w": "possível",
+     "start": 26.815,
+     "end": 28.003
+    },
+    {
+     "w": "porque",
+     "start": 28.003,
+     "end": 28.342
+    },
+    {
+     "w": "o",
+     "start": 28.342,
+     "end": 28.511
+    },
+    {
+     "w": "Cruzeiro",
+     "start": 28.511,
+     "end": 29.32
+    },
+    {
+     "w": "tinha",
+     "start": 29.32,
+     "end": 29.659
+    },
+    {
+     "w": "virado",
+     "start": 29.659,
+     "end": 30.167
+    },
+    {
+     "w": "uma",
+     "start": 30.167,
+     "end": 30.506
+    },
+    {
+     "w": "SAF.",
+     "start": 30.506,
+     "end": 30.675
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 30.675,
+   "end": 32.92,
+   "text": "Quer entender o que é isso?",
+   "roteiro": "Quer entender o que é isso?",
+   "words": [
+    {
+     "w": "Quer",
+     "start": 30.675,
+     "end": 30.844
+    },
+    {
+     "w": "entender",
+     "start": 30.844,
+     "end": 32.073
+    },
+    {
+     "w": "o",
+     "start": 32.073,
+     "end": 32.242
+    },
+    {
+     "w": "que",
+     "start": 32.242,
+     "end": 32.412
+    },
+    {
+     "w": "é",
+     "start": 32.412,
+     "end": 32.581
+    },
+    {
+     "w": "isso?",
+     "start": 32.581,
+     "end": 32.92
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 32.92,
+   "end": 35.114,
+   "text": "Tá no vídeo completo do canal.",
+   "roteiro": "Tá no vídeo completo do canal.",
+   "words": [
+    {
+     "w": "Tá",
+     "start": 32.92,
+     "end": 33.089
+    },
+    {
+     "w": "no",
+     "start": 33.089,
+     "end": 33.759
+    },
+    {
+     "w": "vídeo",
+     "start": 33.759,
+     "end": 34.097
+    },
+    {
+     "w": "completo",
+     "start": 34.097,
+     "end": 34.606
+    },
+    {
+     "w": "do",
+     "start": 34.606,
+     "end": 34.775
+    },
+    {
+     "w": "canal.",
+     "start": 34.775,
+     "end": 35.114
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

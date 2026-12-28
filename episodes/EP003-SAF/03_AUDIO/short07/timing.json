@@ -1,0 +1,504 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 27.997,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 4.156,
+   "text": "Flamengo, Corinthians, São Paulo e Palmeiras não são SAF.",
+   "roteiro": "Flamengo, Corinthians, São Paulo e Palmeiras não são SAF.",
+   "words": [
+    {
+     "w": "Flamengo,",
+     "start": 0.0,
+     "end": 0.672
+    },
+    {
+     "w": "Corinthians,",
+     "start": 0.672,
+     "end": 1.363
+    },
+    {
+     "w": "São",
+     "start": 1.363,
+     "end": 1.557
+    },
+    {
+     "w": "Paulo",
+     "start": 1.557,
+     "end": 1.945
+    },
+    {
+     "w": "e",
+     "start": 1.945,
+     "end": 2.139
+    },
+    {
+     "w": "Palmeiras",
+     "start": 2.139,
+     "end": 2.72
+    },
+    {
+     "w": "não",
+     "start": 2.72,
+     "end": 2.914
+    },
+    {
+     "w": "são",
+     "start": 2.914,
+     "end": 3.108
+    },
+    {
+     "w": "SAF.",
+     "start": 3.108,
+     "end": 4.156
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.156,
+   "end": 8.051,
+   "text": "Cinco anos depois da lei, o Brasil já passou de cem SAFs.",
+   "roteiro": "Cinco anos depois da lei, o Brasil já passou de cem SAFs.",
+   "words": [
+    {
+     "w": "Cinco",
+     "start": 4.156,
+     "end": 4.543
+    },
+    {
+     "w": "anos",
+     "start": 4.543,
+     "end": 4.931
+    },
+    {
+     "w": "depois",
+     "start": 4.931,
+     "end": 5.429
+    },
+    {
+     "w": "da",
+     "start": 5.429,
+     "end": 5.623
+    },
+    {
+     "w": "lei,",
+     "start": 5.623,
+     "end": 5.816
+    },
+    {
+     "w": "o",
+     "start": 5.816,
+     "end": 6.01
+    },
+    {
+     "w": "Brasil",
+     "start": 6.01,
+     "end": 6.398
+    },
+    {
+     "w": "já",
+     "start": 6.398,
+     "end": 6.592
+    },
+    {
+     "w": "passou",
+     "start": 6.592,
+     "end": 6.979
+    },
+    {
+     "w": "de",
+     "start": 6.979,
+     "end": 7.173
+    },
+    {
+     "w": "cem",
+     "start": 7.173,
+     "end": 7.367
+    },
+    {
+     "w": "SAFs.",
+     "start": 7.367,
+     "end": 8.051
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.051,
+   "end": 10.897,
+   "text": "Só que a maioria é de times pequenos.",
+   "roteiro": "Só que a maioria é de times pequenos.",
+   "words": [
+    {
+     "w": "Só",
+     "start": 8.051,
+     "end": 8.245
+    },
+    {
+     "w": "que",
+     "start": 8.245,
+     "end": 8.439
+    },
+    {
+     "w": "a",
+     "start": 8.439,
+     "end": 8.633
+    },
+    {
+     "w": "maioria",
+     "start": 8.633,
+     "end": 9.02
+    },
+    {
+     "w": "é",
+     "start": 9.02,
+     "end": 9.214
+    },
+    {
+     "w": "de",
+     "start": 9.214,
+     "end": 9.408
+    },
+    {
+     "w": "times",
+     "start": 9.408,
+     "end": 9.796
+    },
+    {
+     "w": "pequenos.",
+     "start": 9.796,
+     "end": 10.897
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.897,
+   "end": 14.777,
+   "text": "Na Série A de dois mil e vinte e seis, doze dos vinte clubes continuam associações.",
+   "roteiro": "Na Série A de dois mil e vinte e seis, doze dos vinte clubes continuam associações.",
+   "words": [
+    {
+     "w": "Na",
+     "start": 10.897,
+     "end": 11.091
+    },
+    {
+     "w": "Série",
+     "start": 11.091,
+     "end": 11.479
+    },
+    {
+     "w": "A",
+     "start": 11.479,
+     "end": 11.673
+    },
+    {
+     "w": "de",
+     "start": 11.673,
+     "end": 11.867
+    },
+    {
+     "w": "dois",
+     "start": 11.867,
+     "end": 11.929
+    },
+    {
+     "w": "mil",
+     "start": 11.929,
+     "end": 11.991
+    },
+    {
+     "w": "e",
+     "start": 11.991,
+     "end": 12.054
+    },
+    {
+     "w": "vinte",
+     "start": 12.054,
+     "end": 12.178
+    },
+    {
+     "w": "e",
+     "start": 12.178,
+     "end": 12.24
+    },
+    {
+     "w": "seis,",
+     "start": 12.24,
+     "end": 12.303
+    },
+    {
+     "w": "doze",
+     "start": 12.303,
+     "end": 12.427
+    },
+    {
+     "w": "dos",
+     "start": 12.254,
+     "end": 12.768
+    },
+    {
+     "w": "vinte",
+     "start": 12.768,
+     "end": 12.962
+    },
+    {
+     "w": "clubes",
+     "start": 12.962,
+     "end": 13.35
+    },
+    {
+     "w": "continuam",
+     "start": 13.35,
+     "end": 14.001
+    },
+    {
+     "w": "associações.",
+     "start": 14.001,
+     "end": 14.777
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 14.777,
+   "end": 17.937,
+   "text": "Incluindo as quatro maiores torcidas do país.",
+   "roteiro": "Incluindo as quatro maiores torcidas do país.",
+   "words": [
+    {
+     "w": "Incluindo",
+     "start": 14.777,
+     "end": 15.998
+    },
+    {
+     "w": "as",
+     "start": 15.998,
+     "end": 16.192
+    },
+    {
+     "w": "quatro",
+     "start": 16.192,
+     "end": 16.58
+    },
+    {
+     "w": "maiores",
+     "start": 16.58,
+     "end": 16.968
+    },
+    {
+     "w": "torcidas",
+     "start": 16.968,
+     "end": 17.549
+    },
+    {
+     "w": "do",
+     "start": 17.549,
+     "end": 17.743
+    },
+    {
+     "w": "país.",
+     "start": 17.743,
+     "end": 17.937
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 18.328,
+   "end": 20.934,
+   "text": "No fim das contas, a SAF não é milagre, nem vilã.",
+   "roteiro": "No fim das contas, a SAF não é milagre, nem vilã.",
+   "words": [
+    {
+     "w": "No",
+     "start": 18.328,
+     "end": 18.495
+    },
+    {
+     "w": "fim",
+     "start": 18.495,
+     "end": 18.662
+    },
+    {
+     "w": "das",
+     "start": 18.662,
+     "end": 18.829
+    },
+    {
+     "w": "contas,",
+     "start": 18.829,
+     "end": 19.163
+    },
+    {
+     "w": "a",
+     "start": 19.163,
+     "end": 19.33
+    },
+    {
+     "w": "SAF",
+     "start": 19.33,
+     "end": 19.497
+    },
+    {
+     "w": "não",
+     "start": 19.497,
+     "end": 19.764
+    },
+    {
+     "w": "é",
+     "start": 19.764,
+     "end": 19.931
+    },
+    {
+     "w": "milagre,",
+     "start": 19.931,
+     "end": 20.432
+    },
+    {
+     "w": "nem",
+     "start": 20.432,
+     "end": 20.599
+    },
+    {
+     "w": "vilã.",
+     "start": 20.599,
+     "end": 20.934
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 20.934,
+   "end": 25.629,
+   "text": "Ela troca uma pergunta por outra: o que o dono quer com o clube?",
+   "roteiro": "Ela troca uma pergunta por outra: o que o dono quer com o clube?",
+   "words": [
+    {
+     "w": "Ela",
+     "start": 20.934,
+     "end": 21.398
+    },
+    {
+     "w": "troca",
+     "start": 21.398,
+     "end": 21.732
+    },
+    {
+     "w": "uma",
+     "start": 21.732,
+     "end": 22.736
+    },
+    {
+     "w": "pergunta",
+     "start": 22.736,
+     "end": 23.237
+    },
+    {
+     "w": "por",
+     "start": 23.237,
+     "end": 23.404
+    },
+    {
+     "w": "outra:",
+     "start": 23.404,
+     "end": 23.738
+    },
+    {
+     "w": "o",
+     "start": 23.738,
+     "end": 23.905
+    },
+    {
+     "w": "que",
+     "start": 23.905,
+     "end": 24.072
+    },
+    {
+     "w": "o",
+     "start": 24.072,
+     "end": 24.46
+    },
+    {
+     "w": "dono",
+     "start": 24.46,
+     "end": 24.794
+    },
+    {
+     "w": "quer",
+     "start": 24.794,
+     "end": 24.961
+    },
+    {
+     "w": "com",
+     "start": 24.961,
+     "end": 25.128
+    },
+    {
+     "w": "o",
+     "start": 25.128,
+     "end": 25.295
+    },
+    {
+     "w": "clube?",
+     "start": 25.295,
+     "end": 25.629
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 25.629,
+   "end": 27.997,
+   "text": "O vídeo completo tá no canal.",
+   "roteiro": "O vídeo completo tá no canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 25.629,
+     "end": 25.796
+    },
+    {
+     "w": "vídeo",
+     "start": 25.796,
+     "end": 26.66
+    },
+    {
+     "w": "completo",
+     "start": 26.66,
+     "end": 27.161
+    },
+    {
+     "w": "tá",
+     "start": 27.161,
+     "end": 27.495
+    },
+    {
+     "w": "no",
+     "start": 27.495,
+     "end": 27.662
+    },
+    {
+     "w": "canal.",
+     "start": 27.662,
+     "end": 27.997
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

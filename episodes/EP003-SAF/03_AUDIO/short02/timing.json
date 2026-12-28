@@ -1,0 +1,534 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 29.42,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 2.612,
+   "text": "Por que o seu clube deve tanto dinheiro?",
+   "roteiro": "Por que o seu clube deve tanto dinheiro?",
+   "words": [
+    {
+     "w": "Por",
+     "start": 0.0,
+     "end": 0.157
+    },
+    {
+     "w": "que",
+     "start": 0.157,
+     "end": 0.314
+    },
+    {
+     "w": "o",
+     "start": 0.314,
+     "end": 0.471
+    },
+    {
+     "w": "seu",
+     "start": 0.471,
+     "end": 0.628
+    },
+    {
+     "w": "clube",
+     "start": 0.628,
+     "end": 0.943
+    },
+    {
+     "w": "deve",
+     "start": 0.943,
+     "end": 1.257
+    },
+    {
+     "w": "tanto",
+     "start": 1.257,
+     "end": 1.571
+    },
+    {
+     "w": "dinheiro?",
+     "start": 1.571,
+     "end": 2.612
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 2.612,
+   "end": 7.1,
+   "text": "Olha só: por mais de cem anos, quase todo clube no Brasil foi uma associação.",
+   "roteiro": "Olha só: por mais de cem anos, quase todo clube no Brasil foi uma associação.",
+   "words": [
+    {
+     "w": "Olha",
+     "start": 2.612,
+     "end": 2.927
+    },
+    {
+     "w": "só:",
+     "start": 2.927,
+     "end": 3.394
+    },
+    {
+     "w": "por",
+     "start": 3.394,
+     "end": 3.551
+    },
+    {
+     "w": "mais",
+     "start": 3.551,
+     "end": 3.708
+    },
+    {
+     "w": "de",
+     "start": 3.708,
+     "end": 3.865
+    },
+    {
+     "w": "cem",
+     "start": 3.865,
+     "end": 4.022
+    },
+    {
+     "w": "anos,",
+     "start": 4.022,
+     "end": 4.336
+    },
+    {
+     "w": "quase",
+     "start": 4.336,
+     "end": 4.901
+    },
+    {
+     "w": "todo",
+     "start": 4.901,
+     "end": 5.215
+    },
+    {
+     "w": "clube",
+     "start": 5.215,
+     "end": 5.529
+    },
+    {
+     "w": "no",
+     "start": 5.529,
+     "end": 5.686
+    },
+    {
+     "w": "Brasil",
+     "start": 5.686,
+     "end": 6.0
+    },
+    {
+     "w": "foi",
+     "start": 6.0,
+     "end": 6.157
+    },
+    {
+     "w": "uma",
+     "start": 6.157,
+     "end": 6.472
+    },
+    {
+     "w": "associação.",
+     "start": 6.472,
+     "end": 7.1
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.588,
+   "end": 9.237,
+   "text": "E associação não tem dono.",
+   "roteiro": "E associação não tem dono.",
+   "words": [
+    {
+     "w": "E",
+     "start": 7.588,
+     "end": 7.745
+    },
+    {
+     "w": "associação",
+     "start": 7.973,
+     "end": 8.605
+    },
+    {
+     "w": "não",
+     "start": 8.605,
+     "end": 8.763
+    },
+    {
+     "w": "tem",
+     "start": 8.763,
+     "end": 8.921
+    },
+    {
+     "w": "dono.",
+     "start": 8.921,
+     "end": 9.237
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 9.237,
+   "end": 15.336,
+   "text": "Tem sócios, tem conselho, e tem um presidente, que é eleito e troca a cada poucos anos.",
+   "roteiro": "Tem sócios, tem conselho, e tem um presidente, que é eleito e troca a cada poucos anos.",
+   "words": [
+    {
+     "w": "Tem",
+     "start": 9.237,
+     "end": 9.844
+    },
+    {
+     "w": "sócios,",
+     "start": 9.844,
+     "end": 10.16
+    },
+    {
+     "w": "tem",
+     "start": 10.16,
+     "end": 10.318
+    },
+    {
+     "w": "conselho,",
+     "start": 10.318,
+     "end": 11.102
+    },
+    {
+     "w": "e",
+     "start": 11.102,
+     "end": 11.26
+    },
+    {
+     "w": "tem",
+     "start": 11.26,
+     "end": 11.418
+    },
+    {
+     "w": "um",
+     "start": 11.418,
+     "end": 11.576
+    },
+    {
+     "w": "presidente,",
+     "start": 11.576,
+     "end": 12.467
+    },
+    {
+     "w": "que",
+     "start": 12.467,
+     "end": 12.625
+    },
+    {
+     "w": "é",
+     "start": 12.625,
+     "end": 12.783
+    },
+    {
+     "w": "eleito",
+     "start": 12.783,
+     "end": 13.517
+    },
+    {
+     "w": "e",
+     "start": 13.517,
+     "end": 13.675
+    },
+    {
+     "w": "troca",
+     "start": 13.675,
+     "end": 14.23
+    },
+    {
+     "w": "a",
+     "start": 14.23,
+     "end": 14.388
+    },
+    {
+     "w": "cada",
+     "start": 14.388,
+     "end": 14.704
+    },
+    {
+     "w": "poucos",
+     "start": 14.704,
+     "end": 15.02
+    },
+    {
+     "w": "anos.",
+     "start": 15.02,
+     "end": 15.336
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 15.336,
+   "end": 19.957,
+   "text": "Aí, quando o presidente gasta demais, ninguém paga com o próprio dinheiro.",
+   "roteiro": "Aí, quando o presidente gasta demais, ninguém paga com o próprio dinheiro.",
+   "words": [
+    {
+     "w": "Aí,",
+     "start": 15.336,
+     "end": 16.004
+    },
+    {
+     "w": "quando",
+     "start": 16.004,
+     "end": 16.319
+    },
+    {
+     "w": "o",
+     "start": 16.319,
+     "end": 16.717
+    },
+    {
+     "w": "presidente",
+     "start": 16.717,
+     "end": 17.349
+    },
+    {
+     "w": "gasta",
+     "start": 17.349,
+     "end": 17.665
+    },
+    {
+     "w": "demais,",
+     "start": 17.665,
+     "end": 17.98
+    },
+    {
+     "w": "ninguém",
+     "start": 17.98,
+     "end": 18.536
+    },
+    {
+     "w": "paga",
+     "start": 18.536,
+     "end": 18.852
+    },
+    {
+     "w": "com",
+     "start": 18.852,
+     "end": 19.01
+    },
+    {
+     "w": "o",
+     "start": 19.01,
+     "end": 19.168
+    },
+    {
+     "w": "próprio",
+     "start": 19.168,
+     "end": 19.484
+    },
+    {
+     "w": "dinheiro.",
+     "start": 19.484,
+     "end": 19.957
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 19.957,
+   "end": 21.936,
+   "text": "A dívida fica pro próximo.",
+   "roteiro": "A dívida fica pro próximo.",
+   "words": [
+    {
+     "w": "A",
+     "start": 19.957,
+     "end": 20.115
+    },
+    {
+     "w": "dívida",
+     "start": 20.115,
+     "end": 20.989
+    },
+    {
+     "w": "fica",
+     "start": 20.989,
+     "end": 21.305
+    },
+    {
+     "w": "pro",
+     "start": 21.305,
+     "end": 21.463
+    },
+    {
+     "w": "próximo.",
+     "start": 21.463,
+     "end": 21.936
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 22.314,
+   "end": 24.963,
+   "text": "Foi assim que clube grande chegou a dívidas bilionárias.",
+   "roteiro": "Foi assim que clube grande chegou a dívidas bilionárias.",
+   "words": [
+    {
+     "w": "Foi",
+     "start": 22.314,
+     "end": 22.453
+    },
+    {
+     "w": "assim",
+     "start": 22.453,
+     "end": 22.732
+    },
+    {
+     "w": "que",
+     "start": 22.732,
+     "end": 22.871
+    },
+    {
+     "w": "clube",
+     "start": 23.011,
+     "end": 23.29
+    },
+    {
+     "w": "grande",
+     "start": 23.29,
+     "end": 23.569
+    },
+    {
+     "w": "chegou",
+     "start": 23.569,
+     "end": 23.847
+    },
+    {
+     "w": "a",
+     "start": 23.847,
+     "end": 23.987
+    },
+    {
+     "w": "dívidas",
+     "start": 23.987,
+     "end": 24.405
+    },
+    {
+     "w": "bilionárias.",
+     "start": 24.405,
+     "end": 24.963
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 24.963,
+   "end": 26.697,
+   "text": "E foi por isso que criaram a SAF.",
+   "roteiro": "E foi por isso que criaram a SAF.",
+   "words": [
+    {
+     "w": "E",
+     "start": 24.963,
+     "end": 25.442
+    },
+    {
+     "w": "foi",
+     "start": 25.442,
+     "end": 25.582
+    },
+    {
+     "w": "por",
+     "start": 25.582,
+     "end": 25.721
+    },
+    {
+     "w": "isso",
+     "start": 25.721,
+     "end": 26.0
+    },
+    {
+     "w": "que",
+     "start": 26.0,
+     "end": 26.14
+    },
+    {
+     "w": "criaram",
+     "start": 26.14,
+     "end": 26.419
+    },
+    {
+     "w": "a",
+     "start": 26.419,
+     "end": 26.558
+    },
+    {
+     "w": "SAF.",
+     "start": 26.558,
+     "end": 26.697
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 26.697,
+   "end": 29.42,
+   "text": "A história toda tá no vídeo do canal.",
+   "roteiro": "A história toda tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "A",
+     "start": 26.697,
+     "end": 26.837
+    },
+    {
+     "w": "história",
+     "start": 26.837,
+     "end": 27.875
+    },
+    {
+     "w": "toda",
+     "start": 27.875,
+     "end": 28.304
+    },
+    {
+     "w": "tá",
+     "start": 28.304,
+     "end": 28.583
+    },
+    {
+     "w": "no",
+     "start": 28.583,
+     "end": 28.722
+    },
+    {
+     "w": "vídeo",
+     "start": 28.722,
+     "end": 29.001
+    },
+    {
+     "w": "do",
+     "start": 29.001,
+     "end": 29.141
+    },
+    {
+     "w": "canal.",
+     "start": 29.141,
+     "end": 29.42
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

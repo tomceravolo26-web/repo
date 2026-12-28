@@ -1,485 +1,505 @@
 {
  "voice": "voz do Tom (gravação original)",
  "speed": 1.0,
- "total": 34.452,
+ "total": 27.17,
  "sentences": [
   {
    "para": 0,
    "sent": 0,
    "start": 0.0,
-   "end": 4.44,
+   "end": 2.503,
    "text": "Quando você faz um Pix, nenhum dinheiro sai do lugar.",
    "roteiro": "Quando você faz um Pix, nenhum dinheiro sai do lugar.",
    "words": [
     {
      "w": "Quando",
      "start": 0.0,
-     "end": 0.495
+     "end": 0.313
     },
     {
      "w": "você",
-     "start": 0.495,
-     "end": 1.22
+     "start": 0.313,
+     "end": 0.626
     },
     {
      "w": "faz",
-     "start": 1.22,
-     "end": 1.468
+     "start": 0.626,
+     "end": 0.782
     },
     {
      "w": "um",
-     "start": 1.468,
-     "end": 1.715
+     "start": 0.782,
+     "end": 0.939
     },
     {
      "w": "Pix,",
-     "start": 1.715,
-     "end": 2.083
+     "start": 0.939,
+     "end": 1.095
     },
     {
      "w": "nenhum",
-     "start": 2.083,
-     "end": 2.708
+     "start": 1.095,
+     "end": 1.408
     },
     {
      "w": "dinheiro",
-     "start": 2.708,
-     "end": 3.45
+     "start": 1.408,
+     "end": 1.877
     },
     {
      "w": "sai",
-     "start": 3.45,
-     "end": 3.698
+     "start": 1.877,
+     "end": 2.034
     },
     {
      "w": "do",
-     "start": 3.698,
-     "end": 3.945
+     "start": 2.034,
+     "end": 2.19
     },
     {
      "w": "lugar.",
-     "start": 3.945,
-     "end": 4.44
+     "start": 2.19,
+     "end": 2.503
     }
    ]
   },
   {
    "para": 1,
    "sent": 0,
-   "start": 5.07,
-   "end": 9.79,
-   "text": "Cada banco que participa direto do Pix tem uma conta dentro do Banco Central.",
-   "roteiro": "Cada banco que participa direto do Pix tem uma conta dentro do Banco Central.",
+   "start": 2.503,
+   "end": 8.533,
+   "text": "É que cada banco que participa direto do Pix tem uma conta dentro do Banco Central.",
+   "roteiro": "É que cada banco que participa direto do Pix tem uma conta dentro do Banco Central.",
    "words": [
     {
-     "w": "Cada",
-     "start": 5.07,
-     "end": 5.412
-    },
-    {
-     "w": "banco",
-     "start": 5.412,
-     "end": 5.754
+     "w": "É",
+     "start": 2.503,
+     "end": 2.659
     },
     {
      "w": "que",
-     "start": 5.754,
-     "end": 5.924
+     "start": 2.659,
+     "end": 2.816
+    },
+    {
+     "w": "cada",
+     "start": 2.816,
+     "end": 3.939
+    },
+    {
+     "w": "banco",
+     "start": 3.939,
+     "end": 4.251
+    },
+    {
+     "w": "que",
+     "start": 4.251,
+     "end": 4.408
     },
     {
      "w": "participa",
-     "start": 5.924,
-     "end": 6.607
+     "start": 4.408,
+     "end": 5.034
     },
     {
      "w": "direto",
-     "start": 6.607,
-     "end": 7.12
+     "start": 5.034,
+     "end": 5.503
     },
     {
      "w": "do",
-     "start": 7.12,
-     "end": 7.36
+     "start": 5.503,
+     "end": 5.659
     },
     {
      "w": "Pix",
-     "start": 7.36,
-     "end": 7.611
+     "start": 5.659,
+     "end": 5.816
     },
     {
      "w": "tem",
-     "start": 7.611,
-     "end": 7.912
+     "start": 5.816,
+     "end": 5.972
     },
     {
      "w": "uma",
-     "start": 7.912,
-     "end": 8.254
+     "start": 5.972,
+     "end": 6.545
     },
     {
      "w": "conta",
-     "start": 8.254,
-     "end": 8.595
+     "start": 6.545,
+     "end": 6.858
     },
     {
      "w": "dentro",
-     "start": 8.595,
-     "end": 8.937
+     "start": 6.858,
+     "end": 7.171
     },
     {
      "w": "do",
-     "start": 8.937,
-     "end": 9.107
+     "start": 7.171,
+     "end": 7.327
     },
     {
      "w": "Banco",
-     "start": 9.107,
-     "end": 9.449
+     "start": 7.327,
+     "end": 7.64
     },
     {
      "w": "Central.",
-     "start": 9.449,
-     "end": 9.79
+     "start": 7.64,
+     "end": 8.533
     }
    ]
   },
   {
    "para": 2,
    "sent": 0,
-   "start": 10.807,
-   "end": 17.572,
-   "text": "O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
-   "roteiro": "O sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
+   "start": 8.533,
+   "end": 14.239,
+   "text": "Aí o sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
+   "roteiro": "Aí o sistema tira o valor da conta do seu banco e coloca na conta do banco de quem recebe.",
    "words": [
     {
-     "w": "O",
-     "start": 10.807,
-     "end": 10.992
-    },
-    {
-     "w": "sistema",
-     "start": 10.992,
-     "end": 11.626
-    },
-    {
-     "w": "tira",
-     "start": 11.626,
-     "end": 11.995
+     "w": "Aí",
+     "start": 8.533,
+     "end": 8.689
     },
     {
      "w": "o",
-     "start": 11.995,
-     "end": 12.18
+     "start": 8.689,
+     "end": 8.846
+    },
+    {
+     "w": "sistema",
+     "start": 8.846,
+     "end": 9.315
+    },
+    {
+     "w": "tira",
+     "start": 9.315,
+     "end": 9.628
+    },
+    {
+     "w": "o",
+     "start": 9.628,
+     "end": 9.784
     },
     {
      "w": "valor",
-     "start": 12.18,
-     "end": 12.549
+     "start": 9.784,
+     "end": 10.097
     },
     {
      "w": "da",
-     "start": 12.549,
-     "end": 12.844
+     "start": 10.097,
+     "end": 10.254
     },
     {
      "w": "conta",
-     "start": 12.844,
-     "end": 13.213
+     "start": 10.254,
+     "end": 10.566
     },
     {
      "w": "do",
-     "start": 13.213,
-     "end": 13.398
+     "start": 10.566,
+     "end": 10.723
     },
     {
      "w": "seu",
-     "start": 13.398,
-     "end": 13.583
+     "start": 10.723,
+     "end": 10.879
     },
     {
      "w": "banco",
-     "start": 13.583,
-     "end": 13.952
+     "start": 10.879,
+     "end": 11.432
     },
     {
      "w": "e",
-     "start": 13.952,
-     "end": 14.136
+     "start": 11.432,
+     "end": 11.589
     },
     {
      "w": "coloca",
-     "start": 14.136,
-     "end": 14.69
+     "start": 11.589,
+     "end": 12.058
     },
     {
      "w": "na",
-     "start": 14.69,
-     "end": 14.965
+     "start": 12.058,
+     "end": 12.214
     },
     {
      "w": "conta",
-     "start": 14.965,
-     "end": 15.334
+     "start": 12.214,
+     "end": 12.527
     },
     {
      "w": "do",
-     "start": 15.334,
-     "end": 15.519
+     "start": 12.527,
+     "end": 12.684
     },
     {
      "w": "banco",
-     "start": 15.519,
-     "end": 15.888
+     "start": 12.684,
+     "end": 12.996
     },
     {
      "w": "de",
-     "start": 15.888,
-     "end": 16.073
+     "start": 12.996,
+     "end": 13.153
     },
     {
      "w": "quem",
-     "start": 16.073,
-     "end": 16.258
+     "start": 13.153,
+     "end": 13.309
     },
     {
      "w": "recebe.",
-     "start": 16.258,
-     "end": 17.572
+     "start": 13.309,
+     "end": 14.239
     }
    ]
   },
   {
    "para": 2,
    "sent": 1,
-   "start": 17.572,
-   "end": 20.007,
-   "text": "São dois lançamentos, um de cada lado.",
-   "roteiro": "São dois lançamentos, um de cada lado.",
+   "start": 14.239,
+   "end": 16.552,
+   "text": "São só dois lançamentos, um de cada lado.",
+   "roteiro": "São só dois lançamentos, um de cada lado.",
    "words": [
     {
      "w": "São",
-     "start": 17.572,
-     "end": 17.756
+     "start": 14.239,
+     "end": 14.395
+    },
+    {
+     "w": "só",
+     "start": 14.395,
+     "end": 14.551
     },
     {
      "w": "dois",
-     "start": 17.756,
-     "end": 17.941
+     "start": 14.551,
+     "end": 14.708
     },
     {
      "w": "lançamentos,",
-     "start": 17.941,
-     "end": 18.679
+     "start": 14.708,
+     "end": 15.614
     },
     {
      "w": "um",
-     "start": 18.679,
-     "end": 19.084
+     "start": 15.614,
+     "end": 15.77
     },
     {
      "w": "de",
-     "start": 19.084,
-     "end": 19.269
+     "start": 15.77,
+     "end": 15.926
     },
     {
      "w": "cada",
-     "start": 19.269,
-     "end": 19.638
+     "start": 15.926,
+     "end": 16.239
     },
     {
      "w": "lado.",
-     "start": 19.638,
-     "end": 20.007
+     "start": 16.239,
+     "end": 16.552
     }
    ]
   },
   {
    "para": 3,
    "sent": 0,
-   "start": 20.847,
-   "end": 25.467,
+   "start": 16.942,
+   "end": 21.227,
    "text": "E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.",
    "roteiro": "E isso acontece um Pix por vez, na hora, sem esperar o fim do dia.",
    "words": [
     {
      "w": "E",
-     "start": 20.847,
-     "end": 21.045
+     "start": 16.942,
+     "end": 17.321
     },
     {
      "w": "isso",
-     "start": 21.045,
-     "end": 21.442
+     "start": 17.321,
+     "end": 17.641
     },
     {
      "w": "acontece",
-     "start": 21.442,
-     "end": 22.315
+     "start": 17.641,
+     "end": 18.28
     },
     {
      "w": "um",
-     "start": 22.315,
-     "end": 22.513
+     "start": 18.28,
+     "end": 18.44
     },
     {
      "w": "Pix",
-     "start": 22.513,
-     "end": 22.791
+     "start": 18.44,
+     "end": 18.6
     },
     {
      "w": "por",
-     "start": 22.791,
-     "end": 22.989
+     "start": 18.6,
+     "end": 18.759
     },
     {
      "w": "vez,",
-     "start": 22.989,
-     "end": 23.187
+     "start": 18.759,
+     "end": 18.919
     },
     {
      "w": "na",
-     "start": 23.187,
-     "end": 23.385
+     "start": 18.919,
+     "end": 19.079
     },
     {
      "w": "hora,",
-     "start": 23.385,
-     "end": 23.782
+     "start": 19.079,
+     "end": 19.399
     },
     {
      "w": "sem",
-     "start": 23.782,
-     "end": 24.08
+     "start": 19.399,
+     "end": 19.558
     },
     {
      "w": "esperar",
-     "start": 24.08,
-     "end": 24.675
+     "start": 19.558,
+     "end": 20.038
     },
     {
      "w": "o",
-     "start": 24.675,
-     "end": 24.873
+     "start": 20.038,
+     "end": 20.198
     },
     {
      "w": "fim",
-     "start": 24.873,
-     "end": 25.071
+     "start": 20.198,
+     "end": 20.357
     },
     {
      "w": "do",
-     "start": 25.071,
-     "end": 25.269
+     "start": 20.357,
+     "end": 20.517
     },
     {
      "w": "dia.",
-     "start": 25.269,
-     "end": 25.467
+     "start": 20.517,
+     "end": 21.227
     }
    ]
   },
   {
    "para": 3,
    "sent": 1,
-   "start": 26.161,
-   "end": 29.561,
+   "start": 21.227,
+   "end": 23.584,
    "text": "Depois disso, a transação é irrevogável.",
    "roteiro": "Depois disso, a transação é irrevogável.",
    "words": [
     {
      "w": "Depois",
-     "start": 26.161,
-     "end": 26.918
+     "start": 21.227,
+     "end": 21.667
     },
     {
      "w": "disso,",
-     "start": 26.918,
-     "end": 27.345
+     "start": 21.667,
+     "end": 21.986
     },
     {
      "w": "a",
-     "start": 27.345,
-     "end": 27.559
+     "start": 21.986,
+     "end": 22.146
     },
     {
      "w": "transação",
-     "start": 27.559,
-     "end": 28.2
+     "start": 22.146,
+     "end": 22.625
     },
     {
      "w": "é",
-     "start": 28.2,
-     "end": 28.413
+     "start": 22.625,
+     "end": 22.785
     },
     {
      "w": "irrevogável.",
-     "start": 28.413,
-     "end": 29.561
+     "start": 22.785,
+     "end": 23.584
     }
    ]
   },
   {
    "para": 4,
    "sent": 0,
-   "start": 30.407,
-   "end": 33.707,
-   "text": "O caminho completo de um Pix está no vídeo do canal.",
-   "roteiro": "O caminho completo de um Pix está no vídeo do canal.",
+   "start": 23.584,
+   "end": 27.17,
+   "text": "O caminho completo de um Pix tá no vídeo do canal.",
+   "roteiro": "O caminho completo de um Pix tá no vídeo do canal.",
    "words": [
     {
      "w": "O",
-     "start": 30.407,
-     "end": 30.566
+     "start": 23.584,
+     "end": 23.744
     },
     {
      "w": "caminho",
-     "start": 30.566,
-     "end": 31.045
+     "start": 23.744,
+     "end": 24.933
     },
     {
      "w": "completo",
-     "start": 31.045,
-     "end": 31.523
+     "start": 24.933,
+     "end": 25.413
     },
     {
      "w": "de",
-     "start": 31.523,
-     "end": 31.682
+     "start": 25.413,
+     "end": 25.572
     },
     {
      "w": "um",
-     "start": 31.682,
-     "end": 31.842
+     "start": 25.572,
+     "end": 25.732
     },
     {
      "w": "Pix",
-     "start": 31.842,
-     "end": 32.251
+     "start": 25.732,
+     "end": 25.892
     },
     {
-     "w": "está",
-     "start": 32.251,
-     "end": 32.75
+     "w": "tá",
+     "start": 25.892,
+     "end": 26.211
     },
     {
      "w": "no",
-     "start": 32.75,
-     "end": 32.909
+     "start": 26.211,
+     "end": 26.371
     },
     {
      "w": "vídeo",
-     "start": 32.909,
-     "end": 33.228
+     "start": 26.371,
+     "end": 26.691
     },
     {
      "w": "do",
-     "start": 33.228,
-     "end": 33.388
+     "start": 26.691,
+     "end": 26.851
     },
     {
      "w": "canal.",
-     "start": 33.388,
-     "end": 33.707
+     "start": 26.851,
+     "end": 27.17
     }
    ]
   }

@@ -1,0 +1,584 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 33.995,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 3.964,
+   "text": "Como é que uma SAF paga as dívidas antigas do clube?",
+   "roteiro": "Como é que uma SAF paga as dívidas antigas do clube?",
+   "words": [
+    {
+     "w": "Como",
+     "start": 0.0,
+     "end": 0.344
+    },
+    {
+     "w": "é",
+     "start": 0.344,
+     "end": 0.515
+    },
+    {
+     "w": "que",
+     "start": 0.515,
+     "end": 0.777
+    },
+    {
+     "w": "uma",
+     "start": 0.777,
+     "end": 1.121
+    },
+    {
+     "w": "SAF",
+     "start": 1.121,
+     "end": 1.433
+    },
+    {
+     "w": "paga",
+     "start": 1.433,
+     "end": 1.776
+    },
+    {
+     "w": "as",
+     "start": 1.776,
+     "end": 1.948
+    },
+    {
+     "w": "dívidas",
+     "start": 1.948,
+     "end": 2.463
+    },
+    {
+     "w": "antigas",
+     "start": 2.463,
+     "end": 2.979
+    },
+    {
+     "w": "do",
+     "start": 2.979,
+     "end": 3.151
+    },
+    {
+     "w": "clube?",
+     "start": 3.151,
+     "end": 3.964
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 3.964,
+   "end": 10.378,
+   "text": "A lei criou uma fila, que tem um nome bem complicado: Regime Centralizado de Execuções.",
+   "roteiro": "A lei criou uma fila, que tem um nome bem complicado: Regime Centralizado de Execuções.",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.964,
+     "end": 4.136
+    },
+    {
+     "w": "lei",
+     "start": 4.136,
+     "end": 4.308
+    },
+    {
+     "w": "criou",
+     "start": 4.308,
+     "end": 4.479
+    },
+    {
+     "w": "uma",
+     "start": 4.479,
+     "end": 4.823
+    },
+    {
+     "w": "fila,",
+     "start": 4.823,
+     "end": 5.477
+    },
+    {
+     "w": "que",
+     "start": 5.477,
+     "end": 5.648
+    },
+    {
+     "w": "tem",
+     "start": 5.648,
+     "end": 5.82
+    },
+    {
+     "w": "um",
+     "start": 5.82,
+     "end": 5.992
+    },
+    {
+     "w": "nome",
+     "start": 5.992,
+     "end": 6.336
+    },
+    {
+     "w": "bem",
+     "start": 6.336,
+     "end": 6.507
+    },
+    {
+     "w": "complicado:",
+     "start": 6.507,
+     "end": 7.525
+    },
+    {
+     "w": "Regime",
+     "start": 7.525,
+     "end": 8.04
+    },
+    {
+     "w": "Centralizado",
+     "start": 8.04,
+     "end": 8.899
+    },
+    {
+     "w": "de",
+     "start": 8.899,
+     "end": 9.071
+    },
+    {
+     "w": "Execuções.",
+     "start": 9.071,
+     "end": 10.378
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.378,
+   "end": 13.808,
+   "text": "As dívidas trabalhistas e cíveis entram nessa fila.",
+   "roteiro": "As dívidas trabalhistas e cíveis entram nessa fila.",
+   "words": [
+    {
+     "w": "As",
+     "start": 10.378,
+     "end": 10.55
+    },
+    {
+     "w": "dívidas",
+     "start": 10.55,
+     "end": 11.065
+    },
+    {
+     "w": "trabalhistas",
+     "start": 11.065,
+     "end": 11.752
+    },
+    {
+     "w": "e",
+     "start": 11.752,
+     "end": 11.924
+    },
+    {
+     "w": "cíveis",
+     "start": 11.924,
+     "end": 12.268
+    },
+    {
+     "w": "entram",
+     "start": 12.268,
+     "end": 12.611
+    },
+    {
+     "w": "nessa",
+     "start": 12.611,
+     "end": 13.465
+    },
+    {
+     "w": "fila.",
+     "start": 13.465,
+     "end": 13.808
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 13.808,
+   "end": 16.707,
+   "text": "E o clube vai pagando com até vinte por cento das receitas.",
+   "roteiro": "E o clube vai pagando com até vinte por cento das receitas.",
+   "words": [
+    {
+     "w": "E",
+     "start": 13.808,
+     "end": 13.98
+    },
+    {
+     "w": "o",
+     "start": 13.98,
+     "end": 14.222
+    },
+    {
+     "w": "clube",
+     "start": 14.222,
+     "end": 14.566
+    },
+    {
+     "w": "vai",
+     "start": 14.566,
+     "end": 14.737
+    },
+    {
+     "w": "pagando",
+     "start": 14.737,
+     "end": 15.333
+    },
+    {
+     "w": "com",
+     "start": 15.333,
+     "end": 15.505
+    },
+    {
+     "w": "até",
+     "start": 15.505,
+     "end": 15.848
+    },
+    {
+     "w": "vinte",
+     "start": 15.848,
+     "end": 15.944
+    },
+    {
+     "w": "por",
+     "start": 15.944,
+     "end": 15.992
+    },
+    {
+     "w": "cento",
+     "start": 15.992,
+     "end": 16.088
+    },
+    {
+     "w": "das",
+     "start": 16.02,
+     "end": 16.192
+    },
+    {
+     "w": "receitas.",
+     "start": 16.192,
+     "end": 16.707
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 17.07,
+   "end": 18.639,
+   "text": "O prazo é de seis anos.",
+   "roteiro": "O prazo é de seis anos.",
+   "words": [
+    {
+     "w": "O",
+     "start": 17.07,
+     "end": 17.233
+    },
+    {
+     "w": "prazo",
+     "start": 17.233,
+     "end": 17.557
+    },
+    {
+     "w": "é",
+     "start": 17.557,
+     "end": 17.72
+    },
+    {
+     "w": "de",
+     "start": 17.72,
+     "end": 17.882
+    },
+    {
+     "w": "seis",
+     "start": 17.882,
+     "end": 18.045
+    },
+    {
+     "w": "anos.",
+     "start": 18.045,
+     "end": 18.639
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 18.639,
+   "end": 22.66,
+   "text": "Mas, se o clube pagar sessenta por cento nesse período, o prazo pode virar dez.",
+   "roteiro": "Mas, se o clube pagar sessenta por cento nesse período, o prazo pode virar dez.",
+   "words": [
+    {
+     "w": "Mas,",
+     "start": 18.639,
+     "end": 18.802
+    },
+    {
+     "w": "se",
+     "start": 18.802,
+     "end": 18.964
+    },
+    {
+     "w": "o",
+     "start": 18.964,
+     "end": 19.247
+    },
+    {
+     "w": "clube",
+     "start": 19.247,
+     "end": 19.571
+    },
+    {
+     "w": "pagar",
+     "start": 19.571,
+     "end": 19.896
+    },
+    {
+     "w": "sessenta",
+     "start": 19.896,
+     "end": 20.016
+    },
+    {
+     "w": "por",
+     "start": 20.016,
+     "end": 20.056
+    },
+    {
+     "w": "cento",
+     "start": 20.056,
+     "end": 20.136
+    },
+    {
+     "w": "nesse",
+     "start": 20.059,
+     "end": 20.383
+    },
+    {
+     "w": "período,",
+     "start": 20.383,
+     "end": 20.871
+    },
+    {
+     "w": "o",
+     "start": 20.871,
+     "end": 21.113
+    },
+    {
+     "w": "prazo",
+     "start": 21.113,
+     "end": 21.438
+    },
+    {
+     "w": "pode",
+     "start": 21.438,
+     "end": 22.173
+    },
+    {
+     "w": "virar",
+     "start": 22.173,
+     "end": 22.498
+    },
+    {
+     "w": "dez.",
+     "start": 22.498,
+     "end": 22.66
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 22.66,
+   "end": 30.989,
+   "text": "E tem uma vantagem: enquanto os pagamentos estão em dia, o patrimônio e as receitas do clube não podem ser bloqueados por essas dívidas.",
+   "roteiro": "E tem uma vantagem: enquanto os pagamentos estão em dia, o patrimônio e as receitas do clube não podem ser bloqueados por essas dívidas.",
+   "words": [
+    {
+     "w": "E",
+     "start": 22.66,
+     "end": 22.822
+    },
+    {
+     "w": "tem",
+     "start": 22.822,
+     "end": 22.985
+    },
+    {
+     "w": "uma",
+     "start": 22.985,
+     "end": 23.31
+    },
+    {
+     "w": "vantagem:",
+     "start": 23.31,
+     "end": 24.247
+    },
+    {
+     "w": "enquanto",
+     "start": 24.247,
+     "end": 24.734
+    },
+    {
+     "w": "os",
+     "start": 24.734,
+     "end": 25.107
+    },
+    {
+     "w": "pagamentos",
+     "start": 25.107,
+     "end": 25.826
+    },
+    {
+     "w": "estão",
+     "start": 25.826,
+     "end": 26.151
+    },
+    {
+     "w": "em",
+     "start": 26.151,
+     "end": 26.313
+    },
+    {
+     "w": "dia,",
+     "start": 26.313,
+     "end": 26.476
+    },
+    {
+     "w": "o",
+     "start": 26.476,
+     "end": 26.638
+    },
+    {
+     "w": "patrimônio",
+     "start": 26.638,
+     "end": 27.508
+    },
+    {
+     "w": "e",
+     "start": 27.508,
+     "end": 27.67
+    },
+    {
+     "w": "as",
+     "start": 27.67,
+     "end": 27.833
+    },
+    {
+     "w": "receitas",
+     "start": 27.833,
+     "end": 28.32
+    },
+    {
+     "w": "do",
+     "start": 28.32,
+     "end": 28.482
+    },
+    {
+     "w": "clube",
+     "start": 28.482,
+     "end": 28.807
+    },
+    {
+     "w": "não",
+     "start": 28.807,
+     "end": 28.97
+    },
+    {
+     "w": "podem",
+     "start": 28.97,
+     "end": 29.294
+    },
+    {
+     "w": "ser",
+     "start": 29.294,
+     "end": 29.457
+    },
+    {
+     "w": "bloqueados",
+     "start": 29.457,
+     "end": 29.944
+    },
+    {
+     "w": "por",
+     "start": 29.944,
+     "end": 30.106
+    },
+    {
+     "w": "essas",
+     "start": 30.106,
+     "end": 30.501
+    },
+    {
+     "w": "dívidas.",
+     "start": 30.501,
+     "end": 30.989
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 30.989,
+   "end": 33.995,
+   "text": "O caminho completo tá no vídeo do canal.",
+   "roteiro": "O caminho completo tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 30.989,
+     "end": 31.151
+    },
+    {
+     "w": "caminho",
+     "start": 31.151,
+     "end": 32.118
+    },
+    {
+     "w": "completo",
+     "start": 32.118,
+     "end": 32.605
+    },
+    {
+     "w": "tá",
+     "start": 32.605,
+     "end": 33.02
+    },
+    {
+     "w": "no",
+     "start": 33.02,
+     "end": 33.183
+    },
+    {
+     "w": "vídeo",
+     "start": 33.183,
+     "end": 33.507
+    },
+    {
+     "w": "do",
+     "start": 33.507,
+     "end": 33.67
+    },
+    {
+     "w": "canal.",
+     "start": 33.67,
+     "end": 33.995
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

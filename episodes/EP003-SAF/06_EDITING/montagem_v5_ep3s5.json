@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 4.849
+ },
+ {
+  "id": "b-galo",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "quem comprou",
+  "_t0": 4.849,
+  "dur": 4.8629999999999995
+ },
+ {
+  "id": "c-barras",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o que era dinheiro novo",
+  "_t0": 9.712,
+  "dur": 8.861
+ },
+ {
+  "id": "d-resto",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o resto",
+  "_t0": 18.573,
+  "dur": 5.672999999999998
+ },
+ {
+  "id": "e-divida",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "a dívida e o convite",
+  "_t0": 24.246,
+  "dur": 8.295667000000005
+ }
+]
