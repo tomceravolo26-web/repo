@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 4.445
+ },
+ {
+  "id": "b-porto",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o porto ao lado",
+  "_t0": 4.445,
+  "dur": 7.455
+ },
+ {
+  "id": "c-11mil",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tamanho de hoje (número fixo no fim)",
+  "_t0": 11.9,
+  "dur": 3.1950000000000003
+ },
+ {
+  "id": "d-36",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o peso no PIB",
+  "_t0": 15.095,
+  "dur": 7.1240000000000006
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 22.219,
+  "dur": 5.358499999999999
+ }
+]

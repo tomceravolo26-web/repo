@@ -1,0 +1,479 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 27.361,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 2.702,
+   "text": "Em dois mil e nove, Dubai precisou de ajuda do vizinho.",
+   "roteiro": "Em dois mil e nove, Dubai precisou de ajuda do vizinho.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 0.0,
+     "end": 0.159
+    },
+    {
+     "w": "dois",
+     "start": 0.159,
+     "end": 0.223
+    },
+    {
+     "w": "mil",
+     "start": 0.223,
+     "end": 0.287
+    },
+    {
+     "w": "e",
+     "start": 0.287,
+     "end": 0.351
+    },
+    {
+     "w": "nove,",
+     "start": 0.351,
+     "end": 0.479
+    },
+    {
+     "w": "Dubai",
+     "start": 0.319,
+     "end": 0.638
+    },
+    {
+     "w": "precisou",
+     "start": 0.638,
+     "end": 1.116
+    },
+    {
+     "w": "de",
+     "start": 1.116,
+     "end": 1.276
+    },
+    {
+     "w": "ajuda",
+     "start": 1.276,
+     "end": 2.064
+    },
+    {
+     "w": "do",
+     "start": 2.064,
+     "end": 2.224
+    },
+    {
+     "w": "vizinho.",
+     "start": 2.224,
+     "end": 2.702
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 2.702,
+   "end": 10.291,
+   "text": "Em novembro, a Dubai World, um conglomerado do governo, pediu pra adiar o pagamento de vinte e seis bilhões de dólares em dívidas.",
+   "roteiro": "Em novembro, a Dubai World, um conglomerado do governo, pediu pra adiar o pagamento de vinte e seis bilhões de dólares em dívidas.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 2.702,
+     "end": 2.862
+    },
+    {
+     "w": "novembro,",
+     "start": 2.862,
+     "end": 3.34
+    },
+    {
+     "w": "a",
+     "start": 3.34,
+     "end": 3.68
+    },
+    {
+     "w": "Dubai",
+     "start": 3.68,
+     "end": 3.998
+    },
+    {
+     "w": "World,",
+     "start": 3.998,
+     "end": 4.158
+    },
+    {
+     "w": "um",
+     "start": 4.158,
+     "end": 4.317
+    },
+    {
+     "w": "conglomerado",
+     "start": 4.317,
+     "end": 5.415
+    },
+    {
+     "w": "do",
+     "start": 5.415,
+     "end": 5.574
+    },
+    {
+     "w": "governo,",
+     "start": 5.574,
+     "end": 6.053
+    },
+    {
+     "w": "pediu",
+     "start": 6.053,
+     "end": 6.372
+    },
+    {
+     "w": "pra",
+     "start": 6.372,
+     "end": 7.021
+    },
+    {
+     "w": "adiar",
+     "start": 7.021,
+     "end": 7.43
+    },
+    {
+     "w": "o",
+     "start": 7.43,
+     "end": 7.589
+    },
+    {
+     "w": "pagamento",
+     "start": 7.589,
+     "end": 8.307
+    },
+    {
+     "w": "de",
+     "start": 8.307,
+     "end": 8.466
+    },
+    {
+     "w": "vinte",
+     "start": 8.466,
+     "end": 8.586
+    },
+    {
+     "w": "e",
+     "start": 8.586,
+     "end": 8.646
+    },
+    {
+     "w": "seis",
+     "start": 8.646,
+     "end": 8.706
+    },
+    {
+     "w": "bilhões",
+     "start": 8.626,
+     "end": 8.945
+    },
+    {
+     "w": "de",
+     "start": 8.945,
+     "end": 9.104
+    },
+    {
+     "w": "dólares",
+     "start": 9.104,
+     "end": 9.583
+    },
+    {
+     "w": "em",
+     "start": 9.583,
+     "end": 9.742
+    },
+    {
+     "w": "dívidas.",
+     "start": 9.742,
+     "end": 10.291
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.68,
+   "end": 14.956,
+   "text": "Em dezembro, Abu Dhabi, a capital do país, mandou dez bilhões de dólares.",
+   "roteiro": "Em dezembro, Abu Dhabi, a capital do país, mandou dez bilhões de dólares.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 10.68,
+     "end": 10.859
+    },
+    {
+     "w": "dezembro,",
+     "start": 10.859,
+     "end": 11.397
+    },
+    {
+     "w": "Abu",
+     "start": 11.397,
+     "end": 11.666
+    },
+    {
+     "w": "Dhabi,",
+     "start": 11.666,
+     "end": 11.935
+    },
+    {
+     "w": "a",
+     "start": 11.935,
+     "end": 12.115
+    },
+    {
+     "w": "capital",
+     "start": 12.115,
+     "end": 12.883
+    },
+    {
+     "w": "do",
+     "start": 12.883,
+     "end": 13.062
+    },
+    {
+     "w": "país,",
+     "start": 13.062,
+     "end": 13.242
+    },
+    {
+     "w": "mandou",
+     "start": 13.242,
+     "end": 13.7
+    },
+    {
+     "w": "dez",
+     "start": 13.7,
+     "end": 13.88
+    },
+    {
+     "w": "bilhões",
+     "start": 13.88,
+     "end": 14.239
+    },
+    {
+     "w": "de",
+     "start": 14.239,
+     "end": 14.418
+    },
+    {
+     "w": "dólares.",
+     "start": 14.418,
+     "end": 14.956
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 14.956,
+   "end": 19.402,
+   "text": "Quatro vírgula um bilhões foram pra pagar um título que vencia naquele mesmo dia.",
+   "roteiro": "Quatro vírgula um bilhões foram pra pagar um título que vencia naquele mesmo dia.",
+   "words": [
+    {
+     "w": "Quatro",
+     "start": 14.956,
+     "end": 15.036
+    },
+    {
+     "w": "vírgula",
+     "start": 15.036,
+     "end": 15.156
+    },
+    {
+     "w": "um",
+     "start": 15.156,
+     "end": 15.196
+    },
+    {
+     "w": "bilhões",
+     "start": 15.135,
+     "end": 15.994
+    },
+    {
+     "w": "foram",
+     "start": 15.994,
+     "end": 16.353
+    },
+    {
+     "w": "pra",
+     "start": 16.353,
+     "end": 16.712
+    },
+    {
+     "w": "pagar",
+     "start": 16.712,
+     "end": 17.071
+    },
+    {
+     "w": "um",
+     "start": 17.071,
+     "end": 17.25
+    },
+    {
+     "w": "título",
+     "start": 17.25,
+     "end": 17.788
+    },
+    {
+     "w": "que",
+     "start": 17.788,
+     "end": 17.967
+    },
+    {
+     "w": "vencia",
+     "start": 17.967,
+     "end": 18.326
+    },
+    {
+     "w": "naquele",
+     "start": 18.326,
+     "end": 18.864
+    },
+    {
+     "w": "mesmo",
+     "start": 18.864,
+     "end": 19.223
+    },
+    {
+     "w": "dia.",
+     "start": 19.223,
+     "end": 19.402
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 19.402,
+   "end": 20.929,
+   "text": "Dubai não quebrou.",
+   "roteiro": "Dubai não quebrou.",
+   "words": [
+    {
+     "w": "Dubai",
+     "start": 19.402,
+     "end": 19.761
+    },
+    {
+     "w": "não",
+     "start": 19.761,
+     "end": 19.941
+    },
+    {
+     "w": "quebrou.",
+     "start": 19.941,
+     "end": 20.929
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 20.929,
+   "end": 24.031,
+   "text": "Mas ficou claro que a aposta tinha risco.",
+   "roteiro": "Mas ficou claro que a aposta tinha risco.",
+   "words": [
+    {
+     "w": "Mas",
+     "start": 20.929,
+     "end": 21.109
+    },
+    {
+     "w": "ficou",
+     "start": 21.109,
+     "end": 21.467
+    },
+    {
+     "w": "claro",
+     "start": 21.467,
+     "end": 21.826
+    },
+    {
+     "w": "que",
+     "start": 21.826,
+     "end": 22.416
+    },
+    {
+     "w": "a",
+     "start": 22.416,
+     "end": 22.595
+    },
+    {
+     "w": "aposta",
+     "start": 22.595,
+     "end": 23.133
+    },
+    {
+     "w": "tinha",
+     "start": 23.133,
+     "end": 23.592
+    },
+    {
+     "w": "risco.",
+     "start": 23.592,
+     "end": 24.031
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 24.031,
+   "end": 27.361,
+   "text": "A história inteira tá no vídeo do canal.",
+   "roteiro": "A história inteira tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "A",
+     "start": 24.031,
+     "end": 24.21
+    },
+    {
+     "w": "história",
+     "start": 24.21,
+     "end": 25.288
+    },
+    {
+     "w": "inteira",
+     "start": 25.288,
+     "end": 25.826
+    },
+    {
+     "w": "tá",
+     "start": 25.826,
+     "end": 26.185
+    },
+    {
+     "w": "no",
+     "start": 26.185,
+     "end": 26.464
+    },
+    {
+     "w": "vídeo",
+     "start": 26.464,
+     "end": 26.823
+    },
+    {
+     "w": "do",
+     "start": 26.823,
+     "end": 27.002
+    },
+    {
+     "w": "canal.",
+     "start": 27.002,
+     "end": 27.361
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

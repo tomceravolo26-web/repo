@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 2.166
+ },
+ {
+  "id": "b-4",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "a fatia de Dubai",
+  "_t0": 2.166,
+  "dur": 7.561
+ },
+ {
+  "id": "c-pico",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o pico e a queda",
+  "_t0": 9.727,
+  "dur": 5.67
+ },
+ {
+  "id": "d-virada",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a virada",
+  "_t0": 15.397,
+  "dur": 6.218000000000002
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 21.615000000000002,
+  "dur": 4.638666999999998
+ }
+]

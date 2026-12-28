@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 4.965
+ },
+ {
+  "id": "b-2025",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o salto",
+  "_t0": 4.965,
+  "dur": 3.843
+ },
+ {
+  "id": "c-1-ano",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o crescimento de um ano",
+  "_t0": 8.808,
+  "dur": 10.384
+ },
+ {
+  "id": "d-2033",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a meta",
+  "_t0": 19.192,
+  "dur": 3.690999999999999
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 22.883,
+  "dur": 5.058250000000001
+ }
+]

@@ -1,0 +1,306 @@
+[
+ {
+  "id": "a-1881",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho: o salto de escala, do vazio à cidade (pan da esquerda para a direita = do passado ao presente)",
+  "_t0": 0.0,
+  "dur": 9.517
+ },
+ {
+  "id": "b-nao-petroleo",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "derruba a resposta óbvia com o dado do governo",
+  "_t0": 9.517,
+  "dur": 8.782
+ },
+ {
+  "id": "c-promessa",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "a promessa: da pérola à cidade",
+  "_t0": 18.299,
+  "dur": 10.515
+ },
+ {
+  "id": "cap1",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que ponto da linha do tempo estamos",
+  "_t0": 28.814,
+  "dur": 2.6700000000000017
+ },
+ {
+  "id": "d-mar",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "antes do petróleo: o barco de pérola (travelling acompanha o barco)",
+  "_t0": 31.484,
+  "dur": 6.759
+ },
+ {
+  "id": "e-desabou",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "as duas causas da queda, uma por palavra",
+  "_t0": 38.243,
+  "dur": 11.134
+ },
+ {
+  "id": "f-creek",
+  "start": [
+   5,
+   0
+  ],
+  "trans": "cut",
+  "why": "o que sobrou e a 1ª grande obra",
+  "_t0": 49.377,
+  "dur": 12.018
+ },
+ {
+  "id": "g-repara",
+  "start": [
+   6,
+   0
+  ],
+  "trans": "cut",
+  "why": "a ideia que guia o vídeo inteiro",
+  "_t0": 61.395,
+  "dur": 6.630999999999993
+ },
+ {
+  "id": "cap2",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que ponto da linha do tempo estamos",
+  "_t0": 68.026,
+  "dur": 2.6700000000000017
+ },
+ {
+  "id": "h-fateh",
+  "start": [
+   7,
+   0
+  ],
+  "trans": "cut",
+  "why": "a descoberta e a 1ª exportação",
+  "_t0": 70.696,
+  "dur": 7.757000000000005
+ },
+ {
+  "id": "i-pouco",
+  "start": [
+   8,
+   0
+  ],
+  "trans": "cut",
+  "why": "a fatia pequena de Dubai nas reservas do país",
+  "_t0": 78.453,
+  "dur": 10.11099999999999
+ },
+ {
+  "id": "j-pico",
+  "start": [
+   9,
+   0
+  ],
+  "trans": "cut",
+  "why": "o pico de 1991 e a queda (barras que sobem e descem)",
+  "_t0": 88.564,
+  "dur": 5.573999999999998
+ },
+ {
+  "id": "k-outra-coisa",
+  "start": [
+   10,
+   0
+  ],
+  "trans": "cut",
+  "why": "virada: petróleo vira capital para construir",
+  "_t0": 94.13799999999999,
+  "dur": 8.152000000000015
+ },
+ {
+  "id": "cap3",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que ponto da linha do tempo estamos",
+  "_t0": 102.29,
+  "dur": 2.6699999999999875
+ },
+ {
+  "id": "l-jebel-ali",
+  "start": [
+   11,
+   0
+  ],
+  "trans": "cut",
+  "why": "o porto: navio entra, guindaste sobe",
+  "_t0": 104.96,
+  "dur": 9.942999999999998
+ },
+ {
+  "id": "m-jafza-19",
+  "start": [
+   12,
+   0
+  ],
+  "trans": "cut",
+  "why": "a zona franca nasce pequena",
+  "_t0": 114.90299999999999,
+  "dur": 7.2180000000000035
+ },
+ {
+  "id": "n-ideia",
+  "start": [
+   13,
+   0
+  ],
+  "trans": "cut",
+  "why": "como funciona a zona franca, em 3 passos, e o tamanho de hoje",
+  "_t0": 122.121,
+  "dur": 14.652000000000001
+ },
+ {
+  "id": "o-36",
+  "start": [
+   14,
+   0
+  ],
+  "trans": "cut",
+  "why": "o peso do porto e da zona franca na economia",
+  "_t0": 136.773,
+  "dur": 7.086000000000013
+ },
+ {
+  "id": "cap4",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que ponto da linha do tempo estamos",
+  "_t0": 143.859,
+  "dur": 2.6699999999999875
+ },
+ {
+  "id": "p-emirates",
+  "start": [
+   15,
+   0
+  ],
+  "trans": "cut",
+  "why": "o começo pequeno da companhia aérea",
+  "_t0": 146.529,
+  "dur": 12.408999999999992
+ },
+ {
+  "id": "q-aeroporto",
+  "start": [
+   16,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tamanho de hoje: frota e aeroporto",
+  "_t0": 158.938,
+  "dur": 15.52000000000001
+ },
+ {
+  "id": "r-turista",
+  "start": [
+   17,
+   0
+  ],
+  "trans": "cut",
+  "why": "o avião traz o turista",
+  "_t0": 174.458,
+  "dur": 6.218000000000018
+ },
+ {
+  "id": "cap5",
+  "insert": 2.6,
+  "trans": "fade",
+  "why": "vinheta: em que ponto da linha do tempo estamos",
+  "_t0": 180.67600000000002,
+  "dur": 2.6699999999999875
+ },
+ {
+  "id": "s-dubai-world",
+  "start": [
+   18,
+   0
+  ],
+  "trans": "cut",
+  "why": "o dado-virada: a crise de 2009",
+  "_t0": 183.346,
+  "dur": 11.786000000000001
+ },
+ {
+  "id": "t-abu-dhabi",
+  "start": [
+   19,
+   0
+  ],
+  "trans": "cut",
+  "why": "o socorro de Abu Dhabi",
+  "_t0": 195.132,
+  "dur": 11.545999999999992
+ },
+ {
+  "id": "u-risco",
+  "start": [
+   20,
+   0
+  ],
+  "trans": "cut",
+  "why": "a lição da crise",
+  "_t0": 206.678,
+  "dur": 4.402999999999992
+ },
+ {
+  "id": "v-resposta",
+  "start": [
+   21,
+   0
+  ],
+  "trans": "fade",
+  "why": "a resposta: as 4 peças, e a silhueta fica completa",
+  "_t0": 211.081,
+  "dur": 12.640999999999991
+ },
+ {
+  "id": "w-hoje-d33",
+  "start": [
+   22,
+   0
+  ],
+  "trans": "cut",
+  "why": "hoje e a meta do governo na régua",
+  "_t0": 223.72199999999998,
+  "dur": 10.079000000000008
+ },
+ {
+  "id": "z-fim",
+  "start": [
+   23,
+   0
+  ],
+  "trans": "fade",
+  "why": "fecho: a silhueta completa ao pôr do sol",
+  "_t0": 233.801,
+  "dur": 10.44179200000002
+ }
+]

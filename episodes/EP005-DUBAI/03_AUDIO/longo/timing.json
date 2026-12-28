@@ -1,0 +1,3854 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 228.743,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 5.007,
+   "text": "Em mil oitocentos e oitenta e um, Dubai tinha menos de doze mil moradores.",
+   "roteiro": "Em mil oitocentos e oitenta e um, Dubai tinha menos de doze mil moradores.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 0.0,
+     "end": 0.445
+    },
+    {
+     "w": "mil",
+     "start": 0.445,
+     "end": 0.489
+    },
+    {
+     "w": "oitocentos",
+     "start": 0.489,
+     "end": 0.663
+    },
+    {
+     "w": "e",
+     "start": 0.663,
+     "end": 0.707
+    },
+    {
+     "w": "oitenta",
+     "start": 0.707,
+     "end": 0.838
+    },
+    {
+     "w": "e",
+     "start": 0.838,
+     "end": 0.881
+    },
+    {
+     "w": "um,",
+     "start": 0.881,
+     "end": 0.925
+    },
+    {
+     "w": "Dubai",
+     "start": 0.74,
+     "end": 1.331
+    },
+    {
+     "w": "tinha",
+     "start": 1.331,
+     "end": 1.921
+    },
+    {
+     "w": "menos",
+     "start": 1.921,
+     "end": 2.941
+    },
+    {
+     "w": "de",
+     "start": 2.941,
+     "end": 3.236
+    },
+    {
+     "w": "doze",
+     "start": 3.236,
+     "end": 3.531
+    },
+    {
+     "w": "mil",
+     "start": 3.531,
+     "end": 3.826
+    },
+    {
+     "w": "moradores.",
+     "start": 3.826,
+     "end": 5.007
+    }
+   ]
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 5.007,
+   "end": 9.338,
+   "text": "No fim de dois mil e vinte e cinco, já passava de quatro milhões e meio.",
+   "roteiro": "No fim de dois mil e vinte e cinco, já passava de quatro milhões e meio.",
+   "words": [
+    {
+     "w": "No",
+     "start": 5.007,
+     "end": 5.782
+    },
+    {
+     "w": "fim",
+     "start": 5.782,
+     "end": 6.077
+    },
+    {
+     "w": "de",
+     "start": 6.077,
+     "end": 6.372
+    },
+    {
+     "w": "dois",
+     "start": 6.372,
+     "end": 6.432
+    },
+    {
+     "w": "mil",
+     "start": 6.432,
+     "end": 6.492
+    },
+    {
+     "w": "e",
+     "start": 6.492,
+     "end": 6.552
+    },
+    {
+     "w": "vinte",
+     "start": 6.552,
+     "end": 6.672
+    },
+    {
+     "w": "e",
+     "start": 6.672,
+     "end": 6.732
+    },
+    {
+     "w": "cinco,",
+     "start": 6.732,
+     "end": 6.852
+    },
+    {
+     "w": "já",
+     "start": 6.667,
+     "end": 6.963
+    },
+    {
+     "w": "passava",
+     "start": 6.963,
+     "end": 8.158
+    },
+    {
+     "w": "de",
+     "start": 8.158,
+     "end": 8.453
+    },
+    {
+     "w": "quatro",
+     "start": 8.453,
+     "end": 8.748
+    },
+    {
+     "w": "milhões",
+     "start": 8.748,
+     "end": 9.338
+    },
+    {
+     "w": "e",
+     "start": 9.338,
+     "end": 9.418
+    },
+    {
+     "w": "meio.",
+     "start": 9.418,
+     "end": 9.498
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 9.697,
+   "end": 12.537,
+   "text": "E a explicação que todo mundo dá é uma só: petróleo.",
+   "roteiro": "E a explicação que todo mundo dá é uma só: petróleo.",
+   "words": [
+    {
+     "w": "E",
+     "start": 9.697,
+     "end": 9.77
+    },
+    {
+     "w": "a",
+     "start": 9.77,
+     "end": 10.013
+    },
+    {
+     "w": "explicação",
+     "start": 10.013,
+     "end": 10.745
+    },
+    {
+     "w": "que",
+     "start": 10.745,
+     "end": 10.818
+    },
+    {
+     "w": "todo",
+     "start": 10.818,
+     "end": 10.965
+    },
+    {
+     "w": "mundo",
+     "start": 10.965,
+     "end": 11.111
+    },
+    {
+     "w": "dá",
+     "start": 11.111,
+     "end": 11.184
+    },
+    {
+     "w": "é",
+     "start": 11.184,
+     "end": 11.257
+    },
+    {
+     "w": "uma",
+     "start": 11.257,
+     "end": 11.403
+    },
+    {
+     "w": "só:",
+     "start": 11.403,
+     "end": 11.587
+    },
+    {
+     "w": "petróleo.",
+     "start": 12.06,
+     "end": 12.537
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 12.537,
+   "end": 14.029,
+   "text": "Só que tem um problema.",
+   "roteiro": "Só que tem um problema.",
+   "words": [
+    {
+     "w": "Só",
+     "start": 12.537,
+     "end": 13.076
+    },
+    {
+     "w": "que",
+     "start": 13.076,
+     "end": 13.235
+    },
+    {
+     "w": "tem",
+     "start": 13.235,
+     "end": 13.394
+    },
+    {
+     "w": "um",
+     "start": 13.394,
+     "end": 13.552
+    },
+    {
+     "w": "problema.",
+     "start": 13.552,
+     "end": 14.029
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 14.393,
+   "end": 17.863,
+   "text": "Hoje, mais de noventa e cinco por cento da economia de Dubai não vem do petróleo.",
+   "roteiro": "Hoje, mais de noventa e cinco por cento da economia de Dubai não vem do petróleo.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 14.393,
+     "end": 14.511
+    },
+    {
+     "w": "mais",
+     "start": 14.511,
+     "end": 14.67
+    },
+    {
+     "w": "de",
+     "start": 14.67,
+     "end": 14.729
+    },
+    {
+     "w": "noventa",
+     "start": 14.729,
+     "end": 14.862
+    },
+    {
+     "w": "e",
+     "start": 14.862,
+     "end": 14.907
+    },
+    {
+     "w": "cinco",
+     "start": 14.907,
+     "end": 14.996
+    },
+    {
+     "w": "por",
+     "start": 14.996,
+     "end": 15.04
+    },
+    {
+     "w": "cento",
+     "start": 15.04,
+     "end": 15.129
+    },
+    {
+     "w": "da",
+     "start": 14.998,
+     "end": 15.056
+    },
+    {
+     "w": "economia",
+     "start": 15.056,
+     "end": 16.252
+    },
+    {
+     "w": "de",
+     "start": 16.252,
+     "end": 16.441
+    },
+    {
+     "w": "Dubai",
+     "start": 16.441,
+     "end": 16.879
+    },
+    {
+     "w": "não",
+     "start": 16.879,
+     "end": 17.098
+    },
+    {
+     "w": "vem",
+     "start": 17.098,
+     "end": 17.157
+    },
+    {
+     "w": "do",
+     "start": 17.157,
+     "end": 17.216
+    },
+    {
+     "w": "petróleo.",
+     "start": 17.216,
+     "end": 17.863
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 18.479,
+   "end": 20.217,
+   "text": "Então, de onde veio esse dinheiro?",
+   "roteiro": "Então, de onde veio esse dinheiro?",
+   "words": [
+    {
+     "w": "Então,",
+     "start": 18.479,
+     "end": 18.795
+    },
+    {
+     "w": "de",
+     "start": 18.795,
+     "end": 18.953
+    },
+    {
+     "w": "onde",
+     "start": 18.953,
+     "end": 19.269
+    },
+    {
+     "w": "veio",
+     "start": 19.269,
+     "end": 19.427
+    },
+    {
+     "w": "esse",
+     "start": 19.427,
+     "end": 19.743
+    },
+    {
+     "w": "dinheiro?",
+     "start": 19.743,
+     "end": 20.217
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.217,
+   "end": 29.064,
+   "text": "Neste vídeo, você vai ver a aposta que transformou uma vila de mergulhadores de pérola numa das cidades mais movimentadas do mundo.",
+   "roteiro": "Neste vídeo, você vai ver a aposta que transformou uma vila de mergulhadores de pérola numa das cidades mais movimentadas do mundo.",
+   "words": [
+    {
+     "w": "Neste",
+     "start": 20.217,
+     "end": 21.323
+    },
+    {
+     "w": "vídeo,",
+     "start": 21.323,
+     "end": 21.639
+    },
+    {
+     "w": "você",
+     "start": 21.639,
+     "end": 21.954
+    },
+    {
+     "w": "vai",
+     "start": 21.954,
+     "end": 22.112
+    },
+    {
+     "w": "ver",
+     "start": 22.112,
+     "end": 22.27
+    },
+    {
+     "w": "a",
+     "start": 22.27,
+     "end": 22.428
+    },
+    {
+     "w": "aposta",
+     "start": 22.428,
+     "end": 22.982
+    },
+    {
+     "w": "que",
+     "start": 22.982,
+     "end": 23.14
+    },
+    {
+     "w": "transformou",
+     "start": 23.14,
+     "end": 23.614
+    },
+    {
+     "w": "uma",
+     "start": 23.614,
+     "end": 23.93
+    },
+    {
+     "w": "vila",
+     "start": 23.93,
+     "end": 24.246
+    },
+    {
+     "w": "de",
+     "start": 24.246,
+     "end": 24.404
+    },
+    {
+     "w": "mergulhadores",
+     "start": 24.404,
+     "end": 25.283
+    },
+    {
+     "w": "de",
+     "start": 25.283,
+     "end": 25.441
+    },
+    {
+     "w": "pérola",
+     "start": 25.441,
+     "end": 25.915
+    },
+    {
+     "w": "numa",
+     "start": 25.915,
+     "end": 26.231
+    },
+    {
+     "w": "das",
+     "start": 26.231,
+     "end": 26.389
+    },
+    {
+     "w": "cidades",
+     "start": 26.389,
+     "end": 26.863
+    },
+    {
+     "w": "mais",
+     "start": 26.863,
+     "end": 27.021
+    },
+    {
+     "w": "movimentadas",
+     "start": 27.021,
+     "end": 28.591
+    },
+    {
+     "w": "do",
+     "start": 28.591,
+     "end": 28.748
+    },
+    {
+     "w": "mundo.",
+     "start": 28.748,
+     "end": 29.064
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 29.064,
+   "end": 31.79,
+   "text": "Antes do petróleo, Dubai vivia do mar.",
+   "roteiro": "Antes do petróleo, Dubai vivia do mar.",
+   "words": [
+    {
+     "w": "Antes",
+     "start": 29.064,
+     "end": 29.71
+    },
+    {
+     "w": "do",
+     "start": 29.71,
+     "end": 29.868
+    },
+    {
+     "w": "petróleo,",
+     "start": 29.868,
+     "end": 30.342
+    },
+    {
+     "w": "Dubai",
+     "start": 30.342,
+     "end": 30.658
+    },
+    {
+     "w": "vivia",
+     "start": 30.658,
+     "end": 31.474
+    },
+    {
+     "w": "do",
+     "start": 31.474,
+     "end": 31.632
+    },
+    {
+     "w": "mar.",
+     "start": 31.632,
+     "end": 31.79
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 31.79,
+   "end": 35.495,
+   "text": "Os barcos saíam pro Golfo, e os mergulhadores desciam atrás de pérolas.",
+   "roteiro": "Os barcos saíam pro Golfo, e os mergulhadores desciam atrás de pérolas.",
+   "words": [
+    {
+     "w": "Os",
+     "start": 31.79,
+     "end": 31.948
+    },
+    {
+     "w": "barcos",
+     "start": 31.948,
+     "end": 32.264
+    },
+    {
+     "w": "saíam",
+     "start": 32.264,
+     "end": 32.421
+    },
+    {
+     "w": "pro",
+     "start": 32.421,
+     "end": 32.579
+    },
+    {
+     "w": "Golfo,",
+     "start": 32.579,
+     "end": 33.125
+    },
+    {
+     "w": "e",
+     "start": 33.125,
+     "end": 33.283
+    },
+    {
+     "w": "os",
+     "start": 33.283,
+     "end": 33.441
+    },
+    {
+     "w": "mergulhadores",
+     "start": 33.441,
+     "end": 34.231
+    },
+    {
+     "w": "desciam",
+     "start": 34.231,
+     "end": 34.547
+    },
+    {
+     "w": "atrás",
+     "start": 34.547,
+     "end": 34.863
+    },
+    {
+     "w": "de",
+     "start": 34.863,
+     "end": 35.021
+    },
+    {
+     "w": "pérolas.",
+     "start": 35.021,
+     "end": 35.495
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 35.823,
+   "end": 38.741,
+   "text": "Aí, entre os anos vinte e os anos trinta, isso desabou.",
+   "roteiro": "Aí, entre os anos vinte e os anos trinta, isso desabou.",
+   "words": [
+    {
+     "w": "Aí,",
+     "start": 35.823,
+     "end": 35.986
+    },
+    {
+     "w": "entre",
+     "start": 35.986,
+     "end": 36.462
+    },
+    {
+     "w": "os",
+     "start": 36.462,
+     "end": 36.625
+    },
+    {
+     "w": "anos",
+     "start": 36.625,
+     "end": 36.95
+    },
+    {
+     "w": "vinte",
+     "start": 36.95,
+     "end": 37.113
+    },
+    {
+     "w": "e",
+     "start": 37.113,
+     "end": 37.276
+    },
+    {
+     "w": "os",
+     "start": 37.276,
+     "end": 37.439
+    },
+    {
+     "w": "anos",
+     "start": 37.439,
+     "end": 37.764
+    },
+    {
+     "w": "trinta,",
+     "start": 37.764,
+     "end": 37.927
+    },
+    {
+     "w": "isso",
+     "start": 37.927,
+     "end": 38.253
+    },
+    {
+     "w": "desabou.",
+     "start": 38.253,
+     "end": 38.741
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 38.741,
+   "end": 46.588,
+   "text": "O Japão aprendeu a cultivar pérolas, a Grande Depressão derrubou a procura, e a principal renda da costa sumiu.",
+   "roteiro": "O Japão aprendeu a cultivar pérolas, a Grande Depressão derrubou a procura, e a principal renda da costa sumiu.",
+   "words": [
+    {
+     "w": "O",
+     "start": 38.741,
+     "end": 38.904
+    },
+    {
+     "w": "Japão",
+     "start": 38.904,
+     "end": 39.799
+    },
+    {
+     "w": "aprendeu",
+     "start": 39.799,
+     "end": 40.288
+    },
+    {
+     "w": "a",
+     "start": 40.288,
+     "end": 40.451
+    },
+    {
+     "w": "cultivar",
+     "start": 40.451,
+     "end": 40.939
+    },
+    {
+     "w": "pérolas,",
+     "start": 40.939,
+     "end": 41.548
+    },
+    {
+     "w": "a",
+     "start": 41.548,
+     "end": 42.03
+    },
+    {
+     "w": "Grande",
+     "start": 42.03,
+     "end": 42.356
+    },
+    {
+     "w": "Depressão",
+     "start": 42.356,
+     "end": 42.844
+    },
+    {
+     "w": "derrubou",
+     "start": 42.844,
+     "end": 43.333
+    },
+    {
+     "w": "a",
+     "start": 43.333,
+     "end": 43.496
+    },
+    {
+     "w": "procura,",
+     "start": 43.496,
+     "end": 44.474
+    },
+    {
+     "w": "e",
+     "start": 44.474,
+     "end": 44.637
+    },
+    {
+     "w": "a",
+     "start": 44.637,
+     "end": 44.8
+    },
+    {
+     "w": "principal",
+     "start": 44.8,
+     "end": 45.368
+    },
+    {
+     "w": "renda",
+     "start": 45.368,
+     "end": 45.774
+    },
+    {
+     "w": "da",
+     "start": 45.774,
+     "end": 45.936
+    },
+    {
+     "w": "costa",
+     "start": 45.936,
+     "end": 46.262
+    },
+    {
+     "w": "sumiu.",
+     "start": 46.262,
+     "end": 46.588
+    }
+   ]
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 46.957,
+   "end": 52.727,
+   "text": "Sobrou o Creek, o braço de mar que corta a cidade, onde os barcos paravam pra fazer comércio.",
+   "roteiro": "Sobrou o Creek, o braço de mar que corta a cidade, onde os barcos paravam pra fazer comércio.",
+   "words": [
+    {
+     "w": "Sobrou",
+     "start": 46.957,
+     "end": 47.299
+    },
+    {
+     "w": "o",
+     "start": 47.299,
+     "end": 47.469
+    },
+    {
+     "w": "Creek,",
+     "start": 47.469,
+     "end": 47.64
+    },
+    {
+     "w": "o",
+     "start": 47.64,
+     "end": 47.81
+    },
+    {
+     "w": "braço",
+     "start": 47.81,
+     "end": 48.322
+    },
+    {
+     "w": "de",
+     "start": 48.322,
+     "end": 48.492
+    },
+    {
+     "w": "mar",
+     "start": 48.492,
+     "end": 48.663
+    },
+    {
+     "w": "que",
+     "start": 48.663,
+     "end": 48.833
+    },
+    {
+     "w": "corta",
+     "start": 48.833,
+     "end": 49.175
+    },
+    {
+     "w": "a",
+     "start": 49.175,
+     "end": 49.345
+    },
+    {
+     "w": "cidade,",
+     "start": 49.345,
+     "end": 49.857
+    },
+    {
+     "w": "onde",
+     "start": 49.857,
+     "end": 50.198
+    },
+    {
+     "w": "os",
+     "start": 50.198,
+     "end": 50.369
+    },
+    {
+     "w": "barcos",
+     "start": 50.369,
+     "end": 51.02
+    },
+    {
+     "w": "paravam",
+     "start": 51.02,
+     "end": 51.532
+    },
+    {
+     "w": "pra",
+     "start": 51.532,
+     "end": 51.873
+    },
+    {
+     "w": "fazer",
+     "start": 51.873,
+     "end": 52.215
+    },
+    {
+     "w": "comércio.",
+     "start": 52.215,
+     "end": 52.727
+    }
+   ]
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 52.727,
+   "end": 58.975,
+   "text": "No fim dos anos cinquenta, o xeique Rashid mandou dragar o Creek, pra que navios maiores conseguissem entrar.",
+   "roteiro": "No fim dos anos cinquenta, o xeique Rashid mandou dragar o Creek, pra que navios maiores conseguissem entrar.",
+   "words": [
+    {
+     "w": "No",
+     "start": 52.727,
+     "end": 52.897
+    },
+    {
+     "w": "fim",
+     "start": 52.897,
+     "end": 53.528
+    },
+    {
+     "w": "dos",
+     "start": 53.528,
+     "end": 53.698
+    },
+    {
+     "w": "anos",
+     "start": 53.698,
+     "end": 54.12
+    },
+    {
+     "w": "cinquenta,",
+     "start": 54.12,
+     "end": 54.29
+    },
+    {
+     "w": "o",
+     "start": 54.29,
+     "end": 54.461
+    },
+    {
+     "w": "xeique",
+     "start": 54.461,
+     "end": 54.802
+    },
+    {
+     "w": "Rashid",
+     "start": 54.802,
+     "end": 55.393
+    },
+    {
+     "w": "mandou",
+     "start": 55.393,
+     "end": 55.735
+    },
+    {
+     "w": "dragar",
+     "start": 55.735,
+     "end": 56.076
+    },
+    {
+     "w": "o",
+     "start": 56.076,
+     "end": 56.246
+    },
+    {
+     "w": "Creek,",
+     "start": 56.246,
+     "end": 56.502
+    },
+    {
+     "w": "pra",
+     "start": 56.502,
+     "end": 56.758
+    },
+    {
+     "w": "que",
+     "start": 56.758,
+     "end": 56.929
+    },
+    {
+     "w": "navios",
+     "start": 56.929,
+     "end": 57.27
+    },
+    {
+     "w": "maiores",
+     "start": 57.27,
+     "end": 57.951
+    },
+    {
+     "w": "conseguissem",
+     "start": 57.951,
+     "end": 58.634
+    },
+    {
+     "w": "entrar.",
+     "start": 58.634,
+     "end": 58.975
+    }
+   ]
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 58.975,
+   "end": 65.284,
+   "text": "Repara nisso: antes de ter petróleo, a primeira grande obra de Dubai foi pro comércio.",
+   "roteiro": "Repara nisso: antes de ter petróleo, a primeira grande obra de Dubai foi pro comércio.",
+   "words": [
+    {
+     "w": "Repara",
+     "start": 58.975,
+     "end": 59.487
+    },
+    {
+     "w": "nisso:",
+     "start": 59.487,
+     "end": 59.828
+    },
+    {
+     "w": "antes",
+     "start": 59.828,
+     "end": 61.049
+    },
+    {
+     "w": "de",
+     "start": 61.049,
+     "end": 61.22
+    },
+    {
+     "w": "ter",
+     "start": 61.22,
+     "end": 61.391
+    },
+    {
+     "w": "petróleo,",
+     "start": 61.391,
+     "end": 62.133
+    },
+    {
+     "w": "a",
+     "start": 62.133,
+     "end": 62.303
+    },
+    {
+     "w": "primeira",
+     "start": 62.303,
+     "end": 62.895
+    },
+    {
+     "w": "grande",
+     "start": 62.895,
+     "end": 63.236
+    },
+    {
+     "w": "obra",
+     "start": 63.236,
+     "end": 63.578
+    },
+    {
+     "w": "de",
+     "start": 63.578,
+     "end": 63.748
+    },
+    {
+     "w": "Dubai",
+     "start": 63.748,
+     "end": 64.089
+    },
+    {
+     "w": "foi",
+     "start": 64.089,
+     "end": 64.26
+    },
+    {
+     "w": "pro",
+     "start": 64.26,
+     "end": 64.772
+    },
+    {
+     "w": "comércio.",
+     "start": 64.772,
+     "end": 65.284
+    }
+   ]
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 65.676,
+   "end": 69.309,
+   "text": "O petróleo apareceu em mil novecentos e sessenta e seis, no mar, no campo de Fateh.",
+   "roteiro": "O petróleo apareceu em mil novecentos e sessenta e seis, no mar, no campo de Fateh.",
+   "words": [
+    {
+     "w": "O",
+     "start": 65.676,
+     "end": 65.865
+    },
+    {
+     "w": "petróleo",
+     "start": 65.865,
+     "end": 66.514
+    },
+    {
+     "w": "apareceu",
+     "start": 66.514,
+     "end": 67.273
+    },
+    {
+     "w": "em",
+     "start": 67.273,
+     "end": 67.463
+    },
+    {
+     "w": "mil",
+     "start": 67.463,
+     "end": 67.507
+    },
+    {
+     "w": "novecentos",
+     "start": 67.507,
+     "end": 67.681
+    },
+    {
+     "w": "e",
+     "start": 67.681,
+     "end": 67.725
+    },
+    {
+     "w": "sessenta",
+     "start": 67.725,
+     "end": 67.856
+    },
+    {
+     "w": "e",
+     "start": 67.856,
+     "end": 67.899
+    },
+    {
+     "w": "seis,",
+     "start": 67.899,
+     "end": 67.943
+    },
+    {
+     "w": "no",
+     "start": 67.652,
+     "end": 67.842
+    },
+    {
+     "w": "mar,",
+     "start": 67.842,
+     "end": 68.031
+    },
+    {
+     "w": "no",
+     "start": 68.031,
+     "end": 68.221
+    },
+    {
+     "w": "campo",
+     "start": 68.221,
+     "end": 68.6
+    },
+    {
+     "w": "de",
+     "start": 68.6,
+     "end": 68.79
+    },
+    {
+     "w": "Fateh.",
+     "start": 68.79,
+     "end": 69.309
+    }
+   ]
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "start": 69.309,
+   "end": 73.433,
+   "text": "Três anos depois, saiu o primeiro navio carregado.",
+   "roteiro": "Três anos depois, saiu o primeiro navio carregado.",
+   "words": [
+    {
+     "w": "Três",
+     "start": 69.309,
+     "end": 69.499
+    },
+    {
+     "w": "anos",
+     "start": 69.499,
+     "end": 70.218
+    },
+    {
+     "w": "depois,",
+     "start": 70.218,
+     "end": 70.597
+    },
+    {
+     "w": "saiu",
+     "start": 70.597,
+     "end": 70.857
+    },
+    {
+     "w": "o",
+     "start": 70.857,
+     "end": 71.577
+    },
+    {
+     "w": "primeiro",
+     "start": 71.577,
+     "end": 72.226
+    },
+    {
+     "w": "navio",
+     "start": 72.226,
+     "end": 72.675
+    },
+    {
+     "w": "carregado.",
+     "start": 72.675,
+     "end": 73.433
+    }
+   ]
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "start": 73.433,
+   "end": 76.359,
+   "text": "Só que o petróleo de Dubai era pouco.",
+   "roteiro": "Só que o petróleo de Dubai era pouco.",
+   "words": [
+    {
+     "w": "Só",
+     "start": 73.433,
+     "end": 73.623
+    },
+    {
+     "w": "que",
+     "start": 73.623,
+     "end": 73.813
+    },
+    {
+     "w": "o",
+     "start": 73.813,
+     "end": 74.002
+    },
+    {
+     "w": "petróleo",
+     "start": 74.002,
+     "end": 74.871
+    },
+    {
+     "w": "de",
+     "start": 74.871,
+     "end": 75.131
+    },
+    {
+     "w": "Dubai",
+     "start": 75.131,
+     "end": 75.51
+    },
+    {
+     "w": "era",
+     "start": 75.51,
+     "end": 75.889
+    },
+    {
+     "w": "pouco.",
+     "start": 75.889,
+     "end": 76.359
+    }
+   ]
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "start": 76.359,
+   "end": 83.158,
+   "text": "Segundo a revista MEED, as reservas do emirado eram só cerca de quatro por cento das reservas do país.",
+   "roteiro": "Segundo a revista MEED, as reservas do emirado eram só cerca de quatro por cento das reservas do país.",
+   "words": [
+    {
+     "w": "Segundo",
+     "start": 76.359,
+     "end": 77.508
+    },
+    {
+     "w": "a",
+     "start": 77.508,
+     "end": 77.697
+    },
+    {
+     "w": "revista",
+     "start": 77.697,
+     "end": 78.656
+    },
+    {
+     "w": "MEED,",
+     "start": 78.656,
+     "end": 78.846
+    },
+    {
+     "w": "as",
+     "start": 78.846,
+     "end": 79.036
+    },
+    {
+     "w": "reservas",
+     "start": 79.036,
+     "end": 79.604
+    },
+    {
+     "w": "do",
+     "start": 79.604,
+     "end": 79.794
+    },
+    {
+     "w": "emirado",
+     "start": 79.794,
+     "end": 80.623
+    },
+    {
+     "w": "eram",
+     "start": 80.623,
+     "end": 81.002
+    },
+    {
+     "w": "só",
+     "start": 81.002,
+     "end": 81.262
+    },
+    {
+     "w": "cerca",
+     "start": 81.262,
+     "end": 81.641
+    },
+    {
+     "w": "de",
+     "start": 81.641,
+     "end": 81.83
+    },
+    {
+     "w": "quatro",
+     "start": 81.83,
+     "end": 81.926
+    },
+    {
+     "w": "por",
+     "start": 81.926,
+     "end": 81.974
+    },
+    {
+     "w": "cento",
+     "start": 81.974,
+     "end": 82.07
+    },
+    {
+     "w": "das",
+     "start": 82.02,
+     "end": 82.21
+    },
+    {
+     "w": "reservas",
+     "start": 82.21,
+     "end": 82.779
+    },
+    {
+     "w": "do",
+     "start": 82.779,
+     "end": 82.968
+    },
+    {
+     "w": "país.",
+     "start": 82.968,
+     "end": 83.158
+    }
+   ]
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "start": 83.544,
+   "end": 87.852,
+   "text": "E a produção chegou no pico em mil novecentos e noventa e um, com quatrocentos e dez mil barris por dia.",
+   "roteiro": "E a produção chegou no pico em mil novecentos e noventa e um, com quatrocentos e dez mil barris por dia.",
+   "words": [
+    {
+     "w": "E",
+     "start": 83.544,
+     "end": 83.755
+    },
+    {
+     "w": "a",
+     "start": 83.755,
+     "end": 83.966
+    },
+    {
+     "w": "produção",
+     "start": 83.966,
+     "end": 84.599
+    },
+    {
+     "w": "chegou",
+     "start": 84.599,
+     "end": 85.021
+    },
+    {
+     "w": "no",
+     "start": 85.021,
+     "end": 85.232
+    },
+    {
+     "w": "pico",
+     "start": 85.232,
+     "end": 85.654
+    },
+    {
+     "w": "em",
+     "start": 85.654,
+     "end": 85.864
+    },
+    {
+     "w": "mil",
+     "start": 85.864,
+     "end": 85.908
+    },
+    {
+     "w": "novecentos",
+     "start": 85.908,
+     "end": 86.082
+    },
+    {
+     "w": "e",
+     "start": 86.082,
+     "end": 86.126
+    },
+    {
+     "w": "noventa",
+     "start": 86.126,
+     "end": 86.257
+    },
+    {
+     "w": "e",
+     "start": 86.257,
+     "end": 86.3
+    },
+    {
+     "w": "um,",
+     "start": 86.3,
+     "end": 86.344
+    },
+    {
+     "w": "com",
+     "start": 86.075,
+     "end": 86.286
+    },
+    {
+     "w": "quatrocentos",
+     "start": 86.286,
+     "end": 86.446
+    },
+    {
+     "w": "e",
+     "start": 86.446,
+     "end": 86.486
+    },
+    {
+     "w": "dez",
+     "start": 86.486,
+     "end": 86.526
+    },
+    {
+     "w": "mil",
+     "start": 86.497,
+     "end": 86.708
+    },
+    {
+     "w": "barris",
+     "start": 86.708,
+     "end": 87.43
+    },
+    {
+     "w": "por",
+     "start": 87.43,
+     "end": 87.641
+    },
+    {
+     "w": "dia.",
+     "start": 87.641,
+     "end": 87.852
+    }
+   ]
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "start": 87.852,
+   "end": 89.118,
+   "text": "Depois disso, só caiu.",
+   "roteiro": "Depois disso, só caiu.",
+   "words": [
+    {
+     "w": "Depois",
+     "start": 87.852,
+     "end": 88.274
+    },
+    {
+     "w": "disso,",
+     "start": 88.274,
+     "end": 88.696
+    },
+    {
+     "w": "só",
+     "start": 88.696,
+     "end": 88.907
+    },
+    {
+     "w": "caiu.",
+     "start": 88.907,
+     "end": 89.118
+    }
+   ]
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "start": 89.118,
+   "end": 96.524,
+   "text": "Então o petróleo virou outra coisa: o dinheiro pra construir o que viria depois dele.",
+   "roteiro": "Então o petróleo virou outra coisa: o dinheiro pra construir o que viria depois dele.",
+   "words": [
+    {
+     "w": "Então",
+     "start": 89.118,
+     "end": 90.21
+    },
+    {
+     "w": "o",
+     "start": 90.21,
+     "end": 90.421
+    },
+    {
+     "w": "petróleo",
+     "start": 90.421,
+     "end": 91.053
+    },
+    {
+     "w": "virou",
+     "start": 91.053,
+     "end": 91.955
+    },
+    {
+     "w": "outra",
+     "start": 91.955,
+     "end": 92.517
+    },
+    {
+     "w": "coisa:",
+     "start": 92.517,
+     "end": 92.939
+    },
+    {
+     "w": "o",
+     "start": 92.939,
+     "end": 93.15
+    },
+    {
+     "w": "dinheiro",
+     "start": 93.15,
+     "end": 93.783
+    },
+    {
+     "w": "pra",
+     "start": 93.783,
+     "end": 94.415
+    },
+    {
+     "w": "construir",
+     "start": 94.415,
+     "end": 94.837
+    },
+    {
+     "w": "o",
+     "start": 94.837,
+     "end": 95.047
+    },
+    {
+     "w": "que",
+     "start": 95.047,
+     "end": 95.258
+    },
+    {
+     "w": "viria",
+     "start": 95.258,
+     "end": 95.68
+    },
+    {
+     "w": "depois",
+     "start": 95.68,
+     "end": 96.102
+    },
+    {
+     "w": "dele.",
+     "start": 96.102,
+     "end": 96.524
+    }
+   ]
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "start": 97.34,
+   "end": 102.188,
+   "text": "Em mil novecentos e setenta e nove, abriu o porto de Jebel Ali, a uns quarenta quilômetros do centro.",
+   "roteiro": "Em mil novecentos e setenta e nove, abriu o porto de Jebel Ali, a uns quarenta quilômetros do centro.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 97.34,
+     "end": 97.561
+    },
+    {
+     "w": "mil",
+     "start": 97.561,
+     "end": 97.601
+    },
+    {
+     "w": "novecentos",
+     "start": 97.601,
+     "end": 97.761
+    },
+    {
+     "w": "e",
+     "start": 97.761,
+     "end": 97.801
+    },
+    {
+     "w": "setenta",
+     "start": 97.801,
+     "end": 97.921
+    },
+    {
+     "w": "e",
+     "start": 97.921,
+     "end": 97.961
+    },
+    {
+     "w": "nove,",
+     "start": 97.961,
+     "end": 98.041
+    },
+    {
+     "w": "abriu",
+     "start": 97.782,
+     "end": 98.344
+    },
+    {
+     "w": "o",
+     "start": 98.344,
+     "end": 98.735
+    },
+    {
+     "w": "porto",
+     "start": 98.735,
+     "end": 99.177
+    },
+    {
+     "w": "de",
+     "start": 99.177,
+     "end": 99.397
+    },
+    {
+     "w": "Jebel",
+     "start": 99.397,
+     "end": 99.949
+    },
+    {
+     "w": "Ali,",
+     "start": 99.949,
+     "end": 100.391
+    },
+    {
+     "w": "a",
+     "start": 100.391,
+     "end": 100.612
+    },
+    {
+     "w": "uns",
+     "start": 100.612,
+     "end": 100.833
+    },
+    {
+     "w": "quarenta",
+     "start": 100.833,
+     "end": 101.13
+    },
+    {
+     "w": "quilômetros",
+     "start": 101.13,
+     "end": 101.525
+    },
+    {
+     "w": "do",
+     "start": 101.525,
+     "end": 101.746
+    },
+    {
+     "w": "centro.",
+     "start": 101.746,
+     "end": 102.188
+    }
+   ]
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "start": 102.188,
+   "end": 107.283,
+   "text": "Na época, era o maior porto artificial do mundo.",
+   "roteiro": "Na época, era o maior porto artificial do mundo.",
+   "words": [
+    {
+     "w": "Na",
+     "start": 102.188,
+     "end": 102.408
+    },
+    {
+     "w": "época,",
+     "start": 102.408,
+     "end": 103.071
+    },
+    {
+     "w": "era",
+     "start": 103.071,
+     "end": 104.113
+    },
+    {
+     "w": "o",
+     "start": 104.113,
+     "end": 104.414
+    },
+    {
+     "w": "maior",
+     "start": 104.414,
+     "end": 104.635
+    },
+    {
+     "w": "porto",
+     "start": 104.635,
+     "end": 105.197
+    },
+    {
+     "w": "artificial",
+     "start": 105.197,
+     "end": 106.25
+    },
+    {
+     "w": "do",
+     "start": 106.25,
+     "end": 106.471
+    },
+    {
+     "w": "mundo.",
+     "start": 106.471,
+     "end": 107.283
+    }
+   ]
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "start": 107.283,
+   "end": 112.361,
+   "text": "Em mil novecentos e oitenta e cinco, do lado do porto, nasceu uma zona franca, a Jafza.",
+   "roteiro": "Em mil novecentos e oitenta e cinco, do lado do porto, nasceu uma zona franca, a Jafza.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 107.283,
+     "end": 107.504
+    },
+    {
+     "w": "mil",
+     "start": 107.504,
+     "end": 107.544
+    },
+    {
+     "w": "novecentos",
+     "start": 107.544,
+     "end": 107.704
+    },
+    {
+     "w": "e",
+     "start": 107.704,
+     "end": 107.744
+    },
+    {
+     "w": "oitenta",
+     "start": 107.744,
+     "end": 107.864
+    },
+    {
+     "w": "e",
+     "start": 107.864,
+     "end": 107.904
+    },
+    {
+     "w": "cinco,",
+     "start": 107.904,
+     "end": 107.984
+    },
+    {
+     "w": "do",
+     "start": 107.725,
+     "end": 107.946
+    },
+    {
+     "w": "lado",
+     "start": 107.946,
+     "end": 108.388
+    },
+    {
+     "w": "do",
+     "start": 108.388,
+     "end": 108.609
+    },
+    {
+     "w": "porto,",
+     "start": 108.609,
+     "end": 109.051
+    },
+    {
+     "w": "nasceu",
+     "start": 109.051,
+     "end": 109.612
+    },
+    {
+     "w": "uma",
+     "start": 109.612,
+     "end": 110.054
+    },
+    {
+     "w": "zona",
+     "start": 110.054,
+     "end": 110.496
+    },
+    {
+     "w": "franca,",
+     "start": 110.496,
+     "end": 111.078
+    },
+    {
+     "w": "a",
+     "start": 111.078,
+     "end": 111.419
+    },
+    {
+     "w": "Jafza.",
+     "start": 111.419,
+     "end": 112.361
+    }
+   ]
+  },
+  {
+   "para": 12,
+   "sent": 1,
+   "start": 112.361,
+   "end": 114.128,
+   "text": "Começou com dezenove empresas.",
+   "roteiro": "Começou com dezenove empresas.",
+   "words": [
+    {
+     "w": "Começou",
+     "start": 112.361,
+     "end": 113.023
+    },
+    {
+     "w": "com",
+     "start": 113.023,
+     "end": 113.244
+    },
+    {
+     "w": "dezenove",
+     "start": 113.244,
+     "end": 113.465
+    },
+    {
+     "w": "empresas.",
+     "start": 113.465,
+     "end": 114.128
+    }
+   ]
+  },
+  {
+   "para": 13,
+   "sent": 0,
+   "start": 114.501,
+   "end": 125.697,
+   "text": "A ideia era trazer empresas do mundo inteiro pra perto do porto, pra que as mercadorias chegassem, fossem distribuídas e saíssem de novo por Dubai.",
+   "roteiro": "A ideia era trazer empresas do mundo inteiro pra perto do porto, pra que as mercadorias chegassem, fossem distribuídas e saíssem de novo por Dubai.",
+   "words": [
+    {
+     "w": "A",
+     "start": 114.501,
+     "end": 114.693
+    },
+    {
+     "w": "ideia",
+     "start": 114.693,
+     "end": 115.076
+    },
+    {
+     "w": "era",
+     "start": 115.076,
+     "end": 115.46
+    },
+    {
+     "w": "trazer",
+     "start": 115.46,
+     "end": 115.843
+    },
+    {
+     "w": "empresas",
+     "start": 115.843,
+     "end": 116.418
+    },
+    {
+     "w": "do",
+     "start": 116.418,
+     "end": 116.61
+    },
+    {
+     "w": "mundo",
+     "start": 116.61,
+     "end": 117.094
+    },
+    {
+     "w": "inteiro",
+     "start": 117.094,
+     "end": 117.749
+    },
+    {
+     "w": "pra",
+     "start": 117.749,
+     "end": 118.482
+    },
+    {
+     "w": "perto",
+     "start": 118.482,
+     "end": 118.866
+    },
+    {
+     "w": "do",
+     "start": 118.866,
+     "end": 119.058
+    },
+    {
+     "w": "porto,",
+     "start": 119.058,
+     "end": 119.441
+    },
+    {
+     "w": "pra",
+     "start": 119.441,
+     "end": 119.825
+    },
+    {
+     "w": "que",
+     "start": 119.825,
+     "end": 120.016
+    },
+    {
+     "w": "as",
+     "start": 120.016,
+     "end": 120.528
+    },
+    {
+     "w": "mercadorias",
+     "start": 120.528,
+     "end": 121.295
+    },
+    {
+     "w": "chegassem,",
+     "start": 121.295,
+     "end": 121.87
+    },
+    {
+     "w": "fossem",
+     "start": 121.87,
+     "end": 122.254
+    },
+    {
+     "w": "distribuídas",
+     "start": 122.254,
+     "end": 123.101
+    },
+    {
+     "w": "e",
+     "start": 123.101,
+     "end": 124.163
+    },
+    {
+     "w": "saíssem",
+     "start": 124.163,
+     "end": 124.546
+    },
+    {
+     "w": "de",
+     "start": 124.546,
+     "end": 124.738
+    },
+    {
+     "w": "novo",
+     "start": 124.738,
+     "end": 125.121
+    },
+    {
+     "w": "por",
+     "start": 125.121,
+     "end": 125.313
+    },
+    {
+     "w": "Dubai.",
+     "start": 125.313,
+     "end": 125.697
+    }
+   ]
+  },
+  {
+   "para": 13,
+   "sent": 1,
+   "start": 125.697,
+   "end": 128.721,
+   "text": "Hoje, são mais de onze mil empresas, de cento e cinquenta e sete países.",
+   "roteiro": "Hoje, são mais de onze mil empresas, de cento e cinquenta e sete países.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 125.697,
+     "end": 126.08
+    },
+    {
+     "w": "são",
+     "start": 126.08,
+     "end": 126.272
+    },
+    {
+     "w": "mais",
+     "start": 126.272,
+     "end": 126.464
+    },
+    {
+     "w": "de",
+     "start": 126.464,
+     "end": 126.655
+    },
+    {
+     "w": "onze",
+     "start": 126.655,
+     "end": 126.847
+    },
+    {
+     "w": "mil",
+     "start": 126.847,
+     "end": 127.039
+    },
+    {
+     "w": "empresas,",
+     "start": 127.039,
+     "end": 127.614
+    },
+    {
+     "w": "de",
+     "start": 127.614,
+     "end": 127.806
+    },
+    {
+     "w": "cento",
+     "start": 127.806,
+     "end": 127.895
+    },
+    {
+     "w": "e",
+     "start": 127.895,
+     "end": 127.939
+    },
+    {
+     "w": "cinquenta",
+     "start": 127.939,
+     "end": 128.073
+    },
+    {
+     "w": "e",
+     "start": 128.073,
+     "end": 128.117
+    },
+    {
+     "w": "sete",
+     "start": 128.117,
+     "end": 128.206
+    },
+    {
+     "w": "países.",
+     "start": 128.068,
+     "end": 128.721
+    }
+   ]
+  },
+  {
+   "para": 14,
+   "sent": 0,
+   "start": 129.153,
+   "end": 136.309,
+   "text": "E, segundo o governo de Dubai, o porto e a zona franca, juntos, respondem por trinta e seis por cento do PIB do emirado.",
+   "roteiro": "E, segundo o governo de Dubai, o porto e a zona franca, juntos, respondem por trinta e seis por cento do PIB do emirado.",
+   "words": [
+    {
+     "w": "E,",
+     "start": 129.153,
+     "end": 129.33
+    },
+    {
+     "w": "segundo",
+     "start": 129.33,
+     "end": 129.86
+    },
+    {
+     "w": "o",
+     "start": 129.86,
+     "end": 130.036
+    },
+    {
+     "w": "governo",
+     "start": 130.036,
+     "end": 130.566
+    },
+    {
+     "w": "de",
+     "start": 130.566,
+     "end": 130.743
+    },
+    {
+     "w": "Dubai,",
+     "start": 130.743,
+     "end": 131.516
+    },
+    {
+     "w": "o",
+     "start": 131.516,
+     "end": 131.693
+    },
+    {
+     "w": "porto",
+     "start": 131.693,
+     "end": 132.046
+    },
+    {
+     "w": "e",
+     "start": 132.046,
+     "end": 132.223
+    },
+    {
+     "w": "a",
+     "start": 132.223,
+     "end": 132.399
+    },
+    {
+     "w": "zona",
+     "start": 132.399,
+     "end": 132.753
+    },
+    {
+     "w": "franca,",
+     "start": 132.753,
+     "end": 133.346
+    },
+    {
+     "w": "juntos,",
+     "start": 133.346,
+     "end": 133.699
+    },
+    {
+     "w": "respondem",
+     "start": 133.699,
+     "end": 134.549
+    },
+    {
+     "w": "por",
+     "start": 134.549,
+     "end": 134.726
+    },
+    {
+     "w": "trinta",
+     "start": 134.726,
+     "end": 134.84
+    },
+    {
+     "w": "e",
+     "start": 134.84,
+     "end": 134.897
+    },
+    {
+     "w": "seis",
+     "start": 134.897,
+     "end": 134.955
+    },
+    {
+     "w": "por",
+     "start": 134.955,
+     "end": 135.012
+    },
+    {
+     "w": "cento",
+     "start": 135.012,
+     "end": 135.126
+    },
+    {
+     "w": "do",
+     "start": 134.903,
+     "end": 135.079
+    },
+    {
+     "w": "PIB",
+     "start": 135.079,
+     "end": 135.346
+    },
+    {
+     "w": "do",
+     "start": 135.346,
+     "end": 135.523
+    },
+    {
+     "w": "emirado.",
+     "start": 135.523,
+     "end": 136.309
+    }
+   ]
+  },
+  {
+   "para": 15,
+   "sent": 0,
+   "start": 136.309,
+   "end": 140.106,
+   "text": "No mesmo ano da zona franca, veio outra aposta.",
+   "roteiro": "No mesmo ano da zona franca, veio outra aposta.",
+   "words": [
+    {
+     "w": "No",
+     "start": 136.309,
+     "end": 136.486
+    },
+    {
+     "w": "mesmo",
+     "start": 136.486,
+     "end": 137.509
+    },
+    {
+     "w": "ano",
+     "start": 137.509,
+     "end": 137.863
+    },
+    {
+     "w": "da",
+     "start": 137.863,
+     "end": 138.039
+    },
+    {
+     "w": "zona",
+     "start": 138.039,
+     "end": 138.393
+    },
+    {
+     "w": "franca,",
+     "start": 138.393,
+     "end": 138.746
+    },
+    {
+     "w": "veio",
+     "start": 138.746,
+     "end": 138.922
+    },
+    {
+     "w": "outra",
+     "start": 138.922,
+     "end": 139.416
+    },
+    {
+     "w": "aposta.",
+     "start": 139.416,
+     "end": 140.106
+    }
+   ]
+  },
+  {
+   "para": 15,
+   "sent": 1,
+   "start": 140.106,
+   "end": 148.322,
+   "text": "Em outubro de mil novecentos e oitenta e cinco, a Emirates fez o primeiro voo, com dois aviões alugados e dez milhões de dólares de capital inicial.",
+   "roteiro": "Em outubro de mil novecentos e oitenta e cinco, a Emirates fez o primeiro voo, com dois aviões alugados e dez milhões de dólares de capital inicial.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 140.106,
+     "end": 140.772
+    },
+    {
+     "w": "outubro",
+     "start": 140.772,
+     "end": 141.302
+    },
+    {
+     "w": "de",
+     "start": 141.302,
+     "end": 141.479
+    },
+    {
+     "w": "mil",
+     "start": 141.479,
+     "end": 141.519
+    },
+    {
+     "w": "novecentos",
+     "start": 141.519,
+     "end": 141.679
+    },
+    {
+     "w": "e",
+     "start": 141.679,
+     "end": 141.719
+    },
+    {
+     "w": "oitenta",
+     "start": 141.719,
+     "end": 141.839
+    },
+    {
+     "w": "e",
+     "start": 141.839,
+     "end": 141.879
+    },
+    {
+     "w": "cinco,",
+     "start": 141.879,
+     "end": 141.959
+    },
+    {
+     "w": "a",
+     "start": 141.656,
+     "end": 141.832
+    },
+    {
+     "w": "Emirates",
+     "start": 141.832,
+     "end": 142.539
+    },
+    {
+     "w": "fez",
+     "start": 142.539,
+     "end": 142.716
+    },
+    {
+     "w": "o",
+     "start": 142.716,
+     "end": 143.192
+    },
+    {
+     "w": "primeiro",
+     "start": 143.192,
+     "end": 143.722
+    },
+    {
+     "w": "voo,",
+     "start": 143.722,
+     "end": 143.899
+    },
+    {
+     "w": "com",
+     "start": 143.899,
+     "end": 144.076
+    },
+    {
+     "w": "dois",
+     "start": 144.076,
+     "end": 144.252
+    },
+    {
+     "w": "aviões",
+     "start": 144.252,
+     "end": 144.606
+    },
+    {
+     "w": "alugados",
+     "start": 144.606,
+     "end": 145.602
+    },
+    {
+     "w": "e",
+     "start": 145.602,
+     "end": 145.779
+    },
+    {
+     "w": "dez",
+     "start": 145.779,
+     "end": 145.955
+    },
+    {
+     "w": "milhões",
+     "start": 145.955,
+     "end": 146.309
+    },
+    {
+     "w": "de",
+     "start": 146.309,
+     "end": 146.485
+    },
+    {
+     "w": "dólares",
+     "start": 146.485,
+     "end": 147.015
+    },
+    {
+     "w": "de",
+     "start": 147.015,
+     "end": 147.192
+    },
+    {
+     "w": "capital",
+     "start": 147.192,
+     "end": 147.792
+    },
+    {
+     "w": "inicial.",
+     "start": 147.792,
+     "end": 148.322
+    }
+   ]
+  },
+  {
+   "para": 16,
+   "sent": 0,
+   "start": 148.718,
+   "end": 151.786,
+   "text": "Hoje, a empresa tem quase duzentos e setenta aviões.",
+   "roteiro": "Hoje, a empresa tem quase duzentos e setenta aviões.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 148.718,
+     "end": 149.418
+    },
+    {
+     "w": "a",
+     "start": 149.418,
+     "end": 149.647
+    },
+    {
+     "w": "empresa",
+     "start": 149.647,
+     "end": 150.337
+    },
+    {
+     "w": "tem",
+     "start": 150.337,
+     "end": 150.567
+    },
+    {
+     "w": "quase",
+     "start": 150.567,
+     "end": 151.026
+    },
+    {
+     "w": "duzentos",
+     "start": 151.026,
+     "end": 151.155
+    },
+    {
+     "w": "e",
+     "start": 151.155,
+     "end": 151.197
+    },
+    {
+     "w": "setenta",
+     "start": 151.197,
+     "end": 151.326
+    },
+    {
+     "w": "aviões.",
+     "start": 151.326,
+     "end": 151.786
+    }
+   ]
+  },
+  {
+   "para": 16,
+   "sent": 1,
+   "start": 151.786,
+   "end": 158.081,
+   "text": "E o aeroporto de Dubai recebeu noventa e dois vírgula três milhões de passageiros em dois mil e vinte e quatro.",
+   "roteiro": "E o aeroporto de Dubai recebeu noventa e dois vírgula três milhões de passageiros em dois mil e vinte e quatro.",
+   "words": [
+    {
+     "w": "E",
+     "start": 151.786,
+     "end": 152.015
+    },
+    {
+     "w": "o",
+     "start": 152.015,
+     "end": 152.675
+    },
+    {
+     "w": "aeroporto",
+     "start": 152.675,
+     "end": 153.674
+    },
+    {
+     "w": "de",
+     "start": 153.674,
+     "end": 154.174
+    },
+    {
+     "w": "Dubai",
+     "start": 154.174,
+     "end": 154.634
+    },
+    {
+     "w": "recebeu",
+     "start": 154.634,
+     "end": 155.323
+    },
+    {
+     "w": "noventa",
+     "start": 155.323,
+     "end": 155.456
+    },
+    {
+     "w": "e",
+     "start": 155.456,
+     "end": 155.501
+    },
+    {
+     "w": "dois",
+     "start": 155.501,
+     "end": 155.545
+    },
+    {
+     "w": "vírgula",
+     "start": 155.545,
+     "end": 155.679
+    },
+    {
+     "w": "três",
+     "start": 155.679,
+     "end": 155.723
+    },
+    {
+     "w": "milhões",
+     "start": 155.553,
+     "end": 156.173
+    },
+    {
+     "w": "de",
+     "start": 156.173,
+     "end": 156.402
+    },
+    {
+     "w": "passageiros",
+     "start": 156.402,
+     "end": 157.622
+    },
+    {
+     "w": "em",
+     "start": 157.622,
+     "end": 157.851
+    },
+    {
+     "w": "dois",
+     "start": 157.851,
+     "end": 157.911
+    },
+    {
+     "w": "mil",
+     "start": 157.911,
+     "end": 157.971
+    },
+    {
+     "w": "e",
+     "start": 157.971,
+     "end": 158.031
+    },
+    {
+     "w": "vinte",
+     "start": 158.031,
+     "end": 158.151
+    },
+    {
+     "w": "e",
+     "start": 158.151,
+     "end": 158.211
+    },
+    {
+     "w": "quatro.",
+     "start": 158.211,
+     "end": 158.331
+    }
+   ]
+  },
+  {
+   "para": 16,
+   "sent": 2,
+   "start": 158.081,
+   "end": 163.857,
+   "text": "Desde dois mil e catorze, é o mais movimentado do mundo em voos internacionais.",
+   "roteiro": "Desde dois mil e catorze, é o mais movimentado do mundo em voos internacionais.",
+   "words": [
+    {
+     "w": "Desde",
+     "start": 158.081,
+     "end": 158.621
+    },
+    {
+     "w": "dois",
+     "start": 158.621,
+     "end": 158.741
+    },
+    {
+     "w": "mil",
+     "start": 158.741,
+     "end": 158.861
+    },
+    {
+     "w": "e",
+     "start": 158.861,
+     "end": 158.981
+    },
+    {
+     "w": "catorze,",
+     "start": 158.981,
+     "end": 159.341
+    },
+    {
+     "w": "é",
+     "start": 159.341,
+     "end": 159.57
+    },
+    {
+     "w": "o",
+     "start": 159.57,
+     "end": 159.8
+    },
+    {
+     "w": "mais",
+     "start": 159.8,
+     "end": 160.03
+    },
+    {
+     "w": "movimentado",
+     "start": 160.03,
+     "end": 161.559
+    },
+    {
+     "w": "do",
+     "start": 161.559,
+     "end": 161.789
+    },
+    {
+     "w": "mundo",
+     "start": 161.789,
+     "end": 162.248
+    },
+    {
+     "w": "em",
+     "start": 162.248,
+     "end": 162.478
+    },
+    {
+     "w": "voos",
+     "start": 162.478,
+     "end": 162.708
+    },
+    {
+     "w": "internacionais.",
+     "start": 162.708,
+     "end": 163.857
+    }
+   ]
+  },
+  {
+   "para": 17,
+   "sent": 0,
+   "start": 164.238,
+   "end": 166.438,
+   "text": "O avião também traz turista.",
+   "roteiro": "O avião também traz turista.",
+   "words": [
+    {
+     "w": "O",
+     "start": 164.238,
+     "end": 164.417
+    },
+    {
+     "w": "avião",
+     "start": 164.417,
+     "end": 164.775
+    },
+    {
+     "w": "também",
+     "start": 164.775,
+     "end": 165.133
+    },
+    {
+     "w": "traz",
+     "start": 165.133,
+     "end": 165.312
+    },
+    {
+     "w": "turista.",
+     "start": 165.312,
+     "end": 166.438
+    }
+   ]
+  },
+  {
+   "para": 17,
+   "sent": 1,
+   "start": 166.438,
+   "end": 170.526,
+   "text": "Em dois mil e vinte e quatro, dezoito vírgula setenta e dois milhões de visitantes internacionais dormiram em Dubai.",
+   "roteiro": "Em dois mil e vinte e quatro, dezoito vírgula setenta e dois milhões de visitantes internacionais dormiram em Dubai.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 166.438,
+     "end": 166.617
+    },
+    {
+     "w": "dois",
+     "start": 166.617,
+     "end": 166.663
+    },
+    {
+     "w": "mil",
+     "start": 166.663,
+     "end": 166.71
+    },
+    {
+     "w": "e",
+     "start": 166.71,
+     "end": 166.756
+    },
+    {
+     "w": "vinte",
+     "start": 166.756,
+     "end": 166.849
+    },
+    {
+     "w": "e",
+     "start": 166.849,
+     "end": 166.895
+    },
+    {
+     "w": "quatro,",
+     "start": 166.895,
+     "end": 166.988
+    },
+    {
+     "w": "dezoito",
+     "start": 166.988,
+     "end": 167.126
+    },
+    {
+     "w": "vírgula",
+     "start": 167.126,
+     "end": 167.265
+    },
+    {
+     "w": "setenta",
+     "start": 167.265,
+     "end": 167.404
+    },
+    {
+     "w": "e",
+     "start": 167.404,
+     "end": 167.451
+    },
+    {
+     "w": "dois",
+     "start": 167.451,
+     "end": 167.497
+    },
+    {
+     "w": "milhões",
+     "start": 166.975,
+     "end": 167.493
+    },
+    {
+     "w": "de",
+     "start": 167.493,
+     "end": 167.762
+    },
+    {
+     "w": "visitantes",
+     "start": 167.762,
+     "end": 168.478
+    },
+    {
+     "w": "internacionais",
+     "start": 168.478,
+     "end": 169.372
+    },
+    {
+     "w": "dormiram",
+     "start": 169.372,
+     "end": 169.909
+    },
+    {
+     "w": "em",
+     "start": 169.909,
+     "end": 170.168
+    },
+    {
+     "w": "Dubai.",
+     "start": 170.168,
+     "end": 170.526
+    }
+   ]
+  },
+  {
+   "para": 18,
+   "sent": 0,
+   "start": 170.526,
+   "end": 173.254,
+   "text": "Mas essa história tem um tropeço.",
+   "roteiro": "Mas essa história tem um tropeço.",
+   "words": [
+    {
+     "w": "Mas",
+     "start": 170.526,
+     "end": 170.705
+    },
+    {
+     "w": "essa",
+     "start": 170.705,
+     "end": 171.063
+    },
+    {
+     "w": "história",
+     "start": 171.063,
+     "end": 171.679
+    },
+    {
+     "w": "tem",
+     "start": 171.679,
+     "end": 171.858
+    },
+    {
+     "w": "um",
+     "start": 171.858,
+     "end": 172.037
+    },
+    {
+     "w": "tropeço.",
+     "start": 172.037,
+     "end": 173.254
+    }
+   ]
+  },
+  {
+   "para": 18,
+   "sent": 1,
+   "start": 173.254,
+   "end": 181.918,
+   "text": "Em novembro de dois mil e nove, a Dubai World, um conglomerado do governo, pediu pra adiar o pagamento de vinte e seis bilhões de dólares em dívidas.",
+   "roteiro": "Em novembro de dois mil e nove, a Dubai World, um conglomerado do governo, pediu pra adiar o pagamento de vinte e seis bilhões de dólares em dívidas.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 173.254,
+     "end": 173.513
+    },
+    {
+     "w": "novembro",
+     "start": 173.513,
+     "end": 174.14
+    },
+    {
+     "w": "de",
+     "start": 174.14,
+     "end": 174.899
+    },
+    {
+     "w": "dois",
+     "start": 174.899,
+     "end": 174.963
+    },
+    {
+     "w": "mil",
+     "start": 174.963,
+     "end": 175.027
+    },
+    {
+     "w": "e",
+     "start": 175.027,
+     "end": 175.091
+    },
+    {
+     "w": "nove,",
+     "start": 175.091,
+     "end": 175.219
+    },
+    {
+     "w": "a",
+     "start": 175.078,
+     "end": 175.257
+    },
+    {
+     "w": "Dubai",
+     "start": 175.257,
+     "end": 175.614
+    },
+    {
+     "w": "World,",
+     "start": 175.614,
+     "end": 175.793
+    },
+    {
+     "w": "um",
+     "start": 175.793,
+     "end": 175.972
+    },
+    {
+     "w": "conglomerado",
+     "start": 175.972,
+     "end": 176.937
+    },
+    {
+     "w": "do",
+     "start": 176.937,
+     "end": 177.116
+    },
+    {
+     "w": "governo,",
+     "start": 177.116,
+     "end": 177.723
+    },
+    {
+     "w": "pediu",
+     "start": 177.723,
+     "end": 178.081
+    },
+    {
+     "w": "pra",
+     "start": 178.081,
+     "end": 178.438
+    },
+    {
+     "w": "adiar",
+     "start": 178.438,
+     "end": 178.876
+    },
+    {
+     "w": "o",
+     "start": 178.876,
+     "end": 179.055
+    },
+    {
+     "w": "pagamento",
+     "start": 179.055,
+     "end": 179.771
+    },
+    {
+     "w": "de",
+     "start": 179.771,
+     "end": 179.95
+    },
+    {
+     "w": "vinte",
+     "start": 179.95,
+     "end": 180.07
+    },
+    {
+     "w": "e",
+     "start": 180.07,
+     "end": 180.13
+    },
+    {
+     "w": "seis",
+     "start": 180.13,
+     "end": 180.19
+    },
+    {
+     "w": "bilhões",
+     "start": 180.129,
+     "end": 180.487
+    },
+    {
+     "w": "de",
+     "start": 180.487,
+     "end": 180.666
+    },
+    {
+     "w": "dólares",
+     "start": 180.666,
+     "end": 181.202
+    },
+    {
+     "w": "em",
+     "start": 181.202,
+     "end": 181.381
+    },
+    {
+     "w": "dívidas.",
+     "start": 181.381,
+     "end": 181.918
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "sent": 0,
+   "start": 182.312,
+   "end": 183.863,
+   "text": "Quem segurou foi o vizinho.",
+   "roteiro": "Quem segurou foi o vizinho.",
+   "words": [
+    {
+     "w": "Quem",
+     "start": 182.312,
+     "end": 182.484
+    },
+    {
+     "w": "segurou",
+     "start": 182.484,
+     "end": 183.001
+    },
+    {
+     "w": "foi",
+     "start": 183.001,
+     "end": 183.174
+    },
+    {
+     "w": "o",
+     "start": 183.174,
+     "end": 183.346
+    },
+    {
+     "w": "vizinho.",
+     "start": 183.346,
+     "end": 183.863
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "sent": 1,
+   "start": 183.863,
+   "end": 189.078,
+   "text": "Em dezembro, Abu Dhabi, a capital do país, mandou dez bilhões de dólares.",
+   "roteiro": "Em dezembro, Abu Dhabi, a capital do país, mandou dez bilhões de dólares.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 183.863,
+     "end": 184.515
+    },
+    {
+     "w": "dezembro,",
+     "start": 184.515,
+     "end": 185.032
+    },
+    {
+     "w": "Abu",
+     "start": 185.204,
+     "end": 185.549
+    },
+    {
+     "w": "Dhabi,",
+     "start": 185.549,
+     "end": 185.894
+    },
+    {
+     "w": "a",
+     "start": 185.894,
+     "end": 186.236
+    },
+    {
+     "w": "capital",
+     "start": 186.236,
+     "end": 186.823
+    },
+    {
+     "w": "do",
+     "start": 186.823,
+     "end": 186.995
+    },
+    {
+     "w": "país,",
+     "start": 186.995,
+     "end": 187.167
+    },
+    {
+     "w": "mandou",
+     "start": 187.167,
+     "end": 187.872
+    },
+    {
+     "w": "dez",
+     "start": 187.872,
+     "end": 188.044
+    },
+    {
+     "w": "bilhões",
+     "start": 188.044,
+     "end": 188.389
+    },
+    {
+     "w": "de",
+     "start": 188.389,
+     "end": 188.561
+    },
+    {
+     "w": "dólares.",
+     "start": 188.561,
+     "end": 189.078
+    }
+   ]
+  },
+  {
+   "para": 19,
+   "sent": 2,
+   "start": 189.078,
+   "end": 193.858,
+   "text": "E quatro vírgula um bilhões foram direto pra pagar um título que vencia naquele mesmo dia.",
+   "roteiro": "E quatro vírgula um bilhões foram direto pra pagar um título que vencia naquele mesmo dia.",
+   "words": [
+    {
+     "w": "E",
+     "start": 189.078,
+     "end": 189.25
+    },
+    {
+     "w": "quatro",
+     "start": 189.25,
+     "end": 189.408
+    },
+    {
+     "w": "vírgula",
+     "start": 189.408,
+     "end": 189.644
+    },
+    {
+     "w": "um",
+     "start": 189.644,
+     "end": 189.723
+    },
+    {
+     "w": "bilhões",
+     "start": 189.723,
+     "end": 190.067
+    },
+    {
+     "w": "foram",
+     "start": 190.067,
+     "end": 190.412
+    },
+    {
+     "w": "direto",
+     "start": 190.412,
+     "end": 190.929
+    },
+    {
+     "w": "pra",
+     "start": 190.929,
+     "end": 191.274
+    },
+    {
+     "w": "pagar",
+     "start": 191.274,
+     "end": 191.618
+    },
+    {
+     "w": "um",
+     "start": 191.618,
+     "end": 191.79
+    },
+    {
+     "w": "título",
+     "start": 191.79,
+     "end": 192.307
+    },
+    {
+     "w": "que",
+     "start": 192.307,
+     "end": 192.48
+    },
+    {
+     "w": "vencia",
+     "start": 192.48,
+     "end": 192.824
+    },
+    {
+     "w": "naquele",
+     "start": 192.824,
+     "end": 193.341
+    },
+    {
+     "w": "mesmo",
+     "start": 193.341,
+     "end": 193.686
+    },
+    {
+     "w": "dia.",
+     "start": 193.686,
+     "end": 193.858
+    }
+   ]
+  },
+  {
+   "para": 20,
+   "sent": 0,
+   "start": 193.858,
+   "end": 195.01,
+   "text": "Dubai não quebrou.",
+   "roteiro": "Dubai não quebrou.",
+   "words": [
+    {
+     "w": "Dubai",
+     "start": 193.858,
+     "end": 194.203
+    },
+    {
+     "w": "não",
+     "start": 194.203,
+     "end": 194.665
+    },
+    {
+     "w": "quebrou.",
+     "start": 194.665,
+     "end": 195.01
+    }
+   ]
+  },
+  {
+   "para": 20,
+   "sent": 1,
+   "start": 195.01,
+   "end": 197.842,
+   "text": "Mas ficou claro que a aposta tinha risco.",
+   "roteiro": "Mas ficou claro que a aposta tinha risco.",
+   "words": [
+    {
+     "w": "Mas",
+     "start": 195.01,
+     "end": 195.182
+    },
+    {
+     "w": "ficou",
+     "start": 195.182,
+     "end": 195.527
+    },
+    {
+     "w": "claro",
+     "start": 195.527,
+     "end": 196.221
+    },
+    {
+     "w": "que",
+     "start": 196.221,
+     "end": 196.394
+    },
+    {
+     "w": "a",
+     "start": 196.394,
+     "end": 196.566
+    },
+    {
+     "w": "aposta",
+     "start": 196.566,
+     "end": 197.153
+    },
+    {
+     "w": "tinha",
+     "start": 197.153,
+     "end": 197.497
+    },
+    {
+     "w": "risco.",
+     "start": 197.497,
+     "end": 197.842
+    }
+   ]
+  },
+  {
+   "para": 21,
+   "sent": 0,
+   "start": 198.261,
+   "end": 201.364,
+   "text": "Então, como Dubai ficou rica no meio do deserto?",
+   "roteiro": "Então, como Dubai ficou rica no meio do deserto?",
+   "words": [
+    {
+     "w": "Então,",
+     "start": 198.261,
+     "end": 198.56
+    },
+    {
+     "w": "como",
+     "start": 198.56,
+     "end": 198.859
+    },
+    {
+     "w": "Dubai",
+     "start": 199.009,
+     "end": 199.308
+    },
+    {
+     "w": "ficou",
+     "start": 199.308,
+     "end": 199.607
+    },
+    {
+     "w": "rica",
+     "start": 199.607,
+     "end": 199.906
+    },
+    {
+     "w": "no",
+     "start": 199.906,
+     "end": 200.056
+    },
+    {
+     "w": "meio",
+     "start": 200.056,
+     "end": 200.206
+    },
+    {
+     "w": "do",
+     "start": 200.206,
+     "end": 200.355
+    },
+    {
+     "w": "deserto?",
+     "start": 200.355,
+     "end": 201.364
+    }
+   ]
+  },
+  {
+   "para": 21,
+   "sent": 1,
+   "start": 201.364,
+   "end": 202.411,
+   "text": "Não foi só o petróleo.",
+   "roteiro": "Não foi só o petróleo.",
+   "words": [
+    {
+     "w": "Não",
+     "start": 201.364,
+     "end": 201.513
+    },
+    {
+     "w": "foi",
+     "start": 201.513,
+     "end": 201.663
+    },
+    {
+     "w": "só",
+     "start": 201.663,
+     "end": 201.813
+    },
+    {
+     "w": "o",
+     "start": 201.813,
+     "end": 201.962
+    },
+    {
+     "w": "petróleo.",
+     "start": 201.962,
+     "end": 202.411
+    }
+   ]
+  },
+  {
+   "para": 21,
+   "sent": 2,
+   "start": 202.861,
+   "end": 210.497,
+   "text": "Foi usar o pouco petróleo que tinha pra virar um ponto de passagem: um porto, uma zona franca, uma companhia aérea e um aeroporto.",
+   "roteiro": "Foi usar o pouco petróleo que tinha pra virar um ponto de passagem: um porto, uma zona franca, uma companhia aérea e um aeroporto.",
+   "words": [
+    {
+     "w": "Foi",
+     "start": 202.861,
+     "end": 203.009
+    },
+    {
+     "w": "usar",
+     "start": 203.009,
+     "end": 203.305
+    },
+    {
+     "w": "o",
+     "start": 203.305,
+     "end": 203.454
+    },
+    {
+     "w": "pouco",
+     "start": 203.454,
+     "end": 203.75
+    },
+    {
+     "w": "petróleo",
+     "start": 203.75,
+     "end": 204.194
+    },
+    {
+     "w": "que",
+     "start": 204.194,
+     "end": 204.342
+    },
+    {
+     "w": "tinha",
+     "start": 204.342,
+     "end": 204.639
+    },
+    {
+     "w": "pra",
+     "start": 204.639,
+     "end": 204.935
+    },
+    {
+     "w": "virar",
+     "start": 204.935,
+     "end": 205.231
+    },
+    {
+     "w": "um",
+     "start": 205.231,
+     "end": 205.379
+    },
+    {
+     "w": "ponto",
+     "start": 205.379,
+     "end": 205.676
+    },
+    {
+     "w": "de",
+     "start": 205.676,
+     "end": 205.824
+    },
+    {
+     "w": "passagem:",
+     "start": 205.824,
+     "end": 206.718
+    },
+    {
+     "w": "um",
+     "start": 206.718,
+     "end": 206.866
+    },
+    {
+     "w": "porto,",
+     "start": 206.866,
+     "end": 207.162
+    },
+    {
+     "w": "uma",
+     "start": 207.162,
+     "end": 207.639
+    },
+    {
+     "w": "zona",
+     "start": 207.639,
+     "end": 207.935
+    },
+    {
+     "w": "franca,",
+     "start": 207.935,
+     "end": 208.231
+    },
+    {
+     "w": "uma",
+     "start": 208.231,
+     "end": 208.718
+    },
+    {
+     "w": "companhia",
+     "start": 208.718,
+     "end": 209.162
+    },
+    {
+     "w": "aérea",
+     "start": 209.162,
+     "end": 209.458
+    },
+    {
+     "w": "e",
+     "start": 209.458,
+     "end": 209.756
+    },
+    {
+     "w": "um",
+     "start": 209.756,
+     "end": 209.904
+    },
+    {
+     "w": "aeroporto.",
+     "start": 209.904,
+     "end": 210.497
+    }
+   ]
+  },
+  {
+   "para": 22,
+   "sent": 0,
+   "start": 210.902,
+   "end": 215.637,
+   "text": "Hoje, o comércio sozinho é quase um quarto da economia.",
+   "roteiro": "Hoje, o comércio sozinho é quase um quarto da economia.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 210.902,
+     "end": 211.274
+    },
+    {
+     "w": "o",
+     "start": 211.274,
+     "end": 211.531
+    },
+    {
+     "w": "comércio",
+     "start": 211.531,
+     "end": 212.089
+    },
+    {
+     "w": "sozinho",
+     "start": 212.089,
+     "end": 212.738
+    },
+    {
+     "w": "é",
+     "start": 212.738,
+     "end": 213.004
+    },
+    {
+     "w": "quase",
+     "start": 213.004,
+     "end": 213.377
+    },
+    {
+     "w": "um",
+     "start": 213.377,
+     "end": 213.563
+    },
+    {
+     "w": "quarto",
+     "start": 213.563,
+     "end": 213.935
+    },
+    {
+     "w": "da",
+     "start": 213.935,
+     "end": 214.122
+    },
+    {
+     "w": "economia.",
+     "start": 214.122,
+     "end": 215.637
+    }
+   ]
+  },
+  {
+   "para": 22,
+   "sent": 1,
+   "start": 215.637,
+   "end": 220.981,
+   "text": "E o plano do governo, chamado D trinta e três, é dobrar o tamanho dessa economia até dois mil e trinta e três.",
+   "roteiro": "E o plano do governo, chamado D trinta e três, é dobrar o tamanho dessa economia até dois mil e trinta e três.",
+   "words": [
+    {
+     "w": "E",
+     "start": 215.637,
+     "end": 215.823
+    },
+    {
+     "w": "o",
+     "start": 215.823,
+     "end": 216.009
+    },
+    {
+     "w": "plano",
+     "start": 216.009,
+     "end": 216.381
+    },
+    {
+     "w": "do",
+     "start": 216.381,
+     "end": 216.568
+    },
+    {
+     "w": "governo,",
+     "start": 216.568,
+     "end": 217.126
+    },
+    {
+     "w": "chamado",
+     "start": 217.126,
+     "end": 217.685
+    },
+    {
+     "w": "D",
+     "start": 217.685,
+     "end": 217.749
+    },
+    {
+     "w": "trinta",
+     "start": 217.749,
+     "end": 217.877
+    },
+    {
+     "w": "e",
+     "start": 217.877,
+     "end": 217.941
+    },
+    {
+     "w": "três,",
+     "start": 217.941,
+     "end": 218.005
+    },
+    {
+     "w": "é",
+     "start": 218.001,
+     "end": 218.188
+    },
+    {
+     "w": "dobrar",
+     "start": 218.188,
+     "end": 218.56
+    },
+    {
+     "w": "o",
+     "start": 218.56,
+     "end": 218.746
+    },
+    {
+     "w": "tamanho",
+     "start": 218.746,
+     "end": 219.305
+    },
+    {
+     "w": "dessa",
+     "start": 219.305,
+     "end": 219.677
+    },
+    {
+     "w": "economia",
+     "start": 219.677,
+     "end": 220.422
+    },
+    {
+     "w": "até",
+     "start": 220.422,
+     "end": 220.795
+    },
+    {
+     "w": "dois",
+     "start": 220.795,
+     "end": 220.864
+    },
+    {
+     "w": "mil",
+     "start": 220.864,
+     "end": 220.932
+    },
+    {
+     "w": "e",
+     "start": 220.932,
+     "end": 221.001
+    },
+    {
+     "w": "trinta",
+     "start": 221.001,
+     "end": 221.138
+    },
+    {
+     "w": "e",
+     "start": 221.138,
+     "end": 221.206
+    },
+    {
+     "w": "três.",
+     "start": 221.206,
+     "end": 221.275
+    }
+   ]
+  },
+  {
+   "para": 23,
+   "sent": 0,
+   "start": 220.981,
+   "end": 227.105,
+   "text": "Se você quer ver o que tem por trás de outras coisas do nosso dia a dia, se inscreve no canal.",
+   "roteiro": "Se você quer ver o que tem por trás de outras coisas do nosso dia a dia, se inscreve no canal.",
+   "words": [
+    {
+     "w": "Se",
+     "start": 220.981,
+     "end": 221.167
+    },
+    {
+     "w": "você",
+     "start": 221.167,
+     "end": 221.54
+    },
+    {
+     "w": "quer",
+     "start": 221.54,
+     "end": 222.336
+    },
+    {
+     "w": "ver",
+     "start": 222.336,
+     "end": 222.522
+    },
+    {
+     "w": "o",
+     "start": 222.522,
+     "end": 222.708
+    },
+    {
+     "w": "que",
+     "start": 222.708,
+     "end": 222.895
+    },
+    {
+     "w": "tem",
+     "start": 222.895,
+     "end": 223.081
+    },
+    {
+     "w": "por",
+     "start": 223.081,
+     "end": 223.267
+    },
+    {
+     "w": "trás",
+     "start": 223.267,
+     "end": 223.453
+    },
+    {
+     "w": "de",
+     "start": 223.453,
+     "end": 223.64
+    },
+    {
+     "w": "outras",
+     "start": 223.64,
+     "end": 224.012
+    },
+    {
+     "w": "coisas",
+     "start": 224.012,
+     "end": 224.384
+    },
+    {
+     "w": "do",
+     "start": 224.384,
+     "end": 224.571
+    },
+    {
+     "w": "nosso",
+     "start": 224.571,
+     "end": 224.943
+    },
+    {
+     "w": "dia",
+     "start": 224.943,
+     "end": 225.129
+    },
+    {
+     "w": "a",
+     "start": 225.129,
+     "end": 225.316
+    },
+    {
+     "w": "dia,",
+     "start": 225.316,
+     "end": 225.502
+    },
+    {
+     "w": "se",
+     "start": 225.502,
+     "end": 225.688
+    },
+    {
+     "w": "inscreve",
+     "start": 225.688,
+     "end": 226.547
+    },
+    {
+     "w": "no",
+     "start": 226.547,
+     "end": 226.733
+    },
+    {
+     "w": "canal.",
+     "start": 226.733,
+     "end": 227.105
+    }
+   ]
+  },
+  {
+   "para": 23,
+   "sent": 1,
+   "start": 227.105,
+   "end": 228.743,
+   "text": "Até o próximo.",
+   "roteiro": "Até o próximo.",
+   "words": [
+    {
+     "w": "Até",
+     "start": 227.105,
+     "end": 227.998
+    },
+    {
+     "w": "o",
+     "start": 227.998,
+     "end": 228.184
+    },
+    {
+     "w": "próximo.",
+     "start": 228.184,
+     "end": 228.743
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

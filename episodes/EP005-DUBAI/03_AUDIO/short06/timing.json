@@ -1,0 +1,429 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 25.054,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 2.346,
+   "text": "Dubai tem pouco petróleo.",
+   "roteiro": "Dubai tem pouco petróleo.",
+   "words": [
+    {
+     "w": "Dubai",
+     "start": 0.0,
+     "end": 0.431
+    },
+    {
+     "w": "tem",
+     "start": 0.431,
+     "end": 0.647
+    },
+    {
+     "w": "pouco",
+     "start": 0.647,
+     "end": 1.239
+    },
+    {
+     "w": "petróleo.",
+     "start": 1.239,
+     "end": 2.346
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 2.346,
+   "end": 9.907,
+   "text": "Segundo a revista MEED, as reservas do emirado eram só cerca de quatro por cento das reservas do país.",
+   "roteiro": "Segundo a revista MEED, as reservas do emirado eram só cerca de quatro por cento das reservas do país.",
+   "words": [
+    {
+     "w": "Segundo",
+     "start": 2.346,
+     "end": 2.993
+    },
+    {
+     "w": "a",
+     "start": 2.993,
+     "end": 3.209
+    },
+    {
+     "w": "revista",
+     "start": 3.209,
+     "end": 4.136
+    },
+    {
+     "w": "MEED,",
+     "start": 4.136,
+     "end": 4.352
+    },
+    {
+     "w": "as",
+     "start": 4.352,
+     "end": 4.567
+    },
+    {
+     "w": "reservas",
+     "start": 4.567,
+     "end": 5.354
+    },
+    {
+     "w": "do",
+     "start": 5.354,
+     "end": 5.57
+    },
+    {
+     "w": "emirado",
+     "start": 5.57,
+     "end": 6.613
+    },
+    {
+     "w": "eram",
+     "start": 6.613,
+     "end": 7.044
+    },
+    {
+     "w": "só",
+     "start": 7.044,
+     "end": 7.26
+    },
+    {
+     "w": "cerca",
+     "start": 7.26,
+     "end": 7.692
+    },
+    {
+     "w": "de",
+     "start": 7.692,
+     "end": 7.907
+    },
+    {
+     "w": "quatro",
+     "start": 7.907,
+     "end": 8.189
+    },
+    {
+     "w": "por",
+     "start": 8.189,
+     "end": 8.331
+    },
+    {
+     "w": "cento",
+     "start": 8.331,
+     "end": 8.613
+    },
+    {
+     "w": "das",
+     "start": 8.613,
+     "end": 8.829
+    },
+    {
+     "w": "reservas",
+     "start": 8.829,
+     "end": 9.476
+    },
+    {
+     "w": "do",
+     "start": 9.476,
+     "end": 9.692
+    },
+    {
+     "w": "país.",
+     "start": 9.692,
+     "end": 9.907
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 9.907,
+   "end": 14.19,
+   "text": "A produção chegou no pico em mil novecentos e noventa e um, com quatrocentos e dez mil barris por dia.",
+   "roteiro": "A produção chegou no pico em mil novecentos e noventa e um, com quatrocentos e dez mil barris por dia.",
+   "words": [
+    {
+     "w": "A",
+     "start": 9.907,
+     "end": 10.123
+    },
+    {
+     "w": "produção",
+     "start": 10.123,
+     "end": 10.77
+    },
+    {
+     "w": "chegou",
+     "start": 10.77,
+     "end": 11.202
+    },
+    {
+     "w": "no",
+     "start": 11.202,
+     "end": 11.417
+    },
+    {
+     "w": "pico",
+     "start": 11.417,
+     "end": 12.169
+    },
+    {
+     "w": "em",
+     "start": 12.169,
+     "end": 12.385
+    },
+    {
+     "w": "mil",
+     "start": 12.385,
+     "end": 12.429
+    },
+    {
+     "w": "novecentos",
+     "start": 12.429,
+     "end": 12.603
+    },
+    {
+     "w": "e",
+     "start": 12.603,
+     "end": 12.647
+    },
+    {
+     "w": "noventa",
+     "start": 12.647,
+     "end": 12.778
+    },
+    {
+     "w": "e",
+     "start": 12.778,
+     "end": 12.821
+    },
+    {
+     "w": "um,",
+     "start": 12.821,
+     "end": 12.865
+    },
+    {
+     "w": "com",
+     "start": 12.6,
+     "end": 12.816
+    },
+    {
+     "w": "quatrocentos",
+     "start": 12.816,
+     "end": 12.976
+    },
+    {
+     "w": "e",
+     "start": 12.976,
+     "end": 13.016
+    },
+    {
+     "w": "dez",
+     "start": 13.016,
+     "end": 13.056
+    },
+    {
+     "w": "mil",
+     "start": 13.032,
+     "end": 13.248
+    },
+    {
+     "w": "barris",
+     "start": 13.248,
+     "end": 13.759
+    },
+    {
+     "w": "por",
+     "start": 13.759,
+     "end": 13.975
+    },
+    {
+     "w": "dia.",
+     "start": 13.975,
+     "end": 14.19
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 14.606,
+   "end": 15.577,
+   "text": "Depois disso, só caiu.",
+   "roteiro": "Depois disso, só caiu.",
+   "words": [
+    {
+     "w": "Depois",
+     "start": 14.606,
+     "end": 14.93
+    },
+    {
+     "w": "disso,",
+     "start": 14.93,
+     "end": 15.253
+    },
+    {
+     "w": "só",
+     "start": 15.253,
+     "end": 15.415
+    },
+    {
+     "w": "caiu.",
+     "start": 15.415,
+     "end": 15.577
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 15.577,
+   "end": 21.795,
+   "text": "Por isso, o petróleo virou o dinheiro pra construir outra coisa: porto, zona franca e aeroporto.",
+   "roteiro": "Por isso, o petróleo virou o dinheiro pra construir outra coisa: porto, zona franca e aeroporto.",
+   "words": [
+    {
+     "w": "Por",
+     "start": 15.577,
+     "end": 15.739
+    },
+    {
+     "w": "isso,",
+     "start": 15.739,
+     "end": 16.562
+    },
+    {
+     "w": "o",
+     "start": 16.562,
+     "end": 16.724
+    },
+    {
+     "w": "petróleo",
+     "start": 16.724,
+     "end": 17.47
+    },
+    {
+     "w": "virou",
+     "start": 17.47,
+     "end": 17.793
+    },
+    {
+     "w": "o",
+     "start": 17.793,
+     "end": 17.955
+    },
+    {
+     "w": "dinheiro",
+     "start": 17.955,
+     "end": 18.44
+    },
+    {
+     "w": "pra",
+     "start": 18.44,
+     "end": 18.764
+    },
+    {
+     "w": "construir",
+     "start": 18.764,
+     "end": 19.088
+    },
+    {
+     "w": "outra",
+     "start": 19.088,
+     "end": 19.411
+    },
+    {
+     "w": "coisa:",
+     "start": 19.411,
+     "end": 19.735
+    },
+    {
+     "w": "porto,",
+     "start": 19.735,
+     "end": 20.058
+    },
+    {
+     "w": "zona",
+     "start": 20.058,
+     "end": 20.552
+    },
+    {
+     "w": "franca",
+     "start": 20.552,
+     "end": 20.876
+    },
+    {
+     "w": "e",
+     "start": 20.876,
+     "end": 21.037
+    },
+    {
+     "w": "aeroporto.",
+     "start": 21.037,
+     "end": 21.795
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 21.795,
+   "end": 25.054,
+   "text": "Como foi essa virada, tá no vídeo do canal.",
+   "roteiro": "Como foi essa virada, tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "Como",
+     "start": 21.795,
+     "end": 22.118
+    },
+    {
+     "w": "foi",
+     "start": 22.118,
+     "end": 22.28
+    },
+    {
+     "w": "essa",
+     "start": 22.28,
+     "end": 23.054
+    },
+    {
+     "w": "virada,",
+     "start": 23.054,
+     "end": 23.539
+    },
+    {
+     "w": "tá",
+     "start": 23.539,
+     "end": 23.863
+    },
+    {
+     "w": "no",
+     "start": 23.863,
+     "end": 24.245
+    },
+    {
+     "w": "vídeo",
+     "start": 24.245,
+     "end": 24.568
+    },
+    {
+     "w": "do",
+     "start": 24.568,
+     "end": 24.73
+    },
+    {
+     "w": "canal.",
+     "start": 24.73,
+     "end": 25.054
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

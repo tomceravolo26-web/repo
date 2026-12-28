@@ -1,0 +1,509 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 31.005,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 4.534,
+   "text": "Mais de noventa e cinco por cento da economia de Dubai não vem do petróleo.",
+   "roteiro": "Mais de noventa e cinco por cento da economia de Dubai não vem do petróleo.",
+   "words": [
+    {
+     "w": "Mais",
+     "start": 0.0,
+     "end": 0.248
+    },
+    {
+     "w": "de",
+     "start": 0.248,
+     "end": 0.497
+    },
+    {
+     "w": "noventa",
+     "start": 0.497,
+     "end": 0.63
+    },
+    {
+     "w": "e",
+     "start": 0.63,
+     "end": 0.675
+    },
+    {
+     "w": "cinco",
+     "start": 0.675,
+     "end": 0.764
+    },
+    {
+     "w": "por",
+     "start": 0.764,
+     "end": 0.808
+    },
+    {
+     "w": "cento",
+     "start": 0.808,
+     "end": 0.897
+    },
+    {
+     "w": "da",
+     "start": 0.745,
+     "end": 0.994
+    },
+    {
+     "w": "economia",
+     "start": 0.994,
+     "end": 1.988
+    },
+    {
+     "w": "de",
+     "start": 1.988,
+     "end": 2.336
+    },
+    {
+     "w": "Dubai",
+     "start": 2.336,
+     "end": 2.833
+    },
+    {
+     "w": "não",
+     "start": 2.833,
+     "end": 3.082
+    },
+    {
+     "w": "vem",
+     "start": 3.082,
+     "end": 3.54
+    },
+    {
+     "w": "do",
+     "start": 3.54,
+     "end": 3.789
+    },
+    {
+     "w": "petróleo.",
+     "start": 3.789,
+     "end": 4.534
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.991,
+   "end": 6.303,
+   "text": "Então, de onde vem?",
+   "roteiro": "Então, de onde vem?",
+   "words": [
+    {
+     "w": "Então,",
+     "start": 4.991,
+     "end": 5.358
+    },
+    {
+     "w": "de",
+     "start": 5.358,
+     "end": 5.752
+    },
+    {
+     "w": "onde",
+     "start": 5.752,
+     "end": 6.119
+    },
+    {
+     "w": "vem?",
+     "start": 6.119,
+     "end": 6.303
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.692,
+   "end": 8.203,
+   "text": "Olha só.",
+   "roteiro": "Olha só.",
+   "words": [
+    {
+     "w": "Olha",
+     "start": 6.692,
+     "end": 7.186
+    },
+    {
+     "w": "só.",
+     "start": 7.186,
+     "end": 8.203
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 8.203,
+   "end": 13.074,
+   "text": "Primeiro, um porto gigante, Jebel Ali, aberto em mil novecentos e setenta e nove.",
+   "roteiro": "Primeiro, um porto gigante, Jebel Ali, aberto em mil novecentos e setenta e nove.",
+   "words": [
+    {
+     "w": "Primeiro,",
+     "start": 8.203,
+     "end": 8.943
+    },
+    {
+     "w": "um",
+     "start": 8.943,
+     "end": 9.189
+    },
+    {
+     "w": "porto",
+     "start": 9.189,
+     "end": 9.793
+    },
+    {
+     "w": "gigante,",
+     "start": 9.793,
+     "end": 10.743
+    },
+    {
+     "w": "Jebel",
+     "start": 10.743,
+     "end": 11.237
+    },
+    {
+     "w": "Ali,",
+     "start": 11.237,
+     "end": 11.73
+    },
+    {
+     "w": "aberto",
+     "start": 11.73,
+     "end": 12.58
+    },
+    {
+     "w": "em",
+     "start": 12.58,
+     "end": 12.827
+    },
+    {
+     "w": "mil",
+     "start": 12.827,
+     "end": 12.867
+    },
+    {
+     "w": "novecentos",
+     "start": 12.867,
+     "end": 13.027
+    },
+    {
+     "w": "e",
+     "start": 13.027,
+     "end": 13.067
+    },
+    {
+     "w": "setenta",
+     "start": 13.067,
+     "end": 13.187
+    },
+    {
+     "w": "e",
+     "start": 13.187,
+     "end": 13.227
+    },
+    {
+     "w": "nove.",
+     "start": 13.227,
+     "end": 13.307
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 13.462,
+   "end": 17.963,
+   "text": "Depois, uma zona franca do lado do porto, pra empresas do mundo inteiro.",
+   "roteiro": "Depois, uma zona franca do lado do porto, pra empresas do mundo inteiro.",
+   "words": [
+    {
+     "w": "Depois,",
+     "start": 13.462,
+     "end": 13.844
+    },
+    {
+     "w": "uma",
+     "start": 13.844,
+     "end": 14.236
+    },
+    {
+     "w": "zona",
+     "start": 14.236,
+     "end": 14.638
+    },
+    {
+     "w": "franca",
+     "start": 14.638,
+     "end": 14.95
+    },
+    {
+     "w": "do",
+     "start": 14.95,
+     "end": 15.106
+    },
+    {
+     "w": "lado",
+     "start": 15.106,
+     "end": 15.418
+    },
+    {
+     "w": "do",
+     "start": 15.418,
+     "end": 15.574
+    },
+    {
+     "w": "porto,",
+     "start": 15.574,
+     "end": 15.886
+    },
+    {
+     "w": "pra",
+     "start": 15.886,
+     "end": 16.199
+    },
+    {
+     "w": "empresas",
+     "start": 16.199,
+     "end": 17.027
+    },
+    {
+     "w": "do",
+     "start": 17.027,
+     "end": 17.183
+    },
+    {
+     "w": "mundo",
+     "start": 17.183,
+     "end": 17.495
+    },
+    {
+     "w": "inteiro.",
+     "start": 17.495,
+     "end": 17.963
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 17.963,
+   "end": 23.775,
+   "text": "E, por fim, uma companhia aérea e um aeroporto que viraram ponto de passagem do planeta.",
+   "roteiro": "E, por fim, uma companhia aérea e um aeroporto que viraram ponto de passagem do planeta.",
+   "words": [
+    {
+     "w": "E,",
+     "start": 17.963,
+     "end": 18.119
+    },
+    {
+     "w": "por",
+     "start": 18.119,
+     "end": 18.275
+    },
+    {
+     "w": "fim,",
+     "start": 18.275,
+     "end": 18.981
+    },
+    {
+     "w": "uma",
+     "start": 18.981,
+     "end": 19.293
+    },
+    {
+     "w": "companhia",
+     "start": 19.293,
+     "end": 19.891
+    },
+    {
+     "w": "aérea",
+     "start": 19.891,
+     "end": 20.204
+    },
+    {
+     "w": "e",
+     "start": 20.204,
+     "end": 20.36
+    },
+    {
+     "w": "um",
+     "start": 20.36,
+     "end": 20.516
+    },
+    {
+     "w": "aeroporto",
+     "start": 20.516,
+     "end": 21.44
+    },
+    {
+     "w": "que",
+     "start": 21.44,
+     "end": 21.596
+    },
+    {
+     "w": "viraram",
+     "start": 21.596,
+     "end": 22.144
+    },
+    {
+     "w": "ponto",
+     "start": 22.144,
+     "end": 22.456
+    },
+    {
+     "w": "de",
+     "start": 22.456,
+     "end": 22.682
+    },
+    {
+     "w": "passagem",
+     "start": 22.682,
+     "end": 23.15
+    },
+    {
+     "w": "do",
+     "start": 23.15,
+     "end": 23.307
+    },
+    {
+     "w": "planeta.",
+     "start": 23.307,
+     "end": 23.775
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 23.775,
+   "end": 28.244,
+   "text": "Hoje, o comércio sozinho é quase um quarto da economia de Dubai.",
+   "roteiro": "Hoje, o comércio sozinho é quase um quarto da economia de Dubai.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 23.775,
+     "end": 24.167
+    },
+    {
+     "w": "o",
+     "start": 24.167,
+     "end": 24.923
+    },
+    {
+     "w": "comércio",
+     "start": 24.923,
+     "end": 25.391
+    },
+    {
+     "w": "sozinho",
+     "start": 25.391,
+     "end": 25.859
+    },
+    {
+     "w": "é",
+     "start": 25.859,
+     "end": 26.015
+    },
+    {
+     "w": "quase",
+     "start": 26.015,
+     "end": 26.327
+    },
+    {
+     "w": "um",
+     "start": 26.327,
+     "end": 26.683
+    },
+    {
+     "w": "quarto",
+     "start": 26.683,
+     "end": 26.995
+    },
+    {
+     "w": "da",
+     "start": 26.995,
+     "end": 27.152
+    },
+    {
+     "w": "economia",
+     "start": 27.152,
+     "end": 27.776
+    },
+    {
+     "w": "de",
+     "start": 27.776,
+     "end": 27.932
+    },
+    {
+     "w": "Dubai.",
+     "start": 27.932,
+     "end": 28.244
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.244,
+   "end": 31.005,
+   "text": "A história completa tá no vídeo do canal.",
+   "roteiro": "A história completa tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "A",
+     "start": 28.244,
+     "end": 28.4
+    },
+    {
+     "w": "história",
+     "start": 28.4,
+     "end": 29.288
+    },
+    {
+     "w": "completa",
+     "start": 29.288,
+     "end": 29.756
+    },
+    {
+     "w": "tá",
+     "start": 29.756,
+     "end": 30.068
+    },
+    {
+     "w": "no",
+     "start": 30.068,
+     "end": 30.224
+    },
+    {
+     "w": "vídeo",
+     "start": 30.224,
+     "end": 30.537
+    },
+    {
+     "w": "do",
+     "start": 30.537,
+     "end": 30.693
+    },
+    {
+     "w": "canal.",
+     "start": 30.693,
+     "end": 31.005
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

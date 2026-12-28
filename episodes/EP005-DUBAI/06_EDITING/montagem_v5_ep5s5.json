@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 2.522
+ },
+ {
+  "id": "b-26bi",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o pedido",
+  "_t0": 2.522,
+  "dur": 7.978
+ },
+ {
+  "id": "c-abu-dhabi",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "o socorro",
+  "_t0": 10.5,
+  "dur": 8.722000000000001
+ },
+ {
+  "id": "d-risco",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a lição",
+  "_t0": 19.222,
+  "dur": 4.628999999999998
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 23.851,
+  "dur": 4.7102499999999985
+ }
+]

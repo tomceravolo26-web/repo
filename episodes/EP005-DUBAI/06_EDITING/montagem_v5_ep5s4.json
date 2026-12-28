@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 3.3049999999999997
+ },
+ {
+  "id": "b-1985",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "o começo",
+  "_t0": 3.3049999999999997,
+  "dur": 5.17
+ },
+ {
+  "id": "c-hoje",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "frota e passageiros",
+  "_t0": 8.475,
+  "dur": 9.037
+ },
+ {
+  "id": "d-n1",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o ranking",
+  "_t0": 17.512,
+  "dur": 4.914999999999999
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 22.427,
+  "dur": 4.974416999999999
+ }
+]

@@ -1,0 +1,494 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 29.754,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 2.799,
+   "text": "Antes do petróleo, Dubai vivia de pérola.",
+   "roteiro": "Antes do petróleo, Dubai vivia de pérola.",
+   "words": [
+    {
+     "w": "Antes",
+     "start": 0.0,
+     "end": 0.351
+    },
+    {
+     "w": "do",
+     "start": 0.351,
+     "end": 0.527
+    },
+    {
+     "w": "petróleo,",
+     "start": 0.527,
+     "end": 1.324
+    },
+    {
+     "w": "Dubai",
+     "start": 1.324,
+     "end": 1.675
+    },
+    {
+     "w": "vivia",
+     "start": 1.675,
+     "end": 2.026
+    },
+    {
+     "w": "de",
+     "start": 2.026,
+     "end": 2.202
+    },
+    {
+     "w": "pérola.",
+     "start": 2.202,
+     "end": 2.799
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 2.799,
+   "end": 7.503,
+   "text": "Os barcos saíam pro Golfo, e os mergulhadores desciam atrás delas.",
+   "roteiro": "Os barcos saíam pro Golfo, e os mergulhadores desciam atrás delas.",
+   "words": [
+    {
+     "w": "Os",
+     "start": 2.799,
+     "end": 2.975
+    },
+    {
+     "w": "barcos",
+     "start": 2.975,
+     "end": 3.846
+    },
+    {
+     "w": "saíam",
+     "start": 3.846,
+     "end": 4.021
+    },
+    {
+     "w": "pro",
+     "start": 4.021,
+     "end": 4.548
+    },
+    {
+     "w": "Golfo,",
+     "start": 4.548,
+     "end": 4.9
+    },
+    {
+     "w": "e",
+     "start": 4.9,
+     "end": 5.075
+    },
+    {
+     "w": "os",
+     "start": 5.075,
+     "end": 5.571
+    },
+    {
+     "w": "mergulhadores",
+     "start": 5.571,
+     "end": 6.449
+    },
+    {
+     "w": "desciam",
+     "start": 6.449,
+     "end": 6.8
+    },
+    {
+     "w": "atrás",
+     "start": 6.8,
+     "end": 7.152
+    },
+    {
+     "w": "delas.",
+     "start": 7.152,
+     "end": 7.503
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.891,
+   "end": 11.381,
+   "text": "Aí, entre os anos vinte e os anos trinta, isso desabou.",
+   "roteiro": "Aí, entre os anos vinte e os anos trinta, isso desabou.",
+   "words": [
+    {
+     "w": "Aí,",
+     "start": 7.891,
+     "end": 8.058
+    },
+    {
+     "w": "entre",
+     "start": 8.058,
+     "end": 8.392
+    },
+    {
+     "w": "os",
+     "start": 8.392,
+     "end": 8.699
+    },
+    {
+     "w": "anos",
+     "start": 8.699,
+     "end": 9.033
+    },
+    {
+     "w": "vinte",
+     "start": 9.033,
+     "end": 9.2
+    },
+    {
+     "w": "e",
+     "start": 9.2,
+     "end": 9.367
+    },
+    {
+     "w": "os",
+     "start": 9.367,
+     "end": 9.534
+    },
+    {
+     "w": "anos",
+     "start": 9.534,
+     "end": 10.078
+    },
+    {
+     "w": "trinta,",
+     "start": 10.078,
+     "end": 10.245
+    },
+    {
+     "w": "isso",
+     "start": 10.245,
+     "end": 10.579
+    },
+    {
+     "w": "desabou.",
+     "start": 10.579,
+     "end": 11.381
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 11.381,
+   "end": 16.64,
+   "text": "O Japão aprendeu a cultivar pérolas, e a Grande Depressão derrubou a procura.",
+   "roteiro": "O Japão aprendeu a cultivar pérolas, e a Grande Depressão derrubou a procura.",
+   "words": [
+    {
+     "w": "O",
+     "start": 11.381,
+     "end": 11.548
+    },
+    {
+     "w": "Japão",
+     "start": 11.548,
+     "end": 12.322
+    },
+    {
+     "w": "aprendeu",
+     "start": 12.322,
+     "end": 12.823
+    },
+    {
+     "w": "a",
+     "start": 12.823,
+     "end": 12.99
+    },
+    {
+     "w": "cultivar",
+     "start": 12.99,
+     "end": 13.491
+    },
+    {
+     "w": "pérolas,",
+     "start": 13.491,
+     "end": 14.082
+    },
+    {
+     "w": "e",
+     "start": 14.082,
+     "end": 14.469
+    },
+    {
+     "w": "a",
+     "start": 14.469,
+     "end": 14.636
+    },
+    {
+     "w": "Grande",
+     "start": 14.636,
+     "end": 14.97
+    },
+    {
+     "w": "Depressão",
+     "start": 14.97,
+     "end": 15.471
+    },
+    {
+     "w": "derrubou",
+     "start": 15.471,
+     "end": 15.972
+    },
+    {
+     "w": "a",
+     "start": 15.972,
+     "end": 16.139
+    },
+    {
+     "w": "procura.",
+     "start": 16.139,
+     "end": 16.64
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 17.016,
+   "end": 19.218,
+   "text": "A principal renda da costa sumiu.",
+   "roteiro": "A principal renda da costa sumiu.",
+   "words": [
+    {
+     "w": "A",
+     "start": 17.016,
+     "end": 17.176
+    },
+    {
+     "w": "principal",
+     "start": 17.176,
+     "end": 17.653
+    },
+    {
+     "w": "renda",
+     "start": 17.653,
+     "end": 17.972
+    },
+    {
+     "w": "da",
+     "start": 17.972,
+     "end": 18.131
+    },
+    {
+     "w": "costa",
+     "start": 18.131,
+     "end": 18.449
+    },
+    {
+     "w": "sumiu.",
+     "start": 18.449,
+     "end": 19.218
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 19.218,
+   "end": 24.075,
+   "text": "E a resposta de Dubai foi dragar o Creek, no fim dos anos cinquenta, pra navios maiores entrarem.",
+   "roteiro": "E a resposta de Dubai foi dragar o Creek, no fim dos anos cinquenta, pra navios maiores entrarem.",
+   "words": [
+    {
+     "w": "E",
+     "start": 19.218,
+     "end": 19.377
+    },
+    {
+     "w": "a",
+     "start": 19.377,
+     "end": 19.536
+    },
+    {
+     "w": "resposta",
+     "start": 19.536,
+     "end": 20.014
+    },
+    {
+     "w": "de",
+     "start": 20.014,
+     "end": 20.173
+    },
+    {
+     "w": "Dubai",
+     "start": 20.173,
+     "end": 20.491
+    },
+    {
+     "w": "foi",
+     "start": 20.491,
+     "end": 20.65
+    },
+    {
+     "w": "dragar",
+     "start": 20.65,
+     "end": 20.969
+    },
+    {
+     "w": "o",
+     "start": 20.969,
+     "end": 21.128
+    },
+    {
+     "w": "Creek,",
+     "start": 21.128,
+     "end": 21.287
+    },
+    {
+     "w": "no",
+     "start": 21.287,
+     "end": 21.556
+    },
+    {
+     "w": "fim",
+     "start": 21.556,
+     "end": 21.716
+    },
+    {
+     "w": "dos",
+     "start": 21.716,
+     "end": 21.875
+    },
+    {
+     "w": "anos",
+     "start": 21.875,
+     "end": 22.193
+    },
+    {
+     "w": "cinquenta,",
+     "start": 22.193,
+     "end": 22.552
+    },
+    {
+     "w": "pra",
+     "start": 22.552,
+     "end": 22.671
+    },
+    {
+     "w": "navios",
+     "start": 22.671,
+     "end": 23.279
+    },
+    {
+     "w": "maiores",
+     "start": 23.279,
+     "end": 23.598
+    },
+    {
+     "w": "entrarem.",
+     "start": 23.598,
+     "end": 24.075
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 24.075,
+   "end": 26.536,
+   "text": "A aposta já era o comércio.",
+   "roteiro": "A aposta já era o comércio.",
+   "words": [
+    {
+     "w": "A",
+     "start": 24.075,
+     "end": 24.234
+    },
+    {
+     "w": "aposta",
+     "start": 24.234,
+     "end": 25.352
+    },
+    {
+     "w": "já",
+     "start": 25.352,
+     "end": 25.581
+    },
+    {
+     "w": "era",
+     "start": 25.581,
+     "end": 25.9
+    },
+    {
+     "w": "o",
+     "start": 25.9,
+     "end": 26.059
+    },
+    {
+     "w": "comércio.",
+     "start": 26.059,
+     "end": 26.536
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 26.536,
+   "end": 29.754,
+   "text": "O resto da história tá no vídeo do canal.",
+   "roteiro": "O resto da história tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 26.536,
+     "end": 26.696
+    },
+    {
+     "w": "resto",
+     "start": 26.696,
+     "end": 27.844
+    },
+    {
+     "w": "da",
+     "start": 27.844,
+     "end": 28.003
+    },
+    {
+     "w": "história",
+     "start": 28.003,
+     "end": 28.481
+    },
+    {
+     "w": "tá",
+     "start": 28.481,
+     "end": 28.799
+    },
+    {
+     "w": "no",
+     "start": 28.799,
+     "end": 28.958
+    },
+    {
+     "w": "vídeo",
+     "start": 28.958,
+     "end": 29.277
+    },
+    {
+     "w": "do",
+     "start": 29.277,
+     "end": 29.436
+    },
+    {
+     "w": "canal.",
+     "start": 29.436,
+     "end": 29.754
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

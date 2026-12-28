@@ -1,0 +1,7 @@
+texto 0.99, números True
+roteiro: Antes do petróleo, Dubai vivia de pérola. Os barcos saíam pro Golfo, e os mergulhadores desciam atrás delas. Aí, entre os anos vinte e os anos trinta, isso desabou. O Japão aprendeu a cultivar pérolas, e a Grande Depressão derrubou a procura. A principal renda da costa sumiu.
+ouvido:  Antes do petróleo, Dubai vivia de pérola. Os barcos saíam para o golfo e os mergulhadores desciam atrás delas. Aí, entre os anos 20 e os anos 30, isso desabou. O Japão aprendeu a cultivar pérolas e a grande depressão derrubou a procura. A principal renda da costa sumiu.
+
+texto 0.97, números True
+roteiro: E a resposta de Dubai foi dragar o Creek, no fim dos anos cinquenta, pra navios maiores entrarem. A aposta já era o comércio. O resto da história tá no vídeo do canal.
+ouvido:  E a resposta de Dubai foi dragar o Criq no fim dos anos 50 pra navios maiores entrarem. A aposta já era o comércio. O resto da história tá no vídeo do canal.

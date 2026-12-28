@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro: o número que derruba a resposta óbvia",
+  "_t0": 0.0,
+  "dur": 4.811
+ },
+ {
+  "id": "b-porto",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "1ª peça: o porto",
+  "_t0": 4.811,
+  "dur": 8.471
+ },
+ {
+  "id": "c-zona-aviao",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "2ª e 3ª peças",
+  "_t0": 13.282,
+  "dur": 10.312999999999999
+ },
+ {
+  "id": "d-comercio",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "o tamanho do comércio hoje",
+  "_t0": 23.595,
+  "dur": 4.469000000000001
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite para o longo",
+  "_t0": 28.064,
+  "dur": 4.140708000000004
+ }
+]

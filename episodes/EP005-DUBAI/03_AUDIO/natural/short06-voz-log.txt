@@ -1,0 +1,7 @@
+texto 0.97, números True
+roteiro: Dubai tem pouco petróleo. Segundo a revista MEED, as reservas do emirado eram só cerca de quatro por cento das reservas do país. A produção chegou no pico em mil novecentos e noventa e um, com quatrocentos e dez mil barris por dia. Depois disso, só caiu.
+ouvido:  Dubai tem pouco petróleo. Segundo a revista Mead, as reservas do Emirado eram só cerca de 4% das reservas do país. A produção chegou no pico em 1991, com 410 mil barris por dia. Depois disso, só caiu.
+
+texto 1.00, números True
+roteiro: Por isso, o petróleo virou o dinheiro pra construir outra coisa: porto, zona franca e aeroporto. Como foi essa virada, tá no vídeo do canal.
+ouvido:  Por isso, o petróleo virou o dinheiro para construir outra coisa, Porto, Zona Franca e Aeroporto. Como foi essa virada, está no vídeo do canal.

@@ -1,0 +1,474 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 26.378,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 0.852,
+   "text": "Dezenove empresas.",
+   "roteiro": "Dezenove empresas.",
+   "words": [
+    {
+     "w": "Dezenove",
+     "start": 0.0,
+     "end": 0.195
+    },
+    {
+     "w": "empresas.",
+     "start": 0.195,
+     "end": 0.852
+    }
+   ]
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 0.852,
+   "end": 4.625,
+   "text": "Foi assim que começou a zona franca de Dubai, em mil novecentos e oitenta e cinco.",
+   "roteiro": "Foi assim que começou a zona franca de Dubai, em mil novecentos e oitenta e cinco.",
+   "words": [
+    {
+     "w": "Foi",
+     "start": 0.852,
+     "end": 1.047
+    },
+    {
+     "w": "assim",
+     "start": 1.047,
+     "end": 1.628
+    },
+    {
+     "w": "que",
+     "start": 1.628,
+     "end": 1.824
+    },
+    {
+     "w": "começou",
+     "start": 1.824,
+     "end": 2.41
+    },
+    {
+     "w": "a",
+     "start": 2.41,
+     "end": 2.606
+    },
+    {
+     "w": "zona",
+     "start": 2.606,
+     "end": 2.997
+    },
+    {
+     "w": "franca",
+     "start": 2.997,
+     "end": 3.388
+    },
+    {
+     "w": "de",
+     "start": 3.388,
+     "end": 3.583
+    },
+    {
+     "w": "Dubai,",
+     "start": 3.583,
+     "end": 4.234
+    },
+    {
+     "w": "em",
+     "start": 4.234,
+     "end": 4.43
+    },
+    {
+     "w": "mil",
+     "start": 4.43,
+     "end": 4.47
+    },
+    {
+     "w": "novecentos",
+     "start": 4.47,
+     "end": 4.63
+    },
+    {
+     "w": "e",
+     "start": 4.63,
+     "end": 4.67
+    },
+    {
+     "w": "oitenta",
+     "start": 4.67,
+     "end": 4.79
+    },
+    {
+     "w": "e",
+     "start": 4.79,
+     "end": 4.83
+    },
+    {
+     "w": "cinco.",
+     "start": 4.83,
+     "end": 4.91
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.625,
+   "end": 12.08,
+   "text": "Ela fica do lado de Jebel Ali, que, quando abriu, era o maior porto artificial do mundo.",
+   "roteiro": "Ela fica do lado de Jebel Ali, que, quando abriu, era o maior porto artificial do mundo.",
+   "words": [
+    {
+     "w": "Ela",
+     "start": 4.625,
+     "end": 5.016
+    },
+    {
+     "w": "fica",
+     "start": 5.016,
+     "end": 5.407
+    },
+    {
+     "w": "do",
+     "start": 5.407,
+     "end": 5.603
+    },
+    {
+     "w": "lado",
+     "start": 5.603,
+     "end": 6.504
+    },
+    {
+     "w": "de",
+     "start": 6.504,
+     "end": 6.699
+    },
+    {
+     "w": "Jebel",
+     "start": 6.699,
+     "end": 7.09
+    },
+    {
+     "w": "Ali,",
+     "start": 7.09,
+     "end": 7.481
+    },
+    {
+     "w": "que,",
+     "start": 7.481,
+     "end": 7.677
+    },
+    {
+     "w": "quando",
+     "start": 7.677,
+     "end": 8.508
+    },
+    {
+     "w": "abriu,",
+     "start": 8.508,
+     "end": 8.899
+    },
+    {
+     "w": "era",
+     "start": 8.899,
+     "end": 9.43
+    },
+    {
+     "w": "o",
+     "start": 9.43,
+     "end": 9.705
+    },
+    {
+     "w": "maior",
+     "start": 9.705,
+     "end": 9.901
+    },
+    {
+     "w": "porto",
+     "start": 9.901,
+     "end": 10.292
+    },
+    {
+     "w": "artificial",
+     "start": 10.292,
+     "end": 11.494
+    },
+    {
+     "w": "do",
+     "start": 11.494,
+     "end": 11.689
+    },
+    {
+     "w": "mundo.",
+     "start": 11.689,
+     "end": 12.08
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 12.08,
+   "end": 14.887,
+   "text": "Hoje, são mais de onze mil empresas, de cento e cinquenta e sete países.",
+   "roteiro": "Hoje, são mais de onze mil empresas, de cento e cinquenta e sete países.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 12.08,
+     "end": 12.471
+    },
+    {
+     "w": "são",
+     "start": 12.471,
+     "end": 12.667
+    },
+    {
+     "w": "mais",
+     "start": 12.667,
+     "end": 12.862
+    },
+    {
+     "w": "de",
+     "start": 12.862,
+     "end": 13.058
+    },
+    {
+     "w": "onze",
+     "start": 13.058,
+     "end": 13.253
+    },
+    {
+     "w": "mil",
+     "start": 13.253,
+     "end": 13.449
+    },
+    {
+     "w": "empresas,",
+     "start": 13.449,
+     "end": 14.035
+    },
+    {
+     "w": "de",
+     "start": 14.035,
+     "end": 14.231
+    },
+    {
+     "w": "cento",
+     "start": 14.231,
+     "end": 14.32
+    },
+    {
+     "w": "e",
+     "start": 14.32,
+     "end": 14.364
+    },
+    {
+     "w": "cinquenta",
+     "start": 14.364,
+     "end": 14.498
+    },
+    {
+     "w": "e",
+     "start": 14.498,
+     "end": 14.542
+    },
+    {
+     "w": "sete",
+     "start": 14.542,
+     "end": 14.631
+    },
+    {
+     "w": "países.",
+     "start": 14.496,
+     "end": 14.887
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 15.275,
+   "end": 22.399,
+   "text": "E, segundo o governo de Dubai, o porto e a zona franca, juntos, respondem por trinta e seis por cento do PIB do emirado.",
+   "roteiro": "E, segundo o governo de Dubai, o porto e a zona franca, juntos, respondem por trinta e seis por cento do PIB do emirado.",
+   "words": [
+    {
+     "w": "E,",
+     "start": 15.275,
+     "end": 15.459
+    },
+    {
+     "w": "segundo",
+     "start": 15.459,
+     "end": 16.011
+    },
+    {
+     "w": "o",
+     "start": 16.011,
+     "end": 16.195
+    },
+    {
+     "w": "governo",
+     "start": 16.195,
+     "end": 16.747
+    },
+    {
+     "w": "de",
+     "start": 16.747,
+     "end": 16.93
+    },
+    {
+     "w": "Dubai,",
+     "start": 16.93,
+     "end": 17.398
+    },
+    {
+     "w": "o",
+     "start": 17.398,
+     "end": 17.582
+    },
+    {
+     "w": "porto",
+     "start": 17.582,
+     "end": 17.95
+    },
+    {
+     "w": "e",
+     "start": 17.95,
+     "end": 18.134
+    },
+    {
+     "w": "a",
+     "start": 18.134,
+     "end": 18.318
+    },
+    {
+     "w": "zona",
+     "start": 18.318,
+     "end": 18.686
+    },
+    {
+     "w": "franca,",
+     "start": 18.686,
+     "end": 19.344
+    },
+    {
+     "w": "juntos,",
+     "start": 19.344,
+     "end": 20.121
+    },
+    {
+     "w": "respondem",
+     "start": 20.121,
+     "end": 20.743
+    },
+    {
+     "w": "por",
+     "start": 20.743,
+     "end": 20.927
+    },
+    {
+     "w": "trinta",
+     "start": 20.927,
+     "end": 21.041
+    },
+    {
+     "w": "e",
+     "start": 21.041,
+     "end": 21.098
+    },
+    {
+     "w": "seis",
+     "start": 21.098,
+     "end": 21.156
+    },
+    {
+     "w": "por",
+     "start": 21.156,
+     "end": 21.213
+    },
+    {
+     "w": "cento",
+     "start": 21.213,
+     "end": 21.327
+    },
+    {
+     "w": "do",
+     "start": 21.111,
+     "end": 21.295
+    },
+    {
+     "w": "PIB",
+     "start": 21.295,
+     "end": 21.479
+    },
+    {
+     "w": "do",
+     "start": 21.479,
+     "end": 21.663
+    },
+    {
+     "w": "emirado.",
+     "start": 21.663,
+     "end": 22.399
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 22.399,
+   "end": 26.378,
+   "text": "Como isso começou, tá no vídeo do canal.",
+   "roteiro": "Como isso começou, tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "Como",
+     "start": 22.399,
+     "end": 22.766
+    },
+    {
+     "w": "isso",
+     "start": 22.766,
+     "end": 23.904
+    },
+    {
+     "w": "começou,",
+     "start": 23.904,
+     "end": 24.456
+    },
+    {
+     "w": "tá",
+     "start": 24.456,
+     "end": 24.824
+    },
+    {
+     "w": "no",
+     "start": 24.824,
+     "end": 25.458
+    },
+    {
+     "w": "vídeo",
+     "start": 25.458,
+     "end": 25.826
+    },
+    {
+     "w": "do",
+     "start": 25.826,
+     "end": 26.01
+    },
+    {
+     "w": "canal.",
+     "start": 26.01,
+     "end": 26.378
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

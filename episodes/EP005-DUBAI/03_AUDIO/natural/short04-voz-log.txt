@@ -1,0 +1,7 @@
+texto 0.95, números True
+roteiro: Dois aviões alugados e dez milhões de dólares. Foi com isso que a Emirates fez o primeiro voo, em outubro de mil novecentos e oitenta e cinco. Hoje, são quase duzentos e setenta aviões. E o aeroporto de Dubai recebeu noventa e dois vírgula três milhões de passageiros em dois mil e vinte e quatro.
+ouvido:  dois aviões alugados e 10 milhões de dólares. Foi com isso que a Emered fez o primeiro voo em outubro de 1985. Hoje são quase 270 aviões e o aeroporto de Dubai recebeu 92,3 milhões de passageiros em 2024.
+
+texto 0.95, números True
+roteiro: Desde dois mil e catorze, é o aeroporto mais movimentado do mundo em voos internacionais. O resto da aposta de Dubai tá no vídeo do canal.
+ouvido:  Desde 2014, é o aeroporto mais movimentado do mundo em voos internacionais. O resto da posse de Dubai está no vídeo do canal.

@@ -1,0 +1,509 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 26.741,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 5.145,
+   "text": "Em mil oitocentos e oitenta e um, Dubai tinha menos de doze mil moradores.",
+   "roteiro": "Em mil oitocentos e oitenta e um, Dubai tinha menos de doze mil moradores.",
+   "words": [
+    {
+     "w": "Em",
+     "start": 0.0,
+     "end": 0.31
+    },
+    {
+     "w": "mil",
+     "start": 0.31,
+     "end": 0.354
+    },
+    {
+     "w": "oitocentos",
+     "start": 0.354,
+     "end": 0.528
+    },
+    {
+     "w": "e",
+     "start": 0.528,
+     "end": 0.572
+    },
+    {
+     "w": "oitenta",
+     "start": 0.572,
+     "end": 0.703
+    },
+    {
+     "w": "e",
+     "start": 0.703,
+     "end": 0.746
+    },
+    {
+     "w": "um,",
+     "start": 0.746,
+     "end": 0.79
+    },
+    {
+     "w": "Dubai",
+     "start": 0.621,
+     "end": 1.241
+    },
+    {
+     "w": "tinha",
+     "start": 1.241,
+     "end": 1.932
+    },
+    {
+     "w": "menos",
+     "start": 1.932,
+     "end": 2.973
+    },
+    {
+     "w": "de",
+     "start": 2.973,
+     "end": 3.283
+    },
+    {
+     "w": "doze",
+     "start": 3.283,
+     "end": 3.593
+    },
+    {
+     "w": "mil",
+     "start": 3.593,
+     "end": 3.904
+    },
+    {
+     "w": "moradores.",
+     "start": 3.904,
+     "end": 5.145
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.145,
+   "end": 8.988,
+   "text": "No fim de dois mil e vinte e cinco, eram quatro vírgula cinquenta e oito milhões.",
+   "roteiro": "No fim de dois mil e vinte e cinco, eram quatro vírgula cinquenta e oito milhões.",
+   "words": [
+    {
+     "w": "No",
+     "start": 5.145,
+     "end": 6.155
+    },
+    {
+     "w": "fim",
+     "start": 6.155,
+     "end": 6.466
+    },
+    {
+     "w": "de",
+     "start": 6.466,
+     "end": 6.776
+    },
+    {
+     "w": "dois",
+     "start": 6.776,
+     "end": 6.836
+    },
+    {
+     "w": "mil",
+     "start": 6.836,
+     "end": 6.896
+    },
+    {
+     "w": "e",
+     "start": 6.896,
+     "end": 6.956
+    },
+    {
+     "w": "vinte",
+     "start": 6.956,
+     "end": 7.076
+    },
+    {
+     "w": "e",
+     "start": 7.076,
+     "end": 7.136
+    },
+    {
+     "w": "cinco,",
+     "start": 7.136,
+     "end": 7.256
+    },
+    {
+     "w": "eram",
+     "start": 7.086,
+     "end": 8.057
+    },
+    {
+     "w": "quatro",
+     "start": 8.057,
+     "end": 8.13
+    },
+    {
+     "w": "vírgula",
+     "start": 8.13,
+     "end": 8.239
+    },
+    {
+     "w": "cinquenta",
+     "start": 8.239,
+     "end": 8.348
+    },
+    {
+     "w": "e",
+     "start": 8.348,
+     "end": 8.384
+    },
+    {
+     "w": "oito",
+     "start": 8.384,
+     "end": 8.457
+    },
+    {
+     "w": "milhões.",
+     "start": 8.367,
+     "end": 8.988
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 8.988,
+   "end": 15.084,
+   "text": "Só em dois mil e vinte e cinco, a cidade ganhou cerca de trezentos e trinta e dois mil moradores.",
+   "roteiro": "Só em dois mil e vinte e cinco, a cidade ganhou cerca de trezentos e trinta e dois mil moradores.",
+   "words": [
+    {
+     "w": "Só",
+     "start": 8.988,
+     "end": 9.298
+    },
+    {
+     "w": "em",
+     "start": 9.298,
+     "end": 9.608
+    },
+    {
+     "w": "dois",
+     "start": 9.608,
+     "end": 9.668
+    },
+    {
+     "w": "mil",
+     "start": 9.668,
+     "end": 9.728
+    },
+    {
+     "w": "e",
+     "start": 9.728,
+     "end": 9.788
+    },
+    {
+     "w": "vinte",
+     "start": 9.788,
+     "end": 9.908
+    },
+    {
+     "w": "e",
+     "start": 9.908,
+     "end": 9.968
+    },
+    {
+     "w": "cinco,",
+     "start": 9.968,
+     "end": 10.088
+    },
+    {
+     "w": "a",
+     "start": 9.919,
+     "end": 10.649
+    },
+    {
+     "w": "cidade",
+     "start": 10.649,
+     "end": 11.58
+    },
+    {
+     "w": "ganhou",
+     "start": 11.58,
+     "end": 12.291
+    },
+    {
+     "w": "cerca",
+     "start": 12.291,
+     "end": 12.911
+    },
+    {
+     "w": "de",
+     "start": 12.911,
+     "end": 13.222
+    },
+    {
+     "w": "trezentos",
+     "start": 13.222,
+     "end": 13.372
+    },
+    {
+     "w": "e",
+     "start": 13.372,
+     "end": 13.422
+    },
+    {
+     "w": "trinta",
+     "start": 13.422,
+     "end": 13.522
+    },
+    {
+     "w": "e",
+     "start": 13.522,
+     "end": 13.572
+    },
+    {
+     "w": "dois",
+     "start": 13.572,
+     "end": 13.622
+    },
+    {
+     "w": "mil",
+     "start": 13.532,
+     "end": 13.842
+    },
+    {
+     "w": "moradores.",
+     "start": 13.842,
+     "end": 15.084
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 15.084,
+   "end": 18.987,
+   "text": "Um crescimento de sete vírgula cinco por cento em um ano.",
+   "roteiro": "Um crescimento de sete vírgula cinco por cento em um ano.",
+   "words": [
+    {
+     "w": "Um",
+     "start": 15.084,
+     "end": 15.394
+    },
+    {
+     "w": "crescimento",
+     "start": 15.394,
+     "end": 17.125
+    },
+    {
+     "w": "de",
+     "start": 17.125,
+     "end": 17.436
+    },
+    {
+     "w": "sete",
+     "start": 17.436,
+     "end": 17.516
+    },
+    {
+     "w": "vírgula",
+     "start": 17.516,
+     "end": 17.636
+    },
+    {
+     "w": "cinco",
+     "start": 17.636,
+     "end": 17.716
+    },
+    {
+     "w": "por",
+     "start": 17.716,
+     "end": 17.756
+    },
+    {
+     "w": "cento",
+     "start": 17.756,
+     "end": 17.836
+    },
+    {
+     "w": "em",
+     "start": 17.746,
+     "end": 18.056
+    },
+    {
+     "w": "um",
+     "start": 18.056,
+     "end": 18.367
+    },
+    {
+     "w": "ano.",
+     "start": 18.367,
+     "end": 18.987
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 19.372,
+   "end": 23.063,
+   "text": "E o plano do governo é dobrar o tamanho da economia até dois mil e trinta e três.",
+   "roteiro": "E o plano do governo é dobrar o tamanho da economia até dois mil e trinta e três.",
+   "words": [
+    {
+     "w": "E",
+     "start": 19.372,
+     "end": 19.532
+    },
+    {
+     "w": "o",
+     "start": 19.532,
+     "end": 19.693
+    },
+    {
+     "w": "plano",
+     "start": 19.693,
+     "end": 20.014
+    },
+    {
+     "w": "do",
+     "start": 20.014,
+     "end": 20.174
+    },
+    {
+     "w": "governo",
+     "start": 20.174,
+     "end": 20.656
+    },
+    {
+     "w": "é",
+     "start": 20.656,
+     "end": 20.816
+    },
+    {
+     "w": "dobrar",
+     "start": 20.816,
+     "end": 21.137
+    },
+    {
+     "w": "o",
+     "start": 21.137,
+     "end": 21.298
+    },
+    {
+     "w": "tamanho",
+     "start": 21.298,
+     "end": 21.779
+    },
+    {
+     "w": "da",
+     "start": 21.779,
+     "end": 21.94
+    },
+    {
+     "w": "economia",
+     "start": 21.94,
+     "end": 22.582
+    },
+    {
+     "w": "até",
+     "start": 22.582,
+     "end": 22.902
+    },
+    {
+     "w": "dois",
+     "start": 22.902,
+     "end": 22.971
+    },
+    {
+     "w": "mil",
+     "start": 22.971,
+     "end": 23.039
+    },
+    {
+     "w": "e",
+     "start": 23.039,
+     "end": 23.108
+    },
+    {
+     "w": "trinta",
+     "start": 23.108,
+     "end": 23.245
+    },
+    {
+     "w": "e",
+     "start": 23.245,
+     "end": 23.313
+    },
+    {
+     "w": "três.",
+     "start": 23.313,
+     "end": 23.382
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 23.063,
+   "end": 26.741,
+   "text": "Como Dubai chegou aqui, tá no vídeo do canal.",
+   "roteiro": "Como Dubai chegou aqui, tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "Como",
+     "start": 23.063,
+     "end": 23.384
+    },
+    {
+     "w": "Dubai",
+     "start": 23.384,
+     "end": 24.325
+    },
+    {
+     "w": "chegou",
+     "start": 24.325,
+     "end": 24.806
+    },
+    {
+     "w": "aqui,",
+     "start": 24.806,
+     "end": 25.127
+    },
+    {
+     "w": "tá",
+     "start": 25.127,
+     "end": 25.448
+    },
+    {
+     "w": "no",
+     "start": 25.448,
+     "end": 25.939
+    },
+    {
+     "w": "vídeo",
+     "start": 25.939,
+     "end": 26.26
+    },
+    {
+     "w": "do",
+     "start": 26.26,
+     "end": 26.42
+    },
+    {
+     "w": "canal.",
+     "start": 26.42,
+     "end": 26.741
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

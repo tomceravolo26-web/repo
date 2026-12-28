@@ -1,0 +1,7 @@
+texto 1.00, números True
+roteiro: Em mil oitocentos e oitenta e um, Dubai tinha menos de doze mil moradores. No fim de dois mil e vinte e cinco, eram quatro vírgula cinquenta e oito milhões. Só em dois mil e vinte e cinco, a cidade ganhou cerca de trezentos e trinta e dois mil moradores. Um crescimento de sete vírgula cinco por cento em um ano.
+ouvido:  Em 1881, Dubai tinha menos de 12 mil moradores. No fim de 2025, eram 4,58 milhões. Só em 2025, a cidade ganhou cerca de 332 mil moradores, um crescimento de 7,5% em um ano.
+
+texto 0.95, números True
+roteiro: E o plano do governo é dobrar o tamanho da economia até dois mil e trinta e três. Como Dubai chegou aqui, tá no vídeo do canal.
+ouvido:  E o plano do governo é dobrar o tamanho da economia até 2033, como Duba chegou aqui, está no vídeo do canal.

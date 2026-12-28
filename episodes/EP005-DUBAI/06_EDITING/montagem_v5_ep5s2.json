@@ -1,0 +1,57 @@
+[
+ {
+  "id": "a-hook",
+  "start": [
+   0,
+   0
+  ],
+  "trans": "cut",
+  "why": "gancho no 1º quadro",
+  "_t0": 0.0,
+  "dur": 2.6189999999999998
+ },
+ {
+  "id": "b-barcos",
+  "start": [
+   1,
+   0
+  ],
+  "trans": "cut",
+  "why": "os barcos e a queda",
+  "_t0": 2.6189999999999998,
+  "dur": 8.582
+ },
+ {
+  "id": "c-causas",
+  "start": [
+   2,
+   0
+  ],
+  "trans": "cut",
+  "why": "as duas causas",
+  "_t0": 11.201,
+  "dur": 7.837
+ },
+ {
+  "id": "d-creek",
+  "start": [
+   3,
+   0
+  ],
+  "trans": "cut",
+  "why": "a resposta de Dubai",
+  "_t0": 19.038,
+  "dur": 7.318000000000001
+ },
+ {
+  "id": "e-fim",
+  "start": [
+   4,
+   0
+  ],
+  "trans": "cut",
+  "why": "convite",
+  "_t0": 26.356,
+  "dur": 4.598374999999997
+ }
+]

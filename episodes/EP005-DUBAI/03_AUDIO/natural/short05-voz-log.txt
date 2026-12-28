@@ -1,0 +1,7 @@
+texto 0.98, números True
+roteiro: Em dois mil e nove, Dubai precisou de ajuda do vizinho. Em novembro, a Dubai World, um conglomerado do governo, pediu pra adiar o pagamento de vinte e seis bilhões de dólares em dívidas.
+ouvido:  Em 2009, Dubai precisou de ajuda do vizinho. Em novembro, a Dubai World, um conglomerado do governo, pediu para adiar o pagamento de 26 bilhões de dólares em dívidas.
+
+texto 0.94, números True
+roteiro: Em dezembro, Abu Dhabi, a capital do país, mandou dez bilhões de dólares. Quatro vírgula um bilhões foram pra pagar um título que vencia naquele mesmo dia. Dubai não quebrou. Mas ficou claro que a aposta tinha risco. A história inteira tá no vídeo do canal.
+ouvido:  Em dezembro, a Budab, a capital do país, mandou 10 bilhões de dólares. 4,1 bilhões foram para pagar um título que vencia naquele mesmo dia. Dubai não quebrou, mas ficou claro que a aposta tinha risco. A história inteira está no vídeo do canal.

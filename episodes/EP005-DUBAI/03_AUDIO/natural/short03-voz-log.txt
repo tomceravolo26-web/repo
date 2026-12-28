@@ -1,0 +1,7 @@
+texto 0.97, números True
+roteiro: Dezenove empresas. Foi assim que começou a zona franca de Dubai, em mil novecentos e oitenta e cinco. Ela fica do lado de Jebel Ali, que, quando abriu, era o maior porto artificial do mundo. Hoje, são mais de onze mil empresas, de cento e cinquenta e sete países.
+ouvido:  19 empresas, foi assim que começou a zona franca de Dubai em 1985. Ela fica do lado de Ebél Ali, que quando abriu era o maior porto artificial do mundo. Hoje são mais de 11 mil empresas de 157 países.
+
+texto 1.00, números True
+roteiro: E, segundo o governo de Dubai, o porto e a zona franca, juntos, respondem por trinta e seis por cento do PIB do emirado. Como isso começou, tá no vídeo do canal.
+ouvido:  E segundo o governo de Dubai, o Porto e a Zona Franca, juntos, respondem por 36% do PIB do Emirado. Como isso começou, está no vídeo do canal.

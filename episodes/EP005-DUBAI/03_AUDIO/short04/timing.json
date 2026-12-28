@@ -1,0 +1,474 @@
+{
+ "voice": "voz do Tom (gravação original)",
+ "speed": 1.0,
+ "total": 26.201,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.0,
+   "end": 3.485,
+   "text": "Dois aviões alugados e dez milhões de dólares.",
+   "roteiro": "Dois aviões alugados e dez milhões de dólares.",
+   "words": [
+    {
+     "w": "Dois",
+     "start": 0.0,
+     "end": 0.192
+    },
+    {
+     "w": "aviões",
+     "start": 0.192,
+     "end": 0.575
+    },
+    {
+     "w": "alugados",
+     "start": 0.575,
+     "end": 1.342
+    },
+    {
+     "w": "e",
+     "start": 1.342,
+     "end": 1.533
+    },
+    {
+     "w": "dez",
+     "start": 1.533,
+     "end": 1.725
+    },
+    {
+     "w": "milhões",
+     "start": 1.725,
+     "end": 2.108
+    },
+    {
+     "w": "de",
+     "start": 2.108,
+     "end": 2.3
+    },
+    {
+     "w": "dólares.",
+     "start": 2.3,
+     "end": 3.485
+    }
+   ]
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 3.485,
+   "end": 8.01,
+   "text": "Foi com isso que a Emirates fez o primeiro voo, em outubro de mil novecentos e oitenta e cinco.",
+   "roteiro": "Foi com isso que a Emirates fez o primeiro voo, em outubro de mil novecentos e oitenta e cinco.",
+   "words": [
+    {
+     "w": "Foi",
+     "start": 3.485,
+     "end": 3.677
+    },
+    {
+     "w": "com",
+     "start": 3.677,
+     "end": 3.868
+    },
+    {
+     "w": "isso",
+     "start": 3.868,
+     "end": 4.252
+    },
+    {
+     "w": "que",
+     "start": 4.252,
+     "end": 4.443
+    },
+    {
+     "w": "a",
+     "start": 4.443,
+     "end": 4.635
+    },
+    {
+     "w": "Emirates",
+     "start": 4.635,
+     "end": 5.21
+    },
+    {
+     "w": "fez",
+     "start": 5.21,
+     "end": 5.742
+    },
+    {
+     "w": "o",
+     "start": 5.742,
+     "end": 6.013
+    },
+    {
+     "w": "primeiro",
+     "start": 6.013,
+     "end": 6.588
+    },
+    {
+     "w": "voo,",
+     "start": 6.588,
+     "end": 6.78
+    },
+    {
+     "w": "em",
+     "start": 6.78,
+     "end": 6.972
+    },
+    {
+     "w": "outubro",
+     "start": 6.972,
+     "end": 7.547
+    },
+    {
+     "w": "de",
+     "start": 7.547,
+     "end": 7.738
+    },
+    {
+     "w": "mil",
+     "start": 7.738,
+     "end": 7.778
+    },
+    {
+     "w": "novecentos",
+     "start": 7.778,
+     "end": 7.938
+    },
+    {
+     "w": "e",
+     "start": 7.938,
+     "end": 7.978
+    },
+    {
+     "w": "oitenta",
+     "start": 7.978,
+     "end": 8.098
+    },
+    {
+     "w": "e",
+     "start": 8.098,
+     "end": 8.138
+    },
+    {
+     "w": "cinco.",
+     "start": 8.138,
+     "end": 8.218
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 8.655,
+   "end": 10.782,
+   "text": "Hoje, são quase duzentos e setenta aviões.",
+   "roteiro": "Hoje, são quase duzentos e setenta aviões.",
+   "words": [
+    {
+     "w": "Hoje,",
+     "start": 8.655,
+     "end": 9.144
+    },
+    {
+     "w": "são",
+     "start": 9.144,
+     "end": 9.389
+    },
+    {
+     "w": "quase",
+     "start": 9.389,
+     "end": 9.878
+    },
+    {
+     "w": "duzentos",
+     "start": 9.878,
+     "end": 9.983
+    },
+    {
+     "w": "e",
+     "start": 9.983,
+     "end": 10.018
+    },
+    {
+     "w": "setenta",
+     "start": 10.018,
+     "end": 10.123
+    },
+    {
+     "w": "aviões.",
+     "start": 10.123,
+     "end": 10.782
+    }
+   ]
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 10.782,
+   "end": 17.145,
+   "text": "E o aeroporto de Dubai recebeu noventa e dois vírgula três milhões de passageiros em dois mil e vinte e quatro.",
+   "roteiro": "E o aeroporto de Dubai recebeu noventa e dois vírgula três milhões de passageiros em dois mil e vinte e quatro.",
+   "words": [
+    {
+     "w": "E",
+     "start": 10.782,
+     "end": 11.707
+    },
+    {
+     "w": "o",
+     "start": 11.707,
+     "end": 11.951
+    },
+    {
+     "w": "aeroporto",
+     "start": 11.951,
+     "end": 13.04
+    },
+    {
+     "w": "de",
+     "start": 13.04,
+     "end": 13.285
+    },
+    {
+     "w": "Dubai",
+     "start": 13.285,
+     "end": 13.774
+    },
+    {
+     "w": "recebeu",
+     "start": 13.774,
+     "end": 14.508
+    },
+    {
+     "w": "noventa",
+     "start": 14.508,
+     "end": 14.641
+    },
+    {
+     "w": "e",
+     "start": 14.641,
+     "end": 14.686
+    },
+    {
+     "w": "dois",
+     "start": 14.686,
+     "end": 14.73
+    },
+    {
+     "w": "vírgula",
+     "start": 14.73,
+     "end": 14.864
+    },
+    {
+     "w": "três",
+     "start": 14.864,
+     "end": 14.908
+    },
+    {
+     "w": "milhões",
+     "start": 14.863,
+     "end": 15.352
+    },
+    {
+     "w": "de",
+     "start": 15.352,
+     "end": 15.597
+    },
+    {
+     "w": "passageiros",
+     "start": 15.597,
+     "end": 16.575
+    },
+    {
+     "w": "em",
+     "start": 16.575,
+     "end": 16.82
+    },
+    {
+     "w": "dois",
+     "start": 16.82,
+     "end": 16.88
+    },
+    {
+     "w": "mil",
+     "start": 16.88,
+     "end": 16.94
+    },
+    {
+     "w": "e",
+     "start": 16.94,
+     "end": 17.0
+    },
+    {
+     "w": "vinte",
+     "start": 17.0,
+     "end": 17.12
+    },
+    {
+     "w": "e",
+     "start": 17.12,
+     "end": 17.18
+    },
+    {
+     "w": "quatro.",
+     "start": 17.18,
+     "end": 17.3
+    }
+   ]
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 17.692,
+   "end": 22.607,
+   "text": "Desde dois mil e catorze, é o aeroporto mais movimentado do mundo em voos internacionais.",
+   "roteiro": "Desde dois mil e catorze, é o aeroporto mais movimentado do mundo em voos internacionais.",
+   "words": [
+    {
+     "w": "Desde",
+     "start": 17.692,
+     "end": 18.039
+    },
+    {
+     "w": "dois",
+     "start": 18.039,
+     "end": 18.092
+    },
+    {
+     "w": "mil",
+     "start": 18.092,
+     "end": 18.146
+    },
+    {
+     "w": "e",
+     "start": 18.146,
+     "end": 18.199
+    },
+    {
+     "w": "catorze,",
+     "start": 18.199,
+     "end": 18.359
+    },
+    {
+     "w": "é",
+     "start": 18.213,
+     "end": 18.387
+    },
+    {
+     "w": "o",
+     "start": 18.387,
+     "end": 18.561
+    },
+    {
+     "w": "aeroporto",
+     "start": 18.561,
+     "end": 19.736
+    },
+    {
+     "w": "mais",
+     "start": 19.736,
+     "end": 19.91
+    },
+    {
+     "w": "movimentado",
+     "start": 19.91,
+     "end": 20.869
+    },
+    {
+     "w": "do",
+     "start": 20.869,
+     "end": 21.043
+    },
+    {
+     "w": "mundo",
+     "start": 21.043,
+     "end": 21.39
+    },
+    {
+     "w": "em",
+     "start": 21.39,
+     "end": 21.564
+    },
+    {
+     "w": "voos",
+     "start": 21.564,
+     "end": 21.738
+    },
+    {
+     "w": "internacionais.",
+     "start": 21.738,
+     "end": 22.607
+    }
+   ]
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 22.607,
+   "end": 26.201,
+   "text": "O resto da aposta de Dubai tá no vídeo do canal.",
+   "roteiro": "O resto da aposta de Dubai tá no vídeo do canal.",
+   "words": [
+    {
+     "w": "O",
+     "start": 22.607,
+     "end": 22.781
+    },
+    {
+     "w": "resto",
+     "start": 22.781,
+     "end": 23.128
+    },
+    {
+     "w": "da",
+     "start": 23.128,
+     "end": 23.762
+    },
+    {
+     "w": "aposta",
+     "start": 23.762,
+     "end": 24.11
+    },
+    {
+     "w": "de",
+     "start": 24.11,
+     "end": 24.363
+    },
+    {
+     "w": "Dubai",
+     "start": 24.363,
+     "end": 24.711
+    },
+    {
+     "w": "tá",
+     "start": 24.711,
+     "end": 25.059
+    },
+    {
+     "w": "no",
+     "start": 25.059,
+     "end": 25.332
+    },
+    {
+     "w": "vídeo",
+     "start": 25.332,
+     "end": 25.68
+    },
+    {
+     "w": "do",
+     "start": 25.68,
+     "end": 25.854
+    },
+    {
+     "w": "canal.",
+     "start": 25.854,
+     "end": 26.201
+    }
+   ]
+  }
+ ],
+ "fonte": "voz.py",
+ "legenda": "texto do roteiro com tempos reais"
+}

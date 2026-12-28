@@ -26,6 +26,9 @@ def para_algarismos(t):
     s = re.sub(r"(\d) vírgula (\d)", r"\1,\2", s); s = s.replace(" por cento", "%")
     return s
 def so_numeros(t):
+    t = re.sub(r"(?<=\d)\.(?=\d{3})", "", t)
+    _m = lambda m: str(round(float(m.group(1).replace(",", ".")) * M[m.group(2)]))
+    t = re.sub(r"(\d+(?:,\d+)?) (mil|milhão|milhões|bilhão|bilhões)\b", _m, t)   # "12 mil" já em algarismos (Whisper) antes de converter o resto
     t = para_algarismos(t); t = re.sub(r"(?<=\d)\.(?=\d{3})", "", t)
     t = re.sub(r"(\d+(?:,\d+)?) (mil|milhão|milhões|bilhão|bilhões)\b", lambda m: str(round(float(m.group(1).replace(",", ".")) * M[m.group(2)])), t)
     return re.findall(r"\d+(?:,\d+)?", t)

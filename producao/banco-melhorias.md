@@ -30,3 +30,9 @@ Status: aberto · implementado · funcionou · não funcionou.
 | 23 | Baixo | Render final do longo em "medium" passa de 10 min → FINAL_PRESET=veryfast quando preciso | render_v5.py | adotado | EP004: 7 min, 88,9 MB |
 | 24 | Médio | Títulos, descrição, capítulos e .srt eram conferidos à mão → conferência automática do pacote | scripts/checa_pacote.py | implementado (27/12) | rodou em EP002 a EP004; em um episódio de teste com defeitos plantados, pegou todos |
 | 25 | Crítico | Voz "muito clonada" (Tom): frases geradas soltas, lentas, pausas iguais, tom de leitura → blocos longos, só o timbre da referência, pausas variadas, roteiro falado | voz_natural.py, ritmo.py | escolhida pelo Tom em 28/12 | variação de entonação medida: 2,8 semitons contra 1,5 copiando a referência no mesmo modelo |
+| 26 | Alto | Contador animado passa por valores falsos ("< 6.319", "314 mil barris/dia") → C() devolve número fixo com pop | spec EP005 (C) | funcionou | folhas do EP005 |
+| 27 | Alto | Plano parado ≥ 3 s quando a última chave de câmera chega cedo → deriva linear da câmera até o corte em todas as cenas | spec EP005 (laço final) | implementado | relatório do 2º render |
+| 28 | Alto | Shorts: legenda "inteligente" subia para o topo e batia no conteúdo quando há silhueta embaixo → smart_pos False nos Shorts | shorts/common.py | implementado | Shorts 1 e 5 do EP005 |
+| 29 | Médio | Conferência de números da voz lia "12 mil" (Whisper) como 12 e 1000 e refazia blocos certos; "anos vinte e trinta" somava 50 → numeros_pt converte "N mil" em algarismos antes; roteiro diz "anos vinte e os anos trinta" | numeros_pt.py, roteiro | funcionou | EP005: blocos certos na 1ª tentativa |
+| 30 | Médio | Palavra curta logo após vírgula pode virar outra ("só que Dubai" → "do bairro") → reescrever a frase e gerar o bloco de novo; nunca aceitar ATENÇÃO com palavra trocada | roteiro / voz_natural | adotado | EP005 |
+
