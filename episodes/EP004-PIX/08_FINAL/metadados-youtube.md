@@ -12,11 +12,11 @@ Você aperta "confirmar" e, poucos segundos depois, o dinheiro está em outro ba
 
 ⏱️ Capítulos
 0:00 Você aperta confirmar
-0:38 A chave
-1:36 A ordem
-2:17 O dinheiro
-3:30 O relógio
-4:35 A conta
+0:27 A chave
+1:07 A ordem
+1:36 O dinheiro
+2:26 O relógio
+3:10 A conta
 
 📚 Fontes
 - Banco Central do Brasil, Manual de Tempos do Pix (limite de 40 s; metas de 6 s, 10 s e 2 s)

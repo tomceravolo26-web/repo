@@ -1,3 +1,5 @@
+> **28/12/2026:** vídeos trocados pela voz nova. Revisões válidas: `producao/fila-publicacao.md`. MP4: branch `videos`, pasta videos/voz-nova/.
+
 # EP004: pacote de postagem (rascunhos no vidIQ, NÃO publicados)
 
 Canal: Por Trás de Tudo (UCA2ZD6xM6JQtY9VWRWWGLVg). Todos: público na data, categoria 27 (Educação), conteúdo sintético = sim (voz clonada do Tom).
