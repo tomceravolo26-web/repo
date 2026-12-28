@@ -119,7 +119,7 @@ def head(name):
         if e["shock"]:
             lip = [(436, yb - 8), (500, yb - 14), (566, yb - 8), (598, yb + d * .45), (578, yb + d * .92), (502, yb + d * 1.04), (424, yb + d * .92), (404, yb + d * .45)]
         else:
-            ex = 62 if e["mouth"] == "riso" else 8
+            ex = 36 if e["mouth"] == "riso" else 8
             lip = [(392 - ex, yb - 14 - (26 if ex > 20 else 0)), (500, yb - 8), (610 + ex, yb - 22 - (34 if ex > 20 else 0)), (592, yb + 32), (502, yb + 50), (410, yb + 36)]
         big = [(500 + (x - 500) * 1.12, yb + 40 + (y - yb - 40) * 1.12) for x, y in lip]
         a.shape(big, "#a83c46", 4)

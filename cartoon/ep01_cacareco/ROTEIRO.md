@@ -1,4 +1,4 @@
-# Cacareco: roteiro completo (aguardando aprovação do Tom)
+# Cacareco: roteiro completo (roteiro aprovado; filme montado, aguardando revisão do Tom)
 
 ## Títulos
 1. **Como uma rinoceronte venceu a eleição de São Paulo** (recomendado)
@@ -7,7 +7,7 @@
 
 Capa: **ELEITA?** em cima do rosto de choque do apurador.
 
-## Narração (cerca de 75 s na voz da fábrica)
+## Narração (63 s na voz da fábrica; texto exato em `filme/narracao.txt`)
 São Paulo, 1959. O apurador abre a urna, desdobra a cédula... e trava. O candidato mais votado da cidade... é um rinoceronte.
 
 O nome dela é Cacareco. Sim, ela. Nasceu no zoológico do Rio e foi emprestada a São Paulo para a inauguração do zoológico da cidade. Virou estrela.
@@ -33,7 +33,7 @@ Cacareco nunca fez discurso, nunca prometeu nada e nunca pediu voto. Talvez por 
 | 6 | Não quer nenhum | Dona de casa baixinha | raiva | rasga o panfleto | close |
 | 7 | Solta a piada | Jornalista à máquina de escrever | convencido | cigarro e risadinha | detalhe das teclas → rosto |
 | 8 | A piada pega | Bonde com faixa "CACARECO" | alegria | povo batuca na lataria | deslize |
-| 9 | Devolvida ao Rio | Trem ou caminhão indo embora | tristeza | ela olha para trás | recuo |
+| 9 | Devolvida ao Rio | Caminhão à noite indo embora | tristeza | ela olha para trás | recuo |
 | 10 | Vota mesmo assim | Mão enfiando cédula na urna | — | cédula cai | detalhe do objeto |
 | 11 | Cacareco ×3 | Três apuradores diferentes | choque, raiva, riso | cada um grita um voto | zoom seco em cada um |
 | 12 | Cem mil × dez mil | Montanha de votos e montinho | candidato em choque | é soterrado | subida |

@@ -1,0 +1,196 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 62.953,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.64,
+   "text": "São Paulo, 1959."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.76,
+   "end": 5.135,
+   "text": "O apurador abre a urna, desdobra a cédula,"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 5.415,
+   "end": 6.163,
+   "text": "e trava."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 6.283,
+   "end": 8.569,
+   "text": "O candidato mais votado da cidade,"
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "start": 8.849,
+   "end": 10.036,
+   "text": "é um rinoceronte."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 10.256,
+   "end": 11.768,
+   "text": "O nome dela é Cacareco."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 11.888,
+   "end": 12.642,
+   "text": "Sim, ela."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 12.762,
+   "end": 18.5,
+   "text": "Nasceu no zoológico do Rio e foi emprestada a São Paulo para a inauguração do zoológico da cidade."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 18.62,
+   "end": 19.597,
+   "text": "Virou estrela!"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 19.817,
+   "end": 23.321,
+   "text": "Enquanto isso, mais de quinhentos candidatos disputam a Câmara."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 23.441,
+   "end": 25.569,
+   "text": "E muita gente não quer nenhum deles."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 25.689,
+   "end": 29.849,
+   "text": "Aí um jornalista, Itaboraí Martins, solta a piada: vota no rinoceronte."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 30.069,
+   "end": 31.078,
+   "text": "A piada pega."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 31.198,
+   "end": 33.273,
+   "text": "A cidade inteira entra na campanha."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 33.393,
+   "end": 36.718,
+   "text": "Só que, dias antes da eleição, Cacareco é devolvida ao Rio."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 36.838,
+   "end": 38.383,
+   "text": "A candidata foi embora,"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 38.663,
+   "end": 40.759,
+   "text": "e São Paulo vota nela mesmo assim!"
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 40.979,
+   "end": 42.174,
+   "text": "As urnas se abrem."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 42.294,
+   "end": 43.124,
+   "text": "Cacareco."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 43.244,
+   "end": 44.089,
+   "text": "Cacareco!"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 44.209,
+   "end": 45.054,
+   "text": "Cacareco!"
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 45.174,
+   "end": 46.782,
+   "text": "Cerca de cem mil votos!"
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "start": 46.902,
+   "end": 49.605,
+   "text": "O humano mais votado fez pouco mais de dez mil."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 49.825,
+   "end": 51.27,
+   "text": "A Justiça anula tudo."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 51.39,
+   "end": 56.55,
+   "text": "Mas a piada atravessa o continente e inspira um partido no Canadá: o Partido Rinoceronte."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 56.77,
+   "end": 60.859,
+   "text": "Cacareco nunca fez discurso, nunca prometeu nada e nunca pediu voto."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 60.979,
+   "end": 62.733,
+   "text": "Talvez por isso tenha ganhado."
+  }
+ ]
+}
