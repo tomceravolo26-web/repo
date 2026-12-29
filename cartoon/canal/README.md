@@ -16,9 +16,9 @@ Canal irmão do "Por Trás de Tudo": mesma fábrica, outro assunto e outro visua
 | Voz | clone do Tom | `pf_dora` |
 | Semana | 1 longo + 7 Shorts | 1 longo + 7 Shorts |
 | Longo | domingo 18h, 6 a 8 min | quarta 18h, 3 a 5 min |
-| Shorts | 12h | 19h |
+| Shorts | 12h | 10h e 19h, alternados |
 
-O longo fica na quarta para os dois canais juntos não passarem de 3 envios por dia, o limite do plano grátis do vidIQ.
+O Tom posta este canal à mão pelo YouTube: o vidIQ grátis não aceitou o segundo canal.
 
 ## Etapas de cada episódio
 1. Pauta da `fila.csv` → 2. `pesquisa.md` (fato sem fonte ou com fontes em conflito não entra, ou entra como estimativa) → 3. 1 longo + 7 Shorts em `roteiros/` → 4. voz (`../voz.py`) → 5. elenco e cenários novos → 6. cenas com `../kit.py` → 7. som → 8. checagem → 9. `08_FINAL/` com capa, legendas e metadados → 10. aprovação do Tom → 11. `fila-publicacao.md`. As tarefas automáticas estão em `rotinas.md`.

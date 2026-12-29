@@ -12,4 +12,4 @@
 
 5. Configurações → Canal: país Brasil; "não é conteúdo para crianças". Palavras-chave: história do Brasil, curiosidades, histórias reais, desenho animado, animação, história em desenho.
 6. Verificar o telefone em youtube.com/verify (libera capa personalizada).
-7. Conectar o canal novo no vidIQ. A tarefa diária percebe sozinha e segue daí.
+7. Não conectar ao vidIQ: o plano grátis não aceitou o segundo canal. A postagem é pelo app do YouTube.

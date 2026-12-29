@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Postar Juro Que Aconteceu</title>
+<meta name="claude:search" content="Agenda de postagem do canal de YouTube Juro Que Aconteceu. Mostra cada vídeo com dia, hora, título, descrição e tags, com botões de copiar e marcação de agendado. Visual de cartoon em cobalto, creme e dourado. Também é um calendário de publicação de Shorts.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#3a50ad;color:#1d1a2b;font:500 17px/1.5 Fredoka,system-ui,sans-serif;overflow-x:clip}
+header{color:#f3e4c6;padding:28px max(16px,5vw) 20px;max-width:860px;margin:auto}
+h1{font-size:clamp(32px,8vw,48px);line-height:1.05;margin:0 0 8px;color:#ffe21a}
+header p{margin:0}
+main{background:#f3e4c6;padding:20px max(16px,calc(50vw - 414px)) 48px}
+article{border-bottom:3px solid #1d1a2b;padding:20px 0}
+.q{display:flex;gap:14px;align-items:center}
+.q b{background:#c2352c;color:#fff;border:3px solid #1d1a2b;border-radius:10px;padding:6px 10px;text-align:center;line-height:1.15;flex:none;width:96px}
+.longo .q b{background:#e2a534;color:#1d1a2b}
+.q b span{display:block;font-size:22px}
+h2{font-size:20px;line-height:1.2;margin:0}
+h2 small{display:block;font-size:14px;font-weight:500}
+.b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+button{font:700 16px Fredoka,system-ui,sans-serif;min-height:46px;padding:8px 14px;border:3px solid #1d1a2b;border-radius:10px;background:#fff;color:#1d1a2b;cursor:pointer;flex:1 1 auto}
+button.t{background:#3a50ad;color:#fff}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid #c2352c;outline-offset:2px}
+label{display:flex;gap:10px;align-items:center;min-height:46px;margin-top:6px}
+input{width:24px;height:24px;accent-color:#3a50ad}
+article.ok .b,article.ok details{display:none}article.ok h2{opacity:.6;text-decoration:line-through}
+summary{min-height:44px;padding-top:10px;cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:500 15px/1.5 Fredoka,system-ui,sans-serif;background:#fff;border-radius:10px;padding:12px;margin:0}
+h3{font-size:24px;margin:28px 0 6px}ol{padding-left:22px;margin:0}li{margin:6px 0}
+</style></head><body>
+<header><h1>Juro Que Aconteceu</h1><p id="faltam">Copie, cole no YouTube e marque o que já agendou.</p></header>
+<main><div id="lista"></div>
+<h3>Como agendar no celular</h3>
+<ol><li>Salve o vídeo do chat na galeria.</li><li>No app do YouTube, confira se o canal ativo é o Juro Que Aconteceu.</li><li>Toque em + e escolha o vídeo.</li><li>Cole o título e a descrição.</li><li>Em Visibilidade, escolha Programar e coloque o dia e a hora daqui.</li><li>Em Público, marque que não é conteúdo para crianças.</li><li>No vídeo longo, troque a miniatura pela capa.</li></ol>
+</main>
+<script>
+{const V=/*DADOS*/[];
+const L=document.getElementById('lista'),F=document.getElementById('faltam'),K='jqa-agendado';
+let ok={};try{ok=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const conta=()=>{const n=V.filter(v=>!ok[v.k]).length;F.textContent=n?`Faltam ${n} de ${V.length}. Copie, cole no YouTube e marque o que já agendou.`:'Tudo agendado.'};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const copia=async(b,txt,pre,det)=>{const o=b.dataset.o;try{await navigator.clipboard.writeText(txt);b.textContent='Copiado'}catch(e){det.open=true;const s=getSelection(),r=document.createRange();r.selectNodeContents(pre);s.removeAllRanges();s.addRange(r);b.textContent='Selecionado: toque em copiar'}setTimeout(()=>b.textContent=o,1800)};
+for(const v of V){const a=el('article',v.longo?'longo':''),q=el('div','q'),d=el('b','',v.dia);d.append(el('span','',v.data),v.hora);
+const h=el('h2','',v.titulo);h.prepend(el('small','',`Vídeo ${v.n}, ${v.longo?'longo (horizontal)':'Short'}`));q.append(d,h);
+const B=el('div','b'),D=el('details'),s=el('summary','','Ver os textos');D.append(s);
+for(const [n,t] of [['Copiar título',v.titulo],['Copiar descrição',v.texto],['Copiar tags',v.tags]]){const p=el('pre','',t),b=el('button',n=='Copiar título'?'t':'',n);b.type='button';b.dataset.o=n;b.onclick=()=>copia(b,t,p,D);B.append(b);D.append(p,el('br'))}
+const l=el('label'),c=el('input');c.type='checkbox';c.id=v.k;c.checked=!!ok[v.k];l.append(c,'Já agendei');
+const m=()=>{a.classList.toggle('ok',c.checked);conta()};c.onchange=()=>{ok[v.k]=c.checked;try{localStorage.setItem(K,JSON.stringify(ok))}catch(e){}m()};
+a.append(q,B,D,l);L.append(a);m()}conta()}
+</script></body></html>

@@ -1,22 +1,17 @@
 # Fila de publicação: Juro Que Aconteceu
 
-Canal no YouTube: ainda não criado. platformAccountId: (a tarefa diária preenche quando o canal aparecer no vidIQ).
-Nunca usar outro canal conectado (o "Por Trás de Tudo" tem fila própria em `producao/fila-publicacao.md`).
+**Quem posta é o Tom, à mão**, pelo app do YouTube (o vidIQ grátis não aceitou o segundo canal, 29/12/2026). A cada episódio ele recebe os vídeos numerados e a página de postagem (`pagina/gera.py`), e agenda a semana de uma vez.
+Textos e datas: `epNN_nome/08_FINAL/pacote-vidiq.json`. Marcar "postado" só quando o Tom confirmar.
 
-Como funciona:
-1. Os vídeos e a capa já estão na biblioteca do vidIQ. Títulos, textos, tags, horários e ids: `epNN_nome/08_FINAL/pacote-vidiq.json`.
-2. A tarefa diária espera o canal aparecer no vidIQ, cria os rascunhos a partir do pacote e anota postId e revision aqui.
-3. Só envia item com data em "aprovado em". Se título, texto, vídeo ou horário mudar depois, precisa de nova aprovação.
-4. O plano grátis do vidIQ envia 3 vídeos por dia, somando os dois canais. O "Por Trás de Tudo" envia primeiro; este usa o que sobrar.
-5. Item com horário vencido não é enviado: a tarefa propõe nova data ao Tom.
+Ritmo: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h para comparar horários. Rever após duas semanas de números.
 
-| # | vídeo | postId | revision | publica em (BRT) | título | aprovado em |
-|---|---|---|---|---|---|---|
-| 1 | EP01 longo | | | 13/01 18h | Como uma rinoceronte venceu a eleição de São Paulo | | 
-| 2 | EP01 short01 | | | 13/01 19h | Uma rinoceronte venceu a eleição de São Paulo #shorts | | 
-| 3 | EP01 short02 | | | 14/01 19h | Como se votava num rinoceronte? #shorts | | 
-| 4 | EP01 short03 | | | 15/01 19h | Tiraram a candidata da cidade. Ela ganhou. #shorts | | 
-| 5 | EP01 short04 | | | 16/01 19h | O partido que prometeu não cumprir nada #shorts | | 
-| 6 | EP01 short05 | | | 17/01 19h | O chimpanzé que quase foi ao pódio da eleição #shorts | | 
-| 7 | EP01 short06 | | | 18/01 19h | A vereadora mais votada está num museu #shorts | | 
-| 8 | EP01 short07 | | | 19/01 19h | Quantos votos teve a rinoceronte? #shorts | | 
+| # | vídeo | publica em (BRT) | título | postado |
+|---|---|---|---|---|
+| 1 | EP01 longo | 30/12 18h | Como uma rinoceronte venceu a eleição de São Paulo | |
+| 2 | EP01 short01 | 30/12 19h | Uma rinoceronte venceu a eleição de São Paulo #shorts | |
+| 3 | EP01 short02 | 31/12 10h | Como se votava num rinoceronte? #shorts | |
+| 4 | EP01 short03 | 01/01 19h | Tiraram a candidata da cidade. Ela ganhou. #shorts | |
+| 5 | EP01 short04 | 02/01 10h | O partido que prometeu não cumprir nada #shorts | |
+| 6 | EP01 short05 | 03/01 19h | O chimpanzé que quase foi ao pódio da eleição #shorts | |
+| 7 | EP01 short06 | 04/01 10h | A vereadora mais votada está num museu #shorts | |
+| 8 | EP01 short07 | 05/01 19h | Quantos votos teve a rinoceronte? #shorts | |
