@@ -1,0 +1,84 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 36.152,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.627,
+   "text": "A vereadora mais votada de São Paulo está exposta num museu."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.747,
+   "end": 5.52,
+   "text": "Quer dizer, o esqueleto dela."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.74,
+   "end": 9.904,
+   "text": "Cacareco era uma rinoceronte do zoológico do Rio, emprestada a São Paulo."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 10.024,
+   "end": 14.663,
+   "text": "Em 1959, recebeu cerca de cem mil votos de protesto."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 14.783,
+   "end": 15.922,
+   "text": "Todos anulados."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 16.142,
+   "end": 19.014,
+   "text": "Ela voltou para o Rio e viveu só mais três anos."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 19.134,
+   "end": 22.583,
+   "text": "Morreu em 1962, com oito anos de idade."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 22.803,
+   "end": 24.704,
+   "text": "Mas a história dela não ficou lá."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 24.824,
+   "end": 29.696,
+   "text": "O esqueleto foi para São Paulo e hoje está no Museu de Anatomia Veterinária da USP."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 29.916,
+   "end": 34.327,
+   "text": "Ou seja: a eleita nunca pisou na Câmara, mas ganhou um lugar fixo na cidade."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 34.447,
+   "end": 35.932,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

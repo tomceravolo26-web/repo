@@ -1,6 +1,6 @@
 # Fábrica "Juro Que Aconteceu"
 
-Canal irmão do "Por Trás de Tudo": mesma fábrica, outro assunto e outro visual. **Nome proposto, aguardando aprovação do Tom.**
+Canal irmão do "Por Trás de Tudo": mesma fábrica, outro assunto e outro visual. **Nome aprovado pelo Tom em 29/12/2026.** Produção segue sem pedir aprovação; publicar só com autorização explícita.
 
 - **Promessa:** histórias reais, absurdas demais para inventar.
 - **Assinatura:** toda história termina com "e eu juro que aconteceu". O símbolo é a mão que jura.

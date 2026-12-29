@@ -219,7 +219,7 @@ def c12(s):
     s.A(M(662, 634, 3 * math.sin(t * 5), .6), placa, "10 MIL"); s.A(M(-160, 800, 0, .9), pile, 861, 7); s.A(M(OX, 1360), mesa2)
     if a > 0:
         s.A(M(-440, 940 - 1500 * (1 - e) + 50 * (1 - spring(a - .3, 2, 7))), heap, d=1.05)
-        for k in range(12): q = min(a * 1.3, 1.3); s.A(M(540 + (k - 5.5) * 150 * q, 900 - 900 * q + 1000 * q * q, 420 * q * (1 if k % 2 else -1), .5), sheet_paper)
+        for k in range(12): q = min(a * 1.3, 1.3); s.A(M(540 + (k - 5.5) * 150 * q, 900 - (k * 5 % 4) * 90 * q - 900 * q + 1000 * q * q, 420 * q * (1 if k % 2 else -1), .5), sheet_paper)
 
 
 def c13(s):

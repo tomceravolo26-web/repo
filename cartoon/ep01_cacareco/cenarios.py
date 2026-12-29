@@ -227,12 +227,12 @@ def urnona():
     a.shape([(540, 350), (540, 290), (604, 256), (668, 290), (668, 350)], C["cobL"], 6); a.shape(R4(510, 330, 696, 466), C["gold"], 6, sp=False); a.fill(ell(603, 390, 15, 19, 9), INK); return a
 
 
-def cedula():
-    a = Art(520, 420, 1250); a.shape([(30, 30), (490, 22), (496, 390), (26, 396)], C["cream"], 5.5, sp=False, shades=[(R4(0, 0, 130, 420), C["creamS"])]); txt(a, "CACARECO", 262, 236, 78, C["red"], -2, 0); a.ink([(70, 90), (260, 84), (450, 92)], 6, C["cobS"]); a.ink([(70, 310), (260, 304), (450, 312)], 6, C["cobS"]); return a
+def cedula(nome="CACARECO"):
+    a = Art(520, 420, 1250); a.shape([(30, 30), (490, 22), (496, 390), (26, 396)], C["cream"], 5.5, sp=False, shades=[(R4(0, 0, 130, 420), C["creamS"])]); txt(a, nome, 262, 236, 78 if len(nome) > 5 else 116, C["red"], -2, 0); a.ink([(70, 90), (260, 84), (450, 92)], 6, C["cobS"]); a.ink([(70, 310), (260, 304), (450, 312)], 6, C["cobS"]); return a
 
 
 def parede(cor):
-    a = Art(W0, H0, 1260); k, s, l = dict(gold=(C["gold"], C["goldS"], "#ffd980"), cobL=(C["cobL"], C["cob"], C["sky"]), creamS=(C["creamS"], "#7f78a8", C["cream"]))[cor]; a.fill(R4(0, 0, W0, H0), k, sp=False)
+    a = Art(W0, H0, 1260); k, s, l = dict(gold=(C["gold"], C["goldS"], "#ffd980"), cobL=(C["cobL"], C["cob"], C["sky"]), creamS=(C["creamS"], "#7f78a8", C["cream"]), red=(C["red"], C["redS"], "#e0604a"))[cor]; a.fill(R4(0, 0, W0, H0), k, sp=False)
     for x in range(20, W0, 170): a.fill(R4(x, 0, x + 80, H0), l, .35, sp=False); [(a.shape([(x + 40, y - 30), (x + 58, y), (x + 40, y + 30), (x + 22, y)], s, 3, sp=False, segs=2), a.ink([(x + 40, y + 34), (x + 66, y + 60), (x + 50, y + 80)], 4, s), a.ink([(x + 40, y + 34), (x + 14, y + 60), (x + 30, y + 80)], 4, s)) for y in range(160, 1700, 190)]
     a.fill([(0, 0), (640, 0), (160, H0), (0, H0)], s, .75, sp=False); return a
 
@@ -273,9 +273,9 @@ def neve():
     return a
 
 
-def palco():
+def palco(l1="PARTIDO", l2="RINOCERONTE"):
     a = Art(1500, 1300, 1330); [a.shape(R4(x, 120, x + 46, 1100), C["goldS"], 6, sp=False) for x in (90, 1364)]
-    a.shape([(60, 110), (1440, 96), (1446, 400), (54, 416)], C["red"], 7, sp=False, shades=[(R4(40, 80, 460, 430), C["redS"])]); txt(a, "PARTIDO", 750, 226, 122, C["cream"], -.5, 8); txt(a, "RINOCERONTE", 752, 364, 142, C["gold"], -.5, 4); a.shape(R4(20, 1060, 1480, 1290), C["goldS"], 7, sp=False); [a.ink([(x, 1062), (x + 3, 1290)], 5) for x in range(140, 1480, 130)]; return a
+    a.shape([(60, 110), (1440, 96), (1446, 400), (54, 416)], C["red"], 7, sp=False, shades=[(R4(40, 80, 460, 430), C["redS"])]); txt(a, l1, 750, 226, 122, C["cream"], -.5, 8); txt(a, l2, 752, 364, 142, C["gold"], -.5, 4); a.shape(R4(20, 1060, 1480, 1290), C["goldS"], 7, sp=False); [a.ink([(x, 1062), (x + 3, 1290)], 5) for x in range(140, 1480, 130)]; return a
 
 
 def palanque():

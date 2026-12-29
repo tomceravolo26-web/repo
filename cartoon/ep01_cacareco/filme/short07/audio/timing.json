@@ -1,0 +1,77 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 36.889,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.728,
+   "text": "Quantos votos teve a rinoceronte Cacareco?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.848,
+   "end": 4.337,
+   "text": "Ninguém sabe ao certo."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.557,
+   "end": 9.503,
+   "text": "Em 1959, São Paulo escreveu o nome dela na cédula de vereador."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 9.623,
+   "end": 11.757,
+   "text": "Só que Cacareco não era candidata."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.877,
+   "end": 16.749,
+   "text": "Então a Justiça Eleitoral contou tudo como voto nulo e não publicou o total dela."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 16.969,
+   "end": 24.291,
+   "text": "O que sobrou foi a conta de quem estava na apuração: o nome dela teria aparecido em algo entre noventa e cinco e cem mil cédulas."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.511,
+   "end": 29.344,
+   "text": "Para você ter ideia, o partido mais votado da cidade não chegou a noventa e cinco mil."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 29.464,
+   "end": 30.684,
+   "text": "O partido inteiro."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 30.904,
+   "end": 35.064,
+   "text": "Desde então, voto de protesto no Brasil ganhou nome próprio: voto cacareco."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 35.184,
+   "end": 36.669,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

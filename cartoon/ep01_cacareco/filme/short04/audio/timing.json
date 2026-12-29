@@ -1,0 +1,91 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 40.975,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.177,
+   "text": "Esse partido prometeu não cumprir nenhuma promessa."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.297,
+   "end": 4.831,
+   "text": "Pelo menos, foi sincero."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.051,
+   "end": 7.449,
+   "text": "Canadá, 1963."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.569,
+   "end": 17.682,
+   "text": "O médico e escritor Jacques Ferron cria o Partido Rinoceronte, inspirado numa rinoceronte de verdade: Cacareco, a mais votada de São Paulo em 1959."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 17.902,
+   "end": 23.556,
+   "text": "O líder oficial era outro rinoceronte, Cornélio Primeiro, morador de um zoológico perto de Montreal."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 23.676,
+   "end": 25.309,
+   "text": "E o programa de governo?"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 25.429,
+   "end": 27.231,
+   "text": "Revogar a lei da gravidade."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 27.451,
+   "end": 29.28,
+   "text": "Era piada, mas ia para a urna."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 29.4,
+   "end": 33.373,
+   "text": "Em 1980, o partido lançou mais de cem candidatos."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 33.492,
+   "end": 34.763,
+   "text": "Nenhum foi eleito."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 34.983,
+   "end": 39.15,
+   "text": "Uma brincadeira de paulistano virou partido do outro lado do continente."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 39.27,
+   "end": 40.755,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

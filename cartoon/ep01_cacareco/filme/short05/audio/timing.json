@@ -1,0 +1,91 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 36.426,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.817,
+   "text": "Um chimpanzé quase foi ao pódio na eleição para prefeito do Rio."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.037,
+   "end": 6.201,
+   "text": "O ano é 1988."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.321,
+   "end": 12.735,
+   "text": "A revista Casseta Popular faz campanha pelo voto nulo e lança um candidato: o Macaco Tião, morador do zoológico."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 12.955,
+   "end": 14.13,
+   "text": "O carioca adora."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 14.25,
+   "end": 16.984,
+   "text": "O voto ainda é no papel, então é só escrever: Tião."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 17.204,
+   "end": 20.644,
+   "text": "Pelas estimativas, foram cerca de quatrocentos mil votos."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 20.764,
+   "end": 23.567,
+   "text": "Daria o terceiro lugar entre doze candidatos."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 23.687,
+   "end": 26.216,
+   "text": "E o caso foi parar no livro dos recordes."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 26.436,
+   "end": 28.262,
+   "text": "Os votos foram anulados, claro."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 28.382,
+   "end": 31.176,
+   "text": "Mas ele nem foi o primeiro bicho campeão de urna."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 31.296,
+   "end": 34.601,
+   "text": "Quase trinta anos antes, São Paulo votou numa rinoceronte."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 34.721,
+   "end": 36.206,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

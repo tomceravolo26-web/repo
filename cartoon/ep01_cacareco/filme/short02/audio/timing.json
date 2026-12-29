@@ -1,0 +1,112 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 38.945,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.968,
+   "text": "Em 1959, dava para votar num rinoceronte."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 4.088,
+   "end": 5.073,
+   "text": "E era fácil."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 5.193,
+   "end": 6.005,
+   "text": "Olha como."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.225,
+   "end": 8.289,
+   "text": "O voto não era numa tela, com número."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.409,
+   "end": 11.523,
+   "text": "Era num pedaço de papel, com o nome que o eleitor quisesse."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.643,
+   "end": 12.612,
+   "text": "Qualquer nome."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 12.832,
+   "end": 19.304,
+   "text": "Quando a piada da rinoceronte Cacareco pegou em São Paulo, gráficas da cidade imprimiram cédulas com o nome dela."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 19.424,
+   "end": 20.309,
+   "text": "Prontinhas."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 20.429,
+   "end": 22.433,
+   "text": "Era pegar, dobrar e pôr na urna."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 22.653,
+   "end": 24.787,
+   "text": "Resultado: cerca de cem mil votos."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 24.907,
+   "end": 28.621,
+   "text": "O partido mais votado da cidade não chegou a noventa e cinco mil."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.841,
+   "end": 30.45,
+   "text": "A Justiça anulou todos."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 30.57,
+   "end": 35.029,
+   "text": "Hoje, com a urna eletrônica, quem quer protestar só tem duas saídas: branco ou nulo."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 35.149,
+   "end": 37.12,
+   "text": "Cacareco não cabe mais na urna."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 37.24,
+   "end": 38.725,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

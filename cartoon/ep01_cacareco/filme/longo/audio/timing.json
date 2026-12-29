@@ -1,0 +1,525 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.0,
+ "total": 229.032,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.262,
+   "text": "São Paulo, outubro de 1959."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.382,
+   "end": 5.207,
+   "text": "O apurador desdobra a cédula,"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 5.487,
+   "end": 6.27,
+   "text": "e trava."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 6.39,
+   "end": 9.2,
+   "text": "Na cédula de papel, alguém votou em Cacareco."
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "start": 9.32,
+   "end": 10.622,
+   "text": "Ele abre a próxima."
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "start": 10.742,
+   "end": 11.61,
+   "text": "Cacareco."
+  },
+  {
+   "para": 0,
+   "sent": 6,
+   "start": 11.73,
+   "end": 12.713,
+   "text": "E a próxima."
+  },
+  {
+   "para": 0,
+   "sent": 7,
+   "start": 12.833,
+   "end": 14.159,
+   "text": "Cacareco de novo."
+  },
+  {
+   "para": 0,
+   "sent": 8,
+   "start": 14.279,
+   "end": 18.638,
+   "text": "O problema é que Cacareco tem dois chifres, come capim e mora num zoológico."
+  },
+  {
+   "para": 0,
+   "sent": 9,
+   "start": 18.758,
+   "end": 20.572,
+   "text": "Cacareco é uma rinoceronte."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 20.792,
+   "end": 25.2,
+   "text": "Como um bicho que nem estava na cidade teve mais votos do que qualquer político?"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 25.32,
+   "end": 28.414,
+   "text": "Para entender, a gente precisa voltar cinco anos."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 28.634,
+   "end": 33.848,
+   "text": "Em 1954, nasce no zoológico do Rio de Janeiro um filhote raro."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 33.968,
+   "end": 40.403,
+   "text": "Segundo a Assembleia Legislativa de São Paulo, foi o primeiro rinoceronte nascido em cativeiro na América do Sul."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 40.523,
+   "end": 42.47,
+   "text": "Ganha um nome de homem: Cacareco."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 42.59,
+   "end": 44.224,
+   "text": "Só que Cacareco é fêmea."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 44.444,
+   "end": 48.473,
+   "text": "Quatro anos depois, São Paulo está para inaugurar o seu próprio zoológico."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 48.593,
+   "end": 49.732,
+   "text": "Falta uma estrela."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 49.852,
+   "end": 53.337,
+   "text": "O governador, Jânio Quadros, pede a rinoceronte emprestada."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 53.457,
+   "end": 57.24,
+   "text": "Em fevereiro de 1958, ela chega à cidade."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 57.36,
+   "end": 59.007,
+   "text": "E São Paulo se apaixona."
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "start": 59.127,
+   "end": 63.864,
+   "text": "Cacareco vira passeio de domingo, vira manchete e vira até marchinha de Carnaval."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 64.084,
+   "end": 66.227,
+   "text": "Agora, o outro lado da cidade."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 66.347,
+   "end": 70.338,
+   "text": "Em 1959 tem eleição para a Câmara Municipal."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 70.458,
+   "end": 73.948,
+   "text": "São centenas de candidatos para quarenta e cinco cadeiras."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 74.068,
+   "end": 78.865,
+   "text": "E muito eleitor está cansado de denúncia, de promessa e de sempre as mesmas caras."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 79.085,
+   "end": 80.794,
+   "text": "É aí que entra um jornalista."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 80.914,
+   "end": 87.204,
+   "text": "Itaboraí Martins trabalha no jornal O Estado de São Paulo, noticia os escândalos e está irritado com o que vê."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 87.324,
+   "end": 91.435,
+   "text": "Então ele lança uma candidatura de brincadeira: Cacareco para vereador."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 91.655,
+   "end": 93.09,
+   "text": "Hoje isso seria um meme."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 93.21,
+   "end": 96.76,
+   "text": "Em 1959, dava para levar até a urna."
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "start": 96.88,
+   "end": 98.595,
+   "text": "E o segredo está no papel."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 98.815,
+   "end": 100.903,
+   "text": "O voto não era numa tela, com número."
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "start": 101.023,
+   "end": 104.883,
+   "text": "Era numa cédula de papel, que podia levar o nome que o eleitor quisesse."
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "start": 105.003,
+   "end": 108.578,
+   "text": "E gráficas da cidade imprimiram cédulas já com o nome dela."
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "start": 108.698,
+   "end": 110.823,
+   "text": "Era só pegar, dobrar e pôr na urna."
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "start": 111.043,
+   "end": 114.514,
+   "text": "A piada cresce tanto que deixa de ter graça para os políticos."
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "start": 114.634,
+   "end": 119.997,
+   "text": "E, em primeiro de outubro, poucos dias antes da votação, Cacareco é mandada de volta para o Rio."
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "start": 120.117,
+   "end": 121.708,
+   "text": "A candidata foi embora,"
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "start": 121.988,
+   "end": 123.354,
+   "text": "Problema resolvido?"
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "start": 123.574,
+   "end": 124.32,
+   "text": "Não."
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "start": 124.44,
+   "end": 126.518,
+   "text": "São Paulo vota nela mesmo assim."
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "start": 126.738,
+   "end": 129.341,
+   "text": "As urnas se abrem, e o nome aparece sem parar."
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "start": 129.461,
+   "end": 130.329,
+   "text": "Cacareco."
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "start": 130.449,
+   "end": 131.332,
+   "text": "Cacareco!"
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "start": 131.452,
+   "end": 132.335,
+   "text": "Cacareco!"
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "start": 132.455,
+   "end": 133.708,
+   "text": "Quantos votos foram?"
+  },
+  {
+   "para": 10,
+   "sent": 5,
+   "start": 133.828,
+   "end": 136.992,
+   "text": "Aqui vai um detalhe honesto: ninguém sabe o número exato."
+  },
+  {
+   "para": 10,
+   "sent": 6,
+   "start": 137.112,
+   "end": 141.652,
+   "text": "A Justiça Eleitoral contou tudo como voto nulo e não publicou o total dela."
+  },
+  {
+   "para": 10,
+   "sent": 7,
+   "start": 141.772,
+   "end": 144.952,
+   "text": "As estimativas da época falam em cerca de cem mil."
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "start": 145.172,
+   "end": 150.107,
+   "text": "Para comparar: o partido mais votado da cidade inteira não chegou a noventa e cinco mil."
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "start": 150.227,
+   "end": 153.854,
+   "text": "Pela estimativa, uma rinoceronte, sozinha, passou um partido."
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "start": 154.074,
+   "end": 155.614,
+   "text": "Os votos são anulados."
+  },
+  {
+   "para": 12,
+   "sent": 1,
+   "start": 155.734,
+   "end": 157.693,
+   "text": "Ninguém toma posse com chifre."
+  },
+  {
+   "para": 12,
+   "sent": 2,
+   "start": 157.813,
+   "end": 163.427,
+   "text": "Mas a frase que ficou, atribuída a um eleitor, correu o mundo: melhor eleger um rinoceronte do que um burro."
+  },
+  {
+   "para": 13,
+   "sent": 0,
+   "start": 163.647,
+   "end": 165.837,
+   "text": "E a história não termina em São Paulo."
+  },
+  {
+   "para": 13,
+   "sent": 1,
+   "start": 165.957,
+   "end": 173.892,
+   "text": "Em 1963, no Canadá, o médico e escritor Jacques Ferron cria um partido de mentira, com candidatos de verdade."
+  },
+  {
+   "para": 13,
+   "sent": 2,
+   "start": 174.012,
+   "end": 176.801,
+   "text": "O nome, inspirado nela: Partido Rinoceronte."
+  },
+  {
+   "para": 13,
+   "sent": 3,
+   "start": 176.921,
+   "end": 179.971,
+   "text": "A promessa principal era não cumprir nenhuma promessa."
+  },
+  {
+   "para": 13,
+   "sent": 4,
+   "start": 180.091,
+   "end": 182.977,
+   "text": "E o programa incluía revogar a lei da gravidade."
+  },
+  {
+   "para": 14,
+   "sent": 0,
+   "start": 183.197,
+   "end": 187.63,
+   "text": "No Brasil, o nome dela virou expressão: voto cacareco, o voto de protesto."
+  },
+  {
+   "para": 14,
+   "sent": 1,
+   "start": 187.75,
+   "end": 190.425,
+   "text": "Em 1988, foi a vez do Rio."
+  },
+  {
+   "para": 14,
+   "sent": 2,
+   "start": 190.545,
+   "end": 197.284,
+   "text": "O chimpanzé Tião, lançado por uma revista de humor, teria recebido cerca de quatrocentos mil votos para prefeito."
+  },
+  {
+   "para": 14,
+   "sent": 3,
+   "start": 197.404,
+   "end": 198.456,
+   "text": "Também nulos."
+  },
+  {
+   "para": 15,
+   "sent": 0,
+   "start": 198.676,
+   "end": 199.711,
+   "text": "E Cacareco?"
+  },
+  {
+   "para": 15,
+   "sent": 1,
+   "start": 199.831,
+   "end": 201.038,
+   "text": "Ela viveu pouco."
+  },
+  {
+   "para": 15,
+   "sent": 2,
+   "start": 201.158,
+   "end": 205.369,
+   "text": "Morreu em 1962, no zoológico do Rio, com oito anos."
+  },
+  {
+   "para": 15,
+   "sent": 3,
+   "start": 205.489,
+   "end": 210.738,
+   "text": "Mas voltou para São Paulo: o esqueleto dela está no Museu de Anatomia Veterinária da USP."
+  },
+  {
+   "para": 16,
+   "sent": 0,
+   "start": 210.958,
+   "end": 214.119,
+   "text": "Então, por que cem mil pessoas votaram numa rinoceronte?"
+  },
+  {
+   "para": 16,
+   "sent": 1,
+   "start": 214.239,
+   "end": 215.299,
+   "text": "Não foi por ela."
+  },
+  {
+   "para": 16,
+   "sent": 2,
+   "start": 215.419,
+   "end": 220.76,
+   "text": "Foi porque, naquele ano, aquele era o único jeito de escrever numa cédula: nenhum de vocês."
+  },
+  {
+   "para": 17,
+   "sent": 0,
+   "start": 220.98,
+   "end": 225.144,
+   "text": "Cacareco nunca fez discurso, nunca prometeu nada e nunca pediu voto."
+  },
+  {
+   "para": 17,
+   "sent": 1,
+   "start": 225.264,
+   "end": 227.152,
+   "text": "Talvez por isso tenha ganhado."
+  },
+  {
+   "para": 17,
+   "sent": 2,
+   "start": 227.272,
+   "end": 228.812,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}
