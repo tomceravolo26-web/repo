@@ -13,4 +13,4 @@ Não verificado: a audição do som. Os níveis foram medidos, ninguém ouviu a 
 
 Pontos fracos que ficaram:
 - Raios coloridos e calendário se repetem bastante no longo.
-- A tarja de votos "10 MIL" do candidato é ilustração, não dado.
+- A tarja "10 MIL" arredonda para baixo o "pouco mais de dez mil" do humano mais votado.
