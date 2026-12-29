@@ -21,7 +21,7 @@ Canal irmão do "Por Trás de Tudo": mesma fábrica, outro assunto e outro visua
 O longo fica na quarta para os dois canais juntos não passarem de 3 envios por dia, o limite do plano grátis do vidIQ.
 
 ## Etapas de cada episódio
-1. Pauta da `fila.csv` → 2. `pesquisa.md` (fato sem fonte ou com fontes em conflito não entra, ou entra como estimativa) → 3. 1 longo + 7 Shorts em `roteiros/` → 4. voz (`../voz.py`) → 5. elenco e cenários novos → 6. cenas com `../kit.py` → 7. som → 8. checagem → 9. `08_FINAL/` com capa, legendas e metadados → 10. aprovação do Tom → 11. `fila-publicacao.md`.
+1. Pauta da `fila.csv` → 2. `pesquisa.md` (fato sem fonte ou com fontes em conflito não entra, ou entra como estimativa) → 3. 1 longo + 7 Shorts em `roteiros/` → 4. voz (`../voz.py`) → 5. elenco e cenários novos → 6. cenas com `../kit.py` → 7. som → 8. checagem → 9. `08_FINAL/` com capa, legendas e metadados → 10. aprovação do Tom → 11. `fila-publicacao.md`. As tarefas automáticas estão em `rotinas.md`.
 
 O elenco é desenhado uma vez por semana e serve para o longo e os 7 Shorts daquela história.
 
