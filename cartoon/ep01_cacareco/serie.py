@@ -34,7 +34,7 @@ teste.Cm = Cm
 
 class Plano(F.Cena):
     def __init__(s, c, u, d): s.c, s.u, s.dur, s.t, s.i, s.hor, s.nome = c, u, d, u, 0, HOR, "CACARECO"; s.cv = np.zeros((H, W, 3), np.float32); s.bl = max(0, (c[2] - 1.2) * 9)
-    def A(s, m, fn, *a, **k): F.Cena.A(s, m, fn, *((s.nome,) if fn is cedula else a), **k)
+    def A(s, m, fn, *a, **k): math.hypot(m[0, 0], m[1, 0]) > .02 and F.Cena.A(s, m, fn, *((s.nome,) if fn is cedula else a), **k)
     def fundo(s, fn, *a, d=.8, dx=0, dy=0): s.A(M(OX + dx, OY + dy), fn, *a, d=d, blur=s.bl, border=HOR or fn in (ceu, muro, fachada, cabine, parede, tribunal, museu))
     def gente(s, y, k, passo=170, n=8, amp=24, boca="riso", inv=False, d=1.12, seed=0, x0=-200, v=5.2):
         if HOR and y > 1000: y -= 330
@@ -60,7 +60,7 @@ def pes(s, x, y, k, who, seq, roupa, cor, w=1.0, pose="mesa", obj=None, ent=0, m
     y += 900 * (1 - ap(s.u, ent, 1.9, 8)) if ent is not None else 0; X = ciclo(s.u + x * .001, seq, .45); fr = [arm_(B_mesa(cor, -1), 2 * math.sin(s.u * 4 + x))]; alto = pose in ("alto", "acena")
     an = (10 * math.sin(s.u * 10) if pose == "acena" else 3 * math.sin(s.u * 7))
     if who == "anacleto":
-        cor = "cream"; b0 = M(x, y) @ np.diag([k, k, 1.]); bm = b0 @ M(-650, -190); s.A(bm, body); s.A(bm, arm, -1, "mesa"); hm = b0 @ M(-500, -870, 2.5 * math.sin(s.u * 5), 1, None, *HP); s.A(hm, head, X); s.A(hm @ M(0, -30, -4, px=500, py=400), visor)
+        cor = "cream"; b0 = M(x, y) @ np.diag([k, k, 1.]); bm = b0 @ M(-650, -190); s.A(bm, body); s.A(bm, arm, -1, "mesa"); hm = b0 @ M(-500, -870, 2.5 * math.sin(s.u * 5), 1, None, *HP); s.A(hm, head, dict(pisca="piscando").get(X, X)); s.A(hm @ M(0, -30, -4, px=500, py=400), visor)
         if not alto: s.A(bm, arm, 1, "mesa")
     else: bm = s.pessoa(x, y, k, who, X, roupa, cor, w, 3 * math.sin(s.u * 5.5 + x), 0, frente=fr if alto else fr + [arm_(B_mesa(cor, 1), 2 * math.sin(s.u * 3.6))])
     if alto:
@@ -401,4 +401,4 @@ if __name__ == "__main__":
     elif c == "som": som()
     elif c == "junta":
         open(OUT + "/lista.txt", "w").write("".join(f"file '{OUT}/p{k:03d}.mp4'\n" for k in range(NB)))
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", OUT + "/lista.txt", "-i", OUT + "/audio/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-2:LRA=11,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", f"{OUT}/{ID}.mp4"], check=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", OUT + "/lista.txt", "-i", OUT + "/audio/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-3:LRA=11,aresample=192000,alimiter=limit=0.74:level=disabled,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", f"{OUT}/{ID}.mp4"], check=True)
