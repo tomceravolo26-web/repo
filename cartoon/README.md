@@ -1,4 +1,6 @@
-# Cartoon em nanquim (Shorts desenhados em código)
+# Juro Que Aconteceu (cartoon em nanquim)
+
+Canal, fila, calendário e checagem: `canal/README.md`. Como criar o canal: `canal/criar-canal.md`. Voz: `voz.py`.
 
 - `PAUTAS.md`: 10 histórias com fontes
 - `kit.py`: motor reutilizável (nanquim, texturas, câmera, acabamento, legenda)

@@ -45,7 +45,7 @@ def legenda(p):
     return fim, e, a
 
 def confere(ep):
-    base = os.path.join(RAIZ, "episodes", ep, "08_FINAL"); erros, avisos = [], []
+    base = os.path.join(RAIZ, ep if os.path.isdir(os.path.join(RAIZ, ep, "08_FINAL")) else os.path.join("episodes", ep), "08_FINAL"); erros, avisos = [], []
     meta = os.path.join(base, "metadados-youtube.md"); srts = sorted(glob.glob(os.path.join(base, "*.srt")))
     fim = 0
     if not srts: avisos.append("longo: nenhum .srt em 08_FINAL")

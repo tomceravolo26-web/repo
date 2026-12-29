@@ -12,7 +12,7 @@ São Paulo, 1959. O apurador abre a urna, desdobra a cédula... e trava. O candi
 
 O nome dela é Cacareco. Sim, ela. Nasceu no zoológico do Rio e foi emprestada a São Paulo para a inauguração do zoológico da cidade. Virou estrela.
 
-Enquanto isso, mais de quinhentos candidatos disputam a Câmara. E muita gente não quer nenhum deles. Aí um jornalista, Itaboraí Martins, solta a piada: vota no rinoceronte.
+Enquanto isso, centenas de candidatos disputam uma vaga na Câmara. E muita gente não quer nenhum deles. Aí um jornalista, Itaboraí Martins, solta a piada: vota no rinoceronte.
 
 A piada pega. A cidade inteira entra na campanha. Só que, dias antes da eleição, Cacareco é devolvida ao Rio. A candidata foi embora... e São Paulo vota nela mesmo assim.
 
