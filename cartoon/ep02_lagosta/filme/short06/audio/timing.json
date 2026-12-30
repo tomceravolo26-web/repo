@@ -1,0 +1,112 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 40.036,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 1.891,
+   "text": "O Brasil não é um país sério."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.011,
+   "end": 3.744,
+   "text": "Você já ouviu essa frase."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 3.864,
+   "end": 6.635,
+   "text": "Dizem que foi De Gaulle, o presidente da França."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 6.755,
+   "end": 7.489,
+   "text": "Não foi."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 7.709,
+   "end": 9.301,
+   "text": "Volta para os anos sessenta."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 9.421,
+   "end": 12.048,
+   "text": "Brasil e França estão brigando por lagosta."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 12.168,
+   "end": 15.713,
+   "text": "Aqui, o povo faz samba e faz caricatura do presidente francês."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 15.933,
+   "end": 19.955,
+   "text": "Em Paris, o embaixador do Brasil conversa com um jornalista brasileiro."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.075,
+   "end": 21.973,
+   "text": "Falam da crise, falam do samba."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 22.093,
+   "end": 24.527,
+   "text": "E é ele, o embaixador, quem solta a frase."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.747,
+   "end": 26.976,
+   "text": "De boca em boca, ela mudou de dono."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 27.096,
+   "end": 28.632,
+   "text": "Virou frase de De Gaulle."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.852,
+   "end": 34.292,
+   "text": "Só em 1979 o embaixador Carlos Alves de Souza assumiu: a frase era dele."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 34.412,
+   "end": 38.211,
+   "text": "A maior ofensa que a França fez ao Brasil foi feita por um brasileiro."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 38.331,
+   "end": 39.816,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

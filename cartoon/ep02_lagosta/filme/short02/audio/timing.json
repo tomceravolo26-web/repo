@@ -1,0 +1,112 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 40.591,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.06,
+   "text": "Então o canguru é uma ave."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.18,
+   "end": 6.739,
+   "text": "Essa foi a resposta do Brasil para a França, no meio de uma crise com navios de guerra."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.959,
+   "end": 7.965,
+   "text": "Anos sessenta."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.085,
+   "end": 10.921,
+   "text": "Os franceses queriam pescar lagosta no Nordeste."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.041,
+   "end": 14.306,
+   "text": "E tinham um argumento: a lagosta dá saltos dentro da água."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 14.426,
+   "end": 15.935,
+   "text": "Se ela salta, ela nada."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 16.055,
+   "end": 17.54,
+   "text": "Se ela nada, é peixe."
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "start": 17.66,
+   "end": 20.009,
+   "text": "E peixe em mar aberto é de quem pescar."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 20.229,
+   "end": 29.319,
+   "text": "O oceanógrafo da Marinha, Paulo Moreira da Silva, ouviu aquilo e respondeu mais ou menos assim: se a lagosta é um peixe porque dá saltos, então o canguru é uma ave."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 29.539,
+   "end": 30.414,
+   "text": "Pensa bem."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 30.534,
+   "end": 32.695,
+   "text": "Pular não faz de ninguém um passarinho."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 32.815,
+   "end": 34.871,
+   "text": "E pular não faz da lagosta um peixe."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 35.091,
+   "end": 37.301,
+   "text": "A crise terminou sem nenhum combate."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 37.421,
+   "end": 38.766,
+   "text": "Mas a frase ficou."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 38.886,
+   "end": 40.371,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

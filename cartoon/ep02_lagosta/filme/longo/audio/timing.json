@@ -1,0 +1,511 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.0,
+ "total": 220.194,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.033,
+   "text": "Fevereiro de 1963."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.153,
+   "end": 7.191,
+   "text": "Um navio de guerra francês está parado em frente ao Nordeste do Brasil."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 7.311,
+   "end": 11.235,
+   "text": "Do outro lado, a Marinha brasileira sai às pressas, em pleno Carnaval."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 11.355,
+   "end": 13.655,
+   "text": "Tem canhão, tem marinheiro, tem avião."
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "start": 13.775,
+   "end": 16.105,
+   "text": "E o motivo disso tudo cabe num prato."
+  },
+  {
+   "para": 0,
+   "sent": 5,
+   "start": 16.225,
+   "end": 17.295,
+   "text": "Uma lagosta."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 17.515,
+   "end": 21.061,
+   "text": "Como dois países quase entraram em guerra por causa de um jantar?"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 21.181,
+   "end": 25.382,
+   "text": "A resposta está numa pergunta que parece piada: a lagosta anda ou nada?"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 25.602,
+   "end": 31.16,
+   "text": "Em 1961, uma delegação francesa chega ao Recife com um pedido simples."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 31.28,
+   "end": 33.721,
+   "text": "Quer pesquisar a lagosta do nosso litoral."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 33.841,
+   "end": 39.874,
+   "text": "O Brasil autoriza, com três regras: seis meses, no máximo três barcos, e fiscais da Marinha a bordo."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 39.994,
+   "end": 42.682,
+   "text": "Só que os fiscais olham para o convés e estranham."
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "start": 42.802,
+   "end": 45.37,
+   "text": "Para uma pesquisa, aquilo é lagosta demais."
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "start": 45.49,
+   "end": 47.123,
+   "text": "A licença é cancelada."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 47.343,
+   "end": 49.428,
+   "text": "O problema é que os barcos voltam."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 49.548,
+   "end": 54.357,
+   "text": "Os franceses tinham perdido espaço na costa da África, e o Nordeste era um tesouro."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 54.477,
+   "end": 57.316,
+   "text": "Agora eles pescam longe da praia, em mar aberto."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 57.436,
+   "end": 61.932,
+   "text": "Em janeiro de 1962, a Marinha prende um dos barcos."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 62.052,
+   "end": 64.424,
+   "text": "E aí a briga vira um problema de lei."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 64.644,
+   "end": 65.745,
+   "text": "Funciona assim."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 65.865,
+   "end": 68.644,
+   "text": "Longe da costa, o peixe que nada é de quem pescar."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 68.764,
+   "end": 72.999,
+   "text": "Mas o chão do mar, a plataforma continental, o Brasil dizia que era dele."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 73.119,
+   "end": 75.26,
+   "text": "E tudo o que vive nesse chão também."
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 75.38,
+   "end": 77.932,
+   "text": "Então, o caso inteiro dependia da lagosta."
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "start": 78.052,
+   "end": 80.687,
+   "text": "Se ela nada, é peixe, e a França pode levar."
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "start": 80.807,
+   "end": 82.799,
+   "text": "Se ela anda no fundo, é do Brasil."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 83.019,
+   "end": 85.403,
+   "text": "A França diz: ela dá saltos pela água."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 85.523,
+   "end": 86.743,
+   "text": "Logo, é peixe."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 86.863,
+   "end": 89.337,
+   "text": "O Brasil diz: ela vive no chão, andando."
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "start": 89.457,
+   "end": 90.615,
+   "text": "Logo, é nossa."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 90.835,
+   "end": 93.387,
+   "text": "E aí aparece a melhor resposta dessa briga."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 93.507,
+   "end": 96.318,
+   "text": "Paulo Moreira da Silva era oceanógrafo da Marinha."
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "start": 96.438,
+   "end": 102.426,
+   "text": "Ele respondeu mais ou menos assim: se a lagosta é um peixe porque dá saltos, então o canguru é uma ave."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 102.646,
+   "end": 104.14,
+   "text": "O argumento era ótimo."
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "start": 104.26,
+   "end": 106.326,
+   "text": "Só que argumento não segura navio."
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "start": 106.446,
+   "end": 114.204,
+   "text": "Em fevereiro de 1963, o presidente Charles de Gaulle manda um navio de guerra proteger os pescadores franceses."
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "start": 114.324,
+   "end": 115.756,
+   "text": "O nome dele é Tartu."
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "start": 115.876,
+   "end": 118.325,
+   "text": "O Brasil responde com navios e aviões."
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "start": 118.445,
+   "end": 119.543,
+   "text": "E é Carnaval."
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "start": 119.763,
+   "end": 121.665,
+   "text": "Só que tinha um detalhe perigoso."
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "start": 121.785,
+   "end": 123.803,
+   "text": "A nossa Esquadra não estava pronta."
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "start": 123.923,
+   "end": 128.523,
+   "text": "Tinha navio em reforma, navio com problema no eixo e submarino que nem se mexia."
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "start": 128.643,
+   "end": 132.811,
+   "text": "Faltava até navio-tanque: foi preciso alugar um da Petrobras, às pressas."
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "start": 132.931,
+   "end": 137.916,
+   "text": "E a munição, pelas contas da época, podia acabar em menos de trinta minutos de combate."
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "start": 138.036,
+   "end": 138.873,
+   "text": "Meia hora."
+  },
+  {
+   "para": 8,
+   "sent": 6,
+   "start": 138.993,
+   "end": 141.805,
+   "text": "Esse era o tamanho da guerra que o Brasil podia lutar."
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "start": 142.025,
+   "end": 143.279,
+   "text": "E, mesmo assim, foi."
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "start": 143.399,
+   "end": 145.938,
+   "text": "Os navios brasileiros vão para o Nordeste."
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "start": 146.058,
+   "end": 149.179,
+   "text": "Um avião da Força Aérea passa por cima do francês."
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "start": 149.299,
+   "end": 152.183,
+   "text": "Qualquer erro, ali, podia virar guerra de verdade."
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "start": 152.403,
+   "end": 153.753,
+   "text": "Mas ninguém atira."
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "start": 153.873,
+   "end": 157.326,
+   "text": "A França troca o Tartu por um navio menor e, em março, recua."
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "start": 157.446,
+   "end": 158.735,
+   "text": "Nenhum combate."
+  },
+  {
+   "para": 10,
+   "sent": 3,
+   "start": 158.855,
+   "end": 159.962,
+   "text": "Nenhum morto."
+  },
+  {
+   "para": 10,
+   "sent": 4,
+   "start": 160.082,
+   "end": 161.896,
+   "text": "Só a lagosta saiu perdendo."
+  },
+  {
+   "para": 11,
+   "sent": 0,
+   "start": 162.116,
+   "end": 164.566,
+   "text": "Em terra, a crise já tinha virado samba."
+  },
+  {
+   "para": 11,
+   "sent": 1,
+   "start": 164.686,
+   "end": 171.363,
+   "text": "O cantor Moreira da Silva, que só tinha o sobrenome igual ao do comandante, fez uma música chamada A Lagosta é Nossa."
+  },
+  {
+   "para": 12,
+   "sent": 0,
+   "start": 171.583,
+   "end": 176.948,
+   "text": "É dessa época também a frase que muita gente acha que é de De Gaulle: o Brasil não é um país sério."
+  },
+  {
+   "para": 12,
+   "sent": 1,
+   "start": 177.068,
+   "end": 178.275,
+   "text": "Só que não foi ele."
+  },
+  {
+   "para": 12,
+   "sent": 2,
+   "start": 178.395,
+   "end": 183.84,
+   "text": "Quem assumiu a frase, anos depois, foi um brasileiro: o próprio embaixador do Brasil em Paris."
+  },
+  {
+   "para": 13,
+   "sent": 0,
+   "start": 184.06,
+   "end": 185.369,
+   "text": "A paz veio no papel."
+  },
+  {
+   "para": 13,
+   "sent": 1,
+   "start": 185.489,
+   "end": 192.836,
+   "text": "Em dezembro de 1964, um acordo deixou vinte e seis barcos franceses pescarem aqui, por cinco anos."
+  },
+  {
+   "para": 13,
+   "sent": 2,
+   "start": 192.956,
+   "end": 197.353,
+   "text": "E, em 1970, o Brasil esticou o seu mar para duzentas milhas."
+  },
+  {
+   "para": 13,
+   "sent": 3,
+   "start": 197.473,
+   "end": 199.971,
+   "text": "Aí, andando ou nadando, a lagosta era daqui."
+  },
+  {
+   "para": 14,
+   "sent": 0,
+   "start": 200.191,
+   "end": 201.663,
+   "text": "Mas quem tinha razão?"
+  },
+  {
+   "para": 14,
+   "sent": 1,
+   "start": 201.783,
+   "end": 204.153,
+   "text": "A biologia responde: os dois, um pouco."
+  },
+  {
+   "para": 14,
+   "sent": 2,
+   "start": 204.273,
+   "end": 206.744,
+   "text": "A lagosta passa a vida andando no fundo do mar."
+  },
+  {
+   "para": 14,
+   "sent": 3,
+   "start": 206.864,
+   "end": 210.56,
+   "text": "Só que, quando leva um susto, ela dobra a cauda e dispara para trás."
+  },
+  {
+   "para": 14,
+   "sent": 4,
+   "start": 210.68,
+   "end": 213.026,
+   "text": "Ela anda para viver, e nada para fugir."
+  },
+  {
+   "para": 15,
+   "sent": 0,
+   "start": 213.246,
+   "end": 215.792,
+   "text": "Dois países, navios, aviões e canhões."
+  },
+  {
+   "para": 15,
+   "sent": 1,
+   "start": 215.912,
+   "end": 218.313,
+   "text": "Tudo para decidir como um bicho se mexe."
+  },
+  {
+   "para": 15,
+   "sent": 2,
+   "start": 218.433,
+   "end": 219.974,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

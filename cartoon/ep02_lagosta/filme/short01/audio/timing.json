@@ -1,0 +1,133 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 41.199,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 5.27,
+   "text": "Em 1963, o Brasil quase entrou em guerra por causa de uma lagosta."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 5.39,
+   "end": 7.619,
+   "text": "De um lado, um navio de guerra francês."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 7.739,
+   "end": 11.09,
+   "text": "Do outro, a Marinha brasileira, saindo às pressas no Carnaval."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 11.31,
+   "end": 13.684,
+   "text": "A briga era uma só: a lagosta anda ou nada?"
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 13.804,
+   "end": 15.62,
+   "text": "Parece piada, mas era lei."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 15.74,
+   "end": 18.418,
+   "text": "Se ela nada, é peixe, e a França podia pescar."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 18.538,
+   "end": 21.305,
+   "text": "Se ela anda no chão do mar, o Brasil dizia: é nossa."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 21.525,
+   "end": 23.659,
+   "text": "A França jurava que ela dava saltos."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 23.779,
+   "end": 25.625,
+   "text": "O Brasil jurava que ela andava."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 25.845,
+   "end": 28.355,
+   "text": "Os navios se encararam na costa do Nordeste."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 28.475,
+   "end": 29.697,
+   "text": "Bastava um tiro."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 29.817,
+   "end": 31.038,
+   "text": "Ninguém atirou."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 31.158,
+   "end": 32.833,
+   "text": "Em março, a França recuou."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.053,
+   "end": 34.051,
+   "text": "E a lagosta?"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 34.171,
+   "end": 35.748,
+   "text": "Anda quase o tempo todo."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 35.868,
+   "end": 37.177,
+   "text": "Só nada para fugir."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 37.297,
+   "end": 39.374,
+   "text": "Dois países, por causa de um jantar."
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 39.494,
+   "end": 40.979,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

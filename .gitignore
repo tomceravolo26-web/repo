@@ -14,3 +14,6 @@ cartoon/ep01_cacareco/teste/lista.txt
 cartoon/ep01_cacareco/filme/lista.txt
 cartoon/ep01_cacareco/filme/*/lista.txt
 *.mp4.tmp
+cartoon/ep02_lagosta/filme/*/lista.txt
+cartoon/ep02_lagosta/filme/voz_*.log
+cartoon/ep02_lagosta/filme/*.log

@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 39.365,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.278,
+   "text": "Eles disseram que era só uma pesquisa."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.398,
+   "end": 4.55,
+   "text": "Recife, 1961."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 4.67,
+   "end": 8.312,
+   "text": "Uma delegação francesa pede para estudar a lagosta do Nordeste."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 8.532,
+   "end": 10.586,
+   "text": "O Brasil deixa, com três regras."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 10.706,
+   "end": 11.592,
+   "text": "Seis meses."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.712,
+   "end": 13.296,
+   "text": "No máximo três barcos."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 13.416,
+   "end": 15.778,
+   "text": "E fiscais da Marinha a bordo, olhando tudo."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 15.998,
+   "end": 18.03,
+   "text": "Aí os fiscais contam as lagostas."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 18.15,
+   "end": 20.06,
+   "text": "Conta uma, conta dez, conta cem."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 20.18,
+   "end": 22.703,
+   "text": "Para uma pesquisa, aquilo era lagosta demais."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 22.923,
+   "end": 24.652,
+   "text": "A licença foi cancelada."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 24.772,
+   "end": 27.378,
+   "text": "Mas os barcos voltaram, agora em mar aberto."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 27.498,
+   "end": 29.192,
+   "text": "O Brasil prendeu um deles."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 29.312,
+   "end": 30.517,
+   "text": "A França reclamou."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 30.637,
+   "end": 33.774,
+   "text": "E, em 1963, mandou um navio de guerra."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.994,
+   "end": 37.54,
+   "text": "Tudo começou com um pedido educado e um convés cheio demais."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 37.66,
+   "end": 39.145,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}
