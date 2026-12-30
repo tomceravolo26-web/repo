@@ -1,7 +1,7 @@
 # Fila de publicação: Juro Que Aconteceu
 
 **Quem posta é o Tom, à mão**, pelo app do YouTube (o vidIQ grátis não aceitou o segundo canal, 29/12/2026). A cada episódio ele recebe os vídeos numerados e a página de postagem (`pagina/gera.py`), e agenda a semana de uma vez.
-Textos e datas: `epNN_nome/08_FINAL/pacote-vidiq.json`. Marcar "postado" só quando o Tom confirmar.
+A página mostra só o episódio da vez (`python3 gera.py saida.html epNN_nome`). Textos e datas: `epNN_nome/08_FINAL/pacote-vidiq.json`. Marcar "postado" só quando o Tom confirmar.
 
 Ritmo: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h para comparar horários. Rever após duas semanas de números.
 

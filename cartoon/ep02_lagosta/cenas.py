@@ -110,6 +110,7 @@ def prende(s):
 
 def mapaz(s, modo="vem"):
     s.esc("cob", "cobS"); k = V_(s, .74, .60); X, Y = 540, OYY(s) + V_(s, -10, 0); e = ap(s.u)
+    if modo == "faixa0": s.P(X, Y, k * e, 0, mapa, round(ease((s.u - .3) / 1.2) * 3) / 8); return
     if modo == "faixa": q = round(ease((s.u - .5) / 1.6) * 8) / 8; s.P(X, Y, k * e, 0, mapa, q); s.P(X + 60, Y + 1500 * k * .5 - V_(s, 60, 170) + 300 * (1 - ap(s.u, .6)), .62, -2, regua); return
     s.P(X, Y, k * e, 0, mapa, 0); q = ease((s.u - .3) / max(1, s.dur - .8)); pt = lambda t: (X + (1330 - 330 * t - 750) * k, Y + (180 + 420 * t + 120 * math.sin(t * 3) - 750) * k)
     for j in range(12): j / 11 <= q and s.P(*pt(j / 11), .34, 0, confete, 0)
@@ -130,10 +131,10 @@ def fila(s, n=9):
     s.bolhas(300, 1000, 5, 700)
 
 
-def susto(s, t0=.7):
+def susto(s, t0=.7, lento=1.0):
     fmar(s, 0); q = s.u - t0
     if q < 0: lagx(s, 620, V_(s, 1290, 1220), .74, 9, susto=q > -.25)
-    else: x = 620 - 1500 * ease(q / 1.5) ** .8; s.A(M(x, V_(s, 1050, 1000) - 160 * ease(q / 1.2), -6 + 10 * math.sin(q * 20) * math.exp(-3 * q)) @ np.diag([.8, .8, 1.]) @ M(-650, -400), lagf); [s.A(M(x + 420 + j * 90 * q, V_(s, 1040, 990) + (j % 3 - 1) * 60, 0, .3 + .12 * (j % 3)), bolha, alpha=max(0, 1 - q * .5)) for j in range(9)]
+    else: x = 620 - 1500 * ease(q / (1.5 * lento)) ** .8; s.A(M(x, V_(s, 1050, 1000) - 160 * ease(q / 1.2), -6 + 10 * math.sin(q * 20) * math.exp(-3 * q)) @ np.diag([.8, .8, 1.]) @ M(-650, -400), lagf); [s.A(M(x + 420 + j * 90 * q, V_(s, 1040, 990) + (j % 3 - 1) * 60, 0, .3 + .12 * (j % 3)), bolha, alpha=max(0, 1 - q * .5)) for j in range(9)]
     s.P(1500 - 560 * ap(s.u, t0 - .35, 1.6, 7), 720, 1.3, 3 * math.sin(s.u * 9), peixe, 1, fx=-1)
 
 
@@ -273,7 +274,7 @@ def recado(s):
     """Telefone sem fio: a frase passa de boca em boca."""
     s.fundo(sala, "cream", d=.8); N = ("embaixador", "reporter", "delegado", "marujo"); xs = V_(s, (60, 400, 740, 1080), (-190, 300, 790, 1280)); q = int(s.u / max(.4, s.dur / 4.2)) % 4
     for j, (n, x) in enumerate(zip(N, xs)): s.pes(x, 930, .56, n, CO if j == q else NE, "mesa", None, -2)
-    s.A(M(OX, 1290), mesa, "cob"); s.P(min(xs[q] + 40, 1190), V_(s, 330, 430), V_(s, .5, .42) * ap(s.u % max(.4, s.dur / 4.2)), 4, balao, ["DISSERAM...", "ELE DISSE?", "FOI ELE!", "DE GAULLE!"][q])
+    s.A(M(OX, 1290), mesa, "cob"); s.P(max(V_(s, 300, 0), min(xs[q] + 40, V_(s, 780, 1190))), V_(s, 330, 430), V_(s, .5, .42) * ap(s.u % max(.4, s.dur / 4.2)), 4, balao, ["DISSERAM...", "ELE DISSE?", "FOI ELE!", "DE GAULLE!"][q])
 
 
 def carica(s):
