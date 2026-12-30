@@ -8,3 +8,9 @@ Da produção do EP01:
 - Guardar as peças em disco e dividir entre processos: 4 processos com cópia própria estouraram a memória.
 - Renderizar 1 quadro de cada plano não pega erro do 1º quadro (objeto com tamanho zero) nem de piscada; testar também o começo de cada plano.
 - Conferir se a imagem não adianta a história (nome no bonde, piada no cartaz).
+
+Da produção do EP02:
+- Corpo de personagem precisa de algo na frente (mesa, amurada, multidão) para esconder onde o desenho acaba.
+- No vertical, a metade de baixo do mar ficava vazia: virou fundo do mar, com peixes e a lagosta andando.
+- Balão de fala na horizontal: manter y acima de 430 na cena, senão corta em cima.
+- Fonte bloqueada pela rede: usar resumo de busca, cruzar duas fontes e deixar fora o que diverge.

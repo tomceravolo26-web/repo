@@ -229,7 +229,7 @@ def corre(s):
 def reforma(s):
     s.fundo(estaleiro, d=.8); s.nav(540, 1180, V_(s, .56, .64), 1, destroier, "br", "D 27", rot=-4); [s.P(x, y + 14 * math.sin(s.u * 3 + x), .8, 6 * math.sin(s.u * 3 + x), remendo) for x, y in ((330, 1110), (640, 1090))]; q = (s.u * 2.4) % 1
     for j in range(8): s.A(M(790 + 180 * q * math.cos(j * .8), 1060 + 180 * q * math.sin(j * .8) + 60 * q * q, 0, .7 * (1 - q)), confete, 1)
-    s.pes(V_(s, 860, 1130), 1120, .5, "marujo", RA, "mesa"); s.A(M(OX, V_(s, 1390, 1280)), amurada, 1, d=1.1)
+    s.pes(V_(s, 860, 1130), 1120, .5, "jangadeiro", RA, "mesa"); s.A(M(OX, V_(s, 1390, 1280)), amurada, 1, d=1.1)
 def remendo(): a = Art(200, 180, 2730); a.shape([(20, 30), (180, 14), (186, 150), (14, 166)], "#d08f3a", 7, sp=False); [a.shape(ell(x, y, 8, 8, 8), INK, 0) for x, y in ((40, 46), (160, 34), (164, 132), (36, 146))]; return a
 
 
