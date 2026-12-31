@@ -38,7 +38,7 @@ Regras da fila:
 | 24 | ed0fb687-7a54-4b2d-bc67-d2c4ba80242e | be069d00 | 10/01 12h | Celular novo? Seu Pix pode ter limite de R$ 200 (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | 43e50dd9-1e95-45f8-bd08-f45b606a3ac1 |
 | 25 | e79280e1-8275-429e-8ca6-c99c61a6403f | 3203efed | 04/01 12h | Este avião ficou sem combustível no ar | 31/12, estilo documentário | d5f3329c-b7da-4fc0-8e71-8842ede2f283 |
 | 26 | 8a6cee5c-9ec1-4d5d-8fe8-2959db4d5363 | 327b40eb | 05/01 12h | O homem que vendeu a Torre Eiffel | 31/12, estilo documentário | 47090fe3-c73f-4f93-9c18-ad1ac63f8f9f |
-| 27 | 75960f43-d8c4-44d0-aabd-10ae04a4b78a | 5925c5c4 | 06/01 12h | O Brasil já usou café como lenha de trem | 31/12, estilo documentário | ab22e4d9-9f1f-455c-8c85-489b1d216958 |
+| 27 | 75960f43-d8c4-44d0-aabd-10ae04a4b78a | 86610abd | 06/01 12h | O Brasil já usou café como lenha de trem | 31/12, estilo documentário | ab22e4d9-9f1f-455c-8c85-489b1d216958 |
 | 28 | 92d20a42-f950-45eb-af96-2c7b959c806e | ccb028f0 | 07/01 12h | Ford construiu uma cidade na Amazônia. E nunca pisou nela | 31/12, estilo documentário | 949a4058-0b0d-4285-a0e6-a3f12f59be18 |
 | 29 | b47f6519-6e79-42b5-9c0a-4f032134e7f2 | 63bc62ab | 08/01 12h | 28.800 patinhos caíram no mar. A ciência agradeceu | 31/12, estilo documentário | a6dd8952-6a47-48f6-a27e-89d5b44e603b |
 | 30 | e2d521a7-c990-4386-8375-4713e825c0b7 | 30a5c2c3 | 09/01 12h | Ele trocou a cor do time. E a torcida se revoltou | 31/12, estilo documentário | 0593d6aa-cdcb-4b30-966c-1c0e4816ea67 |
