@@ -23,3 +23,11 @@ Ritmo: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por dia, alte
 | 14 | EP02 short05 | 10/01 19h | A lagosta anda ou nada? #shorts | não |
 | 15 | EP02 short06 | 11/01 10h | "O Brasil não é um país sério": quem disse? #shorts | não |
 | 16 | EP02 short07 | 12/01 19h | A guerra que virou samba #shorts | não |
+| 17 | EP03 longo | 13/01 18h | Por que o Brasil queimou 78 milhões de sacas de café | não |
+| 18 | EP03 short01 | 13/01 19h | O Brasil queimou 78 milhões de sacas de café #shorts | não |
+| 19 | EP03 short02 | 14/01 10h | Esse trem era movido a café #shorts | não |
+| 20 | EP03 short03 | 15/01 19h | O Brasil foi para a Olimpíada vendendo café #shorts | não |
+| 21 | EP03 short04 | 16/01 10h | Ele foi de carona para correr na Olimpíada #shorts | não |
+| 22 | EP03 short05 | 17/01 19h | O chefe mandou parar. Ele inventou o café solúvel #shorts | não |
+| 23 | EP03 short06 | 18/01 10h | O Brasil já pagou o pão com café #shorts | não |
+| 24 | EP03 short07 | 19/01 19h | Por que queimar o café em vez de dar de graça? #shorts | não |

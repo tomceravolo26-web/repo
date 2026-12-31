@@ -42,7 +42,7 @@ const conta=()=>{const n=V.filter(v=>!ok[v.k]).length;F.textContent=n?`Faltam ${
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const copia=async(b,txt,pre,det)=>{const o=b.dataset.o;try{await navigator.clipboard.writeText(txt);b.textContent='Copiado'}catch(e){det.open=true;const s=getSelection(),r=document.createRange();r.selectNodeContents(pre);s.removeAllRanges();s.addRange(r);b.textContent='Selecionado: toque em copiar'}setTimeout(()=>b.textContent=o,1800)};
 for(const v of V){const a=el('article',v.longo?'longo':''),q=el('div','q'),d=el('b','',v.dia);d.append(el('span','',v.data),v.hora);
-const h=el('h2','',v.titulo);h.prepend(el('small','',`Vídeo ${v.n}, ${v.longo?'longo (horizontal)':'Short'}`));q.append(d,h);
+const h=el('h2','',v.titulo);h.prepend(el('small','',`${v.sem} · vídeo ${v.n}, ${v.longo?'longo (horizontal)':'Short'}`));q.append(d,h);
 const B=el('div','b'),D=el('details'),s=el('summary','','Ver os textos');D.append(s);
 for(const [n,t] of [['Copiar título',v.titulo],['Copiar descrição',v.texto],['Copiar tags',v.tags]]){const p=el('pre','',t),b=el('button',n=='Copiar título'?'t':'',n);b.type='button';b.dataset.o=n;b.onclick=()=>copia(b,t,p,D);B.append(b);D.append(p,el('br'))}
 const l=el('label'),c=el('input');c.type='checkbox';c.id=v.k;c.checked=!!ok[v.k];l.append(c,'Já agendei');

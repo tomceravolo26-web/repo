@@ -14,3 +14,9 @@ Da produção do EP02:
 - No vertical, a metade de baixo do mar ficava vazia: virou fundo do mar, com peixes e a lagosta andando.
 - Balão de fala na horizontal: manter y acima de 430 na cena, senão corta em cima.
 - Fonte bloqueada pela rede: usar resumo de busca, cruzar duas fontes e deixar fora o que diverge.
+
+Da produção do EP03:
+- Gráfico na tela afirma um fato: a linha do preço subia num trecho sobre a economia sair da crise. Conferir título e direção de todo gráfico.
+- Quem fala no balão tem que ser quem a narração cita (o chefe manda parar, não o químico).
+- Texto em desenho espelhado sai ao contrário: fazer versão sem texto ou não espelhar.
+- Personagem de regata precisa do tom de pele em todas as peças (corpo, braço, mão).
