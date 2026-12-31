@@ -4,7 +4,7 @@ from openpyxl.styles import Font,PatternFill,Alignment,Border,Side
 P=json.load(open('plano.json')); from fecha_nomes import N
 AB={'saf':'SAF','ford':'Ford','cafe':'Café','torre':'Torre','patos':'Patinhos','aviao':'Avião'}
 B={'Foto':'Foto real com movimento de câmera 2.5D','ndarray':'Fundo desfocado com ficha, papel ou placa por cima','function':'Cena composta: mapa, gráfico ou montagem animada'}
-TR={'corte':'Corte seco','flash':'Flash','chicote':'Movimento rápido de câmera','fusao':'Fusão','fade':'Fusão'}
+TR={'corte':'Corte seco','flash':'Flash','chicote':'Movimento rápido de câmera','zoom':'Zoom de passagem','chicoteV':'Movimento rápido na vertical','cortina':'Cortina','fusao':'Fusão','fade':'Fusão'}
 wb=Workbook(); wb.remove(wb.active); L=Side(style='thin',color='D9D9D9')
 for e,r in P.items():
     w=wb.create_sheet(AB[e]); w['A1']=N[e][4:]; w['A1'].font=Font(name='Arial',size=14,bold=True)
