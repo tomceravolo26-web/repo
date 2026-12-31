@@ -29,16 +29,24 @@ Regras da fila:
 | 15 | cb3ee8cb-83f4-49c9-ac09-72728d5da417 | ce6e5ac9 | 02/01 12h | Quando a SAF dá errado | 28/12, voz nova | 6fddd52f-5418-4378-a44f-f44a7c67ec6a |
 | 16 | 39faba21-00bf-407a-b081-a9513a68003b | f0b00e75 | 03/01 12h | Flamengo, Corinthians, São Paulo e Palmeiras não são SAF | 28/12, voz nova | 71bdc4cd-7ce5-4fe1-9aad-113245560c18 |
 | 17 | 252a7c38-c6d5-43d4-9e98-349109dcecff | 76c4ad37 | 03/01 18h | O que acontece nos segundos de um Pix? (EP004 longo) | 28/12, voz nova | 4d8be8bb-11e7-4a08-ba9a-faecf9b6f2fb |
-| 18 | 156ea920-2ff2-40ed-b269-0991d539959c | a9873fe9 | 04/01 12h | As 4 paradas de um Pix | 28/12, voz nova | e8f1863f-dfbd-40c5-82d7-a52396a1f163 |
-| 19 | 6a37629a-d2b3-4f2e-b736-c86d0970b30a | 7a83f162 | 05/01 12h | No Pix, seu dinheiro não viaja | 28/12, voz nova | ddefd4f8-600f-4461-9e1f-9d0326c4f05e |
-| 20 | 006e0ab8-3417-4a0b-85d9-c9307e851640 | d5271876 | 06/01 12h | Todo Pix tem 40 segundos. Depois disso… | 28/12, voz nova | 32ebc259-e540-4b9a-9c1d-1ddb69a8818b |
-| 21 | ccb1435a-4cd6-476e-ac0f-5e5963689175 | 5889b8b6 | 07/01 12h | O Pix é de graça. Então quem paga? | 28/12, voz nova | 7711aece-9aac-4c90-bfdb-62e3d830d693 |
-| 22 | ea562584-46b5-44bb-a24b-3fcd350c5a0e | 9024dc5f | 08/01 12h | O catálogo de 1 bilhão de chaves Pix | 28/12, voz nova | 41b123eb-e0cd-463c-b0f2-f0aab2c11a8c |
-| 23 | f87a7a7e-16c4-4e97-a903-cbe215a30e27 | 241a84cd | 09/01 12h | Quase 320 milhões de Pix em um só dia | 28/12, voz nova | 8d98c7e7-b074-43c8-a1d9-418afbeaa480 |
-| 24 | ed0fb687-7a54-4b2d-bc67-d2c4ba80242e | be069d00 | 10/01 12h | Celular novo? Seu Pix pode ter limite de R$ 200 | 28/12, voz nova | 43e50dd9-1e95-45f8-bd08-f45b606a3ac1 |
+| 18 | 156ea920-2ff2-40ed-b269-0991d539959c | a9873fe9 | 04/01 12h | As 4 paradas de um Pix (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | e8f1863f-dfbd-40c5-82d7-a52396a1f163 |
+| 19 | 6a37629a-d2b3-4f2e-b736-c86d0970b30a | 7a83f162 | 05/01 12h | No Pix, seu dinheiro não viaja (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | ddefd4f8-600f-4461-9e1f-9d0326c4f05e |
+| 20 | 006e0ab8-3417-4a0b-85d9-c9307e851640 | d5271876 | 06/01 12h | Todo Pix tem 40 segundos. Depois disso… (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | 32ebc259-e540-4b9a-9c1d-1ddb69a8818b |
+| 21 | ccb1435a-4cd6-476e-ac0f-5e5963689175 | 5889b8b6 | 07/01 12h | O Pix é de graça. Então quem paga? (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | 7711aece-9aac-4c90-bfdb-62e3d830d693 |
+| 22 | ea562584-46b5-44bb-a24b-3fcd350c5a0e | 9024dc5f | 08/01 12h | O catálogo de 1 bilhão de chaves Pix (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | 41b123eb-e0cd-463c-b0f2-f0aab2c11a8c |
+| 23 | f87a7a7e-16c4-4e97-a903-cbe215a30e27 | 241a84cd | 09/01 12h | Quase 320 milhões de Pix em um só dia (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | 8d98c7e7-b074-43c8-a1d9-418afbeaa480 |
+| 24 | ed0fb687-7a54-4b2d-bc67-d2c4ba80242e | be069d00 | 10/01 12h | Celular novo? Seu Pix pode ter limite de R$ 200 (SUSPENSO em 31/12 a pedido do Tom: não enviar) | | 43e50dd9-1e95-45f8-bd08-f45b606a3ac1 |
+| 25 | e79280e1-8275-429e-8ca6-c99c61a6403f | 3203efed | 04/01 12h | Este avião ficou sem combustível no ar | 31/12, estilo documentário | d5f3329c-b7da-4fc0-8e71-8842ede2f283 |
+| 26 | 8a6cee5c-9ec1-4d5d-8fe8-2959db4d5363 | 327b40eb | 05/01 12h | O homem que vendeu a Torre Eiffel | 31/12, estilo documentário | 47090fe3-c73f-4f93-9c18-ad1ac63f8f9f |
+| 27 | 75960f43-d8c4-44d0-aabd-10ae04a4b78a | 5925c5c4 | 06/01 12h | O Brasil já usou café como lenha de trem | 31/12, estilo documentário | ab22e4d9-9f1f-455c-8c85-489b1d216958 |
+| 28 | 92d20a42-f950-45eb-af96-2c7b959c806e | ccb028f0 | 07/01 12h | Ford construiu uma cidade na Amazônia. E nunca pisou nela | 31/12, estilo documentário | 949a4058-0b0d-4285-a0e6-a3f12f59be18 |
+| 29 | b47f6519-6e79-42b5-9c0a-4f032134e7f2 | 63bc62ab | 08/01 12h | 28.800 patinhos caíram no mar. A ciência agradeceu | 31/12, estilo documentário | a6dd8952-6a47-48f6-a27e-89d5b44e603b |
+| 30 | e2d521a7-c990-4386-8375-4713e825c0b7 | 30a5c2c3 | 09/01 12h | Ele trocou a cor do time. E a torcida se revoltou | 31/12, estilo documentário | 0593d6aa-cdcb-4b30-966c-1c0e4816ea67 |
 
-## Calendário dos próximos episódios
-- Vídeo longo: domingo 18h (as datas abaixo caem em domingo). Shorts: 1 por dia às 12h, da segunda ao domingo seguinte.
-- EP004: longo dom 03/01/2027 18h; Shorts 04/01 a 10/01 12h.
-- EP005: longo dom 10/01 18h; Shorts 11/01 a 17/01 12h.
-- EP006: longo dom 17/01 18h; Shorts 18/01 a 24/01 12h.
+## Calendário (novo desde 31/12/2026)
+O canal passou para o estilo documentário (fotos reais, histórias reais). O formato antigo de 1 longo + 7 Shorts por semana parou.
+- 03/01 18h: longo do Pix (EP004), já enviado.
+- 04/01 a 09/01, 12h: os 6 primeiros Shorts em estilo documentário (itens 25 a 30).
+- A partir de 11/01: 3 Shorts por semana, segunda, quarta e sexta às 12h (11, 13 e 15/01; 18, 20 e 22/01; e assim por diante).
+- Longo novo só depois de ver qual Short prendeu mais.
+- EP005 (Dubai), já produzido no estilo antigo, fica guardado: não agendar sem o Tom pedir.
