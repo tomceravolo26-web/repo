@@ -40,9 +40,9 @@ V["short04"] = [
     ("entra no", "n", "corrida", 1.0, 0, "CHEGUEI!"), ("dez mil metros", "n", "quadro", "10.000|250|y", "METROS|150|w"), ("sem descanso", "n", "corrida", 1.25), ("contam que", "p", "pes_"),
     ("ele não ganhou", "n", "corrida"), ("mas correu", "n", "pes_"), ("e o estádio", "n", "aplauso", ""), ("saiu de lá", "p", "aplauso"), MAO]
 V["short05"] = [
-    ("o chefe mandou", "n", "turma", "lab/0", "quimico economista", CH, "PARA TUDO!", "mesa", 3), ("ele continuou", "n", "labz", 1, CO), ("e inventou", "n", "objeto", "ocre", .95, ("lata",)),
+    ("o chefe mandou", "n", "turma", "lab/0", "economista quimico", CH, "PARA TUDO!", "mesa", 3), ("ele continuou", "n", "labz", 1, CO), ("e inventou", "n", "objeto", "ocre", .95, ("lata",)),
     ("anos trinta", "n", "data", "ANOS 30"), ("o brasil tem", "n", "teto"), ("que está botando", "n", "fogueira"), ("e faz um", "n", "turma", "bolsa/verde", "ministro quimico", NE), ("dá para", "p", "soluvel"),
-    ("um químico", "n", "labz", 0, CO), ("testa, erra", "n", "objeto", "verde", .95, ("frasco", 0)), ("testa de novo", "p", "labz", 0, RA), ("o pó fica", "n", "objeto", "ocre", 1.2, ("colher",)), ("mas o gosto", "n", "graoz", "neutra", "choque"), ("passam os", "n", "noites"), ("e, em 1935", "n", "data", "1935", "", "vinho"), ("a empresa desiste", "p", "turma", "lab/0", "quimico economista", CH, "CHEGA!", "mesa", 3),
+    ("um químico", "n", "labz", 0, CO), ("testa, erra", "n", "objeto", "verde", .95, ("frasco", 0)), ("testa de novo", "p", "labz", 0, RA), ("o pó fica", "n", "objeto", "ocre", 1.2, ("colher",)), ("mas o gosto", "n", "graoz", "neutra", "choque"), ("passam os", "n", "noites"), ("e, em 1935", "n", "data", "1935", "", "vinho"), ("a empresa desiste", "p", "turma", "lab/0", "economista quimico", CH, "CHEGA!", "mesa", 3),
     ("ele, não", "n", "labz", 1, CO), ("compra café", "n", "objeto", "verde", .9, ("moeda", "$", "DO BOLSO")), ("e continua", "n", "noites"), ("dois anos", "n", "labz", 1, RI, "PRONTO!"), ("e, dessa vez", "p", "xic"),
     ("em 1938", "n", "data", "1938"), ("a sobra que", "n", "chamas", "raiva", "neutra"), ("virou o café", "p", "soluvel"), MAO]
 V["short06"] = [
