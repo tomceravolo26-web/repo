@@ -138,7 +138,7 @@ def turma(s, bg, nomes, seq=None, bal=None, pose="mesa", fr=1):
     xs = {1: [(V_(s, 480, 520), 900, .8)], 2: [(150, 900, .74), (900, 910, .74)] if s.hor else [(230, 830, .62), (810, 900, .68)], 3: [(-60, 900, .68), (540, 910, .74), (1130, 900, .68)]}[len(N)]
     for j, (q, (x, y, k)) in enumerate(zip(N, xs)): s.pes(x, y, k, q, seq, pose if j == len(N) - 1 else "mesa", None, .02 + j * .09)
     s.A(M(OX, 1290), frente, fr)
-    if bal: x, y = (V_(s, 780, 1040), V_(s, 330, 500)) if len(N) == 1 else (540, V_(s, 260, 430)); s.P(x, y, V_(s, .56, .62 if len(N) == 1 else .5) * ap(s.u, .3), 3 * math.sin(s.u * 2), balao, bal)
+    if bal: x, y = (V_(s, 780, 1040), V_(s, 330, 500)) if len(N) == 1 else (540, V_(s, 260, 515)); s.P(x, y, V_(s, .56, .62 if len(N) == 1 else .5) * ap(s.u, .3), 3 * math.sin(s.u * 2), balao, bal)
 def cara(s, bg, who, bal="", seq=None, fr=1): turma(s, bg, who, seq or CO, bal, "acena", fr)
 
 
