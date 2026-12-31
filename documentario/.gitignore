@@ -1,0 +1,16 @@
+v/
+mod/
+cap/
+foto.db*
+img/*.jpg
+depth/
+cut/
+sr/
+wit/*.png
+out/
+sheets/
+tmpd/
+sfx/*.wav
+ep/*/*.wav
+ep/*/bruto_blocos/
+__pycache__/
