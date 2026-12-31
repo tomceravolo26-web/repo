@@ -1,0 +1,140 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 42.738,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.74,
+   "text": "Ele foi de carona para correr na Olimpíada."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.86,
+   "end": 4.495,
+   "text": "E chegou faltando minutos."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.715,
+   "end": 7.604,
+   "text": "O nome dele é Adalberto Cardoso, da Marinha do Brasil."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.724,
+   "end": 12.557,
+   "text": "Em 1932, a equipe viaja para Los Angeles num navio cheio de café."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 12.677,
+   "end": 14.451,
+   "text": "Para descer, um dólar por pessoa."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 14.571,
+   "end": 15.854,
+   "text": "Não tem para todos."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 15.974,
+   "end": 17.541,
+   "text": "Adalberto fica a bordo."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 17.761,
+   "end": 19.746,
+   "text": "O navio segue para São Francisco."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 19.866,
+   "end": 21.977,
+   "text": "São uns seiscentos quilômetros da pista."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 22.097,
+   "end": 23.831,
+   "text": "E a prova dele está chegando."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 23.951,
+   "end": 25.093,
+   "text": "Ele desce e vai."
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "start": 25.213,
+   "end": 27.105,
+   "text": "Pega carona atrás de carona."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 27.325,
+   "end": 30.223,
+   "text": "Entra no estádio minutos antes dos dez mil metros."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 30.343,
+   "end": 31.335,
+   "text": "Sem descanso."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 31.455,
+   "end": 33.363,
+   "text": "Contam que correu até descalço."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.583,
+   "end": 35.378,
+   "text": "Ele não ganhou medalha na prova."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 35.498,
+   "end": 38.333,
+   "text": "Mas correu até o fim, e o estádio inteiro aplaudiu."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 38.453,
+   "end": 40.913,
+   "text": "Saiu de lá com um apelido: Homem de Ferro."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 41.033,
+   "end": 42.518,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

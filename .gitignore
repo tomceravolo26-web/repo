@@ -18,3 +18,7 @@ cartoon/ep02_lagosta/filme/*/lista.txt
 cartoon/ep02_lagosta/filme/voz_*.log
 cartoon/ep02_lagosta/filme/*.log
 cartoon/ep02_lagosta/envio/
+cartoon/ep03_cafe/envio/
+cartoon/ep03_cafe/filme/render.log
+cartoon/ep03_cafe/filme/*/lista.txt
+cartoon/ep03_cafe/filme/voz_*.log

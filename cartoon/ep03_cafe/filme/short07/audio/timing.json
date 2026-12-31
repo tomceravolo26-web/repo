@@ -1,0 +1,119 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 42.489,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.977,
+   "text": "Se sobrou tanto café, por que o Brasil queimou, em vez de dar de graça?"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.197,
+   "end": 5.869,
+   "text": "Pensa numa figurinha rara."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 5.989,
+   "end": 7.973,
+   "text": "Ela vale muito porque tem pouca."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 8.093,
+   "end": 10.755,
+   "text": "Se todo mundo ganha uma, ela não vale mais nada."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 10.875,
+   "end": 12.223,
+   "text": "Com o café, é igual."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 12.443,
+   "end": 15.203,
+   "text": "Em 1931, a sobra era gigante."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 15.323,
+   "end": 18.514,
+   "text": "Se o governo desse café para todo mundo, quem ia comprar?"
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 18.634,
+   "end": 21.949,
+   "text": "O preço, que já tinha caído para quase um terço, ia para o chão."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 22.069,
+   "end": 25.229,
+   "text": "O fazendeiro quebrava, e o colono ficava sem salário."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 25.449,
+   "end": 28.07,
+   "text": "Então, ele fez o contrário: sumiu com o café."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 28.19,
+   "end": 30.573,
+   "text": "Menos grão na praça, para segurar o preço."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 30.793,
+   "end": 33.73,
+   "text": "O problema é que os outros países não queimaram nada."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 33.85,
+   "end": 34.855,
+   "text": "Eles venderam."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 34.975,
+   "end": 38.19,
+   "text": "O Brasil pagou a fogueira, e o vizinho aproveitou o preço."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 38.41,
+   "end": 40.664,
+   "text": "Em economia, até o fogo tem carona."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 40.784,
+   "end": 42.269,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

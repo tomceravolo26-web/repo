@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 43.973,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.134,
+   "text": "O Brasil foi para a Olimpíada num navio cheio de café."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.254,
+   "end": 5.105,
+   "text": "E os atletas tinham que vender."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.325,
+   "end": 7.771,
+   "text": "Los Angeles, 1932."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.891,
+   "end": 10.327,
+   "text": "O governo não tinha dinheiro para a viagem."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 10.447,
+   "end": 12.044,
+   "text": "Mas café tinha de sobra."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.164,
+   "end": 15.892,
+   "text": "Então, embarcou mais de oitenta pessoas e umas cinquenta mil sacas."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 16.012,
+   "end": 18.276,
+   "text": "O plano era vender nos portos, no caminho."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 18.496,
+   "end": 20.299,
+   "text": "Só que era crise no mundo inteiro."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.419,
+   "end": 21.926,
+   "text": "Quase ninguém comprou."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 22.046,
+   "end": 26.534,
+   "text": "Contam que o navio até se fingiu de navio de guerra, para não pagar o Canal do Panamá."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 26.654,
+   "end": 27.374,
+   "text": "Não colou."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 27.594,
+   "end": 31.178,
+   "text": "Em Los Angeles, mais um problema: um dólar por pessoa para descer."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 31.298,
+   "end": 32.795,
+   "text": "Não dava para todo mundo."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 32.915,
+   "end": 34.343,
+   "text": "Uma parte competiu."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 34.463,
+   "end": 37.103,
+   "text": "A outra ficou no navio, tentando vender café."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 37.323,
+   "end": 42.148,
+   "text": "Entre os que desceram estava Maria Lenk, a primeira mulher da América do Sul numa Olimpíada."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 42.268,
+   "end": 43.753,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

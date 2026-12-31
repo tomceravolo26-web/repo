@@ -1,0 +1,112 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 38.955,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.759,
+   "text": "O Brasil queimou setenta e oito milhões de sacas de café."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.879,
+   "end": 4.992,
+   "text": "De propósito."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.212,
+   "end": 7.103,
+   "text": "Era 1931."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.223,
+   "end": 10.163,
+   "text": "O mundo estava em crise, e ninguém comprava mais nada."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 10.283,
+   "end": 12.68,
+   "text": "O preço do café caiu para quase um terço."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.8,
+   "end": 14.816,
+   "text": "E o Brasil tinha café até o teto."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 15.036,
+   "end": 17.657,
+   "text": "Se vendesse tudo, o preço caía ainda mais."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 17.777,
+   "end": 20.507,
+   "text": "Então, o governo comprou a sobra e botou fogo."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 20.627,
+   "end": 22.736,
+   "text": "A fumaça tomou conta de Santos."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 22.956,
+   "end": 24.936,
+   "text": "Também jogaram café no mar."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 25.056,
+   "end": 28.311,
+   "text": "Aí teve gente pescando café, secando e vendendo de novo."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.531,
+   "end": 30.287,
+   "text": "Foram treze anos de fogueira."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 30.407,
+   "end": 33.988,
+   "text": "Dava, mais ou menos, para o mundo inteiro beber por três anos."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 34.108,
+   "end": 37.13,
+   "text": "Tudo isso para o cafezinho não ficar barato demais."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 37.25,
+   "end": 38.735,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

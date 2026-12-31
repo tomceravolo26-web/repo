@@ -1,0 +1,133 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 43.157,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.283,
+   "text": "O Brasil já pagou o pão com café."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.403,
+   "end": 3.5,
+   "text": "Literalmente."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 3.72,
+   "end": 5.998,
+   "text": "Agosto de 1931."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.118,
+   "end": 8.74,
+   "text": "O Brasil tem café demais e trigo de menos."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 8.86,
+   "end": 12.113,
+   "text": "Os Estados Unidos têm trigo demais, e ninguém para comprar."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.233,
+   "end": 14.326,
+   "text": "E falta dinheiro dos dois lados."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 14.546,
+   "end": 16.999,
+   "text": "A solução parece recreio de escola: troca."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 17.119,
+   "end": 19.778,
+   "text": "Um milhão e cinquenta mil sacas de café para lá."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 19.898,
+   "end": 22.623,
+   "text": "Umas setecentas mil toneladas de trigo para cá."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 22.743,
+   "end": 24.937,
+   "text": "Dois governos, sem precisar de dólar."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 25.157,
+   "end": 28.064,
+   "text": "Só que agora os americanos é que tinham café sobrando."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 28.184,
+   "end": 31.23,
+   "text": "E não podiam vender tudo de uma vez, para o preço não cair."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 31.35,
+   "end": 32.966,
+   "text": "Era só um pouquinho por mês."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.186,
+   "end": 35.95,
+   "text": "Ou seja: o Brasil trocou o problema de endereço."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 36.07,
+   "end": 38.005,
+   "text": "E, em casa, a fogueira continuou."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 38.125,
+   "end": 40.357,
+   "text": "Foi a maior troca de lanche da história?"
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 40.477,
+   "end": 41.208,
+   "text": "Não sei."
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 41.328,
+   "end": 42.937,
+   "text": "Mas eu juro que aconteceu."
+  }
+ ]
+}

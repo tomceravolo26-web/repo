@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 41.54,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 1.623,
+   "text": "O chefe mandou parar."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 1.743,
+   "end": 3.288,
+   "text": "Ele continuou em casa."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 3.408,
+   "end": 5.276,
+   "text": "E inventou o seu café solúvel."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.496,
+   "end": 6.453,
+   "text": "Anos trinta."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.573,
+   "end": 9.682,
+   "text": "O Brasil tem tanto café sobrando que está botando fogo."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 9.802,
+   "end": 14.676,
+   "text": "E faz um pedido a uma empresa suíça: dá para transformar esse grão num pó que não estraga?"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 14.896,
+   "end": 16.401,
+   "text": "Um químico pega a missão."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 16.521,
+   "end": 18.307,
+   "text": "Testa, erra, testa de novo."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 18.427,
+   "end": 20.51,
+   "text": "O pó fica pronto, mas o gosto some."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 20.63,
+   "end": 24.441,
+   "text": "Passam os anos, e, em 1935, a empresa desiste."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.661,
+   "end": 25.407,
+   "text": "Ele, não."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 25.527,
+   "end": 29.304,
+   "text": "Compra café com o próprio dinheiro e continua na cozinha de casa."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 29.424,
+   "end": 31.483,
+   "text": "Dois anos depois, aparece com o pó."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 31.603,
+   "end": 33.426,
+   "text": "E, dessa vez, com gosto de café."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 33.646,
+   "end": 36.243,
+   "text": "Em 1938, chega às lojas."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 36.363,
+   "end": 39.715,
+   "text": "A sobra que o Brasil queimava virou o café de quem tem pressa."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 39.835,
+   "end": 41.32,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

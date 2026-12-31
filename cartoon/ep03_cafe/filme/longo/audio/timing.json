@@ -1,0 +1,427 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.0,
+ "total": 169.545,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.623,
+   "text": "Santos, junho de 1931."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.743,
+   "end": 4.923,
+   "text": "A cidade acorda com cheiro de café."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 5.043,
+   "end": 6.832,
+   "text": "Só que não é o café da manhã."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 6.952,
+   "end": 9.141,
+   "text": "É uma montanha de sacas pegando fogo."
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "start": 9.261,
+   "end": 11.656,
+   "text": "E quem mandou queimar foi o próprio governo."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 11.876,
+   "end": 19.334,
+   "text": "Entre 1931 e 1944, o Brasil destruiu setenta e oito milhões de sacas de café."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 19.454,
+   "end": 23.11,
+   "text": "Dava, mais ou menos, para o mundo inteiro beber por três anos."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 23.23,
+   "end": 26.232,
+   "text": "Por que alguém põe fogo na maior riqueza do país?"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 26.452,
+   "end": 29.12,
+   "text": "Para entender, volta para 1906."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 29.24,
+   "end": 31.87,
+   "text": "O café dá tanto dinheiro que todo mundo planta."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 31.99,
+   "end": 34.037,
+   "text": "Planta tanto que começa a sobrar."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 34.157,
+   "end": 35.895,
+   "text": "E, quando sobra, o preço cai."
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "start": 36.015,
+   "end": 41.568,
+   "text": "Aí três estados se juntam e têm uma ideia: pegar dinheiro emprestado, comprar a sobra e guardar."
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "start": 41.688,
+   "end": 44.054,
+   "text": "Menos café na praça, preço lá em cima."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 44.274,
+   "end": 45.13,
+   "text": "Funcionou."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 45.25,
+   "end": 46.623,
+   "text": "E esse foi o problema."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 46.743,
+   "end": 49.92,
+   "text": "Imagina que alguém garante comprar tudo o que você fizer."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 50.04,
+   "end": 51.186,
+   "text": "O que você faz?"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 51.306,
+   "end": 51.882,
+   "text": "Mais."
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "start": 52.002,
+   "end": 53.756,
+   "text": "O fazendeiro fez igual."
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "start": 53.876,
+   "end": 56.792,
+   "text": "Plantou mais, porque sabia que o governo ia comprar."
+  },
+  {
+   "para": 3,
+   "sent": 7,
+   "start": 56.912,
+   "end": 59.751,
+   "text": "O armazém foi enchendo, enchendo e enchendo."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 59.971,
+   "end": 62.32,
+   "text": "Até que chega 1929."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 62.44,
+   "end": 64.381,
+   "text": "A Bolsa de Nova York quebra."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 64.501,
+   "end": 67.475,
+   "text": "O mundo corta gastos, e o dinheiro emprestado some."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 67.595,
+   "end": 70.735,
+   "text": "Em dois anos, o preço do café cai para quase um terço."
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 70.855,
+   "end": 73.939,
+   "text": "E o Brasil está sentado numa montanha que ninguém quer."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 74.159,
+   "end": 76.356,
+   "text": "O governo tinha duas saídas ruins."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 76.476,
+   "end": 78.904,
+   "text": "Vender tudo, e derrubar o preço de vez."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 79.024,
+   "end": 81.769,
+   "text": "Ou guardar tudo, e pagar armazém para sempre."
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "start": 81.889,
+   "end": 84.755,
+   "text": "Escolheu uma terceira: fazer o café desaparecer."
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "start": 84.875,
+   "end": 89.333,
+   "text": "Cobrou uma taxa de cada saca exportada, comprou a sobra e acendeu o fósforo."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 89.553,
+   "end": 91.383,
+   "text": "Só que queimar café dá trabalho."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 91.503,
+   "end": 93.581,
+   "text": "Grão verde não pega fogo fácil."
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "start": 93.701,
+   "end": 95.101,
+   "text": "Então, jogaram no mar."
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "start": 95.221,
+   "end": 98.895,
+   "text": "E teve gente que foi lá, pescou o café, secou e vendeu de novo."
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "start": 99.015,
+   "end": 99.899,
+   "text": "Proibiram."
+  },
+  {
+   "para": 6,
+   "sent": 5,
+   "start": 100.019,
+   "end": 102.691,
+   "text": "Depois, botaram café na fornalha de um trem."
+  },
+  {
+   "para": 6,
+   "sent": 6,
+   "start": 102.811,
+   "end": 103.956,
+   "text": "E o trem andou."
+  },
+  {
+   "para": 6,
+   "sent": 7,
+   "start": 104.076,
+   "end": 106.702,
+   "text": "Inventaram até um plástico feito de café."
+  },
+  {
+   "para": 6,
+   "sent": 8,
+   "start": 106.822,
+   "end": 110.896,
+   "text": "E, em 1932, um decreto proibiu plantar café novo."
+  },
+  {
+   "para": 6,
+   "sent": 9,
+   "start": 111.016,
+   "end": 111.9,
+   "text": "No Brasil."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 112.12,
+   "end": 113.203,
+   "text": "E deu certo?"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "start": 113.323,
+   "end": 115.607,
+   "text": "Depende de para quem você pergunta."
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "start": 115.727,
+   "end": 117.527,
+   "text": "O preço não voltou ao que era."
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "start": 117.647,
+   "end": 120.505,
+   "text": "E, enquanto o Brasil queimava, os outros vendiam."
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "start": 120.625,
+   "end": 123.034,
+   "text": "A Colômbia, por exemplo, cresceu bastante."
+  },
+  {
+   "para": 8,
+   "sent": 0,
+   "start": 123.254,
+   "end": 124.721,
+   "text": "Mas tem um outro lado."
+  },
+  {
+   "para": 8,
+   "sent": 1,
+   "start": 124.841,
+   "end": 126.721,
+   "text": "O governo continuou comprando."
+  },
+  {
+   "para": 8,
+   "sent": 2,
+   "start": 126.841,
+   "end": 131.624,
+   "text": "Então, o fazendeiro continuou pagando gente, e essa gente continuou gastando."
+  },
+  {
+   "para": 8,
+   "sent": 3,
+   "start": 131.744,
+   "end": 140.231,
+   "text": "O economista Celso Furtado comparou isso com construir pirâmides: a obra não serve para nada, mas o salário de quem carrega a pedra é de verdade."
+  },
+  {
+   "para": 8,
+   "sent": 4,
+   "start": 140.351,
+   "end": 143.926,
+   "text": "Para ele, a fogueira ajudou o Brasil a sair mais cedo da crise."
+  },
+  {
+   "para": 8,
+   "sent": 5,
+   "start": 144.046,
+   "end": 147.612,
+   "text": "Outros economistas discordam, e a briga continua até hoje."
+  },
+  {
+   "para": 9,
+   "sent": 0,
+   "start": 147.832,
+   "end": 150.278,
+   "text": "E sabe quem também ganhou com essa sobra?"
+  },
+  {
+   "para": 9,
+   "sent": 1,
+   "start": 150.398,
+   "end": 151.683,
+   "text": "O café solúvel."
+  },
+  {
+   "para": 9,
+   "sent": 2,
+   "start": 151.803,
+   "end": 155.764,
+   "text": "O Brasil pediu ajuda a uma empresa suíça para não perder tanto grão."
+  },
+  {
+   "para": 9,
+   "sent": 3,
+   "start": 155.884,
+   "end": 160.342,
+   "text": "Quando o pó ficou pronto, em 1938, o fogo ainda estava aceso."
+  },
+  {
+   "para": 10,
+   "sent": 0,
+   "start": 160.562,
+   "end": 164.22,
+   "text": "A última fogueira só apagou em 1944."
+  },
+  {
+   "para": 10,
+   "sent": 1,
+   "start": 164.34,
+   "end": 167.664,
+   "text": "Treze anos queimando café para o café valer alguma coisa."
+  },
+  {
+   "para": 10,
+   "sent": 2,
+   "start": 167.784,
+   "end": 169.325,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}
