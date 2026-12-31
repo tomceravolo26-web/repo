@@ -1,0 +1,268 @@
+{
+ "estadio": {
+  "id": "274516",
+  "titulo": "Stadium Crowd",
+  "autor": "stomachache",
+  "fonte": "https://freesound.org/s/274516/",
+  "licenca": "CC0"
+ },
+ "torcida": {
+  "id": "184833",
+  "titulo": "Crowd",
+  "autor": "Gauraa",
+  "fonte": "https://freesound.org/s/184833/",
+  "licenca": "CC0"
+ },
+ "grito": {
+  "id": "397435",
+  "titulo": "Crowd Cheer II",
+  "autor": "FoolBoyMedia",
+  "fonte": "https://freesound.org/s/397435/",
+  "licenca": "CC0"
+ },
+ "vibra": {
+  "id": "361551",
+  "titulo": "applause002.mp3",
+  "autor": "tec studios",
+  "fonte": "https://freesound.org/s/361551/",
+  "licenca": "CC0"
+ },
+ "trem": {
+  "id": "199828",
+  "titulo": "steam train from 1912 locomotive - loop",
+  "autor": "niwki",
+  "fonte": "https://freesound.org/s/199828/",
+  "licenca": "CC0"
+ },
+ "trem2": {
+  "id": "203175",
+  "titulo": "Jacobite Steam Train.wav",
+  "autor": "BenNevis",
+  "fonte": "https://freesound.org/s/203175/",
+  "licenca": "CC0"
+ },
+ "apito": {
+  "id": "188240",
+  "titulo": "steam-train-whistle.wav",
+  "autor": "gadzooks",
+  "fonte": "https://freesound.org/s/188240/",
+  "licenca": "CC0"
+ },
+ "fogo": {
+  "id": "422741",
+  "titulo": "Fire_Crackle_2.wav",
+  "autor": "KieranKeegan",
+  "fonte": "https://freesound.org/s/422741/",
+  "licenca": "CC0"
+ },
+ "fogo2": {
+  "id": "234548",
+  "titulo": "Bonfire Flames",
+  "autor": "Electroviolence",
+  "fonte": "https://freesound.org/s/234548/",
+  "licenca": "CC0"
+ },
+ "mar": {
+  "id": "55059",
+  "titulo": "platform_over_the_sea_porto_antico.wav",
+  "autor": "suonidigenova",
+  "fonte": "https://freesound.org/s/55059/",
+  "licenca": "CC0"
+ },
+ "mar2": {
+  "id": "179900",
+  "titulo": "shipyard1",
+  "autor": "timsc",
+  "fonte": "https://freesound.org/s/179900/",
+  "licenca": "CC0"
+ },
+ "gaivota": {
+  "id": "166703",
+  "titulo": "sea gulls.wav",
+  "autor": "Snapper4298",
+  "fonte": "https://freesound.org/s/166703/",
+  "licenca": "CC0"
+ },
+ "mata": {
+  "id": "376825",
+  "titulo": "Cicada singing with a robotic voice in the amazon forest in Venezuela.",
+  "autor": "felix.blume",
+  "fonte": "https://freesound.org/s/376825/",
+  "licenca": "CC0"
+ },
+ "cabine": {
+  "id": "270271",
+  "titulo": "Air Plane Interior Ambience Loop",
+  "autor": "IanStarGem",
+  "fonte": "https://freesound.org/s/270271/",
+  "licenca": "CC0"
+ },
+ "cinto": {
+  "id": "263522",
+  "titulo": "Aircraft inside, passenger seatbelt signal",
+  "autor": "Alcappuccino",
+  "fonte": "https://freesound.org/s/263522/",
+  "licenca": "CC0"
+ },
+ "alarme": {
+  "id": "428526",
+  "titulo": "Alarm_Warning.ogg",
+  "autor": "MiraclesHappen",
+  "fonte": "https://freesound.org/s/428526/",
+  "licenca": "CC0"
+ },
+ "bip": {
+  "id": "324415",
+  "titulo": "Vandierdonck_Joan_2015_2016_alarm_beep.wav",
+  "autor": "univ_lyon3",
+  "fonte": "https://freesound.org/s/324415/",
+  "licenca": "CC0"
+ },
+ "motorpara": {
+  "id": "340716",
+  "titulo": "Zetor_6945_Engine_Extreme_Low_Rev_to_Stop.wav",
+  "autor": "mickyman5000",
+  "fonte": "https://freesound.org/s/340716/",
+  "licenca": "CC0"
+ },
+ "maquina": {
+  "id": "204465",
+  "titulo": "typewriter at work.wav",
+  "autor": "NHumphrey",
+  "fonte": "https://freesound.org/s/204465/",
+  "licenca": "CC0"
+ },
+ "ding": {
+  "id": "204466",
+  "titulo": "Typewriter Ding.wav",
+  "autor": "NHumphrey",
+  "fonte": "https://freesound.org/s/204466/",
+  "licenca": "CC0"
+ },
+ "tique": {
+  "id": "81972",
+  "titulo": "ticking clock 1.WAV",
+  "autor": "Monkay",
+  "fonte": "https://freesound.org/s/81972/",
+  "licenca": "CC0"
+ },
+ "crane": {
+  "id": "340633",
+  "titulo": "Factory_Crane_Roll_Long.wav",
+  "autor": "mickyman5000",
+  "fonte": "https://freesound.org/s/340633/",
+  "licenca": "CC0"
+ },
+ "vidro": {
+  "id": "371091",
+  "titulo": "glass break 4.wav",
+  "autor": "mccormick_iain",
+  "fonte": "https://freesound.org/s/371091/",
+  "licenca": "CC0"
+ },
+ "vidro2": {
+  "id": "272489",
+  "titulo": "Glass_breaking_with_water_layered.wav",
+  "autor": "Ferguido",
+  "fonte": "https://freesound.org/s/272489/",
+  "licenca": "CC0"
+ },
+ "camera": {
+  "id": "234118",
+  "titulo": "Camera Shutter Fire: 1930s Rangefinder",
+  "autor": "animationIsaac",
+  "fonte": "https://freesound.org/s/234118/",
+  "licenca": "CC0"
+ },
+ "pato": {
+  "id": "201285",
+  "titulo": "Rubber duck toy squeaking.wav",
+  "autor": "panmaterac",
+  "fonte": "https://freesound.org/s/201285/",
+  "licenca": "CC0"
+ },
+ "cafe": {
+  "id": "432775",
+  "titulo": "Pouring coffee",
+  "autor": "Maajora",
+  "fonte": "https://freesound.org/s/432775/",
+  "licenca": "CC0"
+ },
+ "borbulha": {
+  "id": "388549",
+  "titulo": "Coffee Bubbling.wav",
+  "autor": "totalcult",
+  "fonte": "https://freesound.org/s/388549/",
+  "licenca": "CC0"
+ },
+ "moedas": {
+  "id": "418860",
+  "titulo": "Coins.mp3",
+  "autor": "LittleRainySeasons",
+  "fonte": "https://freesound.org/s/418860/",
+  "licenca": "CC0"
+ },
+ "vento": {
+  "id": "113173",
+  "titulo": "wind_howling_01.wav",
+  "autor": "Fasolt",
+  "fonte": "https://freesound.org/s/113173/",
+  "licenca": "CC0"
+ },
+ "ventania": {
+  "id": "392663",
+  "titulo": "Ambience EXT night beach waves strong wind distant.flac",
+  "autor": "corkob",
+  "fonte": "https://freesound.org/s/392663/",
+  "licenca": "CC0"
+ },
+ "freada": {
+  "id": "178889",
+  "titulo": "car park skiding corner.wav",
+  "autor": "martian",
+  "fonte": "https://freesound.org/s/178889/",
+  "licenca": "CC0"
+ },
+ "corrida": {
+  "id": "339136",
+  "titulo": "V8 Supercar fly-by",
+  "autor": "FFKoenigsegg20012017",
+  "fonte": "https://freesound.org/s/339136/",
+  "licenca": "CC0"
+ },
+ "corrida2": {
+  "id": "350674",
+  "titulo": "Car race, Nordschleife, VLN, single car passing by",
+  "autor": "Dominik_W",
+  "fonte": "https://freesound.org/s/350674/",
+  "licenca": "CC0"
+ },
+ "trovao": {
+  "id": "151849",
+  "titulo": "Thunder and wind on stormy night.aif",
+  "autor": "carroll27",
+  "fonte": "https://freesound.org/s/151849/",
+  "licenca": "CC0"
+ },
+ "trovao2": {
+  "id": "401719",
+  "titulo": "Rain and Thunder",
+  "autor": "samarobryn",
+  "fonte": "https://freesound.org/s/401719/",
+  "licenca": "CC0"
+ },
+ "splash": {
+  "id": "189504",
+  "titulo": "water splash.wav",
+  "autor": "music.boy",
+  "fonte": "https://freesound.org/s/189504/",
+  "licenca": "CC0"
+ },
+ "splash2": {
+  "id": "190081",
+  "titulo": "splash5.wav",
+  "autor": "tran5ient",
+  "fonte": "https://freesound.org/s/190081/",
+  "licenca": "CC0"
+ }
+}

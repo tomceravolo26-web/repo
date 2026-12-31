@@ -1,0 +1,1 @@
+N={'saf':'1 - Ele trocou a cor do time','ford':'2 - A cidade que Ford nunca visitou','cafe':'3 - Cafe como lenha de trem','torre':'4 - Venderam a Torre Eiffel','patos':'5 - Patinhos perdidos no mar','aviao':'6 - O aviao sem combustivel'}
