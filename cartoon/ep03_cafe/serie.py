@@ -114,7 +114,7 @@ def som():
         elif fn in ("planta",): E = seg_(min(d, 1.4), .1, pulo, .035, .1)
         elif fn in ("pilha", "piramide"): E = seg_(d, .17, lambda: thud(88), .11)
         elif fn == "teto": E = [(.03, thud(55), .28), (.1, graos_(), .10)]
-        elif fn == "gangorra": E = seg_(min(d, 1.2), .2, lambda: thud(95), .13) + [(.6, boing(140), .10)]
+        elif fn == "gangorra": E = seg_(min(d, 1.4), .2, lambda: thud(95), .13, .15)
         elif fn == "emprestimo": E = seg_(d, .24, moeda_, .07)
         elif fn == "bolsaq": E = [(0, sting(), .08), (0, povo(d), .06), (.1, paper(), .12)]
         elif fn == "preco": E = seg_(min(d, 2.4), .16, tecla, .08, .2) + ([(.25, sting(), .06)] if not a or a[0] == "cai" else [(.3, pulo(), .10)])
@@ -158,4 +158,4 @@ if __name__ == "__main__":
     elif c == "som": som()
     elif c == "junta":
         open(OUT + "/lista.txt", "w").write("".join(f"file '{OUT}/p{k:03d}.mp4'\n" for k in range(NB)))
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", OUT + "/lista.txt", "-i", OUT + "/audio/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-3:LRA=11,aresample=192000,alimiter=limit=0.74:level=disabled,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", f"{OUT}/{ID}.mp4"], check=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", OUT + "/lista.txt", "-i", OUT + "/audio/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-3:LRA=11,aresample=192000,alimiter=limit=0.74:level=disabled,aresample=48000", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-shortest", f"{OUT}/{ID}.mp4"], check=True)

@@ -20,3 +20,4 @@ Da produção do EP03:
 - Quem fala no balão tem que ser quem a narração cita (o chefe manda parar, não o químico).
 - Texto em desenho espelhado sai ao contrário: fazer versão sem texto ou não espelhar.
 - Personagem de regata precisa do tom de pele em todas as peças (corpo, braço, mão).
+- Metáfora visual de economia precisa ser testada como conta: gangorra inverte oferta e preço, porque o lado pesado desce e o outro sobe. Usar colunas com setas.

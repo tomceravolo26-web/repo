@@ -159,12 +159,11 @@ def preco(s, modo="cai", ini=.2, *t):
 
 
 def gangorra(s, dir_=1):
-    """Muita saca de um lado, preço do outro."""
-    s.esc(*VERDE_); q = ap(s.u, .5, 1.1, 4) * 13 * dir_; X, Y = 540, OYY(s) + V_(s, 260, 230); R = V_(s, 320, 560); s.A(M(X - 120, Y) @ np.diag([1, 1, 1.]), apoio); s.A(M(X, Y, -q) @ M(-R - 60, -26) @ np.diag([(2 * R + 120) / 1300, .24, 1.]), tabuao)
-    c, z = math.cos(math.radians(q)), math.sin(math.radians(q)); e = (X - R * c, Y + R * z); d = (X + R * c, Y - R * z); n = int(min(6, 1 + s.u * 5)) if dir_ > 0 else max(1, int(6 - s.u * 4))
-    [s.P(e[0] + ((i % 3) - 1) * V_(s, 104, 130) * (1 if i < 3 else .5) + (0 if i < 3 else 20) + V_(s, 40, 0), e[1] - 70 - (i // 3) * V_(s, 72, 88), V_(s, .44, .55), -q, sacam, i) for i in range(n)]; s.P(d[0], d[1] - 175, .42 + .06 * dir_ * -1, -q + 4 * math.sin(s.u * 6), moeda, "$", "PREÇO")
-def apoio(): a = Art(240, 300, 3510); a.shape([(120, 6), (232, 290), (8, 290)], C["red"], 8, sp=False, shades=[(R4(0, 0, 90, 300), C["redS"])]); return a
-def tabuao(): a = Art(1300, 220, 3511); a.shape(R4(10, 40, 1290, 190), "#d9934e", 9, sp=False, shades=[(R4(0, 130, 1300, 200), "#a5613a")]); return a
+    """Oferta e preço: 1 = mais café, preço cai; -1 = menos café, preço sobe."""
+    s.esc(*VERDE_); q = ease((s.u - .15) / max(.5, min(1.3, s.dur - .6))); q = q if dir_ > 0 else 1 - q; Y = OYY(s) + V_(s, 250, 290); XA, XB, z = V_(s, 270, 160), V_(s, 810, 920), V_(s, .72, .72); n = 1 + 5 * q
+    for i in range(int(math.ceil(n - 1e-6))): f = min(1, n - i); s.P(XA, Y - i * 104 - 260 * (1 - f), z, 1.5 * math.sin(s.u * 3 + i), sacam, i, alpha=min(1, f * 2))
+    s.P(XB, Y - 40 - V_(s, 480, 440) * (1 - q), V_(s, .5, .62) - .16 * q, 5 * math.sin(s.u * 5), moeda, "$", "PREÇO"); b = 14 * math.sin(s.u * 8); u = dir_ > 0; s.P(V_(s, 465, 430), Y - 260 + (-b if u else b), .62, 0 if u else 180, seta, "#ffe21a"); s.P(V_(s, 615, 650), Y - 260 + (b if u else -b), .62, 180 if u else 0, seta, "#c2352c" if u else "#ffe21a")
+def seta(c): a = Art(260, 420, 3512); a.shape([(130, 10), (250, 170), (176, 170), (176, 410), (84, 410), (84, 170), (10, 170)], c, 9, sp=False); return a
 
 
 def emprestimo(s):
