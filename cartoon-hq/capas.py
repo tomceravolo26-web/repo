@@ -6,6 +6,6 @@ def emus(c):
     e(c,'GUERRA DOS EMUS',540,225,92,'vermelha');e(c,'o exército perdeu',540,352,72,'amarela',2);acabamento(c,0)
 def vasa(c):
     import ep_vasa as E
-    fundo(c,'f_porto',folga=1.2);raios(c,1,540,800,.22,40,420,1700,AMBAR,7,60);figura(c,'vasa',560,1230,1080,17,ay=.86);agua(c,2,1160,'#2f4a63',.95,am=26);boneco(c,'alm_choque',2,300,1780,.92,{'cabeca':-4},piscar=False);e(c,'2 ANOS DE OBRA',540,225,96,'amarela');e(c,'20 minutos no mar',540,352,76,'vermelha',2);acabamento(c,0)
+    fundo(c,'f_porto',folga=1.2);raios(c,1,540,800,.22,40,420,1700,AMBAR,7,60);figura(c,'vasa',560,1230,1080,17,ay=.86);agua(c,2,1160,'#2f4a63',.95,am=26);boneco(c,'alm_choque',2,300,1780,.92,{'cabeca':-4},piscar=False);agua(c,3,1610,'#243a50',.97,am=24);e(c,'2 ANOS DE OBRA',540,225,96,'amarela');e(c,'20 minutos no mar',540,352,76,'vermelha',2);acabamento(c,0)
 def pengo(c):
     fundo(c,'f_mercado',folga=1.14);raios(c,1,540,800,.22,40,420,1700,AMBAR,7,60);boneco(c,'ilona_choque',2,540,1480,1.12,{},piscar=False);fundo(c,'f_mercado',abaixo=1250);tecido(c,cedula('100 QUINTILHÕES','100.000.000.000.000.000.000',1000),540,1330,900,-4,2.2,.035);e(c,'100 QUINTILHÕES',540,225,92,'amarela');e(c,'= 20 centavos',540,355,84,'vermelha',2);acabamento(c,0)

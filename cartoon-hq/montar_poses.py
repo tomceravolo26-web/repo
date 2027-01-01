@@ -29,3 +29,6 @@ if os.path.exists(f'{A}/mao_carimbo.png'):           # base de borracha do carim
     im=Image.open(f'{A}/mao_carimbo.png').convert('RGB');W,H=im.size;d=ImageDraw.Draw(im);x,y=int(W*.508),int(H*.875)
     d.rounded_rectangle((x-150,y-36,x+150,y+26),16,fill=(23,16,26));d.rounded_rectangle((x-142,y-28,x+142,y+18),12,fill=(150,78,38));d.rectangle((x-130,y-22,x+120,y-12),fill=(205,125,62));d.rounded_rectangle((x-158,y+16,x+158,y+58),10,fill=(23,16,26));d.rectangle((x-150,y+24,x+150,y+50),fill=(60,79,154))
     im.save(f'{A}/mao_carimbo_m.png')
+
+if os.path.exists(f'{A}/alm_choque.png'):           # o casaco veio mais claro: volta para o azul-marinho da base
+    p,_=recorte('alm_choque');r,g,b=p[...,0],p[...,1],p[...,2];m=((b>r*1.8)&(b>g*1.25)).astype(np.float32);m=cv2.GaussianBlur(m,(0,0),.8)[...,None];Image.fromarray((p*(1-m)+p*np.array([1.3,.60,.50])*m).clip(0,255).astype(np.uint8)).save(f'{A}/alm_choque_m.png')

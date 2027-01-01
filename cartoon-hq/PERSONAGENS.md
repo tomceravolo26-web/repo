@@ -37,3 +37,20 @@ Todos menos o Lupa podem trocar de papel em outras histórias. Os personagens hi
 2. Gere, recorte e anote no `rigs.json`: pescoço, ombros, cotovelos, centro dos olhos, centro e largura da boca, cor da pele.
 3. `python teste.py <nome>` desenha a folha com 8 bocas, olhares e poses. Só use depois de olhar a folha.
 4. Giro máximo seguro: cabeça 10°, braço 12°, braço "solto" 6°. Acima disso, gere outra pose.
+
+## Elenco novo (emus, vasa, pengo)
+| Nome no código | Quem é | Poses | Boca animada |
+|---|---|---|---|
+| `major`, `major_derrota` | major australiano, 1932 | normal, em pânico com penas | só a normal |
+| `emu`, `emu_a`, `emu_b` | o emu arrogante | retrato, dois desenhos de corrida | não |
+| `faz` | fazendeiro ex-soldado | normal | sim |
+| `rei` | rei nórdico fictício, 1628 | dedo erguido | sim |
+| `alm`, `alm_choque` | almirante medroso | normal, gritando | só a normal |
+| `juiz` | juiz de peruca | dando de ombros | sim |
+| `ilona`, `ilona_choque` | dona de casa húngara, 1946 | normal, chocada | só a normal |
+| `vend` | vendedor do mercado | normal | sim |
+| `poeta` | poeta sonhador | normal | sim |
+| `marujo_a`, `marujo_b` | marinheiro | dois desenhos de corrida | não |
+| `gari` | varredor de rua | varrendo | não |
+
+Cenários novos: f_trigo, f_lagoa, f_porto, f_conves, f_fundo, f_museu, f_conselho, f_mercado, f_budapeste, f_sarjeta.
