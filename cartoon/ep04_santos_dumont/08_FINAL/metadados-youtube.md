@@ -15,8 +15,7 @@ Em 1901, Alberto Santos-Dumont caiu numa árvore, caiu num hotel e, na terceira 
 00:38 Motor com fogo embaixo do balão
 00:56 O prêmio da Torre Eiffel
 01:15 19 de outubro de 1901
-01:42 Ganhou ou não ganhou?
-01:55 O que ele fez com o dinheiro
+01:42 Ganhou? E o que fez com o dinheiro
 02:03 Mesa de dois metros e dirigível na porta
 02:22 A carta do amigo
 

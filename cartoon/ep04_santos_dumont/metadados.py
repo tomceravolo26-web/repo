@@ -2,7 +2,7 @@
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); T = json.load(open(H + "/filme/longo/audio/timing.json"))["sentences"]
 at = lambda f: next(q["start"] for q in T if f in q["text"])
-CAP = [("Pendurado no pátio do hotel", None), ("A brincadeira do homem voa", "E essa teimosia"), ("Motor com fogo embaixo do balão", "Ele cresceu"), ("O prêmio da Torre Eiffel", "Aí um milionário"), ("19 de outubro de 1901", "Dezenove de outubro"), ("Ganhou ou não ganhou?", "Só que teve gente"), ("O que ele fez com o dinheiro", "E o que ele fez"), ("Mesa de dois metros e dirigível na porta", "A fama deixou"), ("A carta do amigo", "E a brincadeira?")]
+CAP = [("Pendurado no pátio do hotel", None), ("A brincadeira do homem voa", "E essa teimosia"), ("Motor com fogo embaixo do balão", "Ele cresceu"), ("O prêmio da Torre Eiffel", "Aí um milionário"), ("19 de outubro de 1901", "Dezenove de outubro"), ("Ganhou? E o que fez com o dinheiro", "Só que teve gente"), ("Mesa de dois metros e dirigível na porta", "A fama deixou"), ("A carta do amigo", "E a brincadeira?")]
 f = lambda t: "%02d:%02d" % (t // 60, t % 60); caps = "\n".join(f"{f(at(q) if q else 0)} {n}" for n, q in CAP)
 IA = "Desenho animado feito em código, com narração por IA."
 TIT = "Ele deu a volta na Torre Eiffel e doou o prêmio inteiro"

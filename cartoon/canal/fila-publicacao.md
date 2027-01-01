@@ -5,6 +5,8 @@ A página mostra só o episódio da vez (`python3 gera.py saida.html epNN_nome`)
 
 **Teste de 06 a 12/01/2027 (aprovado pelo Tom em 01/01):** 2 Shorts por dia, às 10h e 19h, com a lagosta e depois o café; longos 06/01 e 09/01 às 18h. Continua com média perto de 1.000 views por Short; volta a 1 por dia abaixo de 600.
 
+**De 13 a 19/01:** o EP04 ocupa um horário por dia. O outro horário de cada dia está reservado para o EP05, se o teste mandar continuar em 2 por dia.
+
 Ritmo normal: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h para comparar horários. Rever após duas semanas de números.
 
 | # | vídeo | publica em (BRT) | título | postado |
@@ -33,3 +35,11 @@ Ritmo normal: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por di
 | 22 | EP03 short05 | 11/01 19h | O chefe mandou parar. Ele inventou o café solúvel #shorts | não |
 | 23 | EP03 short06 | 12/01 10h | O Brasil já pagou o pão com café #shorts | não |
 | 24 | EP03 short07 | 12/01 19h | Por que queimar o café em vez de dar de graça? #shorts | não |
+| 25 | EP04 longo | 13/01 18h | Ele deu a volta na Torre Eiffel e doou o prêmio inteiro | não |
+| 26 | EP04 short01 | 13/01 19h | Ele ganhou uma fortuna e deu tudo #shorts | não |
+| 27 | EP04 short02 | 14/01 10h | Ele estacionou um dirigível na porta de casa #shorts | não |
+| 28 | EP04 short03 | 15/01 19h | Ele caiu num hotel e encomendou outro dirigível #shorts | não |
+| 29 | EP04 short04 | 16/01 10h | Ela pilotou antes dos irmãos Wright #shorts | não |
+| 30 | EP04 short05 | 17/01 19h | Ele caiu numa árvore e a princesa mandou o almoço #shorts | não |
+| 31 | EP04 short06 | 18/01 10h | Para jantar na casa dele, só com escada #shorts | não |
+| 32 | EP04 short07 | 19/01 19h | Riram dele numa brincadeira de criança #shorts | não |
