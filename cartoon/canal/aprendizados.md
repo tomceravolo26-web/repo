@@ -29,3 +29,9 @@ Números do canal em 01/01/2027, 15h39 (print do Tom; 3 dias no ar, 4 Shorts e o
 - Falta: "escolheram assistir", duração média de cada Short e views do longo.
 - 01/01, 15h43: S3 com 1.254 views em 21 h, 17 curtidas, +2 inscritos; subiu nas primeiras horas (umas 4, lidas no gráfico) e parou. S4 com 851 em 3 h, 13 curtidas, +1 inscrito, ainda subindo.
 - Público do S3: 18 a 24 anos 7%, 25 a 34 27%, 35 a 44 26%; o resto não apareceu no print.
+
+Da produção do EP04:
+- O cache de peças encheu o disco (48 GB) no meio do vídeo longo. `render.sh` agora limpa `/tmp/cartoon_cache/` depois de cada vídeo.
+- Numa cena com vários personagens, o gesto que conta a história precisa encostar em quem o faz: o dedo do Alberto parecia ser do menino ao lado.
+- Objeto que sustenta alguém (telhado do bombeiro) precisa descer até o fim da tela.
+- Capítulo do YouTube precisa ter 10 s ou mais: conferir os tempos antes de fechar a descrição.
