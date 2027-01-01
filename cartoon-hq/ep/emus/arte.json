@@ -1,0 +1,106 @@
+[
+{
+"id": "major",
+"estilo": "per",
+"seed": 101,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a proud stubborn army major in 1932, age 45, square jaw with a huge chin, clean-shaven face with no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, thick black eyebrows, wide closed mouth, khaki officer uniform with brown leather cross belt and brass buttons, wide-brim khaki slouch hat. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+},
+{
+"id": "f_trigo",
+"estilo": "fundo",
+"seed": 102,
+"w": 624,
+"h": 1104,
+"prompt": "A wide Australian outback wheat farm at sunset seen from the front: big mustard yellow and dusty lilac sky with hand-drawn clouds, a far farmhouse and a metal windmill silhouette on the horizon line in the middle, golden wheat field behind. The bottom third is empty dry reddish dirt ground."
+},
+{
+"id": "emu_a",
+"estilo": "obj",
+"seed": 103,
+"w": 768,
+"h": 768,
+"prompt": "One full-body emu bird running fast to the right, side view, shaggy dark brown round feather body, long blue-grey neck stretched forward, orange eyes, long thin strong legs wide apart in full stride with both feet off the ground, angry determined look."
+},
+{
+"id": "emu",
+"estilo": "per",
+"seed": 104,
+"w": 688,
+"h": 848,
+"prompt": "Front view portrait character of a smug arrogant emu bird, long shaggy blue-grey neck coming up from a big round body of dark brown feathers, small head with messy black feathers standing up like a mohawk, short wide dark closed beak, big expressive round eyes with large white sclera and small dark pupils, one eyebrow raised, looking straight at the viewer, very funny attitude."
+},
+{
+"id": "faz",
+"estilo": "per",
+"seed": 105,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a desperate sunburned Australian wheat farmer in 1932, age 40, thin, clean-shaven face with no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, big ears, freckles, worried eyebrows, closed mouth, worn brown felt hat, patched light blue shirt with rolled sleeves, suspenders, one old military medal on the chest. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+},
+{
+"id": "metra",
+"estilo": "obj",
+"seed": 106,
+"w": 864,
+"h": 608,
+"prompt": "Two scared young 1930s soldiers in khaki uniforms and slouch hats lying behind sandbags with an old machine gun on a tripod pointing to the right, side view, the barrel points to the right edge."
+},
+{
+"id": "caminhao",
+"estilo": "obj",
+"seed": 107,
+"w": 864,
+"h": 672,
+"prompt": "A 1930s green army pickup truck driving fast to the right, side view, one khaki soldier standing in the open cargo bed holding tight to a machine gun mounted on a pole, his hat flying, full truck visible with wheels."
+},
+{
+"id": "emu_b",
+"estilo": "obj",
+"seed": 108,
+"w": 768,
+"h": 768,
+"prompt": "The same emu bird, same colors, same drawing style, running to the right, side view, but now the legs are crossed together under the body, one foot touching the ground, neck slightly lower.",
+"ref": [
+"emu_a"
+],
+"refpx": 330000
+},
+{
+"id": "trigo",
+"estilo": "obj",
+"seed": 109,
+"w": 864,
+"h": 512,
+"prompt": "A wide dense row of ripe golden wheat stalks standing upright, front view, flat straight bottom edge."
+},
+{
+"id": "cerca",
+"estilo": "obj",
+"seed": 110,
+"w": 864,
+"h": 512,
+"prompt": "A broken wooden ranch fence with snapped rails, bent wire and splinters, front view, wide."
+},
+{
+"id": "f_lagoa",
+"estilo": "fundo",
+"seed": 111,
+"w": 624,
+"h": 1104,
+"prompt": "A dry Australian valley at dawn seen from the front: small pond of water in the middle, low bare hills, a few eucalyptus tree silhouettes on both sides, dark aubergine sky with a big mustard yellow sun on the horizon. The bottom third is empty dark dirt ground."
+},
+{
+"id": "major_derrota",
+"estilo": "per",
+"seed": 112,
+"w": 688,
+"h": 848,
+"prompt": "The same man, same face, same huge chin, same hat, same khaki uniform, same drawing style. Now he is shocked and humiliated: eyes wide open, mouth wide open screaming, hat crooked, brown feathers stuck on his uniform and hat, both hands on his cheeks.",
+"ref": [
+"major"
+],
+"refpx": 330000
+}
+]

@@ -1,0 +1,118 @@
+[
+{
+"id": "ilona",
+"estilo": "per",
+"seed": 301,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a smart tired Hungarian housewife in 1946, age 38, round face, big expressive eyes with large white sclera and small dark pupils, thick dark eyebrows, small closed mouth, red headscarf with small white dots tied under the chin, some dark hair showing, worn teal wool coat with big buttons. Both arms spread out away from her body, open hands palms up, five fingers on each hand."
+},
+{
+"id": "f_budapeste",
+"estilo": "fundo",
+"seed": 302,
+"w": 624,
+"h": 1104,
+"prompt": "A street of Budapest in 1946 after the war seen from the front: damaged old buildings with holes and broken windows on both sides, far dome silhouette, smoky dusty lilac and mustard yellow sky. The bottom third is an empty cobblestone street."
+},
+{
+"id": "f_mercado",
+"estilo": "fundo",
+"seed": 303,
+"w": 624,
+"h": 1104,
+"prompt": "Inside a 1940s European market hall seen from the front: iron arches, shelves with jars and hanging garlic and sausages in the background, a hanging metal dome lamp at the top right corner throwing a diagonal cone of yellow light. The bottom third is the front of a big wooden market counter with horizontal straight edge, completely empty countertop."
+},
+{
+"id": "vend",
+"estilo": "per",
+"seed": 304,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a grumpy fat grocer in 1946, age 50, bald, clean-shaven double chin, no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, one thick black eyebrow raised, closed mouth, white shirt with rolled sleeves, green striped apron, pencil behind the ear. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+},
+{
+"id": "poeta",
+"estilo": "per",
+"seed": 305,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a fictional young romantic poet in 1946, very thin long face, clean-shaven with no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, messy curly brown hair, closed mouth happy smile, long yellow scarf, brown corduroy jacket with elbow patches. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+},
+{
+"id": "balanca",
+"estilo": "obj",
+"seed": 306,
+"w": 768,
+"h": 768,
+"prompt": "A large antique brass and iron market balance scale with two empty round hanging pans, front view, perfectly symmetrical."
+},
+{
+"id": "frango",
+"estilo": "obj",
+"seed": 307,
+"w": 640,
+"h": 640,
+"prompt": "One live funny white chicken with red comb standing, full body side view facing left, suspicious look."
+},
+{
+"id": "garrafas",
+"estilo": "obj",
+"seed": 308,
+"w": 512,
+"h": 640,
+"prompt": "Two glass bottles full of golden cooking oil with cork stoppers, standing side by side, front view, no labels."
+},
+{
+"id": "legumes",
+"estilo": "obj",
+"seed": 309,
+"w": 704,
+"h": 576,
+"prompt": "A small bundle of fresh vegetables: three carrots with green tops, two potatoes, one onion and one cabbage, piled together, front view."
+},
+{
+"id": "pao",
+"estilo": "obj",
+"seed": 310,
+"w": 640,
+"h": 512,
+"prompt": "One big round rustic loaf of bread with a cross cut on top, golden brown crust, front view."
+},
+{
+"id": "carrinho",
+"estilo": "obj",
+"seed": 311,
+"w": 832,
+"h": 640,
+"prompt": "An old wooden wheelbarrow overflowing with a mountain of loose blank pale green paper bills, side view."
+},
+{
+"id": "gari",
+"estilo": "obj",
+"seed": 312,
+"w": 704,
+"h": 832,
+"prompt": "One 1940s street sweeper man, full body side view facing left, grey cap, blue overalls, pushing a big straw broom on the ground with both hands."
+},
+{
+"id": "f_sarjeta",
+"estilo": "fundo",
+"seed": 313,
+"w": 624,
+"h": 1104,
+"prompt": "Old European street gutter seen close from the front: wet cobblestones, a stone curb and a big dark iron storm drain opening in the middle of the curb, dusty lilac wall behind, yellow street lamp light from the top left. The bottom third is empty cobblestone."
+},
+{
+"id": "ilona_choque",
+"estilo": "per",
+"seed": 314,
+"w": 688,
+"h": 848,
+"prompt": "The same woman, same face, same red headscarf with white dots, same teal coat, same drawing style. Now she is shocked: eyes wide open, eyebrows raised high, mouth wide open, both hands on her cheeks.",
+"ref": [
+"ilona"
+],
+"refpx": 330000
+}
+]

@@ -102,7 +102,7 @@ def _pisca(t,s):
     k=int(t/2.7);b=k*2.7+.4+sorte(k,s).random()*1.7;d=abs(t-b-.08);return cl(1-(d-.02)/.06) if d<.09 else 0.
 def boneco(c,nome,t,x,y,esc=1.,pose=None,olhar=(0,0),boca=None,piscar=True,palpebra=0.,esp=False,a=1.,sombra=True,rot=0,pupila=1.):
     """(x,y) = meio da base do personagem. pose: cabeca, cabeca_x/y, tronco, ombros, estica, bracos=((ombro,cotovelo),...) em graus."""
-    if nome not in RIGS and os.environ.get('RASCUNHO'): nome='reis'
+    if os.environ.get('RASCUNHO') and (nome not in RIGS or not os.path.exists(f'{ARTE}/{nome}.webp')): nome='reis'
     g=RIGS[nome];im,S=_base(nome);V,idx,S,w,h=_malha(nome);pose=dict(pose or {});pose['cabeca']=pose.get('cabeca',0)+ruido(t,g.get('fase',0))*1.3;pose['tronco']=pose.get('tronco',0)+ruido(t*.7,3+g.get('fase',0))*.6
     D=_deforma(nome,V,_pc(nome),t,pose);c.save();c.translate(x,y);c.rotate(rot);c.scale((-1 if esp else 1)*esc,esc);c.translate(-w/2,-h)
     sh=im.makeShader(skia.TileMode.kDecal,skia.TileMode.kDecal,LIN);pts=[skia.Point(float(p),float(q)) for p,q in D];tx=[skia.Point(float(p*S),float(q*S)) for p,q in V]

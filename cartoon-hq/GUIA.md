@@ -15,6 +15,10 @@ Motor próprio em Python + Skia. Custo zero: arte, voz, som e vídeo saem de mod
 | `legenda.py` | Legenda palavra por palavra |
 | `som.py` | Trilha e efeitos, lidos da mesma lista de tempos da animação |
 | `ep_<nome>.py` | O episódio: uma função por cena, `CENAS`, `TRANS`, `SONS`, `MUSICA` |
+| `palco.py` | **Comece por aqui.** Um import só: transições, `monta(globals())`, corrida, jornal, relógio, tiros, água, cédula com qualquer valor, cofre, gangorra |
+| `fumaca_teste.py` | Passa pelo episódio inteiro em miniatura e lista erro de código |
+| `capas.py` + `capa.py` | Capa de cada episódio |
+| `PAUTAS.md` | Banco de histórias |
 | `render.py` | Folha de quadros, prévia e final |
 | `revisar.py` | Auditoria automática do MP4 |
 
@@ -26,9 +30,9 @@ Motor próprio em Python + Skia. Custo zero: arte, voz, som e vídeo saem de mod
 5. **Plano de cenas:** 14 a 18 cenas. Para cada uma: cenário, quem está, o que a pessoa FAZ, qual número vira objeto, como entra e como sai. Não repetir a transição anterior.
 6. **Arte:** `ep/<ep>/arte.json`, depois `gerar_imagem.py`. Uns 2,5 min por imagem; poses editadas, 4 a 7 min. Reaproveite elenco e cenários de outros episódios.
 7. **Rig:** anote em `rigs.json` e confira com `teste.py <nome>`.
-8. **Episódio:** copie a estrutura de `ep_reis.py`. Tempo sempre com `T('palavra')`, nunca no chute.
+8. **Episódio:** copie a estrutura de `ep_emus.py` (usa o `palco.py`; o `ep_reis.py` é o primeiro, com tudo dentro). Tempo sempre com `T('palavra')`, nunca no chute.
 9. **Conferir parado:** `render.py <ep> q 1.0 2.5 ...` mostra os quadros numa folha em segundos.
-10. **Som:** `som.py <ep>`. **Final:** `render.py <ep> final` (uns 10 min).
+10. **Som:** `TRILHA` no episódio escolhe a música: `golpe`, `marcha`, `mar` ou `cigana`. Depois `som.py <ep>`. **Final:** `render.py <ep> final` (uns 10 min).
 11. **Revisar:** `revisar.py out/<ep>_final.mp4` e olhar TODAS as folhas. Corrigir e renderizar de novo.
 
 ## Receitas de movimento

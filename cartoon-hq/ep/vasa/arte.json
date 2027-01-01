@@ -1,0 +1,126 @@
+[
+{
+"id": "alm",
+"estilo": "per",
+"seed": 201,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a nervous Swedish admiral in the year 1628, age 55, big round nose, clean-shaven face with no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, grey eyebrows, long grey hair to the shoulders, closed mouth, black wide-brim hat with a yellow feather, dark blue doublet with gold buttons and a big white lace collar. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+},
+{
+"id": "rei",
+"estilo": "per",
+"seed": 202,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a bossy impatient fictional Nordic king in the year 1628, strong round body, blond hair, short pointed blond chin beard and no moustache, big expressive eyes with large white sclera and small dark pupils, thick blond eyebrows, closed mouth, golden crown with red stones, crimson velvet coat with golden embroidery and a large white lace collar. One arm raised pointing the index finger up beside his head, the other hand closed on his hip."
+},
+{
+"id": "vasa",
+"estilo": "obj",
+"seed": 203,
+"w": 832,
+"h": 832,
+"prompt": "A complete majestic Swedish 17th century warship galleon, full side view facing right, very tall ornate golden carved stern on the left, three masts with many cream sails, blue and yellow flags, two long rows of open square gun ports with cannons sticking out, dark brown wooden hull, no water."
+},
+{
+"id": "f_porto",
+"estilo": "fundo",
+"seed": 204,
+"w": 624,
+"h": 1104,
+"prompt": "The harbor of Stockholm in the year 1628 seen from the water: far silhouettes of church towers with pointed steeples, castle and old tall houses on the horizon line in the middle, dusty lilac and mustard yellow sky with hand-drawn clouds, calm dark blue-purple water in the whole lower half with simple hand-drawn wave lines."
+},
+{
+"id": "f_conves",
+"estilo": "fundo",
+"seed": 205,
+"w": 624,
+"h": 1104,
+"prompt": "The wide empty wooden upper deck of a 17th century sailing warship seen from the side at dock: wooden railing with carved posts in the middle, thick mast and hanging ropes, harbor town silhouettes far behind, mustard yellow sky. The bottom third is an empty plank floor."
+},
+{
+"id": "marujo_a",
+"estilo": "obj",
+"seed": 216,
+"w": 640,
+"h": 768,
+"prompt": "One 17th century Swedish sailor running fast to the right, full body side view, barefoot, loose cream linen shirt with rolled sleeves, red knitted wool beanie hat without any brim or visor, baggy brown knee breeches, long messy hair, legs wide apart in full stride, arms swinging, scared face with big eyes."
+},
+{
+"id": "marujo_b",
+"estilo": "obj",
+"seed": 207,
+"w": 640,
+"h": 768,
+"prompt": "The same sailor, same red knitted hat, same clothes, same drawing style, running to the right, full body side view, now with legs crossed close together under the body and arms in the opposite swing.",
+"ref": [
+"marujo_a"
+],
+"refpx": 330000
+},
+{
+"id": "canhao",
+"estilo": "obj",
+"seed": 208,
+"w": 832,
+"h": 576,
+"prompt": "One big 17th century bronze ship cannon on a red wooden carriage with four small wheels, side view, barrel pointing to the right."
+},
+{
+"id": "f_fundo",
+"estilo": "fundo",
+"seed": 209,
+"w": 624,
+"h": 1104,
+"prompt": "Underwater deep sea scene seen from the front: dark teal and aubergine water, diagonal beam of pale yellow light coming from the surface at the top, small bubbles, sandy sea floor with rocks at the bottom quarter, empty."
+},
+{
+"id": "vasa_velho",
+"estilo": "obj",
+"seed": 210,
+"w": 832,
+"h": 832,
+"prompt": "The same old warship as a dark shipwreck, full side view facing right: only the black waterlogged wooden hull with tall carved stern and two rows of empty gun ports, broken short masts, no sails, no flags.",
+"ref": [
+"vasa"
+],
+"refpx": 330000
+},
+{
+"id": "f_museu",
+"estilo": "fundo",
+"seed": 211,
+"w": 624,
+"h": 1104,
+"prompt": "Inside a huge modern dark museum hall seen from the front: high ceiling with steel beams and spotlights throwing beams of warm yellow light, side balconies with railings, dark aubergine walls. The bottom third is an empty polished stone floor."
+},
+{
+"id": "f_conselho",
+"estilo": "fundo",
+"seed": 212,
+"w": 624,
+"h": 1104,
+"prompt": "Inside a 17th century royal council room seen from the front: dark wooden panels, tall window with lilac light, iron candle chandelier with warm yellow candle light, heavy red curtains. The bottom third is the front of a big dark wooden table with horizontal straight edge, completely empty tabletop."
+},
+{
+"id": "alm_choque",
+"estilo": "per",
+"seed": 213,
+"w": 688,
+"h": 848,
+"prompt": "The same man, same face, same big nose, same long grey hair, same black hat with yellow feather, same blue clothes, same drawing style. Now he is panicking: eyes wide open, mouth wide open screaming, both hands raised beside his head with open palms to the viewer.",
+"ref": [
+"alm"
+],
+"refpx": 330000
+},
+{
+"id": "juiz",
+"estilo": "per",
+"seed": 214,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a bored pompous 17th century judge, very thin, long chin, clean-shaven face with no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, half-closed eyelids, closed mouth, big curly white wig, black robe with huge round white ruff collar. Both arms spread out away from his body, open hands palms up, five fingers on each hand, shrugging."
+}
+]

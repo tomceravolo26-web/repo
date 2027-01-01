@@ -80,7 +80,7 @@ def odometro(c,t,valor,x,y,casas,s=110,pontos=True,rotulo='',rot=0,esc=1.,fundo_
 def folhinha(c,t,anos,x,y,s=1.):
     """Calendário de mesa: a folha do ano é arrancada quando o tempo passa. anos=[(instante,'1924'),...]"""
     w,h=210,190;c.save();c.translate(x,y);c.scale(s,s);c.rotate(math.sin(t*1.4)*.8-2);r=skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-w/2,-h/2,w,h),12,12);c.save();c.translate(8,10);c.drawRRect(r,P('#120818',.5));c.restore()
-    def fl(tx): c.drawRRect(r,P(PAPEL));c.drawRect(skia.Rect.MakeXYWH(-w/2+3,-h/2+6,w-6,46),P(VERM));c.drawRRect(r,P(TINTA,1,7));c.drawLine(-w/2,-h/2+52,w/2,-h/2+52,P(TINTA,1,5));texto(c,tx,0,62,70)
+    def fl(tx): c.drawRRect(r,P(PAPEL));c.drawRect(skia.Rect.MakeXYWH(-w/2+3,-h/2+6,w-6,46),P(VERM));c.drawRRect(r,P(TINTA,1,7));c.drawLine(-w/2,-h/2+52,w/2,-h/2+52,P(TINTA,1,5));texto(c,tx,0,62,min(70,70*(w-26)/larg(tx,70)))
     k=max([i for i,(a,_) in enumerate(anos) if t>=a] or [0]);fl(anos[k][1]);u=t-anos[k][0]
     if k and u<.6: c.save();v=u/.6;c.translate(v*260,-v*120+v*v*700);c.rotate(v*80);c.scale(1,1-.5*v);fl(anos[k-1][1]);c.restore()
     for q in(-50,50): c.drawCircle(q,-h/2,11,P(TINTA));c.drawArc(skia.Rect.MakeXYWH(q-11,-h/2-26,22,34),150,240,False,P(TINTA,1,11));c.drawArc(skia.Rect.MakeXYWH(q-11,-h/2-26,22,34),150,240,False,P('#8c8794',1,5))
