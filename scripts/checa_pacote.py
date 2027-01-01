@@ -7,7 +7,7 @@ import glob, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CEL = 60          # perto daqui o celular corta o título
 CPS = 21          # letras por segundo: acima disso a legenda fica difícil de ler
-INTERNO = re.compile(r"cole aqui|TODO|PREENCHER|\bxxx\b|lorem|\b[\w-]+\.md\b|preencha", re.I)
+INTERNO = re.compile(r"cole aqui|(?-i:\bTODO\b)|PREENCHER|\bxxx\b|lorem|\b[\w-]+\.md\b|preencha", re.I)
 
 def seg(t):
     v = 0
