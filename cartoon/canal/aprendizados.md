@@ -21,3 +21,9 @@ Da produção do EP03:
 - Texto em desenho espelhado sai ao contrário: fazer versão sem texto ou não espelhar.
 - Personagem de regata precisa do tom de pele em todas as peças (corpo, braço, mão).
 - Metáfora visual de economia precisa ser testada como conta: gangorra inverte oferta e preço, porque o lado pesado desce e o outro sobe. Usar colunas com setas.
+
+Números do canal em 01/01/2027, 15h39 (print do Tom; 3 dias no ar, 4 Shorts e o longo do EP01):
+- Total: 3,5 mil views, 62 curtidas (1,8%), 6 inscritos (1,7 por 1.000 views).
+- S1 (história inteira, abre com "São Paulo, 1959"): 271. S2 (abre com "dava para votar num rinoceronte"): 1,2 mil. S3 (abre com "Tiraram a candidata da cidade"): 1,2 mil. S4 (partido rinoceronte): 830 em 3 horas.
+- Hipótese, não conclusão: abrir pelo absurdo funciona melhor que abrir por lugar e data. O S1 também foi o primeiro Short do canal, o que pode explicar parte da diferença.
+- Falta: "escolheram assistir", duração média de cada Short e views do longo.
