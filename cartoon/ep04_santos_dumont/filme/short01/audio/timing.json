@@ -1,0 +1,140 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 45.681,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.99,
+   "text": "Ele ganhou uma fortuna dando a volta na Torre Eiffel."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.11,
+   "end": 4.017,
+   "text": "E deu tudo."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.237,
+   "end": 5.848,
+   "text": "Paris, 1901."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 5.968,
+   "end": 12.213,
+   "text": "Um milionário prometia cem mil francos para quem saísse do parque, contornasse a torre e voltasse em trinta minutos."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 12.333,
+   "end": 14.267,
+   "text": "Santos-Dumont foi de dirigível."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 14.387,
+   "end": 18.533,
+   "text": "Passou por cima dos juízes com vinte e nove minutos e trinta e um segundos."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 18.653,
+   "end": 20.36,
+   "text": "E gritou lá do alto: ganhei?"
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 20.58,
+   "end": 21.26,
+   "text": "Ganhou!"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 21.38,
+   "end": 22.741,
+   "text": "Só que aí veio a briga."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 22.861,
+   "end": 26.277,
+   "text": "Teve gente dizendo que só valia quando segurassem a corda."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 26.397,
+   "end": 28.656,
+   "text": "Aí dava quarenta segundos de atraso."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 28.876,
+   "end": 30.022,
+   "text": "No fim, pagaram."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 30.142,
+   "end": 32.965,
+   "text": "Com os extras, cento e vinte e cinco mil francos."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 33.085,
+   "end": 36.032,
+   "text": "Ele deu setenta e cinco mil para os pobres de Paris."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 36.152,
+   "end": 38.506,
+   "text": "E dividiu o resto com os funcionários."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 38.726,
+   "end": 40.022,
+   "text": "Não ficou com nada."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 40.142,
+   "end": 42.64,
+   "text": "Até o governo do Brasil mandar outro prêmio."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 42.76,
+   "end": 43.856,
+   "text": "Do mesmo valor."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 43.976,
+   "end": 45.461,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

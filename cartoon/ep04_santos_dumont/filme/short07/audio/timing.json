@@ -1,0 +1,168 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 47.788,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.044,
+   "text": "Todo mundo riu dele numa brincadeira de criança."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.164,
+   "end": 6.123,
+   "text": "Ele levou uns vinte anos para provar que estava certo."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.343,
+   "end": 7.483,
+   "text": "O jogo era assim."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.603,
+   "end": 9.336,
+   "text": "Alguém gritava: pomba voa!"
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 9.456,
+   "end": 11.345,
+   "text": "E todo mundo levantava o dedo."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 11.465,
+   "end": 12.324,
+   "text": "Abelha voa!"
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 12.444,
+   "end": 13.526,
+   "text": "Dedo para cima."
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "start": 13.646,
+   "end": 14.565,
+   "text": "Cachorro voa!"
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "start": 14.685,
+   "end": 16.57,
+   "text": "Quem levantasse pagava prenda."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 16.79,
+   "end": 19.12,
+   "text": "De vez em quando, gritavam: homem voa!"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 19.24,
+   "end": 20.364,
+   "text": "Era pegadinha."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 20.484,
+   "end": 22.874,
+   "text": "Mas o Alberto levantava o dedo, bem alto."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 22.994,
+   "end": 24.028,
+   "text": "Os outros riam."
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "start": 24.148,
+   "end": 25.818,
+   "text": "E ele se recusava a pagar."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 26.038,
+   "end": 30.452,
+   "text": "Em 1901, Alberto Santos-Dumont deu a volta na Torre Eiffel, voando."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 30.572,
+   "end": 32.369,
+   "text": "O mundo inteiro ficou sabendo."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 32.589,
+   "end": 34.422,
+   "text": "Aí chegou uma carta do Brasil."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 34.542,
+   "end": 36.362,
+   "text": "Era de um amigo daquela época."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 36.482,
+   "end": 39.072,
+   "text": "Dizia: você estava certo em levantar o dedo."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 39.292,
+   "end": 41.59,
+   "text": "E contava que o jogo tinha mudado de nome."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 41.71,
+   "end": 43.171,
+   "text": "Agora era: homem voa."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 43.291,
+   "end": 45.963,
+   "text": "E quem não levantasse o dedo pagava a prenda."
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "start": 46.083,
+   "end": 47.568,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

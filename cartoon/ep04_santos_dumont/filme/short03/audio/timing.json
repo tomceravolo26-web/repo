@@ -1,0 +1,147 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 46.366,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 1.96,
+   "text": "Ele caiu em cima de um hotel."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.08,
+   "end": 4.84,
+   "text": "E, na mesma noite, encomendou outro dirigível."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.06,
+   "end": 6.984,
+   "text": "Agosto de 1901."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.104,
+   "end": 10.158,
+   "text": "Santos-Dumont está numa prova que vale cem mil francos."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 10.278,
+   "end": 12.106,
+   "text": "Já deu a volta na Torre Eiffel."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.226,
+   "end": 15.417,
+   "text": "Só que o balão está vazando, por causa de uma molinha fraca."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 15.537,
+   "end": 17.377,
+   "text": "Ele percebeu antes da torre."
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "start": 17.497,
+   "end": 18.341,
+   "text": "E arriscou."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 18.561,
+   "end": 19.707,
+   "text": "O balão murcha."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 19.827,
+   "end": 23.072,
+   "text": "Os cabos afrouxam, e a hélice começa a cortar os cabos."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 23.192,
+   "end": 24.531,
+   "text": "Ele desliga o motor."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 24.651,
+   "end": 27.304,
+   "text": "Agora, o vento empurra ele de volta para a torre."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 27.524,
+   "end": 31.278,
+   "text": "A ponta do balão bate no telhado e estoura, igual a um saco de papel."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 31.398,
+   "end": 33.811,
+   "text": "A cesta fica pendurada no pátio do hotel."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 33.931,
+   "end": 34.929,
+   "text": "E ele, dentro."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 35.049,
+   "end": 37.277,
+   "text": "Os bombeiros estavam assistindo ao voo."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 37.397,
+   "end": 39.116,
+   "text": "Correram e jogaram uma corda."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 39.336,
+   "end": 42.574,
+   "text": "Vinte e dois dias depois, o dirigível novo estava pronto."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 42.694,
+   "end": 44.541,
+   "text": "E foi com ele que ganhou o prêmio."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 44.661,
+   "end": 46.146,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 48.14,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.48,
+   "text": "Ela pilotou uma máquina voadora antes dos irmãos Wright."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.6,
+   "end": 5.293,
+   "text": "E a família mandou esconder."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.513,
+   "end": 7.679,
+   "text": "Paris, junho de 1903."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.799,
+   "end": 12.08,
+   "text": "Aída de Acosta tinha dezenove anos e vivia visitando o galpão de Santos-Dumont."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 12.2,
+   "end": 14.483,
+   "text": "Ele ofereceu um passeio de dirigível."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 14.603,
+   "end": 16.27,
+   "text": "E ela: não quero ser levada."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 16.39,
+   "end": 17.579,
+   "text": "Quero ir sozinha."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 17.799,
+   "end": 18.655,
+   "text": "Ele deixou."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 18.775,
+   "end": 20.601,
+   "text": "Com uma condição: três aulas."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 20.721,
+   "end": 21.95,
+   "text": "Foi o curso inteiro."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 22.17,
+   "end": 24.597,
+   "text": "Ela entrou na cesta, gritou: soltem tudo!"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 24.717,
+   "end": 27.931,
+   "text": "E voou mais de um quilômetro, sozinha, até um campo de polo."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 28.051,
+   "end": 29.884,
+   "text": "Ele foi atrás, de bicicleta."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 30.104,
+   "end": 31.771,
+   "text": "Era dirigível, não avião."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 31.891,
+   "end": 33.754,
+   "text": "Mas tinha motor e tinha piloto."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 33.874,
+   "end": 37.466,
+   "text": "E o primeiro voo dos Wright só saiu quase seis meses depois."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 37.686,
+   "end": 40.626,
+   "text": "Os pais dela morreram de vergonha e pediram segredo."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 40.746,
+   "end": 43.612,
+   "text": "Ele contou a história num livro, mas sem o nome dela."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 43.732,
+   "end": 46.315,
+   "text": "O nome só apareceu quase trinta anos depois."
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "start": 46.435,
+   "end": 47.92,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

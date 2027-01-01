@@ -1,0 +1,133 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 43.506,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.141,
+   "text": "Ele caiu em cima de uma árvore."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.261,
+   "end": 4.187,
+   "text": "E mandaram o almoço lá para cima."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.407,
+   "end": 6.35,
+   "text": "Paris, julho de 1901."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.47,
+   "end": 10.168,
+   "text": "Santos-Dumont volta da Torre Eiffel de dirigível, quando o motor para."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 10.288,
+   "end": 11.624,
+   "text": "O vento leva tudo."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 11.744,
+   "end": 15.204,
+   "text": "E ele cai na castanheira mais alta do jardim de um milionário."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 15.424,
+   "end": 17.635,
+   "text": "Os empregados correm, esperando o pior."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 17.755,
+   "end": 20.635,
+   "text": "E encontram ele de pé, dentro da cesta, lá no alto."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 20.855,
+   "end": 23.981,
+   "text": "Do lado, morava uma vizinha famosa: a princesa Isabel."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 24.101,
+   "end": 26.6,
+   "text": "A mesma que assinou a Lei Áurea, agora no exílio."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 26.72,
+   "end": 29.455,
+   "text": "Ela soube que ia demorar para soltar o dirigível."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 29.575,
+   "end": 30.91,
+   "text": "E mandou o almoço."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 31.03,
+   "end": 32.304,
+   "text": "Para cima da árvore."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 32.524,
+   "end": 35.971,
+   "text": "Depois, mandou também uma medalha, para proteger de acidente."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 36.09,
+   "end": 37.469,
+   "text": "Ele usava no pulso."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 37.589,
+   "end": 40.524,
+   "text": "Uma semana depois da medalha, caiu em cima de um hotel."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 40.644,
+   "end": 41.682,
+   "text": "E saiu inteiro."
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 41.802,
+   "end": 43.286,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

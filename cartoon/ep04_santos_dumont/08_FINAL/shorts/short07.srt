@@ -1,0 +1,95 @@
+1
+00:00:00,250 --> 00:00:03,044
+Todo mundo riu dele numa brincadeira de criança.
+
+2
+00:00:03,164 --> 00:00:06,123
+Ele levou uns vinte anos para provar que estava certo.
+
+3
+00:00:06,343 --> 00:00:07,483
+O jogo era assim.
+
+4
+00:00:07,603 --> 00:00:09,336
+Alguém gritava: pomba voa!
+
+5
+00:00:09,456 --> 00:00:11,345
+E todo mundo levantava o dedo.
+
+6
+00:00:11,465 --> 00:00:12,324
+Abelha voa!
+
+7
+00:00:12,444 --> 00:00:13,526
+Dedo para cima.
+
+8
+00:00:13,646 --> 00:00:14,565
+Cachorro voa!
+
+9
+00:00:14,685 --> 00:00:16,570
+Quem levantasse pagava prenda.
+
+10
+00:00:16,790 --> 00:00:19,120
+De vez em quando, gritavam: homem voa!
+
+11
+00:00:19,240 --> 00:00:20,364
+Era pegadinha.
+
+12
+00:00:20,484 --> 00:00:22,874
+Mas o Alberto levantava o dedo, bem alto.
+
+13
+00:00:22,994 --> 00:00:24,028
+Os outros riam.
+
+14
+00:00:24,148 --> 00:00:25,818
+E ele se recusava a pagar.
+
+15
+00:00:26,038 --> 00:00:28,312
+Em 1901, Alberto Santos-Dumont deu
+
+16
+00:00:28,312 --> 00:00:30,452
+a volta na Torre Eiffel, voando.
+
+17
+00:00:30,572 --> 00:00:32,369
+O mundo inteiro ficou sabendo.
+
+18
+00:00:32,589 --> 00:00:34,422
+Aí chegou uma carta do Brasil.
+
+19
+00:00:34,542 --> 00:00:36,362
+Era de um amigo daquela época.
+
+20
+00:00:36,482 --> 00:00:39,072
+Dizia: você estava certo em levantar o dedo.
+
+21
+00:00:39,292 --> 00:00:41,590
+E contava que o jogo tinha mudado de nome.
+
+22
+00:00:41,710 --> 00:00:43,171
+Agora era: homem voa.
+
+23
+00:00:43,291 --> 00:00:45,963
+E quem não levantasse o dedo pagava a prenda.
+
+24
+00:00:46,083 --> 00:00:47,568
+E eu juro que aconteceu.

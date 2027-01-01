@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 44.027,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.279,
+   "text": "Este homem estacionou um dirigível na porta de casa."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.399,
+   "end": 5.081,
+   "text": "E subiu para tomar café."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.301,
+   "end": 7.175,
+   "text": "Junho de 1903."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.295,
+   "end": 10.917,
+   "text": "Santos-Dumont acorda às duas da manhã, porque quer a avenida vazia."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.037,
+   "end": 12.882,
+   "text": "Os funcionários ainda dormem."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 13.002,
+   "end": 15.084,
+   "text": "Ele pula o muro e acorda todo mundo."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 15.304,
+   "end": 20.588,
+   "text": "Sobe no menor dirigível dele e vem voando mais baixo que os telhados, arrastando uma corda no chão."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.708,
+   "end": 22.96,
+   "text": "Quando aparece uma árvore, pula por cima."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 23.18,
+   "end": 25.839,
+   "text": "No Arco do Triunfo, pensa em passar por baixo."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 25.959,
+   "end": 27.275,
+   "text": "Acha que não merece."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 27.395,
+   "end": 29.709,
+   "text": "Contorna pela direita, como manda a lei."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 29.829,
+   "end": 31.034,
+   "text": "E aí se perde!"
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 31.154,
+   "end": 33.925,
+   "text": "Lá de cima, todas as avenidas parecem iguais."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 34.145,
+   "end": 37.198,
+   "text": "Ele olha para trás, acha a rua e desce na esquina de casa."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 37.318,
+   "end": 39.497,
+   "text": "Dois empregados seguram o dirigível."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 39.617,
+   "end": 42.202,
+   "text": "E ele toma o café na janela, olhando para a vaga."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 42.322,
+   "end": 43.807,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

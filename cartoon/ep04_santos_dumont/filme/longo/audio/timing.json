@@ -1,0 +1,441 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.0,
+ "total": 159.449,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 1.91,
+   "text": "Paris, 1901."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.03,
+   "end": 6.543,
+   "text": "Um brasileiro está pendurado no pátio de um hotel, dentro de uma cesta de vime."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 6.663,
+   "end": 9.169,
+   "text": "Em cima dele, o que sobrou de um dirigível."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 9.289,
+   "end": 11.693,
+   "text": "Os bombeiros jogam uma corda e puxam."
+  },
+  {
+   "para": 0,
+   "sent": 4,
+   "start": 11.813,
+   "end": 14.121,
+   "text": "Na mesma noite, ele encomenda outro."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 14.341,
+   "end": 16.477,
+   "text": "O nome dele é Alberto Santos-Dumont."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 16.597,
+   "end": 19.793,
+   "text": "E essa teimosia começou numa brincadeira de criança."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 19.913,
+   "end": 21.671,
+   "text": "Alguém gritava: pomba voa!"
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 21.791,
+   "end": 23.713,
+   "text": "E todo mundo levantava o dedo."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 23.833,
+   "end": 24.716,
+   "text": "Abelha voa!"
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "start": 24.836,
+   "end": 25.956,
+   "text": "Dedo para cima."
+  },
+  {
+   "para": 1,
+   "sent": 6,
+   "start": 26.076,
+   "end": 28.246,
+   "text": "Só que tinha pegadinha: cachorro voa!"
+  },
+  {
+   "para": 1,
+   "sent": 7,
+   "start": 28.366,
+   "end": 30.733,
+   "text": "Quem levantasse o dedo pagava prenda."
+  },
+  {
+   "para": 1,
+   "sent": 8,
+   "start": 30.853,
+   "end": 32.754,
+   "text": "Às vezes gritavam: homem voa!"
+  },
+  {
+   "para": 1,
+   "sent": 9,
+   "start": 32.874,
+   "end": 33.957,
+   "text": "Todo mundo ria."
+  },
+  {
+   "para": 1,
+   "sent": 10,
+   "start": 34.077,
+   "end": 36.101,
+   "text": "E só o Alberto levantava o dedo."
+  },
+  {
+   "para": 1,
+   "sent": 11,
+   "start": 36.221,
+   "end": 37.084,
+   "text": "Bem alto."
+  },
+  {
+   "para": 1,
+   "sent": 12,
+   "start": 37.204,
+   "end": 38.693,
+   "text": "E se recusava a pagar."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 38.913,
+   "end": 41.062,
+   "text": "Ele cresceu numa fazenda de café."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 41.182,
+   "end": 43.731,
+   "text": "Aos doze anos, já dirigia a locomotiva."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 43.851,
+   "end": 47.037,
+   "text": "Depois, foi para Paris e inventou de botar motor em balão."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 47.157,
+   "end": 52.553,
+   "text": "Pensa bem: um motor que cospe fogo, pendurado embaixo de um balão cheio de gás que explode."
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "start": 52.673,
+   "end": 54.443,
+   "text": "Uma vez, pegou fogo mesmo."
+  },
+  {
+   "para": 2,
+   "sent": 5,
+   "start": 54.563,
+   "end": 56.129,
+   "text": "Ele apagou com o chapéu."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 56.349,
+   "end": 58.726,
+   "text": "Aí um milionário prometeu cem mil francos."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 58.846,
+   "end": 63.305,
+   "text": "A regra: sair do parque, dar a volta na Torre Eiffel e voltar, em trinta minutos."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 63.425,
+   "end": 68.933,
+   "text": "Na primeira tentativa, ele levou quarenta, o motor parou, e ele caiu em cima de uma árvore."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 69.053,
+   "end": 72.139,
+   "text": "Na segunda, o balão murchou, e ele caiu em cima do hotel."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 72.259,
+   "end": 75.626,
+   "text": "Vinte e dois dias depois, o dirigível novo estava pronto."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 75.846,
+   "end": 78.461,
+   "text": "Dezenove de outubro de 1901."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 78.581,
+   "end": 79.909,
+   "text": "O tempo está ruim."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 80.029,
+   "end": 82.712,
+   "text": "Dos vinte e cinco juízes, só cinco aparecem."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 82.832,
+   "end": 83.554,
+   "text": "Ele sai."
+  },
+  {
+   "para": 4,
+   "sent": 4,
+   "start": 83.674,
+   "end": 85.964,
+   "text": "Em nove minutos, já deu a volta na torre."
+  },
+  {
+   "para": 4,
+   "sent": 5,
+   "start": 86.084,
+   "end": 88.262,
+   "text": "Só que, na volta, o motor quase para."
+  },
+  {
+   "para": 4,
+   "sent": 6,
+   "start": 88.382,
+   "end": 90.602,
+   "text": "Ele larga o leme para mexer no motor."
+  },
+  {
+   "para": 4,
+   "sent": 7,
+   "start": 90.722,
+   "end": 92.971,
+   "text": "O balão empina, e a multidão grita."
+  },
+  {
+   "para": 4,
+   "sent": 8,
+   "start": 93.091,
+   "end": 93.907,
+   "text": "Ele segue."
+  },
+  {
+   "para": 4,
+   "sent": 9,
+   "start": 94.027,
+   "end": 98.401,
+   "text": "E passa por cima dos juízes com vinte e nove minutos e trinta e um segundos."
+  },
+  {
+   "para": 4,
+   "sent": 10,
+   "start": 98.521,
+   "end": 100.357,
+   "text": "Lá do alto, pergunta: ganhei?"
+  },
+  {
+   "para": 4,
+   "sent": 11,
+   "start": 100.477,
+   "end": 102.366,
+   "text": "E todo mundo responde: ganhou!"
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 102.586,
+   "end": 104.794,
+   "text": "Só que teve gente dizendo que não."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 104.914,
+   "end": 107.975,
+   "text": "Que só valia quando segurassem a corda do dirigível."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 108.095,
+   "end": 110.765,
+   "text": "Aí dava trinta minutos e quarenta segundos."
+  },
+  {
+   "para": 5,
+   "sent": 3,
+   "start": 110.885,
+   "end": 112.39,
+   "text": "No fim, o prêmio saiu."
+  },
+  {
+   "para": 5,
+   "sent": 4,
+   "start": 112.51,
+   "end": 115.163,
+   "text": "Cento e vinte e cinco mil francos, somando tudo."
+  },
+  {
+   "para": 5,
+   "sent": 5,
+   "start": 115.283,
+   "end": 117.048,
+   "text": "E o que ele fez com o dinheiro?"
+  },
+  {
+   "para": 5,
+   "sent": 6,
+   "start": 117.168,
+   "end": 117.686,
+   "text": "Deu."
+  },
+  {
+   "para": 5,
+   "sent": 7,
+   "start": 117.806,
+   "end": 120.4,
+   "text": "Setenta e cinco mil para os pobres de Paris."
+  },
+  {
+   "para": 5,
+   "sent": 8,
+   "start": 120.52,
+   "end": 122.935,
+   "text": "E o resto para quem trabalhava com ele."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 123.155,
+   "end": 125.707,
+   "text": "A fama deixou a vida dele ainda mais estranha."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 125.827,
+   "end": 129.436,
+   "text": "Ele jantava com os amigos numa mesa de dois metros de altura."
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "start": 129.556,
+   "end": 132.76,
+   "text": "Parava o dirigível na porta de casa para tomar café."
+  },
+  {
+   "para": 6,
+   "sent": 3,
+   "start": 132.88,
+   "end": 138.338,
+   "text": "Em 1906, subiu num avião, diante do público, e voou duzentos e vinte metros."
+  },
+  {
+   "para": 6,
+   "sent": 4,
+   "start": 138.458,
+   "end": 142.276,
+   "text": "Depois, fez um aviãozinho e deixou qualquer pessoa copiar, de graça."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 142.496,
+   "end": 143.668,
+   "text": "E a brincadeira?"
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "start": 143.788,
+   "end": 146.249,
+   "text": "Depois do prêmio, chegou uma carta do Brasil."
+  },
+  {
+   "para": 7,
+   "sent": 2,
+   "start": 146.369,
+   "end": 148.035,
+   "text": "Era de um amigo de infância."
+  },
+  {
+   "para": 7,
+   "sent": 3,
+   "start": 148.155,
+   "end": 152.768,
+   "text": "Ele contava que as crianças ainda brincavam, mas o jogo tinha mudado de nome."
+  },
+  {
+   "para": 7,
+   "sent": 4,
+   "start": 152.888,
+   "end": 154.738,
+   "text": "Agora se chamava: homem voa."
+  },
+  {
+   "para": 7,
+   "sent": 5,
+   "start": 154.858,
+   "end": 157.568,
+   "text": "E quem não levantasse o dedo pagava a prenda."
+  },
+  {
+   "para": 7,
+   "sent": 6,
+   "start": 157.688,
+   "end": 159.229,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}

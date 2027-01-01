@@ -1,0 +1,147 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 45.449,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.485,
+   "text": "Para jantar na casa dele, você precisava de uma escada."
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.605,
+   "end": 6.071,
+   "text": "A mesa tinha mais de dois metros de altura."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.291,
+   "end": 8.058,
+   "text": "Paris, 1903."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.178,
+   "end": 10.236,
+   "text": "Santos-Dumont passava o dia voando."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 10.356,
+   "end": 12.413,
+   "text": "E queria jantar com a mesma vista."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.533,
+   "end": 16.031,
+   "text": "Então, fez uma mesa gigante e cadeiras de pernas compridas."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 16.151,
+   "end": 19.411,
+   "text": "Os convidados subiam por uma escadinha e comiam lá no alto."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 19.631,
+   "end": 23.33,
+   "text": "Anos depois, de volta ao Brasil, ele fez uma casa em Petrópolis."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 23.45,
+   "end": 25.493,
+   "text": "E conseguiu ser mais estranho ainda."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 25.713,
+   "end": 28.21,
+   "text": "A escada só tem meio degrau de cada vez."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 28.33,
+   "end": 30.807,
+   "text": "Para subir, tem que começar com o pé direito."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 30.927,
+   "end": 32.566,
+   "text": "Com o esquerdo, você trava."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 32.686,
+   "end": 34.922,
+   "text": "O chuveiro era quente, aquecido a álcool."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 35.042,
+   "end": 35.9,
+   "text": "E cozinha?"
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "start": 36.02,
+   "end": 36.785,
+   "text": "Não tinha."
+  },
+  {
+   "para": 3,
+   "sent": 6,
+   "start": 36.905,
+   "end": 38.39,
+   "text": "A comida vinha de um hotel."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 38.61,
+   "end": 40.023,
+   "text": "A casa ainda está lá."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 40.143,
+   "end": 41.031,
+   "text": "Virou museu."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 41.151,
+   "end": 43.624,
+   "text": "E todo visitante entra com o pé direito."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 43.744,
+   "end": 45.229,
+   "text": "E eu juro que aconteceu."
+  }
+ ]
+}
