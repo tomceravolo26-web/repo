@@ -13,4 +13,6 @@ Produção automática dos mini-documentários do canal **Por Trás de Tudo** (Y
 
 Vídeos, áudios e imagens renderizadas não ficam no repositório (são grandes): as camadas são regeneradas pelos scripts `assets_*.py`, e cada episódio entrega o pacote em `episodes/<EP>/08_FINAL/`.
 
+- `cartoon/`: estilo cartoon 2D (01/01/2027): marionetes com boca sincronizada, números animados, transições e o primeiro episódio. Comece por `cartoon/GUIA.md`
+
 **Regra:** nada é publicado sem a autorização explícita do Tom.

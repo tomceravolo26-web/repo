@@ -1,0 +1,218 @@
+[
+{
+"id": "reis",
+"estilo": "per",
+"seed": 11,
+"w": 832,
+"h": 1024,
+"prompt": "Waist-up front view character of a cunning 1920s con man, age 28, slim long face, big expressive eyes with large white sclera and small dark pupils, thick arched black eyebrows, thin pencil moustache, slicked-back glossy black hair with a side part, sly closed-mouth smirk. He wears an emerald green three-piece suit, cream shirt with stiff collar, crimson necktie and a gold pocket watch chain. Both arms are spread out away from his body, open palms up, five fingers on each hand, shrugging with confidence."
+},
+{
+"id": "f_escritorio",
+"estilo": "fundo",
+"seed": 5,
+"w": 624,
+"h": 1104,
+"prompt": "Inside a shabby 1920s office seen from the front: cracked plaster wall, lilac on the upper third and dark aubergine paint below with a ragged torn edge between them, one hanging metal dome lamp at the top right corner throwing a diagonal cone of yellow light, a small wall shelf with two bottles on the right. The bottom third is the front of a big dark mahogany wooden table with visible grain, horizontal straight edge, completely empty tabletop."
+},
+{
+"id": "reis_grades",
+"estilo": "per",
+"seed": 21,
+"w": 688,
+"h": 848,
+"ref": [
+"reis"
+],
+"prompt": "The same man, same face, same hair, same moustache, same green suit, same drawing style. Now both his fists are raised in front of his shoulders, each fist closed tightly as if gripping an invisible vertical pole, elbows down, leaning slightly forward, annoyed plotting look.",
+"refpx": 330000
+},
+{
+"id": "lupa",
+"estilo": "per",
+"seed": 33,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a friendly curious investigator, brown-skinned Brazilian man around 35, round face, big expressive eyes with large white sclera and small dark pupils behind large round black glasses, thick black eyebrows, short curly beard, closed-mouth curious smile, mustard yellow flat cap, mustard yellow trench coat with wide lapels over a navy blue turtleneck. His left hand raises a big golden magnifying glass beside his shoulder, his right arm is bent with the index finger pointing up."
+},
+{
+"id": "graf",
+"estilo": "per",
+"seed": 42,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a pompous elderly English printing house owner in the 1920s, round fat body, pink cheeks, huge white walrus moustache and white sideburns, bald on top, a monocle on one eye, big expressive eyes with large white sclera and small dark pupils, black tailcoat, burgundy waistcoat, grey cravat, ink stains on his fingers. Arms slightly away from the body, hands holding his lapels proudly, satisfied look."
+},
+{
+"id": "caixa",
+"estilo": "per",
+"seed": 52,
+"w": 688,
+"h": 848,
+"prompt": "Waist-up front view character of a skinny suspicious bank teller in 1925, age 50, long nose, thin round glasses, big expressive eyes with large white sclera and small dark pupils squinting with doubt, one eyebrow raised, grey hair combed over, green transparent visor cap, white shirt with black sleeve garters, brown vest, blue bow tie. One hand on his chin, the other hand raised pinching one plain pale green blank paper sheet by its corner."
+},
+{
+"id": "mao_carimbo",
+"estilo": "obj",
+"seed": 61,
+"w": 688,
+"h": 864,
+"prompt": "A human fist and forearm coming straight down from the top of the picture, emerald green jacket sleeve with cream shirt cuff, the fist firmly gripping the wooden handle of a big rubber office stamp that points straight down."
+},
+{
+"id": "prensa",
+"estilo": "obj",
+"seed": 62,
+"w": 768,
+"h": 768,
+"prompt": "A large antique 1920s cast iron banknote printing press machine, side view, big spoked flywheel, rollers, gears, brass details, dark blue-grey iron, flat feeding tray on the left side and an empty flat output tray on the right side."
+},
+{
+"id": "mala",
+"estilo": "obj",
+"seed": 63,
+"w": 768,
+"h": 768,
+"prompt": "An open vintage brown leather suitcase seen from the front, lid wide open standing up, empty inside with crimson lining, brass corners, straps and buckles."
+},
+{
+"id": "f_grafica",
+"estilo": "fundo",
+"seed": 64,
+"w": 624,
+"h": 1104,
+"prompt": "Inside a 1920s London printing house seen from the front: dark brick wall, tall arched window with foggy lilac sky, hanging drying lines with blank sheets of paper, shelves with ink cans, pipes, a hanging metal dome lamp at the top left throwing a diagonal cone of yellow light. The bottom third is an empty dark wooden plank floor."
+},
+{
+"id": "f_cela",
+"estilo": "fundo",
+"seed": 65,
+"w": 624,
+"h": 1104,
+"prompt": "Inside an old stone prison cell seen from the front: rough stone block wall in dusty lilac and dark aubergine, one small high barred window on the top left throwing a diagonal beam of yellow light, a chain hanging from the wall, cracks. The bottom quarter is an empty stone floor."
+},
+{
+"id": "banco_grande",
+"estilo": "obj",
+"seed": 66,
+"w": 768,
+"h": 768,
+"prompt": "Front facade of a grand neoclassical central bank building with six tall columns, triangular pediment, wide stairs, big closed wooden door, cream stone, blank empty frieze without any writing."
+},
+{
+"id": "banco_novo",
+"estilo": "obj",
+"seed": 67,
+"w": 768,
+"h": 768,
+"prompt": "Front facade of a small brand new flashy 1920s private bank building, art deco style, two floors, burgundy walls, golden trims, green awning, glass door, blank empty sign board above the door without any writing."
+},
+{
+"id": "f_rua",
+"estilo": "fundo",
+"seed": 68,
+"w": 624,
+"h": 1104,
+"prompt": "A 1920s Lisbon street at dusk seen from the front: far silhouettes of tiled roofs, hills and a church in dark aubergine, big dusty lilac and mustard yellow sky with hand-drawn clouds, one iron street lamp on the far left. The bottom third is an empty cobblestone square."
+},
+{
+"id": "reis_choque",
+"estilo": "per",
+"seed": 71,
+"w": 688,
+"h": 848,
+"ref": [
+"reis"
+],
+"prompt": "The same man, same face, same hair, same moustache, same green suit, same drawing style. Now he is terrified and shocked: eyes wide open, eyebrows raised high, mouth wide open screaming, both hands raised beside his head with spread fingers, sweat drops.",
+"refpx": 330000
+},
+{
+"id": "reis_algema",
+"estilo": "per",
+"seed": 73,
+"w": 688,
+"h": 848,
+"ref": [
+"reis"
+],
+"prompt": "The same man, same face, same hair, same moustache, same green suit, same drawing style. Now he is defeated and worried, sad eyebrows, closed mouth turned down, both wrists held together in front of his chest locked in steel handcuffs.",
+"refpx": 330000
+},
+{
+"id": "graf_choque",
+"estilo": "per",
+"seed": 74,
+"w": 688,
+"h": 848,
+"ref": [
+"graf"
+],
+"prompt": "The same old man, same face, same white walrus moustache, same clothes, same drawing style. Now he is horrified: eyes wide open, mouth open under the moustache, both hands on his bald head, the monocle falling off.",
+"refpx": 330000
+},
+{
+"id": "navio",
+"estilo": "obj",
+"seed": 75,
+"w": 864,
+"h": 688,
+"prompt": "A 1920s ocean steamship liner, full side view, black hull with a red waterline, cream cabins, two tall red and black funnels, no smoke."
+},
+{
+"id": "mao_pena",
+"estilo": "obj",
+"seed": 76,
+"w": 768,
+"h": 768,
+"prompt": "A human hand with emerald green jacket sleeve and cream shirt cuff coming from the bottom right corner, holding a black and gold fountain pen, writing, pen nib pointing to the left."
+},
+{
+"id": "mao_lupa",
+"estilo": "obj",
+"seed": 77,
+"w": 688,
+"h": 864,
+"prompt": "A human hand coming from the bottom of the picture holding up a big round golden magnifying glass, white shirt sleeve with black garter, the glass lens is a perfectly flat solid bright green #00FF00 circle."
+},
+{
+"id": "maco",
+"estilo": "obj",
+"seed": 78,
+"w": 640,
+"h": 512,
+"prompt": "A thick stack bundle of pale green paper money tied with a mustard yellow paper band, three-quarter view, blank bills with simple line frame decoration."
+},
+{
+"id": "f_mar",
+"estilo": "fundo",
+"seed": 79,
+"w": 624,
+"h": 1104,
+"prompt": "Open ocean at night seen from the front: big dark aubergine sky with dusty lilac clouds, large mustard yellow full moon on the top right with a beam of light, flat horizon line in the middle, dark purple sea below with simple hand-drawn wave lines."
+},
+{
+"id": "mala_fechada",
+"estilo": "obj",
+"seed": 80,
+"w": 832,
+"h": 640,
+"prompt": "A closed vintage brown leather suitcase seen from the front, brass corners, straps, buckles and handle."
+},
+{
+"id": "f_madeira",
+"estilo": "fundo",
+"seed": 81,
+"w": 624,
+"h": 1104,
+"prompt": "Flat top-down view filling the whole picture: surface of a dark mahogany wooden desk, horizontal planks with drawn grain, knots and scratches, warm yellow light coming from the top right corner."
+},
+{
+"id": "f_guiche",
+"estilo": "fundo",
+"seed": 82,
+"w": 624,
+"h": 1104,
+"prompt": "Inside a 1920s Portuguese bank seen from the customer side: back wall with wooden panels, a big round steel vault door on the left, shelves with ledgers and folders, a wall clock without numbers, a green banker lamp on the right throwing yellow light. The bottom third is the front of a dark wooden bank counter with a marble top, horizontal straight edge, completely empty countertop."
+}
+]

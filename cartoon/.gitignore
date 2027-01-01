@@ -1,0 +1,6 @@
+v/
+vvoz/
+out/
+ep/*/*.wav
+ep/*/bruto_blocos/
+__pycache__/
