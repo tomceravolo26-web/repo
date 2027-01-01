@@ -27,3 +27,5 @@ Números do canal em 01/01/2027, 15h39 (print do Tom; 3 dias no ar, 4 Shorts e o
 - S1 (história inteira, abre com "São Paulo, 1959"): 271. S2 (abre com "dava para votar num rinoceronte"): 1,2 mil. S3 (abre com "Tiraram a candidata da cidade"): 1,2 mil. S4 (partido rinoceronte): 830 em 3 horas.
 - Hipótese, não conclusão: abrir pelo absurdo funciona melhor que abrir por lugar e data. O S1 também foi o primeiro Short do canal, o que pode explicar parte da diferença.
 - Falta: "escolheram assistir", duração média de cada Short e views do longo.
+- 01/01, 15h43: S3 com 1.254 views em 21 h, 17 curtidas, +2 inscritos; subiu nas primeiras horas (umas 4, lidas no gráfico) e parou. S4 com 851 em 3 h, 13 curtidas, +1 inscrito, ainda subindo.
+- Público do S3: 18 a 24 anos 7%, 25 a 34 27%, 35 a 44 26%; o resto não apareceu no print.
