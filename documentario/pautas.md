@@ -5,7 +5,7 @@ São ideias: NENHUMA foi pesquisada a fundo ainda. Confira tudo antes de escreve
 | # | História | Por que prende | Status |
 |---|---|---|---|
 | 1 | O navio Vasa, que afundou minutos depois de sair do porto (Suécia, 1628) | Orgulho de um rei no fundo do mar | pendente |
-| 2 | Alves dos Reis e as notas verdadeiras que eram falsas (Portugal, 1925) | O golpe que usou a gráfica oficial | feita em 01/01/2027 no estilo cartoon (`cartoon/ep/reis`), aguardando aprovação |
+| 2 | Alves dos Reis e as notas verdadeiras que eram falsas (Portugal, 1925) | O golpe que usou a gráfica oficial | feita em 01/01/2027 no estilo cartoon (`cartoon-hq/ep/reis`), aguardando aprovação |
 | 3 | O time que precisou fazer gol contra (Barbados x Granada, 1994) | Uma regra maluca que inverteu o jogo | pendente |
 | 4 | A enchente de melaço de Boston (1919) | Uma onda de açúcar numa cidade | pendente |
 | 5 | O operador que quebrou o banco Barings (1995) | Um homem contra 233 anos de história | pendente |
