@@ -144,7 +144,7 @@ def pendura(s, seq=None, bal="", res=0, pl=0):
     """A cesta pendurada no pátio, com trapos de seda. res=1 os bombeiros puxam."""
     s.fundo(patio, d=.7, dy=-60 + (60 * ease(s.u / s.dur) if res else 0)); X = V_(s, 500, 480); up = 150 * ease((s.u - .6) / 2.2) if res else 0; Y = V_(s, 840, 850) - up; an = 3.2 * math.sin(s.u * 1.9); m = M(0, 0, an, px=X, py=60); c = s.cam; s.cam = lambda d: c(d) @ m
     s.A(M(X - 950 * .86, V_(s, -60, 120) - up, 0, .86), trapos); s.pes(X, Y, V_(s, .66, .62), "alberto", seq or NE, "alto" if res else "mesa", None, -2); s.A(M(X - 520, Y + 205, 0, .8), cesta); s.cam = c
-    if res: s.A(M(X + V_(s, 318, 300), Y - 1290), corda); s.pes(V_(s, 860, 1180), V_(s, 320, 560), V_(s, .34, .4), "bombeiro", CO, "mesa", None, .1); s.A(M(V_(s, 640, 930), V_(s, 430, 690), 0, V_(s, .8, .9)), beiral)
+    if res: s.A(M(X + V_(s, 318, 300), Y - 1290), corda); s.pes(V_(s, 860, 1180), V_(s, 320, 560), V_(s, .34, .4), "bombeiro", CO, "mesa", None, .1); s.A(M(V_(s, 640, 930), V_(s, 430, 690)) @ np.diag([V_(s, .8, .9), V_(s, 1.2, .9), 1.]), beiral)
     bal and balz(s, V_(s, 790, 1060), V_(s, 380, 530), bal)
     pl and s.P(V_(s, 820, 1110), V_(s, 300, 560), .42 * ap(s.u, .05), 3 * math.sin(s.u * 2), placa, "1901", "PARIS")
 
@@ -173,7 +173,7 @@ def jogo(s, bicho="", quem="todos", bal="", seq=None):
     cen(s, "quintal"); N = ("moleque", "menino", "ruivo") if not s.hor else ("menina", "moleque", "menino", "ruivo"); X = V_(s, (130, 465, 810), (-190, 250, 700, 1150)); k = V_(s, .44, .5); up = []
     for w, x in zip(N, X):
         al = w == "menino"; d = quem == "todos" or (quem == "alberto" and al); s.pes(x, 935, k, w, (["convencido", "pisca", "convencido"] if al and quem == "alberto" else (seq or ["riso", "riso", "pisca", "riso"])), "espera" if d else "mesa", None, -2); d and up.append((w, x))
-    [s.pes(x, 925, k * 1.12, w, NE, "so_dedo", None, -2) for w, x in up]; chao(s, 4, 1240)
+    [s.pes(x - V_(s, 62, 78), 925, k * 1.12, w, NE, "so_dedo", None, -2) for w, x in up]; chao(s, 4, 1240)
     if bicho and bicho != "homem": x = V_(s, 1000, 1350) - s.u * V_(s, 190, 260); s.P(x, V_(s, 470, 450) + 26 * math.sin(s.u * 5), V_(s, .52, .5), 4 * math.sin(s.u * 6), dict(pomba=pomba, abelha=abelha, cao=cao)[bicho], int(s.u * 7) % 2, fx=-1)
     bal and balz(s, V_(s, 330, 160), V_(s, 310, 440), bal, V_(s, .68, .54), .1)
 
@@ -258,9 +258,9 @@ def cafe(s, bal=""):
 def mesaz(s, sobe=0, k0=1.0):
     """Jantar lá no alto: mesa gigante, convidados e escadinha."""
     s.fundo(salao, "vinho", d=.75); k = V_(s, .575, .66) * k0; X, Y = 540, V_(s, 360, 330); m = lambda x, y: (X + (x - 950) * k, Y + y * k)
-    for w, x, f in (("convidado", 330, 1), ("alberto", 1570, -1)): p = m(x, 560); s.pes(p[0], p[1] - 60, V_(s, .26, .29) * k0, w, RI if f > 0 else CO, "mesa", None, -2)
+    for w, x, f in (("convidado", 330, 1), ("alberto", 1570, -1))[1 if sobe else 0:]: p = m(x, 560); s.pes(p[0], p[1] - 60, V_(s, .26, .29) * k0, w, RI if f > 0 else CO, "mesa", None, -2)
     s.A(M(X, Y) @ np.diag([k, k, 1.]) @ M(-950, 0), mesao); [(lambda p: s.P(p[0], p[1], V_(s, .17, .2) * k0, 0, *o))(m(x, 560)) for x, o in ((760, (panela,)), (1120, (xicara, 1, "cream")))]
-    if sobe: q = ease(s.u / max(1.4, s.dur * .8)); p = m(30, 1900); s.A(M(p[0] - 40, p[1] - 1300 * k * 1.25) @ np.diag([k * 1.25, k * 1.25, 1.]), escadinha); z = m(150, 1500 - 700 * q); s.pes(z[0] + V_(s, 40, 20), z[1] - 10 * abs(math.sin(s.u * 9)), .3 * k0, "milionario", CH, "mesa", None, -2)
+    if sobe: q = ease(s.u / max(1.4, s.dur * .8)); p = m(30, 1900); s.A(M(p[0] - 40, p[1] - 1300 * k * 1.25) @ np.diag([k * 1.25, k * 1.25, 1.]), escadinha); z = m(150, 1500 - 700 * q); s.pes(z[0] + V_(s, 85, 20), z[1] - 10 * abs(math.sin(s.u * 9)), .3 * k0, "milionario", CH, "mesa", None, -2)
     s.hor or s.A(M(OX, Y + 1900 * k - 40), frente4, 4, d=1.05)
 
 
