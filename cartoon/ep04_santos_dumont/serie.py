@@ -141,7 +141,7 @@ def som():
         else: raise SystemExit("cena sem som: " + fn)
         for q, z, g in E: put(z, t + max(q, 0), g)
     v, sv = sf.read(OUT + "/audio/narracao.wav"); v = v.mean(1); assert sv == sr; voz = np.zeros(n); voz[:min(n, len(v))] = v[:n]
-    tr = music.score(DUR + 1, 31 + ord(ID[-1]), "negocios"); tr = resample_poly(tr, sr, music.SR) if music.SR != sr else tr; tr = tr[:n]; env = np.sqrt(np.maximum(lp(voz ** 2, 8821), 0)); duck = 1 - .55 * np.clip(env / .05, 0, 1)
+    tr = music.score(DUR + 1, 47 + ord(ID[-1]), "ciencia"); tr = resample_poly(tr, sr, music.SR) if music.SR != sr else tr; tr = tr[:n]; env = np.sqrt(np.maximum(lp(voz ** 2, 8821), 0)); duck = 1 - .55 * np.clip(env / .05, 0, 1)
     sf.write(OUT + "/audio/mix.wav", np.tanh(np.stack([voz + x] * 2, 1) + tr * (.19 * duck)[:, None]), sr); db = lambda a: 20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9); fala = env > .03; print(ID, "voz %.1f | efeitos %.1f | trilha %.1f dB" % (db(voz[fala]), db(x[fala]), db((tr[:, 0] * .19 * duck)[fala])))
 
 
