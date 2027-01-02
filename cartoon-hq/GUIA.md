@@ -22,18 +22,21 @@ Motor próprio em Python + Skia. Custo zero: arte, voz, som e vídeo saem de mod
 | `render.py` | Folha de quadros, prévia e final |
 | `revisar.py` | Auditoria automática do MP4 |
 
-## Passo a passo
-1. **Montar a máquina:** `bash montar.sh` (baixa uns 13 GB; 8 GB de RAM pedem 12 GB de swap, o script cria).
-2. **História:** 3 fontes ou mais. Fato sem fonte sai. Guarde em `ep/<ep>/pesquisa.md`.
-3. **Roteiro:** `ep/<ep>/roteiro.txt`, 170 a 210 palavras, blocos separados por linha em branco. Cada frase precisa caber em uma ação visível. `voz.txt` é o mesmo texto na grafia que a voz lê certo.
-4. **Voz do Tom:** `ep/voz_lote.py 3 7 <ep>` até acabar, `ep/junta.py <ep>`, `../scripts/ritmo.py bruto.wav narr.wav --max 0.30 --vel 1.10`, `ep/align.py <ep>`. O `align.py` grava o tempo de cada palavra E de cada letra. As letras movem a boca.
-5. **Plano de cenas:** 14 a 18 cenas. Para cada uma: cenário, quem está, o que a pessoa FAZ, qual número vira objeto, como entra e como sai. Não repetir a transição anterior.
-6. **Arte:** `ep/<ep>/arte.json`, depois `gerar_imagem.py`. Uns 2,5 min por imagem; poses editadas, 4 a 7 min. Reaproveite elenco e cenários de outros episódios.
-7. **Rig:** anote em `rigs.json` e confira com `teste.py <nome>`.
-8. **Episódio:** copie a estrutura de `ep_emus.py` (usa o `palco.py`; o `ep_reis.py` é o primeiro, com tudo dentro). Tempo sempre com `T('palavra')`, nunca no chute.
-9. **Conferir parado:** `render.py <ep> q 1.0 2.5 ...` mostra os quadros numa folha em segundos.
-10. **Som:** `TRILHA` no episódio escolhe a música: `golpe`, `marcha`, `mar` ou `cigana`. Depois `som.py <ep>`. **Final:** `render.py <ep> final` (uns 10 min).
-11. **Revisar:** `revisar.py out/<ep>_final.mp4` e olhar TODAS as folhas. Corrigir e renderizar de novo.
+## Passo a passo (máquina limpa até o MP4)
+Tudo roda de dentro de `cartoon-hq/`. Os atalhos ficam em `ferramentas/` e já sabem os caminhos (`ferramentas/ambiente.sh`).
+1. **Montar a máquina:** `bash montar.sh` (baixa uns 13 GB; 8 GB de RAM pedem 12 GB de swap, o script cria). Voz de referência do Tom em `../assets/voz_tom/referencia_tom.wav`, nunca no GitHub.
+2. **História:** próximas "a conferir" de `PAUTAS.md`, com temas bem diferentes entre si. 3 fontes ou mais. Fato sem fonte sai. Guarde em `ep/<ep>/pesquisa.md`.
+3. **Roteiro:** `ep/<ep>/roteiro.txt`, 170 a 205 palavras, blocos separados por linha em branco. Contradição forte na 1ª frase, lugar e data, problema, ideia maluca, escalada com números, virada, consequência, pergunta final que divide opinião. `voz.txt` tem as mesmas palavras, na grafia que a voz lê certo ("time" vira "tíme").
+4. **Voz:** `ferramentas/vozes.sh <ep>...` (uns 12 min por episódio). Grava `words.json`, com o tempo de cada palavra e de cada letra, e a legenda. Confira a narração transcrevendo de volta.
+5. **Plano de cenas:** 14 a 21 cenas. Para cada uma: cenário, quem está, o que a pessoa FAZ, qual número vira objeto, como entra e como sai. Não repetir a transição anterior nem a ordem do episódio anterior.
+6. **Arte:** `ep/<ep>/arte.json` (modelo: `ep/emus/arte.json`) e `ferramentas/artes.sh <ep>` EM SEGUNDO PLANO (uns 2,5 min por imagem, 4 a 5 min as que têm `ref`). Umas 10 a 13 imagens por episódio. Antes, veja `PERSONAGENS.md` e reaproveite cenário e elenco. Personagem antigo como `ref`: `ferramentas/base_para_ref.py`. Olhe cada imagem (`ferramentas/folha.py`) e refaça a que saiu errada ou anacrônica.
+7. **Rig:** `achar_rosto.py arte/x.png z.png` mede os olhos; `ferramentas/zoom.py` mostra a boca com grade. Anote com `ferramentas/rig.py` e SÓ DEPOIS rode `ferramentas/recorta.sh <ids>` (quem tem rig mantém a moldura). Confira com `teste.py <nome> .6 saida.png`.
+8. **Episódio:** copie a estrutura de `ep_emus.py`. Tempo sempre com `T('palavra',n)`: n conta as repetições e ignora pontuação, então confira qual é a ocorrência certa.
+9. **Conferir parado:** `fumaca_teste.py <ep>` (com `RASCUNHO=1`) acha erro de código; `ferramentas/quadros.sh <ep> q 1.0 2.5 ...` mostra os quadros em `out/q.jpg`.
+10. **Som e final:** `TRILHA` no episódio escolhe a música (`golpe`, `marcha`, `mar`, `cigana`). `som.py <ep>` e `FINAL=1 ferramentas/quadros.sh <ep> final` em segundo plano (5 a 10 min).
+11. **Revisar:** `revisar.py out/<ep>_final.mp4 <ep>` e olhar TODAS as folhas de `out/folhas`. Procure: personagem com a cintura aparecendo (ponha `trigal`, `parapeito`, `mureta`, mesa ou água na frente), etiqueta em cima de olho ou boca, texto cortado, gente flutuando, cena vazia por mais de 1 s, explosão em cima de rosto. Corrija e renderize de novo.
+12. **Capa e postagem:** função em `capas.py`, `capa.py <ep> out/capa_<ep>.png` (JPG abaixo de 2 MB). `ep/<ep>/pacote.md` com título, descrição, fontes e tags. Cópia do MP4 abaixo de 95 MB: `ffmpeg -i x.mp4 -c:v libx264 -b:v 9500k -maxrate 13M -bufsize 20M -c:a copy -movflags +faststart y.mp4`.
+13. **Salvar:** artes novas em `recortes/`, elenco em `PERSONAGENS.md`, `PAUTAS.md` atualizado, tudo na branch `cartoon-2d`. MP4 e capas na branch `videos`, em outra pasta (worktree), para não misturar com o código.
 
 ## Receitas de movimento
 - Entrar: `volta(pr(t,t0,.35))` passa do ponto e volta. Sair: `antecipa(pr(t,t1,.35))` recua antes de ir.

@@ -14,3 +14,8 @@ assets/qwen3-tts-1.7b
 episodes/*/03_AUDIO/natural/*_blocos/
 episodes/*/03_AUDIO/natural/*-run*.log
 episodes/*/03_AUDIO/natural/TUDO-PRONTO
+cartoon-hq/arte/
+cartoon-hq/out/
+cartoon-hq/v/
+cartoon-hq/vvoz/
+videos/

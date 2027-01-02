@@ -1,4 +1,4 @@
-# Pacote de postagem (rascunho, NÃO publicado)
+# Pacote de postagem (rascunho no vidIQ para 05/01 19h de Brasília; falta o "pode" do Tom)
 
 **Títulos**
 1. A nota de 100 quintilhões que valia 20 centavos

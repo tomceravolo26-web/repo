@@ -1,4 +1,4 @@
-# Pacote de postagem (rascunho, NÃO publicado)
+# Pacote de postagem (rascunho no vidIQ para 04/01 19h de Brasília; falta o "pode" do Tom)
 
 **Títulos**
 1. O dinheiro era falso. As notas, não.

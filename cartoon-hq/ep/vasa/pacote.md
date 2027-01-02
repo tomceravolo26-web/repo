@@ -1,4 +1,4 @@
-# Pacote de postagem (rascunho, NÃO publicado)
+# Pacote de postagem (rascunho no vidIQ para 05/01 11h de Brasília; falta o "pode" do Tom)
 
 **Títulos**
 1. Dois anos de obra. Vinte minutos no mar.
