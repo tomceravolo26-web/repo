@@ -5,14 +5,14 @@ A tarefa semanal roda na conversa do Claude Code em que o canal foi criado (ela 
 ## Envio diário: desligado
 O vidIQ grátis não aceitou o segundo canal. O Tom posta à mão pelo YouTube; ver `fila-publicacao.md`.
 
-## Rotina semanal (quinta, 18h41): produzir o próximo episódio
-1. Ler `README.md`, `aprendizados.md`, `historico-criativo.md`, `../PAUTAS.md`, `fila.csv`, `fila-publicacao.md` e o EP01 como modelo. Se o container for novo, reinstalar o que o `../README.md` pede.
-2. **Freio:** com 2 episódios prontos que o Tom ainda não postou, não produzir. Episódio pela metade: continuar dele.
-3. Canal com vídeos no ar: pedir ao Tom um print do YouTube Studio e anotar em `aprendizados.md`.
-4. Pesquisa com fontes, 10 ganchos, roteiro do longo e dos 7 Shorts, elenco e cenários novos em pasta própria (`epNN_nome`). Menos raios e calendário que no EP01; cenas diferentes entre os Shorts.
-5. Render em blocos curtos em segundo plano, cache dividido entre processos. Commit a cada etapa.
-6. Revisão completa do `README.md`, 5 problemas em `critica.md` corrigidos, `checa_pacote.py` com 0 erro.
-7. `08_FINAL/` com capa, legendas, metadados e `pacote-vidiq.json`. MP4 nunca vai para o Git.
-8. **Além do episódio, 4 Shorts "E se...?" por semana** (pedido do Tom, 02/01/2027): receita e pauta em `serie-e-se.md`, motor em `ep05_e_se/` (continuar em short08). Enquanto valer o calendário de 2 por dia, ele manda sobre a regra abaixo.
-   Datas: longo na próxima quarta livre às 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h. Acrescentar os 8 itens na fila.
-9. Mandar ao Tom os 8 MP4 numerados na ordem e a página de postagem atualizada (`pagina/gera.py`, mesmo artifact). Não publicar nada.
+## Rotina semanal (quinta, 18h41): só Shorts
+Pedido do Tom, 02/01/2027: sem vídeo longo. Meta: 14 Shorts por semana, 10h e 19h, sendo 10 de histórias (2 histórias com 5 Shorts cada) e 4 "E se...?".
+1. Ler `README.md`, `aprendizados.md`, `historico-criativo.md`, `serie-e-se.md`, `../PAUTAS.md`, `fila.csv` e `fila-publicacao.md`. Se o container for novo, reinstalar o que o `../README.md` pede.
+2. Pedir ao Tom um print do YouTube Studio e anotar em `aprendizados.md`. O formato que segurar mais gente ganha mais espaço.
+3. **O que produzir, nesta ordem:** horários vazios dos próximos 10 dias; depois a semana seguinte. **Freio:** se os próximos 10 dias já estão cheios, não produzir, só avisar. Trabalho pela metade: continuar dele.
+4. Histórias: pesquisa com fontes, 10 ganchos, 5 roteiros, elenco e cenários novos em pasta própria (`epNN_nome`), cenas diferentes entre os Shorts. Abrir pelo absurdo, nunca por lugar e data. Cada Short precisa fazer sentido sozinho.
+5. "E se": receita e pauta em `serie-e-se.md`, motor em `ep05_e_se/` (continuar em short08).
+6. Render em blocos curtos em segundo plano. Commit a cada etapa. MP4 nunca vai para o Git.
+7. Revisão: quadros contados, volume, congelamento, folha de 1 quadro por segundo olhada; corrigir antes de entregar.
+8. Datas no `metadados.py` de cada pasta, sem dois vídeos no mesmo horário; atualizar `fila-publicacao.md`.
+9. Mandar ao Tom os MP4 com dia e hora no nome e a página atualizada (`pagina/gera.py`, mesmo artifact). Não publicar nada.

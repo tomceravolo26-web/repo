@@ -1,12 +1,12 @@
 id,pasta,titulo_de_trabalho,forma,status,longo_previsto,shorts_previstos
 EP01,ep01_cacareco,Como uma rinoceronte venceu a eleição de São Paulo,multidão choca,agendado pelo Tom no YouTube,2026-12-30,30/12 a 05/01
-EP02,ep02_lagosta,Por que o Brasil quase entrou em guerra por uma lagosta,loucura com motivo,"pronto, o Tom agenda",2027-01-06,06/01 a 12/01
-EP03,ep03_cafe,Por que o Brasil queimou 78 milhões de sacas de café,loucura com motivo (mercado),"pronto, o Tom agenda",2027-01-09,09/01 a 19/01
-EP04,ep04_santos_dumont,Ele deu a volta na Torre Eiffel e doou o prêmio inteiro,loucura com motivo,"pronto, o Tom agenda",2027-01-13,13/01 a 20/01
+EP02,ep02_lagosta,Por que o Brasil quase entrou em guerra por uma lagosta,loucura com motivo,"pronto, o Tom agenda",guardado,06/01 a 12/01
+EP03,ep03_cafe,Por que o Brasil queimou 78 milhões de sacas de café,loucura com motivo (mercado),"pronto, o Tom agenda",guardado,09/01 a 19/01
+EP04,ep04_santos_dumont,Ele deu a volta na Torre Eiffel e doou o prêmio inteiro,loucura com motivo,"pronto, o Tom agenda",guardado,13/01 a 20/01
 EP05,ep05_e_se,Série E se...? (4 por semana),e se (hipótese com conta real),"7 prontos, o Tom agenda",,"03/01 a 11/01; números 8 a 11 em 14, 15, 17 e 18/01"
-EP05B,ep05_encilhamento,O plano de Rui Barbosa que quebrou a Bolsa,erro de gênio (mercado),pendente,2027-01-27,27/01 a 02/02
-EP06,ep06_revolta_vacina,Por que o Rio se revoltou contra uma vacina,multidão choca,pendente,2027-02-03,03/02 a 09/02
-EP07,ep07_fordlandia,O erro mais caro de Henry Ford,erro de gênio (mercado),pendente,2027-02-10,10/02 a 16/02
-EP08,ep08_delmiro,Ele desafiou um gigante inglês no meio do sertão,comum vira lenda,pendente,2027-02-17,17/02 a 23/02
-EP09,ep09_maua,Como o homem mais rico do Império quebrou,erro de gênio (mercado),pendente,2027-02-24,24/02 a 02/03
-EP10,ep10_chico_rei,Como um escravizado virou dono da mina,comum vira lenda (tradição oral),pendente,2027-03-03,03/03 a 09/03
+EP05B,ep05_encilhamento,O plano de Rui Barbosa que quebrou a Bolsa,erro de gênio (mercado),pendente,sem longo,a definir (5 Shorts)
+EP06,ep06_revolta_vacina,Por que o Rio se revoltou contra uma vacina,multidão choca,pendente,sem longo,a definir (5 Shorts)
+EP07,ep07_fordlandia,O erro mais caro de Henry Ford,erro de gênio (mercado),pendente,sem longo,a definir (5 Shorts)
+EP08,ep08_delmiro,Ele desafiou um gigante inglês no meio do sertão,comum vira lenda,pendente,sem longo,a definir (5 Shorts)
+EP09,ep09_maua,Como o homem mais rico do Império quebrou,erro de gênio (mercado),pendente,sem longo,a definir (5 Shorts)
+EP10,ep10_chico_rei,Como um escravizado virou dono da mina,comum vira lenda (tradição oral),pendente,sem longo,a definir (5 Shorts)
