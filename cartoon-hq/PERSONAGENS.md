@@ -58,3 +58,8 @@ Cenários novos: f_trigo, f_lagoa, f_porto, f_conves, f_fundo, f_museu, f_consel
 ## Elenco novo (02/01/2027, episódio espeto)
 - `beto` (vendedor jovem, avental; rig completo) e `beto_triste` (encharcado, mesma cara) · figurantes de fila sem rig: `cli_a` (moça de blusa verde), `cli_b` (homem de bigode, camisa azul), `cli_c` (avó de óculos)
 - Objetos: `churras` (carrinho com brasa), `espeto`, `carne`, `carvao`, `molho` · Cenário: `f_rua_n` (rua de bairro à noite, bandeirinhas)
+
+## Elenco novo (02/01/2027, apagao, carros, milhao)
+- **`voce`: o protagonista fixo dos vídeos "E se você..."** (moletom verde-azulado; rig completo) e `voce_choque` (gritando) · `padeiro` e `lojista` (rig de braços) · figurantes sem rig: `motorista`, `entregador`
+- Objetos: `carro_e` (elétrico azul), `carro_h` (híbrido amarelo), `carro_g` (gasolina vermelho), `carregador`, `bomba`, `caixa24`, `pao`, `porquinho` · Cenários: `f_padaria` (balcão começa em y=1362), `f_sala`, `f_loja`, `f_garagem` (use y=-230 para ver o chão), `f_estrada`, `f_quarto`
+- No kit: `Celular`, `Cedula`, `Balao`, `Carro`, `Pilhas(gap=,s=)`. Personagem grande que sai pela base da tela: y=1930, escala 1.05.

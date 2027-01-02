@@ -1,0 +1,58 @@
+[
+ {
+  "id": "carro_g",
+  "estilo": "obj",
+  "seed": 411,
+  "w": 1024,
+  "h": 576,
+  "prompt": "One generic red compact hatchback car, perfect side view facing right, no brand, no logo, no text, no license plate."
+ },
+ {
+  "id": "carro_h",
+  "estilo": "obj",
+  "seed": 412,
+  "w": 1024,
+  "h": 576,
+  "prompt": "One generic orange yellow sedan car, perfect side view facing right, no brand, no logo, no text, no license plate."
+ },
+ {
+  "id": "carro_e",
+  "estilo": "obj",
+  "seed": 413,
+  "w": 1024,
+  "h": 576,
+  "prompt": "One generic modern rounded light blue and white electric city car, perfect side view facing right, no brand, no logo, no text, no license plate."
+ },
+ {
+  "id": "f_estrada",
+  "estilo": "fundo",
+  "seed": 414,
+  "w": 624,
+  "h": 1104,
+  "prompt": "A wide flat road in the Brazilian countryside at sunset seen from the side, green hills and a few trees far away, big purple and orange sky. No text, no signs, no logo. The bottom half is empty flat grey asphalt."
+ },
+ {
+  "id": "bomba",
+  "estilo": "obj",
+  "seed": 415,
+  "w": 576,
+  "h": 896,
+  "prompt": "One old red gas station fuel pump with a hose and nozzle, front view, blank display. No text, no numbers, no logo."
+ },
+ {
+  "id": "carregador",
+  "estilo": "obj",
+  "seed": 416,
+  "w": 576,
+  "h": 896,
+  "prompt": "One modern white electric car charging station post with a thick blue cable and plug, front view, blank screen. No text, no numbers, no logo."
+ },
+ {
+  "id": "f_garagem",
+  "estilo": "fundo",
+  "seed": 417,
+  "w": 624,
+  "h": 1104,
+  "prompt": "An empty simple Brazilian house garage seen from the front, open metal gate, tiled roof, a wall with a shelf and tools, warm afternoon light. No text, no signs, no logo. The bottom third is an empty concrete floor."
+ }
+]

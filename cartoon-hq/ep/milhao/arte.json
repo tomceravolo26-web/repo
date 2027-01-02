@@ -1,0 +1,50 @@
+[
+ {
+  "id": "f_loja",
+  "estilo": "fundo",
+  "seed": 421,
+  "w": 624,
+  "h": 1104,
+  "prompt": "Inside an empty simple car dealership showroom seen from the front, large windows, shiny clean floor, colorful balloons and bunting hanging from the ceiling. No text, no signs, no logo. The bottom third is an empty shiny floor."
+ },
+ {
+  "id": "lojista",
+  "estilo": "per",
+  "seed": 422,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a sly smiling car salesman, age 45, slicked back black hair, thin moustache, big expressive eyes with large white sclera and small dark pupils, closed mouth, purple suit and yellow tie. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+ },
+ {
+  "id": "motorista",
+  "estilo": "per",
+  "seed": 423,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a happy Brazilian bus driver, age 50, dark brown skin, short grey hair, big expressive eyes with large white sclera and small dark pupils, closed mouth, light blue uniform shirt and dark blue tie, arms down at his sides."
+ },
+ {
+  "id": "entregador",
+  "estilo": "per",
+  "seed": 424,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a happy young Brazilian delivery man wearing a plain orange helmet pushed up, big expressive eyes with large white sclera and small dark pupils, closed mouth, plain orange jacket, arms down at his sides. No text, no logo."
+ },
+ {
+  "id": "porquinho",
+  "estilo": "obj",
+  "seed": 425,
+  "w": 640,
+  "h": 640,
+  "prompt": "One sad cracked pink ceramic piggy bank, side view."
+ },
+ {
+  "id": "f_quarto",
+  "estilo": "fundo",
+  "seed": 426,
+  "w": 624,
+  "h": 1104,
+  "prompt": "A simple cozy young man's bedroom in the morning seen from the front: window with sunrise light, guitar on the wall, shelf with a football and books. No text, no signs, no logo. The bottom third is a bed with a plain blanket seen from the front."
+ }
+]

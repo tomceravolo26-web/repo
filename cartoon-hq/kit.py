@@ -106,13 +106,13 @@ def Conta(itens,total,x=540,y=560,t1=None):
             c.restore();etiqueta(c,t,nm,X,Y+165+k,58,'branca',a+.08,None,'salta',rot=[-4,3,4,-3][i%4])
         if total and t>=total[0]: etiqueta(c,t,total[1],x,y-395,76,'branca',total[0],t1,'cai',rot=-2)
     return El(f,TELA,[(a,'pop',.9) for a,_,_ in itens]+([(total[0]+.2,'baque',.8)] if total else []))
-def Pilhas(pares,t1=None,base=1230,alt=560,x=540,w=250):
+def Pilhas(pares,t1=None,base=1230,alt=560,x=540,w=250,gap=190,s=86):
     """Comparação em pilhas de dinheiro. pares=[(instante,'rótulo de baixo',valor,'texto do valor','cor'),...]."""
     M=max(p[2] for p in pares);n=len(pares)
     def f(c,t):
         for i,(a,rb,v,tx,h) in enumerate(pares):
             if t<a: continue
-            X=x+(i-(n-1)/2)*(w+190);q=sai(pr(t,a+.05,.6));pilha(c,X,base,w,alt*v/M*q,t,NOTA if h!='vermelha' else '#d9b39a',s=i+3);etiqueta(c,t,tx,X,base-alt*v/M-70,86,h,a+.5,None,'carimbo',rot=-4+8*(i%2));etiqueta(c,t,rb,X,base+44,50,'branca',a,None,'salta',rot=2)
+            X=x+(i-(n-1)/2)*(w+gap);q=sai(pr(t,a+.05,.6));pilha(c,X,base,w,alt*v/M*q,t,NOTA if h!='vermelha' else '#d9b39a',s=i+3);etiqueta(c,t,tx,X,base-alt*v/M-70,s,h,a+.5,None,'carimbo',rot=-4+8*(i%2));etiqueta(c,t,rb,X,base+44,50,'branca',a,None,'salta',rot=2)
     return El(f,TELA,[(a+.1,'papel',1.3) for a,*_ in pares]+[(a+.62,'carimbo',.8) for a,*_ in pares],[(a+.62,1) for a,*_ in pares])
 def Lista(titulo,itens,t0,x=540,y=720,w=800,h=900,rot=-2):
     """Folha de papel com itens marcados um a um. itens=[(instante,'texto'),...]."""
@@ -129,6 +129,41 @@ def Lista(titulo,itens,t0,x=540,y=720,w=800,h=900,rot=-2):
         folha(c,x,mix(-900,y,d),w,h,rot+(1-d)*12,1,f=g)
     return El(f,1.,[(t0+.1,'papel',1.2)]+[(a,'ding',.8) for a,_ in itens]+[(a,'pop',.8) for a,_ in itens])
 def Relogio(x,y,r,t0,t1,h0,h1,ate=None): return El(lambda c,t:relogio(c,t,x,y,r*max(.01,mola(t-t0+.05,2.6,7)),mix(h0,h1,suave(pr(t,t0,t1-t0)))) if _viv(t,t0-.05,ate,0) else None,TELA,[(t0+i*.5,'tictac',1) for i in range(int((t1-t0)/.5)+1)])
+# ---------------------------------------------------------------- celular, cédula, balão (02/01/2027)
+def Celular(x,y,w,telas,t0=0,t1=None,de='baixo',rot=-4,cam=TELA):
+    """Celular que muda de tela. telas=[(instante,'título','texto grande','verde|vermelha|branca|gira'),...]. 'gira' = carregando."""
+    h=w*1.86;CO={'verde':'#2f8f63','vermelha':VERM,'branca':'#3c3550','gira':'#3c3550'}
+    def f(c,t):
+        if not _viv(t,t0,t1): return
+        dx,dy=_ent(t,t0,t1,x,y,de);n=[z for z in telas if t>=z[0]] or [telas[0]];a,ti,tx,co=n[-1];k=balanco(t-a,3.6,7);c.save();c.translate(x+dx,y+dy);c.rotate(rot+math.sin(t*1.7)*1.6+(k*7 if co=='vermelha' else 0));c.scale(1+abs(k)*.05,1+abs(k)*.05)
+        r=skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-w/2,-h/2,w,h),w*.13,w*.13);c.save();c.translate(12,16);c.drawRRect(r,P('#120818',.5));c.restore();c.drawRRect(r,P('#211a2c'));c.drawRRect(r,P(TINTA,1,11));q=skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-w*.43,-h*.45,w*.86,h*.90),w*.08,w*.08);c.drawRRect(q,P(PAPEL));c.save();c.clipRRect(q,True);c.drawRect(skia.Rect.MakeXYWH(-w*.43,-h*.45,w*.86,h*.20),P(CO[co]));c.restore();c.drawRRect(q,P(TINTA,1,7));s1=min(w*.16,w*.16*w*.74/larg(ti,w*.16));texto(c,ti,0,-h*.30,s1,'#ffffff')
+        L=tx.split('\n');s2=min(w*.17,*(w*.17*w*.76/larg(z,w*.17) for z in L))
+        for i,z in enumerate(L): texto(c,z,0,h*.04+(i-(len(L)-1)/2)*s2*1.15+(h*.14 if co in('gira','vermelha') else 0),s2,TINTA)
+        if co=='gira':
+            for i in range(8): g=i*math.pi/4;c.drawCircle(math.cos(g)*w*.16,-h*.09+math.sin(g)*w*.16,w*.032,P(TINTA,.15+.85*((i/8-t*1.4)%1)))
+        if co=='vermelha': z=w*.13*max(.01,mola(t-a,3,8));[c.drawLine(-z*u,-h*.09-z,z*u,-h*.09+z,P(TINTA,1,w*.085)) for u in(1,-1)];[c.drawLine(-z*u,-h*.09-z,z*u,-h*.09+z,P(VERM,1,w*.055)) for u in(1,-1)]
+        if co=='verde': visto(c,t,a,0,h*.24,w/260)
+        c.restore()
+    return El(f,cam,[(t0+.05,'whoosh',.5)]+[(a,{'vermelha':'baque','verde':'ding'}.get(co,'pop'),.8) for a,_,_,co in telas if a>t0+.2],[(a,.8) for a,_,_,co in telas if co=='vermelha'])
+def Cedula(valor,x,y,w,t0,t1=None,de='mola',rot=-6,h_='#e6c877',cam=TELA):
+    """Nota de dinheiro genérica (desenho do canal, não é a cédula real)."""
+    def f(c,t):
+        if not _viv(t,t0,t1): return
+        dx=dy=0;z=1
+        if de=='mola': z=max(.01,mola(t-t0,2.6,7))*(1-entra(pr(t,t1,.2)) if t1 is not None else 1)
+        else: dx,dy=_ent(t,t0,t1,x,y,de)
+        H_=w*.47;c.save();c.translate(x+dx,y+dy);c.rotate(rot+math.sin(t*2.1)*2);c.scale(z,z);r=skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-w/2,-H_/2,w,H_),w*.02,w*.02);c.save();c.translate(9,12);c.drawRRect(r,P('#120818',.5));c.restore();c.drawRRect(r,P(h_));c.drawRRect(r,P(TINTA,1,10));c.drawRect(skia.Rect.MakeXYWH(-w*.46,-H_*.42,w*.92,H_*.84),P('#7a5a1e',.8,5));c.drawCircle(0,0,H_*.33,P('#fff3cf',.75));c.drawCircle(0,0,H_*.33,P('#7a5a1e',1,6));texto(c,str(valor),0,H_*.14,H_*.40,TINTA);[texto(c,str(valor),u*w*.38,v*H_*.28+H_*.06,H_*.17,'#5b4216') for u in(-1,1) for v in(-1,1)];c.restore()
+    return El(f,cam,[(t0,'papel',1.2)])
+def Balao(linhas,x,y,w,h,bico,t0,t1=None): return El(lambda c,t:balao(c,t,t0,linhas,x,y,w,h,bico,t1) if t>=t0 else None,TELA,[(t0,'pop',.9)])
+def Carro(nome,x,y,w,t0=0,t1=None,de='esq',anda=True,cam=1.,esp=False):
+    """Carro de lado, balançando; anda=True solta fumacinha atrás."""
+    def f(c,t):
+        if not _viv(t,t0,t1): return
+        dx,dy=_ent(t,t0,t1,x,y,de);b=abs(math.sin(t*9+x))*5 if anda else 0
+        if anda:
+            for i in range(4): u=(t*2+i/4)%1;c.drawCircle(x+dx-w*.5-u*w*.22,y+dy-w*.05-u*30,w*(.018+.035*u),P('#cfc4cf',.55*(1-u)))
+        figura(c,nome,x+dx,y+dy-b,w,math.sin(t*9+x)*.5 if anda else 0,ay=1,esp=esp)
+    return El(f,cam,[] if de=='fica' else [(t0,'whoosh',.8)])
 # ---------------------------------------------------------------- clima e efeitos
 def Chuva(t0,t1=None,raio=(),forca=1.):
     """Chuva de HQ: escurece, risca a tela, respinga; raio=[instantes]."""

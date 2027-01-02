@@ -1,0 +1,59 @@
+[
+ {
+  "id": "voce",
+  "estilo": "per",
+  "seed": 401,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of an ordinary friendly young Brazilian man, age 24, light brown skin, messy short dark brown hair, clean-shaven face, big expressive eyes with large white sclera and small dark pupils, closed mouth, thick dark eyebrows, plain teal blue hoodie over a white t-shirt. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+ },
+ {
+  "id": "f_padaria",
+  "estilo": "fundo",
+  "seed": 402,
+  "w": 624,
+  "h": 1104,
+  "prompt": "Inside a cozy Brazilian neighborhood bakery seen from the front: wooden shelves full of bread loaves and baskets, warm hanging lamps, tiled wall. No text, no signs, no logo. The bottom third is a long empty wooden counter seen from the front."
+ },
+ {
+  "id": "padeiro",
+  "estilo": "per",
+  "seed": 403,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a chubby Brazilian baker, age 50, tan skin, white baker hat, grey moustache, big expressive eyes with large white sclera and small dark pupils, closed mouth, white shirt and beige apron. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+ },
+ {
+  "id": "pao",
+  "estilo": "obj",
+  "seed": 404,
+  "w": 640,
+  "h": 640,
+  "prompt": "One brown paper bag full of small golden Brazilian french bread rolls, front view. No text."
+ },
+ {
+  "id": "caixa24",
+  "estilo": "obj",
+  "seed": 405,
+  "w": 640,
+  "h": 896,
+  "prompt": "One tall grey street ATM cash machine seen from the front, blank dark screen, keypad and card slot. No text, no logo, no numbers."
+ },
+ {
+  "id": "f_sala",
+  "estilo": "fundo",
+  "seed": 406,
+  "w": 624,
+  "h": 1104,
+  "prompt": "A cozy simple Brazilian family dining room at night seen from the front: window with night sky, hanging lamp with warm light, a picture frame, a cabinet with plates. No text, no signs, no logo. The bottom third is an empty dining table with a plain tablecloth seen from the front."
+ },
+ {
+  "id": "voce_choque",
+  "estilo": "per",
+  "seed": 407,
+  "w": 688,
+  "h": 848,
+  "prompt": "The same man with the same face, same hair and same teal hoodie, now shocked and scared, eyebrows raised very high, eyes wide open, mouth wide open screaming, same pose.",
+  "ref": "voce"
+ }
+]

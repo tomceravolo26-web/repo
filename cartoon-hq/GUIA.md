@@ -28,7 +28,8 @@ Motor próprio em Python + Skia. Custo zero: arte, voz, som e vídeo saem de mod
 3. **Reaproveitar:** no máximo 6 a 8 desenhos novos por episódio. Olhe `PERSONAGENS.md` antes.
 4. **Revisão enxuta:** `ferramentas/olhar.py <ep>` dá 2 instantes por cena e avisa etiqueta que não cabe. Uma folha de 12 quadros por vez; depois da correção, só os trechos mexidos. Nada de olhar todas as folhas.
 5. **Pesquisa em lote:** use `ep/_pesquisa-lote-*.md` primeiro. Quando acabar, pesquise 6 histórias de uma vez e guarde num lote novo.
-6. Não leia os arquivos `ep_*.py` antigos nem `palco.py` inteiros: `kit.py` e `ep_espeto.py` bastam.
+6. **Erros que já pegamos:** primeira cena nunca começa vazia (o assunto do vídeo tem de estar na tela no instante 0); nada importante nos 0,4 s antes de uma transição em íris; personagem cortado na cintura precisa de balcão na frente ou y=1930; legenda (y=1400) não pode cobrir boca; objeto recortado com sombra verde: `ferramentas/sombra.py`.
+7. Não leia os arquivos `ep_*.py` antigos nem `palco.py` inteiros: `kit.py` e `ep_espeto.py` bastam.
 
 ## Passo a passo (máquina limpa até o MP4)
 Tudo roda de dentro de `cartoon-hq/`. Os atalhos ficam em `ferramentas/` e já sabem os caminhos (`ferramentas/ambiente.sh`).

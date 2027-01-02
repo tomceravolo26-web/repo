@@ -12,3 +12,12 @@ def pengo(c):
 def espeto(c):
     from ep_espeto import churras
     fundo(c,'f_rua_n',folga=1.2);raios(c,1,540,800,.25,40,420,1700,AMBAR,7,60);boneco(c,'beto',2,540,1290,1.0,{'cabeca':-4,'bracos':((14,0),(-14,0))},piscar=False);churras(5,-9).f(c,2);e(c,'E SE VOCÊ VENDESSE',540,170,76,'branca');e(c,'ESPETINHO?',540,315,118,'amarela',2);e(c,'R$ 2.400 por mês?',540,1395,84,'verde',-3);acabamento(c,0)
+
+def apagao(c):
+    fundo(c,'f_padaria',folga=1.2);raios(c,1,540,800,.25,40,420,1700,AMBAR,7,60);import kit;boneco(c,'voce_choque',2,540,1930,1.15,{'cabeca':-3,'bracos':((10,0),(-10,0))});e(c,'E SE A INTERNET',540,160,84,'branca');e(c,'ACABASSE?',540,360,150,'vermelha',2);e(c,'24 horas sem Pix',540,1500,92,'amarela',-3);acabamento(c,0)
+def carros(c):
+    fundo(c,'f_estrada',folga=1.2);c.drawRect(skia.Rect.MakeLTRB(0,560,1080,1920),P('#3a3344'))
+    for i,n in enumerate(('carro_e','carro_h','carro_g')): figura(c,n,540,900+i*330,820,-3,ay=1)
+    e(c,'QUAL VOCÊ',540,150,120,'branca');e(c,'COMPRAVA?',540,365,150,'amarela',2);e(c,'R$ 33 mil de diferença',540,1700,74,'vermelha',-3);acabamento(c,0)
+def milhao(c):
+    fundo(c,'f_rua_n',folga=1.2);raios(c,1,540,800,.3,40,420,1700,AMBAR,7,60);chuva_notas(c,6,0,26);boneco(c,'voce_choque',2,540,1930,1.15,{'cabeca':4,'bracos':((12,0),(-12,0))});e(c,'E SE TODO MUNDO',540,140,86,'branca');e(c,'GANHASSE',540,285,120,'branca',2);e(c,'1 MILHÃO?',540,500,160,'verde',-3);acabamento(c,0)
