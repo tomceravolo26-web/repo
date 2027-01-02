@@ -1,0 +1,133 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 37.048,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.104,
+   "text": "E se a Lua sumisse hoje à noite?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.224,
+   "end": 3.693,
+   "text": "Você olha para o céu e,"
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 3.973,
+   "end": 4.579,
+   "text": "nada."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.799,
+   "end": 6.331,
+   "text": "Primeira noite: um breu."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.451,
+   "end": 8.155,
+   "text": "Você tropeça no cachorro."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 8.275,
+   "end": 11.288,
+   "text": "Na manhã seguinte, a maré encolhe para menos da metade."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 11.408,
+   "end": 13.773,
+   "text": "O siri fica esperando o mar, e o mar não vem."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 13.993,
+   "end": 16.409,
+   "text": "Depois, a tartaruga se perde na praia."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 16.529,
+   "end": 18.617,
+   "text": "Era a luz da Lua que ajudava no caminho."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 18.837,
+   "end": 20.97,
+   "text": "E o pior demora milhares de anos."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 21.09,
+   "end": 23.799,
+   "text": "Sem a Lua, a Terra começa a bambear, feito pião."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 23.919,
+   "end": 25.983,
+   "text": "Verão e inverno viram uma bagunça."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 26.203,
+   "end": 27.337,
+   "text": "E sabe o susto?"
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 27.457,
+   "end": 29.01,
+   "text": "Ela já está indo embora."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 29.13,
+   "end": 31.184,
+   "text": "Quase quatro centímetros por ano."
+  },
+  {
+   "para": 4,
+   "sent": 3,
+   "start": 31.304,
+   "end": 33.538,
+   "text": "É a velocidade da sua unha crescendo."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 33.758,
+   "end": 35.897,
+   "text": "Não aconteceu, mas a ciência é real."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 36.017,
+   "end": 36.828,
+   "text": "E eu juro."
+  }
+ ]
+}

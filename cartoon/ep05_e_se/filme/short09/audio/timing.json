@@ -1,0 +1,133 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 41.127,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.883,
+   "text": "E se você acordasse no Brasil de 1993?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 4.003,
+   "end": 5.998,
+   "text": "Primeira coisa: corre para o mercado!"
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.218,
+   "end": 8.292,
+   "text": "Seu salário caiu hoje de manhã."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.412,
+   "end": 10.371,
+   "text": "À tarde, ele já vale menos."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.591,
+   "end": 12.917,
+   "text": "No corredor, tem um moço com uma maquininha."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 13.037,
+   "end": 14.036,
+   "text": "Téc, téc, téc."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 14.156,
+   "end": 15.23,
+   "text": "É o remarcador."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 15.35,
+   "end": 17.042,
+   "text": "Ele está subindo os preços."
+  },
+  {
+   "para": 2,
+   "sent": 4,
+   "start": 17.162,
+   "end": 18.978,
+   "text": "E você corre na frente dele."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 19.198,
+   "end": 22.651,
+   "text": "Um leite que custa mil hoje, mês que vem custa mil e trezentos."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 22.771,
+   "end": 24.861,
+   "text": "Em um ano, mais de vinte e cinco mil."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 25.081,
+   "end": 28.264,
+   "text": "Por isso, a compra do mês inteiro era no dia do pagamento."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 28.384,
+   "end": 32.048,
+   "text": "A inflação daquele ano passou de dois mil e quatrocentos por cento."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 32.268,
+   "end": 34.886,
+   "text": "Aí, em 1994, veio o Real."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 35.006,
+   "end": 36.577,
+   "text": "E a maquininha foi sumindo."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 36.797,
+   "end": 37.448,
+   "text": "Duvida?"
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 37.568,
+   "end": 39.062,
+   "text": "Pergunta para a sua mãe."
+  },
+  {
+   "para": 6,
+   "sent": 2,
+   "start": 39.182,
+   "end": 40.907,
+   "text": "Aconteceu mesmo, e eu juro."
+  }
+ ]
+}

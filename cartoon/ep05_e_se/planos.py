@@ -51,3 +51,31 @@ V["short07"] = [
     ("agora, olha", "n", "dupla", "voce", "primo", NE, P2, "E AÍ,/PRIMO?"), ("ele guardou", "n", "objeto", "ama", 1.0, (Z.moeda5, "1", "REAL")), ("mas a cinco", "n", "quadro", "5%|380|v", "AO ANO|170|a"),
     ("sabe quanto", "n", "cara", "rua", "voce", "UNS/2 MIL?", CO), ("quase cento", "n", "saldoz", "140", "BILHÕES", 1), ("bilhões.", "p", "chove", "primo", "OPA!"),
     ("você guardou", "n", "poupa", 0), ("ele só", "n", "sono", 3), ("o nome disso", "n", "quadro", "JURO|330|v", "COMPOSTO|190|a"), *FECHO(), ("mas a conta", "n", "quadro", "1,05|250|a", "x 526 VEZES|170|v"), MAO]
+V["short08"] = [
+    ("e se a lua", "n", "noite", 1, "UÉ?"), ("você olha", "n", "noite", 0, "CADÊ?", "voce", P1),
+    ("primeira noite", "n", "noite", 0, "BREU...", "voce", NE), ("você tropeça", "n", "tropeca"), ("na manhã", "n", "mare", 760, 960, ""), ("o siri", "n", "mare", 960, 975), ("e o mar não", "p", "mare", 975, 980, "ALÔ?"),
+    ("depois, a", "n", "tarta"), ("era a luz", "n", "objeto", "breu", .74, (Z.lua5,)),
+    ("e o pior", "n", "quadro", "MILHARES|190|a", "DE ANOS|190|v"), ("sem a lua", "n", "bamba", 4, 30), ("feito pião", "p", "bamba", 34, 48, 1, "TÔ TONTA!"), ("verão e", "n", "diaclaro", "voce", "VERÃO OU/INVERNO?", P1),
+    ("e sabe", "n", "cara", "rua/noite", "voce", "", CO), ("ela já", "n", "luavai"), ("quase quatro", "n", "quadro", "3,8 CM|280|v", "POR ANO|170|a"), ("é a velocidade", "n", "diaclaro", "voce", "MINHA/UNHA?!", P1),
+    ("não aconteceu", "n", "noite", 0, "VOLTA!", "voce", ["neutra", "riso"]), ("mas a ciência", "n", "luavai", "TCHAU!"), MAO]
+V["short09"] = [
+    ("e se você", "n", "sono", 0, "1993?"), ("no brasil", "p", "data", "1993", "BRASIL"), ("primeira coisa", "n", "corre", "CORRE!"),
+    ("seu salário", "n", "chove", "voce", "CAIU!"), ("à tarde", "n", "cara", "rua", "voce", "JÁ VALE/MENOS?!", P1),
+    ("no corredor", "n", "mercado", "remarca", "BOM DIA!", RI), ("téc", "n", "tecz"), ("é o remarcador", "n", "mercado", "remarca", "SUBIU!", RI, .95), ("e você corre", "n", "corre"),
+    ("um leite", "n", "leitez", "1.000"), ("mês que vem", "p", "leitez", "1.300", "ama", .76), ("em um ano", "n", "leitez", "25 MIL", "vinho", .8),
+    ("por isso", "n", "mercado", "voce", "LEVO TUDO!", RI), ("a inflação", "n", "quadro", "INFLAÇÃO 1993|125|a", "2.477%|250|v"),
+    ("aí, em", "n", "data", "1994", "BRASIL"), ("veio o real", "p", "objeto", "ama", 1.0, (Z.moeda5, "1", "REAL")), ("e a maquininha", "n", "mercado", "remarca", "E AGORA?", P1),
+    ("duvida", "n", "dupla", "voce", "primo", P1, CO, "MÃÃÃE!"), ("aconteceu mesmo", "n", "quadro", "ACONTECEU|180|a", "MESMO|250|v"), ("e eu juro", "p", "mao")]
+V["short10"] = [
+    ("e se o mundo", "n", "pulo5", "PULA!"), ("mais de oito", "n", "globoz", 0, "8 BILHÕES!"),
+    ("primeiro, junta", "n", "aperta"), ("apertando", "n", "data", "1 POR M²", "GRANDE SÃO PAULO"), ("um, dois", "n", "conta3"), ("pulou", "p", "pulo5", "AÊÊÊ!"),
+    ("e a terra", "n", "globoz", 2, "HÃ?"), ("ela se mexe", "n", "objeto", "ama", .95, (Z.atomo5,)), ("e quando", "n", "pulo5", "", 2), ("ela volta", "p", "globoz", 2, "ZZZ..."),
+    ("já testaram", "n", "gente", "TESTE!"), ("num festival", "p", "pulo5", "UHUUU!", 2), ("deu um", "n", "objeto", "verde", .78, (Z.sismo5,)),
+    ("o problema", "n", "cara", "rua", "voce", "E AGORA?", P1), ("oito bilhões de pessoas querendo", "n", "gente", "", 0, "", 1, 1), ("só pelo", "n", "gente", "É MINHA/VEZ!", 0, "AEROPORTO", 1, 1), ("levaria", "p", "quadro", "FILA DE|150|a", "+ DE 100 ANOS|165|v"),
+    ("o fim do", "n", "globoz", 0, "EU TÔ BEM!"), ("é o trânsito", "n", "transito"), *FECHO("UFA."), ("mas a conta", "n", "quadro", "8 BILHÕES|200|a", "MENOS DE 1 ÁTOMO|120|v"), MAO]
+V["short11"] = [
+    ("e se você", "n", "fat", "1.000", 1, .5, .86), ("você esconde", "n", "gaveta"), ("mil reais", "n", "fat", "1.000", 0),
+    ("um mês", "n", "dia", "1", "R$ 1.153", "roxo", "MÊS"), ("ah, nem", "n", "cara", "quarto", "voce", "NEM É/TANTO!", RI, 3), ("só que o", "n", "saldoz", "452%", "AO ANO"), ("nesse ritmo", "n", "fat", "5.500", 2, .55, .95, "", "vinho"), ("a dívida vai", "p", "persegue", "VEM CÁ!"),
+    ("a sorte", "n", "cara", "rua", "voce", "TEM LEI?", CO), ("desde 2024", "n", "data", "2024", "A LEI"), ("os juros param", "p", "teto"), ("dois mil", "n", "fat", "2.000", 1, .62, .62, "PAREI!", "verde"),
+    ("agora, olha", "n", "poupa", 0), ("em um ano, rendem", "p", "quadro", "EM 1 ANO|170|a", "+ R$ 82|250|v"),
+    ("você empresta", "n", "duelo", 0), ("ele empresta", "n", "duelo", 1), ("o nome dessa", "n", "quadro", "ISSO É|150|a", "SPREAD|270|v"), *FECHO("VOU PAGAR!"), ("mas a conta", "n", "duelo", 1), MAO]

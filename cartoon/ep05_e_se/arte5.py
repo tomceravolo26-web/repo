@@ -233,3 +233,116 @@ def predio5():
 
 def buraco5():
     a = Art(900, 320, 5460); a.shape(ell(450, 160, 420, 130, 26), "#c98a4e", 9); a.shape(ell(450, 170, 340, 92, 24), "#1a0e1e", 8); [a.ink([(450 + 380 * math.cos(q), 160 + 110 * math.sin(q)), (450 + 440 * math.cos(q + .1), 160 + 150 * math.sin(q + .1))], 8) for q in (.3, 1.1, 2.2, 3.6, 5.4)]; return a
+
+
+# ---------- TERCEIRA LEVA (shorts 08 a 11) ----------
+CAST.update(remarca=("camisa", "cob", 1.0, "claro"))
+_cab5b = cab
+
+
+def cab(who, expr):
+    if who == "remarca":
+        a = arte4.cab("ruivo", expr); a.shape([(230, 400), (250, 240), (390, 150), (610, 150), (750, 240), (770, 400), (500, 360)], "#d8392f", 8, shades=[(R4(220, 140, 400, 410), "#a8272a")]); a.shape([(230, 400), (500, 350), (770, 400), (880, 440), (700, 450), (500, 415), (240, 440)], "#a8272a", 7); return a
+    return _cab5b(who, expr)
+
+
+def _olhos(a, x, y, d, r=40, dx=0, dy=0, bravo=0):
+    for q in (-d, d): a.shape(ell(x + q, y, r, r * 1.15, 14), "#fff", 6); a.fill(ell(x + q + dx, y + dy, r * .38, r * .42, 9), INK)
+    if bravo: [a.ink([(x + q * 1.6, y - r * 1.7), (x + q * .5, y - r * 1.0)], 15) for q in (-d, d)]
+
+
+def lua5(mala=0):
+    """Lua cheia com cara; mala=1: de bagagem na mão. 1000x900."""
+    a = Art(1000, 900, 5500 + mala); a.shape(ell(440, 420, 340, 340, 40), "#fbe7a6", 11, shades=[(ell(330, 540, 330, 310, 28), "#e0bd6a")]); [a.shape(ell(x, y, r, r * .85, 16), "#d9b565", 5) for x, y, r in ((270, 250, 52), (600, 210, 40), (640, 590, 58), (250, 600, 40), (440, 690, 30))]
+    _olhos(a, 440, 380, 92, 46, 14 if mala else 0, -4); a.ink([(360, 500), (440, 540 if not mala else 512), (530, 496)], 15)
+    if mala: a.ink([(740, 520), (820, 600), (830, 650)], 34, INK, taper=.05); a.ink([(740, 520), (820, 600), (830, 650)], 22, "#fbe7a6", taper=.05); a.shape(R4(700, 690, 960, 870), "#b0543c", 9, sp=False, shades=[(R4(700, 800, 960, 870), "#7d3628")]); a.ink([(780, 690), (784, 640), (876, 640), (880, 690)], 12, taper=.05); a.shape(R4(740, 690, 772, 870), SD, 5, sp=False); a.shape(R4(890, 690, 922, 870), SD, 5, sp=False)
+    return a
+
+
+def globo5(f=0):
+    """Terra inteira com cara. f: 0 normal, 1 tonta, 2 entediada. 1000x1000."""
+    a = Art(1000, 1000, 5510 + f); a.shape(ell(500, 500, 400, 400, 44), "#3f8fd0", 11, shades=[(ell(380, 640, 380, 360, 30), "#25609a")])
+    for P in ([(200, 300), (330, 180), (480, 170), (470, 290), (360, 340), (330, 440), (230, 420)], [(620, 190), (760, 270), (850, 420), (740, 440), (640, 340)], [(330, 690), (470, 660), (520, 770), (440, 870), (350, 800)], [(700, 620), (820, 600), (800, 740), (690, 760)]): a.shape(P, VD, 7)
+    _olhos(a, 500, 480, 100, 52, 0, (0, 0, 10)[f]); f == 2 and [a.shape([(500 + q - 60, 430), (500 + q + 60, 430), (500 + q + 60, 476), (500 + q - 60, 476)], "#25609a", 6, sp=False) for q in (-100, 100)]
+    f == 1 and [a.ink([(500 + q + 34 * math.cos(u) * u / 10, 480 + 38 * math.sin(u) * u / 10) for u in [j * .6 for j in range(2, 17)]], 7, taper=.05) for q in (-100, 100)]; a.shape(ell(500, 620, 44, 50, 14), "#5a1a28", 7) if f == 1 else a.ink([(430, 610), (500, 622 if f == 2 else 650), (580, 606)], 15); return a
+
+
+def eixo5(): a = Art(200, 1400, 5515); a.ink([(100, 20), (100, 1380)], 34, INK, taper=.02); a.ink([(100, 30), (100, 1370)], 20, "#d8392f", taper=.02); [a.shape(ell(100, y, 44, 44, 14), SD, 7) for y in (46, 1354)]; return a
+
+
+def siri5(k=0):
+    a = Art(900, 620, 5520 + k); [a.ink([(330 + 240 * (q > 0), 420), (450 + q * 300, 440 + j * 40), (450 + q * 340, 540 + j * 16)], 24, "#a8272a", taper=.2) for q in (-1, 1) for j in range(2)]
+    for q in (-1, 1): y = 120 - 40 * k; a.ink([(450 + q * 190, 360), (450 + q * 310, 290), (450 + q * 320, y + 90)], 34, "#a8272a", taper=.05); a.shape([(450 + q * 260, y + 110), (450 + q * 250, y + 10), (450 + q * 310, y - 50), (450 + q * 322, y + 30), (450 + q * 380, y - 40), (450 + q * 400, y + 50), (450 + q * 340, y + 130)], "#e2564a", 8)
+    a.shape(ell(450, 390, 230, 140, 26), "#e2564a", 10, shades=[(R4(200, 440, 700, 560), "#a8272a")]); [a.ink([(450 + q, 280), (450 + q * 1.1, 200)], 16, "#a8272a", taper=.05) for q in (-70, 70)]; _olhos(a, 450, 180, 78, 42, 0, -8); a.ink([(390, 430), (450, 412), (510, 430)], 13); return a
+
+
+def tartaruga5():
+    a = Art(1100, 640, 5530); [a.shape(P, "#7fb86a", 8) for P in ([(330, 470), (250, 590), (330, 610), (430, 500)], [(690, 480), (740, 600), (820, 590), (780, 470)])]; a.shape([(790, 380), (850, 220), (960, 160), (1050, 220), (1060, 330), (960, 400), (860, 470)], "#7fb86a", 9); a.shape([(170, 470), (220, 260), (420, 130), (620, 130), (800, 260), (850, 470), (510, 510)], "#3f7a4a", 10, shades=[([(160, 400), (860, 400), (860, 520), (160, 520)], "#2a5636")]); [a.shape(ell(x, y, 62, 50, 7), "#8ab85c", 6) for x, y in ((380, 300), (540, 240), (670, 330), (500, 390))]; _olhos(a, 965, 260, 38, 30, 0, -6); a.ink([(930, 345), (975, 330), (1020, 348)], 11); return a
+
+
+def cachorro5():
+    a = Art(900, 600, 5540); a.ink([(180, 330), (80, 260), (70, 170)], 34, "#b5743a", taper=.3); [a.shape(R4(x, 400, x + 56, 570), "#b5743a", 7, sp=False) for x in (230, 320, 520, 600)]; a.shape(ell(420, 360, 250, 130, 26), "#d9a45e", 10, shades=[(R4(160, 410, 690, 500), "#b5743a")]); a.shape(ell(680, 230, 130, 125, 22), "#d9a45e", 10); [a.shape(P, "#8a5230", 8) for P in ([(580, 160), (540, 190), (530, 310), (590, 290), (610, 190)], [(770, 150), (820, 190), (830, 300), (780, 290), (750, 190)])]; _olhos(a, 680, 210, 46, 30, 0, -4); a.shape(ell(700, 282, 30, 22, 10), INK, 0); a.shape(ell(700, 326, 30, 24, 10), "#5a1a28", 5); return a
+
+
+def areia5(): a = Art(W0, 1100, 5550); a.shape([(-20, 120), (500, 60), (1100, 110), (1700, 70), (W0 + 20, 120), (W0 + 20, 1110), (-20, 1110)], "#f2d08a", 8, sp=True, segs=10); [a.ink([(x, y), (x + 90, y - 10), (x + 170, y + 4)], 7, "#d6a95e") for x, y in ((200, 260), (700, 320), (1150, 230), (450, 480), (980, 520), (1500, 400))]; [a.shape(ell(x, y, 34, 26, 7), c, 6) for x, y, c in ((560, 220, PK), (1290, 330, "#fff6e6"), (880, 420, VN))]; return a
+
+
+def prat5():
+    """Gôndola de mercado. 2000 de largura."""
+    a = Art(W0, H0, 5560); a.fill(R4(-20, -20, W0 + 20, H0 + 20), "#cfe6dc", sp=False, wob=0); cs = ("#e2664f", "#f2c04a", "#4fae7a", "#3f8fd0", "#e88aa0", "#8d78c8")
+    for r in range(5):
+        y = 330 + r * 250; a.shape(R4(-20, y, W0 + 20, y + 34), "#8d9ab4", 6, sp=False)
+        for j in range(18):
+            x = 20 + j * 112 + 20 * (r % 2); c = cs[(j * 5 + r * 2 + j // 4) % 6]; h = (150, 120, 180)[(j + r) % 3]
+            (a.shape(R4(x, y - h, x + 84, y), c, 5, sp=False), a.fill(R4(x + 10, y - h * .7, x + 74, y - h * .35), W_, sp=False)) if (j + r) % 2 else a.shape([(x + 10, y), (x + 4, y - h * .7), (x + 28, y - h), (x + 56, y - h), (x + 80, y - h * .7), (x + 74, y)], c, 5)
+    return a
+
+
+def leite5(k=0):
+    a = Art(700, 1000, 5570); a.shape([(110, 260), (200, 90), (500, 90), (590, 260)], "#3f8fd0", 10, sp=False); a.shape(R4(110, 260, 590, 950), W_, 10, sp=False, shades=[(R4(110, 260, 220, 950), "#ddd0e2")]); a.shape(R4(110, 760, 590, 950), "#3f8fd0", 8, sp=False); txt(a, "LEITE", 350, 400, 130, "#25609a", 0, 2); _olhos(a, 350, 540, 82, 46, 0, 6); a.ink([(290, 660), (350, 690), (410, 660)], 13); return a
+
+
+def tec5():
+    """Maquininha de remarcar preço. 900x760."""
+    a = Art(900, 760, 5580); a.shape([(560, 330), (700, 330), (760, 700), (610, 720)], "#35508a", 10, shades=[([(560, 330), (610, 330), (660, 720), (610, 720)], "#22386a")]); a.shape([(150, 150), (700, 110), (790, 200), (760, 390), (240, 400), (130, 330)], "#e2664f", 11, sp=False, shades=[([(140, 290), (780, 280), (760, 400), (240, 410), (130, 340)], "#b0403c")]); a.shape(R4(300, 180, 560, 290), "#1f2a4a", 7, sp=False); txt(a, "1.300", 430, 268, 88, "#a9f0b4", 0, 0); a.shape(ell(660, 220, 64, 64, 16), W_, 8); a.ink([(520, 400), (500, 500), (560, 540)], 22, INK, taper=.05); a.shape([(20, 290), (170, 260), (180, 380), (30, 400)], W_, 7, sp=False); txt(a, "+", 102, 372, 100, "#d8392f", 0, 0); return a
+
+
+def real5(): return moeda5("1", "REAL")
+
+
+def atomo5():
+    a = Art(900, 900, 5590)
+    for q in range(3): c, s_ = math.cos(q * 1.047), math.sin(q * 1.047); P = [(450 + 390 * math.cos(u) * c - 140 * math.sin(u) * s_, 450 + 390 * math.cos(u) * s_ + 140 * math.sin(u) * c) for u in [j * math.tau / 40 for j in range(40)]]; a.ink(P + P[:2], 15, "#35508a", taper=.02)
+    [a.shape(ell(450 + x, 450 + y, 62, 62, 14), c, 7) for x, y, c in ((-44, -24, VN), (44, -28, SD), (-4, 46, "#e88aa0"))]; [a.shape(ell(x, y, 34, 34, 12), "#4fae7a", 7) for x, y in ((838, 470), (270, 130), (270, 780))]; return a
+
+
+def sismo5():
+    """Papel do sismógrafo: quase reto, um soluço no meio. 1300x760."""
+    a = Art(1300, 760, 5600); a.shape(R4(50, 60, 1250, 700), W_, 10, sp=False); [a.ink([(60, y), (1240, y)], 4, "#cfc2d6", taper=.01) for y in range(140, 690, 90)]; P = [(70, 390)]
+    for j in range(1, 58): x = 70 + j * 20; h = 74 * math.exp(-((x - 690) / 70) ** 2) + 5; P.append((x, 390 + h * (1 if j % 2 else -1)))
+    [a.ink([p, q], 9, "#d8392f", taper=.02) for p, q in zip(P, P[1:])]; return a
+
+
+def fatura5(v="1.000", f=0):
+    """Fatura com boca de dentes. f: 0 quieta, 1 sorrindo, 2 monstro. 900x1160."""
+    a = Art(900, 1160, 5610 + f); P = [(70, 50), (830, 50), (840, 1060)] + [(840 - j * 70, 1060 + (60 if j % 2 else 0)) for j in range(1, 11)] + [(60, 1060)]; a.shape(P, ("#fff6e6", "#ffe3c4", "#ffb9a0")[f], 11, sp=False, shades=[(R4(60, 50, 180, 1130), ("#ddd0e2", "#e8b98e", "#d97a66")[f])]); a.shape(R4(70, 50, 830, 190), "#6b3fa0", 9, sp=False); txt(a, "FATURA", 450, 160, 120, W_, 0, 6)
+    _olhos(a, 450, 360, 130, 66, 0, 12, f); (a.ink([(360, 520), (450, 508), (540, 520)], 16) if f == 0 else a.shape([(220, 500), (680, 490), (630, 660 + 40 * (f == 2)), (450, 710 + 50 * (f == 2)), (270, 660 + 40 * (f == 2))], "#5a1a28", 10)); f and [a.shape([(250 + j * 82, 500), (326 + j * 82, 498), (288 + j * 82, 572)], "#fff", 6, sp=False) for j in range(5)]
+    txt(a, "R$ " + v, 450, 920, min(190, int(700 / (.58 * (len(v) + 3)))), "#c2352c", -1, 0); return a
+
+
+def gaveta5(): a = Art(W0, 900, 5620); a.shape(R4(300, 40, 1500, 880), "#b5743a", 11, sp=False, shades=[(R4(300, 620, 1500, 880), "#8a5230")]); a.shape(R4(260, 40, 1540, 110), "#d99a54", 9, sp=False); a.shape(R4(380, 300, 1420, 760), "#d99a54", 9, sp=False); a.shape(R4(800, 500, 1000, 560), SD, 8, sp=False); return a
+
+
+def noite5():
+    """Céu estrelado sem Lua."""
+    a = Art(W0, H0, 5630); a.fill(R4(-20, -20, W0 + 20, H0 + 20), "#27265a", sp=False, wob=0); [a.fill(ell(a.r.uniform(0, W0), a.r.uniform(0, H0), q, q, 6), "#fff6c8", a.r.uniform(.5, 1), wob=0) for q in [a.r.uniform(3, 9) for _ in range(150)]]; return a
+
+
+def barra5(h, c, t):
+    """Barra de comparação com o rótulo em cima. 460 de largura."""
+    a = Art(460, h + 240, 5640); a.shape(R4(40, 220, 420, 220 + h), c, 10, sp=False); txt(a, t, 230, 170, min(170, int(420 / (.6 * len(t)))), W_, 0, 0); return a
+
+
+def sol5():
+    """Sol com raios, para não parecer a Lua."""
+    a = Art(700, 700, 5660); R = [330 if j % 2 else 245 for j in range(24)]; a.shape([(350 + r * math.cos(j * math.pi / 12), 350 + r * math.sin(j * math.pi / 12)) for j, r in enumerate(R)], "#ff9d2e", 9, sp=False); a.shape(ell(350, 350, 215, 215, 30), "#ffd23f", 9); return a

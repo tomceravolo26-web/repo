@@ -52,7 +52,39 @@ Você ia correr para a fila ou esperar?""", ["e se", "corrida bancária", "FGC",
 🧮 A conta: de 22/04/1500 até hoje são uns 192 mil dias, ou R$ 192 mil sem juros. Já R$ 1 a 5% ao ano por 526 anos = R$ 1 x 1,05 elevado a 526 = quase R$ 140 bilhões.
 Situação inventada: o real nem existia, e nenhum investimento garante 5% ao ano por cinco séculos. Não é recomendação.
 
-Você começa quando?""", ["e se", "juros compostos", "juro composto", "Cabral", "1500", "investir", "educação financeira"])]
+Você começa quando?""", ["e se", "juros compostos", "juro composto", "Cabral", "1500", "investir", "educação financeira"]),
+    ("2027-01-14T10", "E se a Lua sumisse hoje à noite?", """A maré encolhe, a tartaruga se perde e a Terra começa a bambear.
+
+🔬 A ciência: a maré ficaria com menos da metade do tamanho, porque sobraria só o puxão do Sol. Hoje a inclinação da Terra varia de 22,1° a 24,5°; sem a Lua, poderia passar de 45°, mas isso leva dezenas de milhares de anos ou mais. E a Lua já se afasta 3,8 cm por ano.
+Situação inventada. O siri e a tartaruga falantes são brincadeira nossa.
+
+📚 Fontes: NASA, Live Science, Astronomy, Physics World
+
+Você ia sentir falta da Lua?""", ["e se", "Lua", "maré", "espaço", "astronomia", "ciência", "curiosidades de ciência"]),
+    ("2027-01-15T19", "E se você acordasse no Brasil de 1993?", """Corre para o mercado, porque o preço vai mudar antes de você chegar no caixa.
+
+🧮 A conta: a inflação de 1993 foi de 2.477% (IPCA), uns 31% por mês na média. Um produto de 1.000 iria para uns 1.300 em um mês e mais de 25 mil em um ano.
+O leite a 1.000 é um exemplo redondo, não o preço da época. Cada produto subia num ritmo.
+
+📚 Fontes: IBGE, O Povo, Agência Senado, Agência Brasil, Memorial da Democracia
+
+Pergunta em casa: alguém lembra do barulho da maquininha?""", ["e se", "inflação", "1993", "Plano Real", "hiperinflação", "história do Brasil", "economia"]),
+    ("2027-01-17T10", "E se o mundo inteiro pulasse ao mesmo tempo?", """A Terra nem percebe. Quem sofre é o aeroporto.
+
+🧮 A conta: 8,25 bilhões de pessoas de 60 kg pulando 30 cm empurram a Terra muito menos que o tamanho de um átomo, e ela volta quando todo mundo cai. Guarulhos recebeu uns 47 milhões de passageiros em 2025: 8,25 bilhões ÷ 47 milhões = uns 175 anos.
+Situação inventada. A Grande São Paulo tem uns 8 mil km², o que dá cerca de 1 pessoa por m².
+
+📚 Fontes: xkcd What If, HowStuffWorks, EGU Blogs, BBC (teste no festival de Reading), GRU Airport
+
+Você ia pular ou ficar só olhando?""", ["e se", "física", "Terra", "pulo", "ciência", "população mundial", "curiosidades de ciência"]),
+    ("2027-01-18T19", "E se você nunca mais pagasse o cartão de crédito?", """Você esconde a fatura na gaveta. Ela cresce lá dentro.
+
+🧮 A conta: o juro médio do rotativo foi de 452,4% ao ano em novembro de 2026. Nesse ritmo, R$ 1.000 viram R$ 1.153 em um mês e uns R$ 5.500 em um ano. Mas desde janeiro de 2024 juros e encargos não podem passar de 100% da dívida: R$ 1.000 param em R$ 2.000. Na poupança, R$ 1.000 renderam uns R$ 82 em 2026 (8,24%).
+Situação inventada e simplificada. Quem não paga também pode ficar com o nome sujo e ser cobrado na Justiça. Não é recomendação.
+
+📚 Fontes: Banco Central (via Suno e O Povo), Lei 14.690/2023, Resolução CMN 5.112
+
+Você já levou susto com a fatura?""", ["e se", "cartão de crédito", "juros", "rotativo", "spread", "dívida", "educação financeira"])]
 P = [dict(id=f"short{k:02d}", publishAt=d + ":00:00-03:00", title=t + " #shorts", text=f"{x}\n\nDesenho animado feito em código, com narração por IA.\n\n#shorts #ese #curiosidades #juroqueaconteceu", tags=g + ["curiosidades", "desenho animado"], categoryId=27, privacyStatus="public") for k, (d, t, x, g) in enumerate(SH, 1)]
 json.dump(P, open(H + "/08_FINAL/pacote-vidiq.json", "w"), ensure_ascii=False, indent=1)
 open(H + "/08_FINAL/shorts/metadados-shorts.md", "w").write("# EP05, série E se: Shorts\n\n| # | arquivo | título | roteiro | publica em (BRT) | situação |\n|---|---|---|---|---|---|\n" + "".join(f"| {k} | short{k:02d}.mp4 | {t} #shorts | roteiros/short{k:02d}.txt | {d[8:10]}/{d[5:7]} {d[11:]}h | pronto, o Tom agenda |\n" for k, (d, t, _, _) in enumerate(SH, 1)))

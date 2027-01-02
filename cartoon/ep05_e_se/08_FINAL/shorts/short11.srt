@@ -1,0 +1,75 @@
+1
+00:00:00,250 --> 00:00:03,103
+E se você nunca mais pagasse o cartão de crédito?
+
+2
+00:00:03,223 --> 00:00:05,120
+Você esconde a fatura na gaveta.
+
+3
+00:00:05,240 --> 00:00:06,101
+Mil reais.
+
+4
+00:00:06,321 --> 00:00:08,743
+Um mês depois: mil cento e cinquenta e três.
+
+5
+00:00:08,863 --> 00:00:09,948
+Ah, nem é tanto.
+
+6
+00:00:10,168 --> 00:00:12,413
+Só que o juro médio passa de quatrocentos
+
+7
+00:00:12,413 --> 00:00:14,001
+e cinquenta por cento ao ano.
+
+8
+00:00:14,121 --> 00:00:15,923
+Nesse ritmo, em um ano, a dívida
+
+9
+00:00:15,923 --> 00:00:17,725
+vai para cinco mil e quinhentos.
+
+10
+00:00:17,945 --> 00:00:19,559
+A sorte é que tem uma lei.
+
+11
+00:00:19,679 --> 00:00:23,527
+Desde 2024, os juros param quando a dívida dobra.
+
+12
+00:00:23,647 --> 00:00:24,753
+Dois mil reais.
+
+13
+00:00:24,973 --> 00:00:26,628
+Agora, olha o outro lado.
+
+14
+00:00:26,748 --> 00:00:30,220
+Mil reais na poupança, em um ano, rendem uns oitenta e dois.
+
+15
+00:00:30,440 --> 00:00:33,048
+Você empresta para o banco a oito por cento.
+
+16
+00:00:33,168 --> 00:00:36,022
+Ele empresta para você a quatrocentos e cinquenta.
+
+17
+00:00:36,142 --> 00:00:38,441
+O nome dessa diferença é spread.
+
+18
+00:00:38,661 --> 00:00:40,699
+Não aconteceu, mas a conta é real.
+
+19
+00:00:40,819 --> 00:00:41,629
+E eu juro.

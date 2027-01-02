@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 41.849,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.103,
+   "text": "E se você nunca mais pagasse o cartão de crédito?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.223,
+   "end": 5.12,
+   "text": "Você esconde a fatura na gaveta."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 5.24,
+   "end": 6.101,
+   "text": "Mil reais."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.321,
+   "end": 8.743,
+   "text": "Um mês depois: mil cento e cinquenta e três."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.863,
+   "end": 9.948,
+   "text": "Ah, nem é tanto."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.168,
+   "end": 14.001,
+   "text": "Só que o juro médio passa de quatrocentos e cinquenta por cento ao ano."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 14.121,
+   "end": 17.725,
+   "text": "Nesse ritmo, em um ano, a dívida vai para cinco mil e quinhentos."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 17.945,
+   "end": 19.559,
+   "text": "A sorte é que tem uma lei."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 19.679,
+   "end": 23.527,
+   "text": "Desde 2024, os juros param quando a dívida dobra."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 23.647,
+   "end": 24.753,
+   "text": "Dois mil reais."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 24.973,
+   "end": 26.628,
+   "text": "Agora, olha o outro lado."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 26.748,
+   "end": 30.22,
+   "text": "Mil reais na poupança, em um ano, rendem uns oitenta e dois."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 30.44,
+   "end": 33.048,
+   "text": "Você empresta para o banco a oito por cento."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 33.168,
+   "end": 36.022,
+   "text": "Ele empresta para você a quatrocentos e cinquenta."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 36.142,
+   "end": 38.441,
+   "text": "O nome dessa diferença é spread."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 38.661,
+   "end": 40.699,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 40.819,
+   "end": 41.629,
+   "text": "E eu juro."
+  }
+ ]
+}

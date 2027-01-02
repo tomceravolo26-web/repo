@@ -1,0 +1,140 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 38.845,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.55,
+   "text": "E se o mundo inteiro pulasse ao mesmo tempo?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.67,
+   "end": 4.778,
+   "text": "Mais de oito bilhões de pessoas."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.998,
+   "end": 6.655,
+   "text": "Primeiro, junta todo mundo."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.775,
+   "end": 9.339,
+   "text": "Apertando um pouquinho, cabe na Grande São Paulo."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 9.559,
+   "end": 10.729,
+   "text": "Um, dois, três e,"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 11.009,
+   "end": 11.536,
+   "text": "pulou!"
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 11.756,
+   "end": 12.642,
+   "text": "E a Terra?"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 12.762,
+   "end": 13.747,
+   "text": "Nem sentiu."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 13.867,
+   "end": 16.226,
+   "text": "Ela se mexe menos que o tamanho de um átomo."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 16.346,
+   "end": 18.955,
+   "text": "E quando todo mundo cai, ela volta para o lugar."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 19.175,
+   "end": 22.589,
+   "text": "Já testaram com cinquenta mil pessoas, num festival na Inglaterra."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 22.709,
+   "end": 24.275,
+   "text": "Deu um tremorzinho de nada."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 24.495,
+   "end": 26.078,
+   "text": "O problema vem depois."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 26.198,
+   "end": 28.8,
+   "text": "Oito bilhões de pessoas querendo ir para casa."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 28.92,
+   "end": 32.417,
+   "text": "Só pelo aeroporto de Guarulhos, levaria mais de cem anos."
+  },
+  {
+   "para": 6,
+   "sent": 0,
+   "start": 32.637,
+   "end": 34.303,
+   "text": "O fim do mundo não é o pulo."
+  },
+  {
+   "para": 6,
+   "sent": 1,
+   "start": 34.423,
+   "end": 35.437,
+   "text": "É o trânsito."
+  },
+  {
+   "para": 7,
+   "sent": 0,
+   "start": 35.657,
+   "end": 37.695,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 7,
+   "sent": 1,
+   "start": 37.815,
+   "end": 38.625,
+   "text": "E eu juro."
+  }
+ ]
+}

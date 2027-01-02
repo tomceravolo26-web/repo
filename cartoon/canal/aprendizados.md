@@ -42,3 +42,5 @@ S4 do EP01 (partido rinoceronte), print do Tom em 01/01/2027 às 23h35, umas 11 
 - Leitura: o problema está na abertura (mais da metade passa direto) e, depois, na duração. Curva de retenção ainda em processamento (até 2 dias).
 
 Longos, relato do Tom em 02/01/2027: 3 a 5 views cada; Shorts de histórias, mais de 1.000. Longos suspensos (ver `README.md`).
+
+- 02/01/2027: regravar depois de mudar uma cena exige apagar `filme/shortNN/p*.mp4`; sem isso o render reaproveita os blocos antigos.

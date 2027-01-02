@@ -162,6 +162,26 @@ def som():
         elif fn == "zonzo": E = [(.05, boing(140), .08), (.6, boing(120), .07), (0, vento(d), .03)]
         elif fn == "relogio": E = seg_(min(d, .9), .09, tecla, .09) + [(.9, bell(1760), .09)]
         elif fn == "vira": E = [(.05, whoosh(), .11), (d * .42, pulo(), .12), (d * .42 + .05, bell(1568), .08)]
+        elif fn == "noite": E = [(0, vento(d), .05)] + ([(d * .5, pulo(), .13), (d * .5 + .05, bell(1568), .07)] if a[:1] == [1] else [(.1, boing(180), .05)])
+        elif fn == "tropeca": E = [(.02, boing(150), .10), (.3, whoosh(), .10), (min(d * .8, .9), thud(80), .16)]
+        elif fn == "mare": E = [(0, mar(d), .11), (.25, boing(260), .05)]
+        elif fn == "tarta": E = [(0, mar(d), .07)] + seg_(d, .45, passo, .06)
+        elif fn == "bamba": E = seg_(d, .87, whoosh, .11, .1) + [(.05, boing(130), .07)]
+        elif fn == "globoz": E = [(.02, thud(70), .13), (.25, boing(210), .07)]
+        elif fn == "luavai": E = [(.02, whoosh(), .10), (.2, bell(1318), .06)] + seg_(d, .5, passo, .05)
+        elif fn == "mercado": E = [(.02, bell(1760), .05), (.15, pulo(), .07)]
+        elif fn == "corre": E = seg_(d, .16, passo, .12) + [(.1, whoosh(), .10)]
+        elif fn == "tecz": E = seg_(d, .42, tecla, .20) + seg_(d, .42, paper, .08, .06)
+        elif fn == "leitez": E = [(.02, paper(), .08), (.22, tecla(), .16), (.24, thud(110), .12)]
+        elif fn == "pulo5": n_ = a[1] if len(a) > 1 else 1; E = [(0, povo(d), .12)] + [(d / n_ * k + .03, whoosh(), .12) for k in range(n_)] + [(d / n_ * (k + .87), thud(55), .24) for k in range(n_)]
+        elif fn == "aperta": E = [(0, povo(d), .16)] + seg_(min(d, 1), .12, passo, .10)
+        elif fn == "conta3": E = [(d / 3 * k + .02, bell(880 + 220 * k), .10) for k in range(3)]
+        elif fn == "transito": E = [(0, motor(d), .09)] + [(.05 + .3 * k, boing(330), .10) for k in range(3) if .05 + .3 * k < d]
+        elif fn == "fat": E = [(.02, paper(), .14)] + ([(.1, sting(), .07)] if a[1] == 2 else [(.15, boing(190), .05)])
+        elif fn == "gaveta": E = [(.1, paper(), .12), (min(d * .7, 1.2), thud(95), .15)]
+        elif fn == "teto": E = [(.02, whoosh(), .10), (.35, thud(65), .24), (.45, nao(), .06)]
+        elif fn == "diaclaro": E = [(.05, pulo(), .08), (.2, nao(), .05)]
+        elif fn == "duelo": E = [(.02, thud(110), .10)] + ([(.1, whoosh(), .12), (.35, thud(60), .2)] if a[:1] == [1] else [])
         else: raise SystemExit("cena sem som: " + fn)
         for q, z, g in E: put(z, t + max(q, 0), g)
     v, sv = sf.read(OUT + "/audio/narracao.wav"); v = v.mean(1); assert sv == sr; voz = np.zeros(n); voz[:min(n, len(v))] = v[:n]

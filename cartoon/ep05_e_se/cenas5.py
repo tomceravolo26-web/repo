@@ -78,3 +78,51 @@ def vira(s, a, b, pad="ocre", ka=.62, kb=.62, pr="ama"):
     """Uma coisa vira outra."""
     s.esc(*PAD[pr]); q = .42 * s.dur; e = ap(s.u, q, 2.4, 8); s.u < q and s.P(540, 740, ka * (1 - .3 * s.u / q), 300 * s.u, *a); e > .03 and s.u >= q and s.P(540, 740, kb * e, 3 * math.sin(s.u * 3), *b)
 FUNDOS |= {"tunel5"}
+
+
+# ---------- TERCEIRA LEVA ----------
+FUNDOS |= {"noite5", "prat5", "areia5"}
+def estrelas(s): s.fundo(noite5, d=.3)
+def noite(s, some=0, bal="", quem="voce", seq=None):
+    """Rua à noite. some=1: a Lua está lá e evapora no meio do plano."""
+    estrelas(s); q = s.u / max(s.dur, .5) if some else 1
+    if q < .5: s.P(300, 330 + 8 * math.sin(s.u * 3), .5, 4 * math.sin(s.u * 2), lua5)
+    elif some: e = s.u - .5 * s.dur; e < .35 and s.P(300, 330, .5 * (1 - e / .35), 500 * e, lua5)
+    s.fundo(rua5, "noite", d=.75, dy=-60); s.pes(600, 930, .76, quem, seq or ["neutra", "pisca", "choque"], "acena"); chao(s, 0); bal and balz(s, 800, 330, bal, .54, .12)
+def tropeca(s, bal="AU!"): estrelas(s); s.fundo(rua5, "noite", d=.75, dy=-60); q = min(1, s.u / max(.5, s.dur * .7)); s.P(360, 1130, .55, 3 * math.sin(s.u * 14), cachorro5); s.P(260 + 560 * q, 800 - 260 * math.sin(q * 2.6), .8, 130 * q, caindo, int(s.u * 9) % 2); balz(s, 330, 800, bal, .44, .1)
+def mare(s, y0=800, y1=800, bal="CADÊ/O MAR?", cara_=1):
+    """Praia: o mar vai de y0 a y1; o siri espera na areia."""
+    s.fundo(ceu, "dia", d=.35); sol(s); s.nuvens(); y = y0 + (y1 - y0) * ease(min(1, s.u / max(.6, s.dur * .9))); s.onda(0, y); s.onda(1, y + 90); s.A(M(-360, 1020), areia5, d=.9); s.P(540, 1120, .86, 3 * math.sin(s.u * 5), siri5, int(s.u * 3) % 2) if cara_ else None; bal and balz(s, 760, 690, bal, .56, .25)
+def tarta(s, bal="PRA ONDE?"): estrelas(s); s.onda(0, 860, "noite"); s.A(M(-360, 980), areia5, d=.9); x = 420 + 130 * math.sin(s.u * 1.6); s.P(x, 1060 - 10 * abs(math.sin(s.u * 7)), .78, 4 * math.sin(s.u * 7), tartaruga5); bal and balz(s, 720, 580, bal, .56, .2)
+def bamba(s, a0=4, a1=34, f=1, bal=""): estrelas(s); q = s.u / max(s.dur, .5); r = (a0 + (a1 - a0) * q) * math.sin(s.u * 3.6); s.P(540, 740, .84, 12 + r, eixo5); s.P(540, 740, .84, r, globo5, f); bal and balz(s, 800, 290, bal, .54, .15)
+def globoz(s, f=2, bal="HÃ?"): estrelas(s); s.P(540, 790 + 10 * math.sin(s.u * 3), .88 * ap(s.u, -.25, 2, 8), 3 * math.sin(s.u * 2), globo5, f); bal and balz(s, 790, 300, bal, .58, .25)
+def luavai(s, bal="FUI!"): estrelas(s); q = s.u / max(s.dur, .5); s.P(430 + 300 * q, 760 - 180 * q, .95 - .3 * q, -6 + 8 * math.sin(s.u * 4), lua5, 1); bal and balz(s, 300, 330, bal, .56, .2)
+def mercado(s, quem="voce", bal="", seq=None, k=.84): s.fundo(prat5, d=.7, dy=-120); s.pes(V_(s, 500, 520), 900, k, quem, seq or CO, "acena", None, -2); chao(s, 3); bal and balz(s, 800, 330, bal, .54, .12)
+def corre(s, bal="É MEU!"):
+    s.fundo(prat5, d=.75, dy=-120, dx=-330 + min(560, s.u * 260)); f = abs(math.sin(s.u * 10)); s.pes(300 + 14 * math.sin(s.u * 7), 950 - 40 * f, .66, "voce", ["choque", "riso"], "acena", None, -3); s.pes(840 + 20 * math.sin(s.u * 5), 960 - 30 * abs(math.sin(s.u * 8)), .6, "remarca", RI, "mesa"); chao(s, 3, 1300); bal and balz(s, 430, 290, bal, .54, .12)
+def tecz(s):
+    s.esc(*PAD["ama"]); h = (s.u % .42) / .42; s.P(560 + 26 * math.exp(-h * 7), 760, .98, -4 * math.exp(-h * 6), tec5); [s.P((270, 800, 420)[j], (330, 400, 1120)[j], .5 * ap(s.u, .05 + j * .42, 2.4, 8), (-8, 7, -4)[j], balao, "TEC!") for j in range(3) if s.u > .05 + j * .42]
+def leitez(s, v="1.000", pad="verde", k=.72): s.esc(*PAD[pad]); s.P(540, 530, k * ap(s.u, -.2, 2, 8), 3 * math.sin(s.u * 3), leite5); q = ap(s.u, .22, 2.4, 8); q > .03 and s.P(540, 980, .7 * q, -3, etiqueta, v, "#c2352c")
+def pulo5(s, bal="", n=1):
+    """Todo mundo pula ao mesmo tempo, n vezes no plano."""
+    cen(s, "rua"); q = (s.u / max(s.dur, .5) * n) % 1; h = 330 * math.sin(math.pi * min(1, q * 1.15)) if n else 0
+    for j in range(18): s.A(M(-420 + (j % 9) * 220 + (j // 9) * 90, 600 + (j // 9) * 150 - h * (1 + .12 * math.sin(j * 2.3)), 0, .95, None, 230, 600), tipo, j, "riso" if h > 60 or j % 3 else "choque", d=1.0 + .05 * (j // 9))
+    chao(s, 0, 1270); bal and balz(s, 540, 250, bal, .56, .05)
+def aperta(s, bal="LICENÇA!"):
+    cen(s, "rua"); e = ap(s.u, 0, 1.3, 7)
+    for j in range(27): r = j // 9; lado = -1 if j % 2 else 1; s.A(M(-470 + (j % 9) * 215 + r * 70 + lado * 1500 * (1 - e), 470 + r * 160 - 14 * abs(math.sin(s.t * 9 + j)), 0, .95, None, 230, 600), tipo, j, "choque" if j % 3 else "riso", d=1.0 + .04 * r)
+    chao(s, 0, 1270); bal and balz(s, 540, 230, bal, .52, .3)
+def conta3(s): k = min(2, int(s.u / max(s.dur, .5) * 3)); C4.quadro(s, str(k + 1) + "|520|" + "avo"[k], pad=("verde", "ama", "roxo")[k])
+def transito(s, bal="BIIIP!"):
+    cen(s, "rua"); [s.P(40 + (j % 4) * 330 + 110 * (j // 4 % 2) + 4 * math.sin(s.t * 20 + j), 850 + (j // 4) * 150 + 3 * math.sin(s.t * 23 + j * 2), .5 + .05 * (j // 4), 0, carro, (j * 3 + j // 4) % 4) for j in range(16)]; [s.P((280, 800, 540)[j], (330, 420, 600)[j], .5 * ap(s.u, .05 + j * .3, 2.4, 8), 0, balao, bal) for j in range(3) if s.u > .05 + j * .3]
+def fat(s, v="1.000", f=0, k0=.6, k1=.7, bal="", pad="ocre"): s.esc(*PAD[pad]); k = k0 + (k1 - k0) * ease(s.u / max(s.dur, .5)); a = vibra(s, 3 * f)[0]; s.P(540 + a, 740, k * ap(s.u, -.15, 2.2, 8), 2 * math.sin(s.u * 4), fatura5, v, f); bal and balz(s, 820, 290, bal, .5, .2)
+def gaveta(s, bal="SHHH..."): cen(s, "quarto"); q = ease(min(1, s.u / max(.6, s.dur * .75))); s.P(540, 620 + 420 * q, .56, 5 * math.sin(s.u * 3), fatura5, "1.000", 0); s.A(M(540 - 900 * .72, 1000) @ np.diag([.72, .72, 1.]), gaveta5); bal and balz(s, 780, 300, bal, .56, .3)
+def teto(s, v="2.000"):
+    """A fatura tenta crescer e bate na tábua da lei."""
+    s.esc(*PAD["verde"]); q = ap(s.u, .25, 2.2, 8); k = .68 - .08 * min(q, 1.1); s.P(540, 760, k, vibra(s, 2)[0], fatura5, v, 2 if s.u < .4 else 1); s.P(540, -200 + 470 * min(q, 1.1), .72, 0, etiqueta, "LEI: NO MÁXIMO 2X", "#3d2f6a")
+def duelo(s, k=0):
+    """Barras na mesma escala: 8% e 450%. k=1 mostra a segunda."""
+    s.esc(*PAD["breu"]); s.A(M(90, 1022 - 220 - 13), barra5, 13, "#4fae7a", "8%"); k and s.A(M(530, 1022) @ np.diag([1., max(.02, ease(min(1, s.u / .35))), 1.]) @ M(0, -960), barra5, 740, "#e2564a", "450%"); s.P(540, 1094, .9, 0, chao5)
+def chao5(): a = Art(1300, 160, 5650); a.shape(R4(20, 10, 1280, 150), "#1c1b40", 8, sp=False); txt(a, "VOCÊ", 260, 112, 88, W_, 0, 4); txt(a, "BANCO", 960, 112, 88, W_, 0, 4); return a
+def sol(s): s.P(120, 190, .62, s.u * 20, sol5)
+def diaclaro(s, *a): C4.cara(s, "rua", *a); sol(s)
