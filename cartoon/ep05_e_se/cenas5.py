@@ -58,7 +58,7 @@ def queda(s, v=1500, bal="AAAH!", y=760, k=.95, gira=40):
 def risca5(): a = Art(60, 500, 5470); a.ink([(30, 10), (30, 490)], 16, "#fff6e6", .55, taper=1.0); return a
 def planeta(s, q0=-.5, q1=.5, bal="", vai=0):
     """O planeta cortado, com o boneco correndo pelo túnel. vai>0: vaivém com esse período."""
-    s.esc(*PAD["breu"]); z = .84 * ap(s.u, -.3, 2, 9); s.P(540, 740, z, 0, terra5); q = -.5 * math.cos(s.u * math.tau / vai) if vai else q0 + (q1 - q0) * ease(s.u / max(s.dur, .5)); s.P(540, 740 + q * 1010, .3, 200 * s.u, caindo, int(s.u * 9) % 2); [s.P(540, y, .5, 0, etiqueta, t, "#3d2f6a") for y, t in ((180, "SEU QUINTAL"), (1290, "JAPÃO"))] if vai else None; bal and balz(s, 850, 330, bal, .5)
+    s.esc(*PAD["breu"]); z = .84 * ap(s.u, -.3, 2, 9); s.P(540, 740, z, 0, terra5); q = -.5 * math.cos(s.u * math.tau / vai) if vai else q0 + (q1 - q0) * ease(s.u / max(s.dur, .5)); s.P(540, 740 + q * 1010, .3, 200 * s.u, caindo, int(s.u * 9) % 2); [s.P(540, y, .5, 0, etiqueta, t, "#3d2f6a") for y, t in ((180, "SEU QUINTAL"), (1345, "JAPÃO"))] if vai else None; bal and balz(s, 850, 330, bal, .5)
 def abre(s, bal="OPA!"): cen(s, "rua"); s.P(540, 1180, .95, 0, buraco5); q = min(1, s.u / max(1.1, s.dur * .8)); s.P(540, 560 + 600 * q * q, .95 * (1 - .78 * q ** 3), 50 * q, caindo, int(s.u * 9) % 2); bal and balz(s, 830, 330, bal, .52, .1)
 def japao(s, cai=0, bal="JAPÃO?"):
     s.fundo(ceu, "dia", d=.35); s.nuvens(); s.onda(0, 960); q = s.u / max(s.dur, .5); y = 800 - 260 * math.sin(min(q * 1.6, 1) * math.pi / 2) if not cai else 540 + 900 * q * q; s.P(540, y, .9, 10 * math.sin(s.u * 3), caindo, int(s.u * 6) % 2); s.onda(1, 1060); s.onda(2, 1180); bal and balz(s, 830, 330, bal, .54, .25)
