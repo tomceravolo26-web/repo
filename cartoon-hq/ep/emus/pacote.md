@@ -1,4 +1,4 @@
-# Pacote de postagem (rascunho no vidIQ para 04/01 11h de Brasília; falta o "pode" do Tom)
+# Pacote de postagem (rascunho no vidIQ para 04/01 11h de Brasília; aprovado pelo Tom em 01/01/2027, na fila de envio)
 
 **Títulos**
 1. O exército que perdeu para um pássaro

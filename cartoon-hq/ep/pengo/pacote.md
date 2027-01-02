@@ -1,4 +1,4 @@
-# Pacote de postagem (rascunho no vidIQ para 05/01 19h de Brasília; falta o "pode" do Tom)
+# Pacote de postagem (rascunho no vidIQ para 05/01 19h de Brasília; aprovado pelo Tom em 01/01/2027, na fila de envio)
 
 **Títulos**
 1. A nota de 100 quintilhões que valia 20 centavos
