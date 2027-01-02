@@ -35,3 +35,8 @@ Da produção do EP04:
 - Numa cena com vários personagens, o gesto que conta a história precisa encostar em quem o faz: o dedo do Alberto parecia ser do menino ao lado.
 - Objeto que sustenta alguém (telhado do bombeiro) precisa descer até o fim da tela.
 - Capítulo do YouTube precisa ter 10 s ou mais: conferir os tempos antes de fechar a descrição.
+
+S4 do EP01 (partido rinoceronte), print do Tom em 01/01/2027 às 23h35, umas 11 h no ar:
+- 481 visualizações intencionais, 42,4% continuaram assistindo e 57,6% passaram direto. Duração média 0:18 de 0:42 (uns 43%). 15 curtidas (3,1% das intencionais), 0 compartilhamentos.
+- Subiu por volta de 3 h e estacionou perto de 480. "Visualizações intencionais" não é a mesma conta das 851 views do print anterior: não comparar uma com a outra.
+- Leitura: o problema está na abertura (mais da metade passa direto) e, depois, na duração. Curva de retenção ainda em processamento (até 2 dias).
