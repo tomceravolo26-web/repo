@@ -1,7 +1,8 @@
 # Banco de histórias (estilo cartoon HQ)
 
 ## PRIORIDADE desde 02/01/2027: assuntos atuais (pedido do Tom)
-De cada 10 vídeos: 4 "E se você vendesse..." (dinheiro na rua), 3 "E se..." (Brasil, corpo, futebol), 2 "qual compensa mais", 1 história antiga da lista de baixo.
+Regra de 02/01/2027: quase tudo "E se...", 2 vídeos por dia; história antiga no máximo 1 por semana, e sempre com você na cena. Ao começar um vídeo, mova a pauta para FEITOS e faça push, para outra execução não repetir.
+Mistura da linha "E se...": de cada 10, 4 "E se você vendesse..." (dinheiro na rua), 3 "E se..." (Brasil, corpo, futebol), 2 "qual compensa mais", 1 história antiga da lista de baixo.
 FEITOS: `espeto`, `apagao` (internet 24 h), `carros` (elétrico, híbrido, gasolina), `milhao` (1 milhão para todos). Não repetir.
 Próximos, nesta ordem: 1. goleiro com a mão no campo todo · 2. máquina de pelúcia · 3. Pix errado de 5 mil na sua conta (lei: só fonte oficial) · 4. pagar só o mínimo do cartão · 5. pelada de domingo com VAR · 6. água no semáforo · 7. seu celular sumiu agora · 8. comprar ou alugar · 9. demitido hoje: quantos meses a casa aguenta · 10. `fogo` carro pegando fogo (fatos em `ep/_pesquisa-lote-01.md`) · 11. churrasco da turma como negócio · 12. time da quarta divisão
 O protagonista é sempre "você": use `voce` (moletom verde-azulado) e cenas do dia a dia brasileiro.
