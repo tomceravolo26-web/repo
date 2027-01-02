@@ -44,7 +44,7 @@ Tudo roda de dentro de `cartoon-hq/`. Os atalhos ficam em `ferramentas/` e já s
 10. **Som e final:** `TRILHA` no episódio escolhe a música (`golpe`, `marcha`, `mar`, `cigana`). `som.py <ep>` e `FINAL=1 ferramentas/quadros.sh <ep> final` em segundo plano (5 a 10 min).
 11. **Revisar:** `revisar.py out/<ep>_final.mp4 <ep>` e olhar TODAS as folhas de `out/folhas`. Procure: personagem com a cintura aparecendo (ponha `trigal`, `parapeito`, `mureta`, mesa ou água na frente), etiqueta em cima de olho ou boca, texto cortado, gente flutuando, cena vazia por mais de 1 s, explosão em cima de rosto. Corrija e renderize de novo.
 12. **Capa e postagem:** função em `capas.py`, `capa.py <ep> out/capa_<ep>.png` (JPG abaixo de 2 MB). `ep/<ep>/pacote.md` com título, descrição, fontes e tags. Cópia do MP4 abaixo de 95 MB: `ffmpeg -i x.mp4 -c:v libx264 -b:v 9500k -maxrate 13M -bufsize 20M -c:a copy -movflags +faststart y.mp4`.
-13. **Salvar:** artes novas em `recortes/`, elenco em `PERSONAGENS.md`, `PAUTAS.md` atualizado, tudo na branch `cartoon-2d`. MP4 e capas na branch `videos`, em outra pasta (worktree), para não misturar com o código.
+13. **Salvar:** artes novas em `recortes/`, elenco em `PERSONAGENS.md`, `PAUTAS.md` atualizado, tudo na branch `cartoon-2d`. MP4 e capas na branch `videos`, em outra pasta (worktree), para não misturar com o código. O .gitignore barra MP4: use `git add --sparse -f`.
 
 ## Receitas de movimento
 - Entrar: `volta(pr(t,t0,.35))` passa do ponto e volta. Sair: `antecipa(pr(t,t1,.35))` recua antes de ir.
