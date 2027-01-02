@@ -1,0 +1,119 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 37.444,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.635,
+   "text": "E se você ficasse onze dias sem dormir?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.755,
+   "end": 4.171,
+   "text": "Um garoto já ficou."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.391,
+   "end": 6.357,
+   "text": "Dia um: você se acha um super-herói."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 6.477,
+   "end": 9.127,
+   "text": "Dia dois: não consegue falar nem um trava-língua."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 9.247,
+   "end": 12.106,
+   "text": "Dia três: vem o enjoo, e a memória começa a sumir."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.226,
+   "end": 14.729,
+   "text": "Dia sete: você briga até com a geladeira."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 14.949,
+   "end": 20.254,
+   "text": "Em 1964, Randy Gardner, de dezessete anos, aguentou até o dia onze."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.374,
+   "end": 22.549,
+   "text": "Duzentas e sessenta e quatro horas."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 22.669,
+   "end": 24.552,
+   "text": "Era para uma feira de ciências."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 24.772,
+   "end": 26.68,
+   "text": "E sabe quanto ele dormiu depois?"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 26.8,
+   "end": 28.196,
+   "text": "Só umas catorze horas."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.416,
+   "end": 32.225,
+   "text": "O livro dos recordes parou de aceitar essa prova, porque é perigoso."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 32.345,
+   "end": 33.573,
+   "text": "Então, não tenta."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 33.693,
+   "end": 34.553,
+   "text": "Vai dormir."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 34.773,
+   "end": 36.294,
+   "text": "Essa aconteceu mesmo."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 36.414,
+   "end": 37.224,
+   "text": "E eu juro."
+  }
+ ]
+}

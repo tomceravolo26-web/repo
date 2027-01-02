@@ -149,6 +149,19 @@ def som():
         elif fn == "persegue": E = [(.02, sting(), .09)] + seg_(d, .17, passo, .13)
         elif fn == "estufa": E = [(.05, boing(170), .09), (.4, boing(240), .07)]
         elif fn == "pratoz": E = [(.3, thud(95), .2), (.33, bell(1568), .07)]
+        elif fn == "dia": E = [(.02, paper(), .14), (.1, thud(120), .16)] + ([(.34, moeda_() if "METADE" not in A_ else nao(), .11)] if len(a) > 1 and a[1] else [])
+        elif fn == "queda": E = [(0, vento(d), .14), (.05, whoosh(), .14), (min(.9, d * .6), whoosh(), .10)]
+        elif fn == "planeta": E = [(0, bolhas(d), .03)] + seg_(d, .7, whoosh, .11, .1)
+        elif fn == "abre": E = [(.02, sting(), .09), (.05, thud(60), .2), (.3, whoosh(), .12)]
+        elif fn == "japao": E = [(0, mar(d), .10), (.05, pulo(), .12), (.15, bolhas(min(d, 1)), .07)]
+        elif fn == "vitrine": E = [(.05, bell(1760), .06), (.25, thud(90), .12)] + ([(0, motor(d), .05)] if "None, 0" in A_ else [])
+        elif fn == "gente": E = [(0, povo(d), .16)] + (seg_(d, .16, passo, .10) if a[-1:] == [1] and len(a) > 4 else []) + (seg_(min(d, 1.4), .13, paper, .05) if len(a) > 1 and a[1] else [])
+        elif fn == "caravz": E = [(0, mar(d), .11), (0, vento(d), .05), (.2, bell(880), .07)]
+        elif fn == "dupla": E = [(.05, boing(230), .06), (.25, pulo(), .07)]
+        elif fn == "briga": E = [(.05, nao(), .08), (.3, boing(150), .08)]
+        elif fn == "zonzo": E = [(.05, boing(140), .08), (.6, boing(120), .07), (0, vento(d), .03)]
+        elif fn == "relogio": E = seg_(min(d, .9), .09, tecla, .09) + [(.9, bell(1760), .09)]
+        elif fn == "vira": E = [(.05, whoosh(), .11), (d * .42, pulo(), .12), (d * .42 + .05, bell(1568), .08)]
         else: raise SystemExit("cena sem som: " + fn)
         for q, z, g in E: put(z, t + max(q, 0), g)
     v, sv = sf.read(OUT + "/audio/narracao.wav"); v = v.mean(1); assert sv == sr; voz = np.zeros(n); voz[:min(n, len(v))] = v[:n]

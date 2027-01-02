@@ -10,18 +10,18 @@
 - Não achei ranking confiável de "E se" em português.
 - YouTube (julho/2026) não monetiza conteúdo genérico, repetitivo ou de molde. Nossa defesa: conta real, arte própria, história diferente a cada vídeo.
 
-**Teste:** piloto em 03/01; mais 6 nos horários livres de 13 a 19/01, na mesma semana do Santos-Dumont. Comparar "continuaram assistindo" e duração média dos dois formatos. Referência: partido rinoceronte 42,4% e 43%. Se o "E se" ganhar com folga, vira o principal; se empatar, metade e metade.
+**Ritmo (Tom, 02/01/2027):** mais de dois por semana; fazemos 4, intercalados com 10 histórias. Comparar "continuaram assistindo" e duração média dos dois formatos. Referência: partido rinoceronte 42,4%. Se o "E se" ganhar com folga, vira o principal; se empatar, metade e metade.
 
 | # | Título | Virada | Situação |
 |---|---|---|---|
 | 1 | E se você ganhasse R$ 1 bilhão hoje? | O dinheiro cresce mais rápido do que você gasta | EP05, piloto |
-| 2 | E se você ganhasse 1 centavo que dobra todo dia? | No dia 10 são R$ 5,12; no dia 30, mais de R$ 5 milhões | conta pronta (0,01 x 2^29) |
-| 3 | E se você guardasse R$ 1 por dia desde 1500? | Em 527 anos, menos de R$ 200 mil (sem juros) | conta pronta |
-| 4 | E se todo mundo sacasse o dinheiro no mesmo dia? | O dinheiro não está lá | [CONFERIR] compulsório, FGC |
-| 5 | E se o governo imprimisse R$ 1 milhão para cada um? | O pãozinho vira milionário também | [CONFERIR] exemplos reais |
+| 2 | E se você ganhasse 1 centavo que dobra todo dia? | No dia 10 são R$ 5,12; no dia 30, mais de R$ 5 milhões | 04/01 19h, EP05 short02 |
+| 3 | E se você guardasse R$ 1 por dia desde 1500? | Menos de R$ 200 mil; já R$ 1 único a 5% ao ano vira quase R$ 140 bilhões | 11/01 19h, EP05 short07 |
+| 4 | E se todo mundo sacasse o dinheiro no mesmo dia? | O dinheiro não está lá | 10/01 10h, EP05 short06 |
+| 5 | E se o governo imprimisse R$ 1 milhão para cada um? | O pãozinho vira milionário também | 07/01 10h, EP05 short04 ("E se cada brasileiro ganhasse R$ 1 milhão") |
 | 6 | E se você acordasse no Brasil de 1993? | O preço muda entre a manhã e a tarde | [CONFERIR] inflação do ano |
-| 7 | E se você ficasse 11 dias sem dormir? | Um estudante fez isso em 1964 | [CONFERIR] não incentivar |
-| 8 | E se você caísse num buraco até o outro lado da Terra? | Você volta | [CONFERIR] tempo da queda |
+| 7 | E se você ficasse 11 dias sem dormir? | Um estudante fez isso em 1964 | 08/01 19h, EP05 short05 |
+| 8 | E se você caísse num buraco até o outro lado da Terra? | Você volta | 05/01 10h, EP05 short03 |
 | 9 | E se a Lua sumisse hoje à noite? | O dia começa a mudar | [CONFERIR] |
 | 10 | E se você comprasse R$ 100 de uma ação e esquecesse? | Depende de qual, e é esse o problema | [CONFERIR] sem recomendar ativo |
 

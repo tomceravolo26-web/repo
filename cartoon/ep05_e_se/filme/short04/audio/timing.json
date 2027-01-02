@@ -1,0 +1,119 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 35.146,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.336,
+   "text": "E se cada brasileiro ganhasse um milhão de reais hoje?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.456,
+   "end": 4.304,
+   "text": "Todo mundo."
+  },
+  {
+   "para": 0,
+   "sent": 2,
+   "start": 4.424,
+   "end": 5.533,
+   "text": "Até o seu vizinho."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.753,
+   "end": 7.959,
+   "text": "De manhã, o Brasil inteiro está rico."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.079,
+   "end": 11.257,
+   "text": "Às dez, todo mundo quer o mesmo carro, e só tem um na loja."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.377,
+   "end": 12.835,
+   "text": "O dono sobe o preço."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 12.955,
+   "end": 14.19,
+   "text": "E sobe de novo."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 14.41,
+   "end": 16.27,
+   "text": "Ao meio-dia, a padaria fechou."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 16.39,
+   "end": 18.295,
+   "text": "O padeiro também é milionário."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 18.515,
+   "end": 20.775,
+   "text": "À noite, um pãozinho custa uma fortuna."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 20.895,
+   "end": 23.458,
+   "text": "Tem muito mais dinheiro, mas não tem mais pão."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 23.678,
+   "end": 25.062,
+   "text": "E isso já aconteceu."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 25.182,
+   "end": 29.84,
+   "text": "No Zimbábue, em 2008, uma nota de cem bilhões comprava três ovos."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 30.06,
+   "end": 32.282,
+   "text": "Se todo mundo é milionário, ninguém é."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 32.402,
+   "end": 33.996,
+   "text": "O nome disso é inflação."
+  },
+  {
+   "para": 5,
+   "sent": 2,
+   "start": 34.116,
+   "end": 34.926,
+   "text": "E eu juro."
+  }
+ ]
+}

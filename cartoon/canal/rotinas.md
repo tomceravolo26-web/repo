@@ -13,5 +13,6 @@ O vidIQ grátis não aceitou o segundo canal. O Tom posta à mão pelo YouTube; 
 5. Render em blocos curtos em segundo plano, cache dividido entre processos. Commit a cada etapa.
 6. Revisão completa do `README.md`, 5 problemas em `critica.md` corrigidos, `checa_pacote.py` com 0 erro.
 7. `08_FINAL/` com capa, legendas, metadados e `pacote-vidiq.json`. MP4 nunca vai para o Git.
-8. Datas: longo na próxima quarta livre às 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h. Acrescentar os 8 itens na fila.
+8. **Além do episódio, 4 Shorts "E se...?" por semana** (pedido do Tom, 02/01/2027): receita e pauta em `serie-e-se.md`, motor em `ep05_e_se/` (continuar em short08). Enquanto valer o calendário de 2 por dia, ele manda sobre a regra abaixo.
+   Datas: longo na próxima quarta livre às 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h. Acrescentar os 8 itens na fila.
 9. Mandar ao Tom os 8 MP4 numerados na ordem e a página de postagem atualizada (`pagina/gera.py`, mesmo artifact). Não publicar nada.

@@ -25,12 +25,12 @@ Alguns totais variam entre as fontes: há quem fale em 70 ou 71 milhões de saca
 TAGS = ["queima do café", "café", "crise de 1929", "Santos", "história do Brasil", "economia", "Celso Furtado", "Convênio de Taubaté", "curiosidades", "oferta e demanda", "animação", "desenho animado"]
 SH = [
     ("2027-01-09T19", "O Brasil queimou 78 milhões de sacas de café", "Sobrou café, faltou comprador, e o governo acendeu o fósforo. Foram treze anos de fogueira.", ["queima do café", "crise de 1929", "Santos"]),
-    ("2027-01-10T10", "Esse trem era movido a café", "Janeiro de 1932: com tanto café sobrando, alguém teve a ideia de botar o grão na fornalha da locomotiva.", ["trem", "locomotiva", "café"]),
-    ("2027-01-10T19", "O Brasil foi para a Olimpíada vendendo café", "Los Angeles, 1932: sem dinheiro para a viagem, a equipe embarcou num navio cheio de café.", ["Olimpíada de 1932", "Maria Lenk", "café"]),
-    ("2027-01-11T10", "Ele foi de carona para correr na Olimpíada", "Adalberto Cardoso ficou a bordo do navio, pegou carona até a pista e chegou minutos antes da prova.", ["Adalberto Cardoso", "Olimpíada de 1932", "atletismo"]),
-    ("2027-01-11T19", "O chefe mandou parar. Ele inventou o café solúvel", "A empresa desistiu em 1935. O químico continuou na cozinha de casa, com café do próprio bolso.", ["café solúvel", "invenções", "química"]),
-    ("2027-01-12T10", "O Brasil já pagou o pão com café", "Agosto de 1931: um milhão de sacas de café para lá, umas setecentas mil toneladas de trigo para cá.", ["trigo", "Estados Unidos", "comércio"]),
-    ("2027-01-12T19", "Por que queimar o café em vez de dar de graça?", "A resposta cabe numa figurinha rara. Oferta e preço, explicados com fogo.", ["economia", "oferta e demanda", "crise de 1929"])]
+    ("2027-01-11T10", "Esse trem era movido a café", "Janeiro de 1932: com tanto café sobrando, alguém teve a ideia de botar o grão na fornalha da locomotiva.", ["trem", "locomotiva", "café"]),
+    ("2027-01-12T19", "O Brasil foi para a Olimpíada vendendo café", "Los Angeles, 1932: sem dinheiro para a viagem, a equipe embarcou num navio cheio de café.", ["Olimpíada de 1932", "Maria Lenk", "café"]),
+    ("2027-01-13T10", "Ele foi de carona para correr na Olimpíada", "Adalberto Cardoso ficou a bordo do navio, pegou carona até a pista e chegou minutos antes da prova.", ["Adalberto Cardoso", "Olimpíada de 1932", "atletismo"]),
+    ("2027-01-15T10", "O chefe mandou parar. Ele inventou o café solúvel", "A empresa desistiu em 1935. O químico continuou na cozinha de casa, com café do próprio bolso.", ["café solúvel", "invenções", "química"]),
+    ("2027-01-16T19", "O Brasil já pagou o pão com café", "Agosto de 1931: um milhão de sacas de café para lá, umas setecentas mil toneladas de trigo para cá.", ["trigo", "Estados Unidos", "comércio"]),
+    ("2027-01-19T10", "Por que queimar o café em vez de dar de graça?", "A resposta cabe numa figurinha rara. Oferta e preço, explicados com fogo.", ["economia", "oferta e demanda", "crise de 1929"])]
 P = [dict(id="longo", publishAt="2027-01-09T18:00:00-03:00", title=TIT, text=LON, tags=TAGS, categoryId=27, privacyStatus="public")]
 P += [dict(id=f"short{k:02d}", publishAt=d + ":00:00-03:00", title=t + " #shorts", text=f"{x}\n\nA história completa está no canal, no vídeo \"{TIT}\".\n{IA}\n\n#shorts #história #curiosidades #juroqueaconteceu", tags=g + ["curiosidades", "desenho animado"], categoryId=27, privacyStatus="public") for k, (d, t, x, g) in enumerate(SH, 1)]
 json.dump(P, open(H + "/08_FINAL/pacote-vidiq.json", "w"), ensure_ascii=False, indent=1)

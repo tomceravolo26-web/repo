@@ -1,0 +1,119 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 36.686,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.953,
+   "text": "E se você caísse num buraco que atravessa a Terra?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.073,
+   "end": 4.787,
+   "text": "Ele abriu bem no seu quintal."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.007,
+   "end": 8.085,
+   "text": "Em um minuto, você já desceu dezessete quilômetros."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 8.205,
+   "end": 11.032,
+   "text": "No meio do caminho, passa de vinte e oito mil por hora."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.152,
+   "end": 13.41,
+   "text": "Mal dá para dar tchau para o centro da Terra."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 13.63,
+   "end": 15.309,
+   "text": "Aí a gravidade vira freio."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 15.429,
+   "end": 20.262,
+   "text": "Trinta e oito minutos depois, você sai do outro lado: no meio do mar, perto do Japão."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 20.482,
+   "end": 22.441,
+   "text": "Só que você para ali por um segundo."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 22.561,
+   "end": 23.731,
+   "text": "E cai de novo."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 23.851,
+   "end": 25.318,
+   "text": "De volta para o quintal."
+  },
+  {
+   "para": 3,
+   "sent": 3,
+   "start": 25.438,
+   "end": 26.433,
+   "text": "E para o Japão."
+  },
+  {
+   "para": 3,
+   "sent": 4,
+   "start": 26.553,
+   "end": 27.589,
+   "text": "E para o quintal."
+  },
+  {
+   "para": 3,
+   "sent": 5,
+   "start": 27.709,
+   "end": 28.535,
+   "text": "Para sempre."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 28.755,
+   "end": 33.277,
+   "text": "Isso se não tivesse ar nem calor, porque lá no centro faz mais de cinco mil graus."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 33.497,
+   "end": 35.535,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 35.655,
+   "end": 36.466,
+   "text": "E eu juro."
+  }
+ ]
+}

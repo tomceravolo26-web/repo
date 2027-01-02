@@ -1,0 +1,112 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 38.06,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.917,
+   "text": "E se todo mundo fosse ao banco sacar tudo hoje?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.037,
+   "end": 5.145,
+   "text": "Você chega cedo e pega a senha um."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.365,
+   "end": 7.871,
+   "text": "Ao meio-dia, a fila dá a volta no quarteirão."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.991,
+   "end": 10.451,
+   "text": "Às duas, o caixa eletrônico avisa: acabou."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 10.671,
+   "end": 12.117,
+   "text": "Ué, cadê o seu dinheiro?"
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 12.237,
+   "end": 13.444,
+   "text": "Não está no cofre."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 13.564,
+   "end": 14.738,
+   "text": "O banco emprestou."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 14.858,
+   "end": 17.305,
+   "text": "Virou a casa do vizinho e o forno da padaria."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 17.525,
+   "end": 20.371,
+   "text": "Só na poupança, tem cerca de um trilhão de reais."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 20.491,
+   "end": 24.061,
+   "text": "Em notas, no país inteiro, não tem nem quatrocentos bilhões."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 24.281,
+   "end": 26.914,
+   "text": "Se todo mundo corre junto, falta para todo mundo."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 27.034,
+   "end": 29.05,
+   "text": "O nome disso é corrida bancária."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 29.17,
+   "end": 34.652,
+   "text": "Por isso existe um fundo que garante até duzentos e cinquenta mil reais por pessoa, em cada banco."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 34.872,
+   "end": 36.909,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 37.029,
+   "end": 37.84,
+   "text": "E eu juro."
+  }
+ ]
+}

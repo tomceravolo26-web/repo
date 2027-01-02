@@ -122,3 +122,114 @@ def frente4(k=0):
     a = Art(W0, 1300, 5410); a.shape(R4(-40, 90, 1840, 1300), "#d9825a", 7, sp=False); a.shape(R4(-40, 40, 1840, 110), "#f0e2d0", 7, sp=False, shades=[(R4(-40, 82, 1840, 110), "#cdb8a6")])
     for r in range(12): y = 130 + r * 96; a.ink([(-40, y + 90), (1840, y + 90)], 7, "#a8573c", taper=.05); [a.ink([(x + (r % 2) * 90, y), (x + (r % 2) * 90, y + 88)], 7, "#a8573c", taper=.05) for x in range(-20, 1840, 180)]
     [a.fill(R4(x + 8, y + 8, x + 168, y + 82), "#e99a70", .8, sp=False) for x, y in ((250, 226), (880, 130), (1150, 418), (520, 514), (1420, 226), (70, 610), (790, 706))]; return a
+
+
+# ---------- SEGUNDA LEVA (shorts 02 a 07) ----------
+CAST.update(ruivo5=("listra", "cob", .8, "claro"), padeiro=("camisa", "cream", 1.1, "claro"), primo=("camisa", "red", .84, "moreno"), cabral=("terno", "red", 1.0, "claro"))
+_cab5 = cab
+
+
+def cab(who, expr):
+    """Coadjuvantes montados sobre o elenco do EP04, com um acessório que os identifica."""
+    if who == "ruivo5": a = arte4.cab("ruivo", expr); return a
+    if who == "padeiro":
+        a = arte4.cab("milionario", expr); a.shape([(214, 400), (230, 300), (190, 200), (290, 120), (400, 130), (500, 70), (610, 130), (720, 120), (810, 200), (770, 300), (786, 400), (500, 430)], W_, 8, shades=[(R4(180, 60, 380, 440), "#d8cde0")]); return a
+    if who == "primo":
+        a = _cab5("voce", expr); a.shape([(250, 380), (270, 230), (400, 150), (600, 150), (730, 230), (750, 380), (500, 350)], "#3f8fd0", 7, shades=[(R4(240, 140, 400, 390), "#25609a")]); a.shape([(250, 380), (500, 340), (750, 380), (860, 420), (700, 430), (500, 400), (260, 420)], "#25609a", 7); return a
+    if who == "cabral":
+        a = arte4.cab("milionario", expr); a.shape([(200, 380), (240, 230), (400, 120), (640, 110), (770, 230), (810, 390), (500, 410)], "#35508a", 8, shades=[(R4(190, 100, 400, 420), "#22386a")]); a.shape([(600, 200), (760, 60), (900, 60), (960, 160), (820, 200), (700, 260)], W_, 7); a.shape([(196, 360), (500, 380), (812, 366), (816, 430), (500, 450), (192, 424)], SD, 6); return a
+    return _cab5(who, expr)
+
+
+def moeda5(t="1", sub="CENTAVO"):
+    """Moeda grande com carinha de paisagem. 800x800."""
+    a = Art(800, 800, 5300); a.shape(ell(400, 400, 350, 350, 40), SD, 11, shades=[(ell(300, 520, 360, 340, 28), SDS)]); a.outline(ell(400, 400, 290, 290, 50), 10, 5, SDS); txt(a, t, 400, 450, min(330, int(500 / (.6 * len(t)))), "#8a5a20", 0, 0); sub and txt(a, sub, 400, 570, 92, "#8a5a20", 0, 2); return a
+
+
+def folhinha(t="10", sub="DIA"):
+    """Folhinha de calendário. 800x860."""
+    a = Art(800, 860, 5310); a.shape(R4(70, 90, 730, 810), W_, 9, sp=False, shades=[(R4(70, 90, 150, 810), "#ddd0e2")]); a.shape(R4(70, 90, 730, 290), "#d8392f", 8, sp=False); [a.shape(R4(x, 40, x + 34, 150), "#a8a4bc", 6, sp=False) for x in (210, 560)]; txt(a, sub, 400, 250, 140, W_, 0, 6); txt(a, t, 400, 650, min(400, int(560 / (.6 * len(t)))), "#3d2f6a", 0, 0); return a
+
+
+def etiqueta(t, c="#2c7a58"):
+    """Valor em destaque, 1200x340."""
+    a = Art(1200, 340, 5320); a.shape([(40, 60), (1160, 40), (1170, 290), (30, 304)], W_, 10, sp=False); txt(a, t, 600, 232, min(190, int(980 / (.58 * len(t)))), c, -1, 0); return a
+
+
+def terra5():
+    """Planeta cortado ao meio, com o buraco de um lado a outro. 1200x1200."""
+    a = Art(1200, 1200, 5330); a.shape(ell(600, 600, 560, 560, 50), "#3f8fd0", 11, shades=[([(60, 300), (300, 120), (520, 180), (460, 420), (240, 520), (90, 480)], VD), ([(760, 860), (1040, 720), (1140, 860), (960, 1080), (780, 1060)], VD)])
+    for r, c in ((470, "#9a4a30"), (400, "#d8622f"), (270, "#f2962f"), (140, "#ffd76a")): a.shape(ell(600, 600, r, r, 44), c, 6)
+    a.shape([(548, 30), (652, 30), (652, 1170), (548, 1170)], "#2a1830", 8, sp=False); return a
+
+
+def caindo(k=0):
+    """O 'você' de corpo inteiro, de braços abertos, caindo. 500x700."""
+    tom("moreno"); a = Art(500, 700, 5340 + k); h = "#3a2030"; d = 30 if k else -30
+    [a.ink(P, 46, INK, taper=.05) or a.ink(P, 34, c, taper=.05) for P, c in (([(220, 470), (150, 560 + d), (110, 660)], "#35508a"), ([(280, 470), (350, 560 - d), (400, 650)], "#35508a"), ([(190, 320), (90, 250 + d), (40, 150)], C["skin"]), ([(310, 320), (410, 250 - d), (460, 150)], C["skin"]))]
+    a.shape([(180, 280), (320, 280), (330, 490), (170, 490)], SD, 7, shades=[(R4(160, 270, 215, 500), SDS)]); [a.shape(ell(x, y, 48, 46, 10), h, 5) for x, y in ((180, 110), (320, 110), (210, 60), (290, 60), (250, 50))]; a.shape(ell(250, 170, 82, 98, 16), C["skin"], 7); [a.shape(ell(x, 155, 24, 28, 12), "#fff", 4) for x in (220, 282)]; [a.fill(ell(x, 157, 8, 9, 8), INK) for x in (220, 282)]; a.shape(ell(250, 222, 24, 28, 12), "#5a1a28", 5); a.shape(ell(250, 92, 74, 30, 10), h, 5); tom("claro"); return a
+
+
+def tunel5():
+    """Parede do túnel, listras de terra que sobem. Período vertical 480. 1800x3100."""
+    a = Art(1800, 3120, 5350); a.fill(R4(0, 0, 1800, 3120), "#2a1830", sp=False, wob=0)
+    for r in range(7):
+        for j, c in enumerate(("#9a4a30", "#c2603c", "#7a3a2c")): y = r * 480 + j * 160 - 20; [a.raw(f'<path d="M{x0},{y} L{x1},{y + 40} L{x1 + 30 * f},{y + 110} L{x1},{y + 200} L{x0},{y + 160}Z" fill="{c}" stroke="#170b08" stroke-width="7"/>') for x0, x1, f in ((0, 620, 1), (1800, 1180, -1))]
+    return a
+
+
+def loja5(t="PADARIA", c=0, fechada=0):
+    """Fachada com toldo e letreiro. 1500x1150."""
+    k, s = (("#e2664f", "#b0403c"), ("#3f8fd0", "#25609a"), ("#4fae7a", "#2c7a58"))[c]; a = Art(1500, 1150, 5360 + c); a.shape(R4(70, 120, 1430, 1130), PDL, 9, sp=False, shades=[(R4(70, 120, 180, 1130), PD)]); a.shape(R4(40, 60, 1460, 300), k, 9, sp=False); txt(a, t, 750, 246, min(190, int(1200 / (.66 * len(t)))), W_, 0, 6)
+    for j in range(10): x = 60 + j * 138; a.shape([(x, 330), (x + 138, 330), (x + 138, 480), (x + 69, 530), (x, 480)], (k, W_)[j % 2], 6, sp=False)
+    if fechada: a.shape(R4(160, 560, 1340, 1120), "#a8a4bc", 7, sp=False); [a.ink([(160, y), (1340, y)], 8, "#6f6a88", taper=.02) for y in range(610, 1120, 56)]; a.shape([(420, 690), (1080, 670), (1090, 900), (414, 914)], W_, 9, sp=False); txt(a, "FECHADO", 752, 842, 140, C["red"], -1, 2)
+    else: a.shape(R4(160, 570, 900, 900), "#9ad0e4", 7, sp=False); a.shape(R4(1000, 570, 1300, 1120), s, 7, sp=False); a.dots(1050, 850, 3, 3, 4, 9, SD, 1); [a.fill([(x, 890), (x + 130, 580), (x + 180, 580), (x + 50, 890)], "#d8f0f8", .8, sp=False) for x in (230, 560)]
+    return a
+
+
+def atm5(t="ACABOU"):
+    """Caixa eletrônico com cara. 900x1350."""
+    a = Art(900, 1350, 5370); a.shape(R4(80, 60, 820, 1310), "#5a78b8", 10, sp=False, shades=[(R4(80, 60, 200, 1310), "#35508a")]); a.shape(R4(80, 60, 820, 210), "#35508a", 8, sp=False); txt(a, "24 HORAS", 450, 172, 96, W_, 0, 4); a.shape(R4(170, 270, 730, 640), "#1f2a4a", 8, sp=False); txt(a, t, 450, 510, min(150, int(500 / (.66 * len(t)))), "#a9f0b4", 0, 2)
+    [a.shape(R4(300 + (q % 3) * 110, 720 + (q // 3) * 76, 380 + (q % 3) * 110, 774 + (q // 3) * 76), W_, 5, sp=False) for q in range(9)]; a.shape(R4(210, 1010, 690, 1070), "#170b18", 7, sp=False); a.shape([(330, 1046), (560, 1040), (566, 1200), (540, 1180), (500, 1204), (450, 1184), (400, 1206), (336, 1190)], W_, 6, sp=False); [a.ink([(370, y), (520, y - 2)], 6) for y in (1090, 1126)]; return a
+
+
+def cofre5():
+    """Cofre aberto e vazio, com uma teia. 1200x1100."""
+    a = Art(1200, 1100, 5380); a.shape(R4(330, 80, 1140, 1020), "#7f8fae", 11, sp=False, shades=[(R4(330, 820, 1140, 1020), "#56648a")]); a.shape(R4(430, 180, 1040, 920), "#1f1a30", 9, sp=False); a.ink([(430, 560), (1040, 560)], 16, "#56648a", taper=.02); [a.ink(P, 5, "#cfc8d8") for P in ([(1036, 184), (860, 360)], [(1036, 300), (940, 290), (920, 186)], [(1036, 380), (890, 340), (830, 186)])]
+    a.shape([(330, 90), (60, 180), (50, 960), (330, 1010)], "#a8b4cc", 10, sp=False, shades=[([(330, 90), (250, 110), (250, 1000), (330, 1010)], "#7f8fae")]); a.shape(ell(180, 560, 74, 92, 20), SD, 8); [a.ink([(180, 560), (180 + 100 * math.cos(q), 560 + 124 * math.sin(q))], 15, SDS, taper=.1) for q in (.5, 2.6, 4.7)]; [a.shape(R4(x, 1016, x + 90, 1070), "#33405a", 7, sp=False) for x in (390, 990)]; return a
+
+
+def caravela5():
+    """Caravela com cruz na vela. 1500x1400, linha d'água em 1180."""
+    a = Art(1500, 1400, 5390); [a.ink([(x, 1000), (x, y)], 26, CQ, taper=.05) for x, y in ((480, 260), (900, 120))]
+    for x, y, w, h in ((480, 330, 250, 420), (900, 190, 330, 560)): a.shape([(x - w, y), (x + w, y), (x + w + 40, y + h * .5), (x + w - 10, y + h), (x - w + 30, y + h), (x - w + 60, y + h * .5)], W_, 9, shades=[([(x - w - 10, y), (x - w * .5, y), (x - w * .3, y + h), (x - w, y + h)], "#ddd0c2")]); a.shape(R4(x - 26, y + h * .2, x + 46, y + h * .84), C["red"], 0, sp=False); a.shape(R4(x - w * .5, y + h * .42, x + w * .62, y + h * .56), C["red"], 0, sp=False)
+    a.shape([(120, 820), (380, 960), (1060, 960), (1200, 760), (1420, 740), (1300, 1240), (1100, 1330), (360, 1330), (220, 1160)], "#a8683c", 10, sp=False, shades=[(R4(100, 1130, 1440, 1340), "#6f4028")]); [a.ink([(210 + q * 20, 1040 + q * 80), (1340 - q * 20, 1030 + q * 80)], 8, "#6f4028", taper=.05) for q in range(3)]; [a.shape(ell(x, 1070, 32, 32, 12), "#33252a", 6) for x in (480, 680, 880)]; a.shape([(900, 120), (900, 30), (1060, 76)], "#4fae7a", 6, sp=False); return a
+
+
+def pao5():
+    """Pãozinho francês com carinha metida. 900x560."""
+    a = Art(900, 560, 5400 + 7); a.shape([(60, 330), (150, 160), (440, 90), (740, 150), (850, 320), (740, 460), (440, 500), (150, 460)], "#e0a04e", 10, shades=[([(40, 380), (450, 430), (870, 360), (870, 560), (40, 560)], "#b5743a")]); a.shape([(250, 190), (450, 140), (660, 190), (450, 232)], "#f6d99a", 6); [a.shape(ell(x, 310, 40, 46, 14), "#fff", 6) for x in (370, 530)]; [a.fill(ell(x, 300, 14, 16, 9), INK) for x in (370, 530)]; [a.ink([(x - 50, 262), (x + 50, 272)], 14) for x in (370, 530)]; a.ink([(400, 400), (460, 420), (520, 390)], 10); return a
+
+
+def ovos5():
+    a = Art(1000, 560, 5420); [a.shape([(x - 110, 300), (x - 80, 140), (x, 70), (x + 80, 140), (x + 110, 300), (x, 400)], c, 9, shades=[(ell(x - 60, 330, 110, 130, 14), s)]) for x, c, s in ((210, "#fff3dc", "#dcc6a8"), (500, "#f2c79a", "#cf9868"), (790, "#fff3dc", "#dcc6a8"))]; a.shape([(50, 330), (950, 330), (900, 500), (100, 500)], "#a8a4bc", 9, sp=False, shades=[(R4(40, 430, 960, 510), "#7d7a98")]); return a
+
+
+def cedula5(t="100 BILHÕES", sub="ZIMBÁBUE"):
+    """Nota gigante, 1400x760."""
+    a = Art(1400, 760, 5430); a.shape([(40, 60), (1360, 40), (1370, 700), (30, 716)], "#d9a860", 11, sp=False, shades=[([(40, 560), (1380, 530), (1380, 730), (30, 730)], "#b07c3c")]); a.shape([(100, 120), (1300, 102), (1308, 644), (94, 656)], "#f6e2b4", 7, sp=False); txt(a, t, 700, 430, min(230, int(1080 / (.6 * len(t)))), "#2c7a58", -1, 0); txt(a, sub, 700, 590, 100, "#8a5a20", -1, 8); [a.shape(ell(x, 220, 60, 60, 16), "#4fae7a", 6) for x in (210, 1190)]; return a
+
+
+def geladeira5():
+    a = Art(800, 1300, 5440); a.shape([(90, 70), (710, 70), (720, 1230), (80, 1230)], "#cfe8f2", 11, shades=[(R4(70, 60, 220, 1240), "#9ac4d4")]); a.ink([(90, 470), (712, 470)], 12, taper=.05); [a.shape(R4(600, y, 640, y + 170), "#7f8fae", 7, sp=False) for y in (250, 540)]; [a.shape(ell(x, 690, 56, 62, 16), "#fff", 7) for x in (290, 460)]; [a.fill(ell(x, 690, 20, 22, 10), INK) for x in (290, 460)]; a.ink([(330, 850), (380, 830), (430, 850)], 13); [a.shape(R4(x, y, x + 80, y + 70), c, 5, sp=False) for x, y, c in ((230, 160, SD), (350, 250, PK), (250, 330, VN))]; [a.shape(R4(x, 1226, x + 80, 1270), "#33405a", 6, sp=False) for x in (150, 560)]; return a
+
+
+def predio5():
+    """Prédio de apartamento pequeno. 900x1200."""
+    a = Art(900, 1200, 5450); a.shape(R4(120, 90, 780, 1180), "#f2a65e", 10, sp=False, shades=[(R4(120, 90, 250, 1180), "#c97a3c")]); a.shape(R4(90, 50, 810, 110), "#c2603c", 8, sp=False)
+    for r in range(4): [a.shape(R4(x, 180 + r * 210, x + 150, 320 + r * 210), "#bcd8e4" if (r, x) != (1, 540) else "#ffe21a", 7, sp=False) for x in (290, 540)]
+    a.shape(R4(400, 1010, 540, 1180), "#8a4a3a", 7, sp=False); return a
+
+
+def buraco5():
+    a = Art(900, 320, 5460); a.shape(ell(450, 160, 420, 130, 26), "#c98a4e", 9); a.shape(ell(450, 170, 340, 92, 24), "#1a0e1e", 8); [a.ink([(450 + 380 * math.cos(q), 160 + 110 * math.sin(q)), (450 + 440 * math.cos(q + .1), 160 + 150 * math.sin(q + .1))], 8) for q in (.3, 1.1, 2.2, 3.6, 5.4)]; return a

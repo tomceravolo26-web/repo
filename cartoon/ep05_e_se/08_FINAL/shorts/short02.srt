@@ -1,0 +1,67 @@
+1
+00:00:00,250 --> 00:00:03,151
+E se você ganhasse um centavo que dobra todo dia?
+
+2
+00:00:03,271 --> 00:00:04,884
+Você ia achar que é golpe.
+
+3
+00:00:05,104 --> 00:00:07,107
+Dia cinco: dezesseis centavos.
+
+4
+00:00:07,227 --> 00:00:08,616
+Não dá nem uma bala.
+
+5
+00:00:08,736 --> 00:00:10,204
+Dia dez: cinco reais.
+
+6
+00:00:10,324 --> 00:00:13,138
+Você já contou para todo mundo que foi enganado.
+
+7
+00:00:13,358 --> 00:00:15,109
+Dia vinte: cinco mil reais.
+
+8
+00:00:15,229 --> 00:00:15,824
+Opa.
+
+9
+00:00:15,944 --> 00:00:18,654
+Dia vinte e cinco: cento e sessenta e sete mil.
+
+10
+00:00:18,774 --> 00:00:20,212
+Você pede demissão.
+
+11
+00:00:20,432 --> 00:00:23,153
+Dia trinta: mais de cinco milhões de reais.
+
+12
+00:00:23,273 --> 00:00:26,422
+E o susto é este: na véspera, você só tinha a metade.
+
+13
+00:00:26,642 --> 00:00:28,975
+O nome disso é crescimento exponencial.
+
+14
+00:00:29,095 --> 00:00:31,103
+Parece parado, parado, parado.
+
+15
+00:00:31,223 --> 00:00:32,543
+E aí engole tudo.
+
+16
+00:00:32,763 --> 00:00:34,801
+Não aconteceu, mas a conta é real.
+
+17
+00:00:34,921 --> 00:00:35,732
+E eu juro.

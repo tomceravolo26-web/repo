@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 35.952,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.151,
+   "text": "E se você ganhasse um centavo que dobra todo dia?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.271,
+   "end": 4.884,
+   "text": "Você ia achar que é golpe."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 5.104,
+   "end": 7.107,
+   "text": "Dia cinco: dezesseis centavos."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.227,
+   "end": 8.616,
+   "text": "Não dá nem uma bala."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 8.736,
+   "end": 10.204,
+   "text": "Dia dez: cinco reais."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 10.324,
+   "end": 13.138,
+   "text": "Você já contou para todo mundo que foi enganado."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 13.358,
+   "end": 15.109,
+   "text": "Dia vinte: cinco mil reais."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 15.229,
+   "end": 15.824,
+   "text": "Opa."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 15.944,
+   "end": 18.654,
+   "text": "Dia vinte e cinco: cento e sessenta e sete mil."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 18.774,
+   "end": 20.212,
+   "text": "Você pede demissão."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 20.432,
+   "end": 23.153,
+   "text": "Dia trinta: mais de cinco milhões de reais."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 23.273,
+   "end": 26.422,
+   "text": "E o susto é este: na véspera, você só tinha a metade."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 26.642,
+   "end": 28.975,
+   "text": "O nome disso é crescimento exponencial."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 29.095,
+   "end": 31.103,
+   "text": "Parece parado, parado, parado."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 31.223,
+   "end": 32.543,
+   "text": "E aí engole tudo."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 32.763,
+   "end": 34.801,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 34.921,
+   "end": 35.732,
+   "text": "E eu juro."
+  }
+ ]
+}

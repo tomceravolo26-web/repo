@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 36.555,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 3.447,
+   "text": "E se você guardasse um real por dia desde 1500?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 3.567,
+   "end": 5.991,
+   "text": "Você chega com Cabral e abre um cofrinho."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 6.211,
+   "end": 9.082,
+   "text": "Em 1600, já tem trinta e seis mil reais."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 9.202,
+   "end": 11.651,
+   "text": "Na Independência, cento e dezessete mil."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 11.771,
+   "end": 15.299,
+   "text": "Hoje, depois de cinco séculos, tem cento e noventa e dois mil."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 15.419,
+   "end": 17.218,
+   "text": "Mal dá um apartamento pequeno."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 17.438,
+   "end": 19.068,
+   "text": "Agora, olha o seu primo."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 19.188,
+   "end": 20.472,
+   "text": "Ele guardou um real."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 20.592,
+   "end": 21.266,
+   "text": "Um só."
+  },
+  {
+   "para": 2,
+   "sent": 3,
+   "start": 21.386,
+   "end": 23.216,
+   "text": "Mas a cinco por cento ao ano."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 23.436,
+   "end": 24.961,
+   "text": "Sabe quanto ele tem hoje?"
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 25.081,
+   "end": 27.107,
+   "text": "Quase cento e quarenta bilhões."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 27.327,
+   "end": 28.905,
+   "text": "Você guardou todo dia."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 29.025,
+   "end": 31.11,
+   "text": "Ele só deixou o tempo trabalhar."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 31.23,
+   "end": 33.147,
+   "text": "O nome disso é juro composto."
+  },
+  {
+   "para": 5,
+   "sent": 0,
+   "start": 33.367,
+   "end": 35.405,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 5,
+   "sent": 1,
+   "start": 35.525,
+   "end": 36.335,
+   "text": "E eu juro."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 """Gera os .srt em 08_FINAL a partir do timing da narração."""
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); ts = lambda t: "%02d:%02d:%02d,%03d" % (t // 3600, t // 60 % 60, t % 60, round(t % 1 * 1000) % 1000)
-for n in ["short01"]:
+for n in [f"short{k:02d}" for k in range(1, 8)]:
     out = []
     for q in json.load(open(f"{H}/filme/{n}/audio/timing.json"))["sentences"]:
         w, tot = q["text"].split(), len(q["text"]); m = -(-tot // 64); P = [[]]

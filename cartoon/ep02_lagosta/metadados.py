@@ -25,11 +25,11 @@ TAGS = ["Guerra da Lagosta", "lagosta", "Brasil e França", "1963", "Marinha do 
 SH = [
     ("2027-01-06T10", "O Brasil quase entrou em guerra por uma lagosta", "Em 1963, navios de guerra do Brasil e da França se encararam por causa de uma lagosta. Ninguém atirou.", ["Guerra da Lagosta", "França", "1963"]),
     ("2027-01-06T19", "\"Então o canguru é uma ave\"", "A França dizia que lagosta é peixe porque dá saltos. A resposta de um oceanógrafo da Marinha virou lenda.", ["canguru", "Guerra da Lagosta", "Paulo Moreira da Silva"]),
-    ("2027-01-07T10", "Eles disseram que era só uma pesquisa", "Recife, 1961: a licença era para pesquisar lagosta. Os fiscais olharam o convés e estranharam.", ["Recife", "lagosta", "Guerra da Lagosta"]),
-    ("2027-01-07T19", "O Brasil foi encarar a França com munição para 30 minutos", "Navio em reforma, submarino parado e navio-tanque alugado às pressas. E, mesmo assim, a Esquadra foi.", ["Marinha do Brasil", "Esquadra", "Guerra da Lagosta"]),
-    ("2027-01-08T10", "A lagosta anda ou nada?", "Dois países quase entraram em guerra por essa pergunta. A biologia dá razão aos dois, um pouco.", ["lagosta", "biologia marinha", "animais"]),
-    ("2027-01-08T19", "\"O Brasil não é um país sério\": quem disse?", "Dizem que foi De Gaulle. Não foi. Quem assumiu a frase, em 1979, foi um brasileiro.", ["De Gaulle", "frases famosas", "história do Brasil"]),
-    ("2027-01-09T10", "A guerra que virou samba", "Um Moreira da Silva defendia a lagosta com ciência. O outro, com samba. E não eram a mesma pessoa.", ["Moreira da Silva", "samba", "Guerra da Lagosta"])]
+    ("2027-01-07T19", "Eles disseram que era só uma pesquisa", "Recife, 1961: a licença era para pesquisar lagosta. Os fiscais olharam o convés e estranharam.", ["Recife", "lagosta", "Guerra da Lagosta"]),
+    ("2027-01-08T10", "O Brasil foi encarar a França com munição para 30 minutos", "Navio em reforma, submarino parado e navio-tanque alugado às pressas. E, mesmo assim, a Esquadra foi.", ["Marinha do Brasil", "Esquadra", "Guerra da Lagosta"]),
+    ("2027-01-09T10", "A lagosta anda ou nada?", "Dois países quase entraram em guerra por essa pergunta. A biologia dá razão aos dois, um pouco.", ["lagosta", "biologia marinha", "animais"]),
+    ("2027-01-10T19", "\"O Brasil não é um país sério\": quem disse?", "Dizem que foi De Gaulle. Não foi. Quem assumiu a frase, em 1979, foi um brasileiro.", ["De Gaulle", "frases famosas", "história do Brasil"]),
+    ("2027-01-12T10", "A guerra que virou samba", "Um Moreira da Silva defendia a lagosta com ciência. O outro, com samba. E não eram a mesma pessoa.", ["Moreira da Silva", "samba", "Guerra da Lagosta"])]
 P = [dict(id="longo", publishAt="2027-01-06T18:00:00-03:00", title=TIT, text=LON, tags=TAGS, categoryId=27, privacyStatus="public")]
 P += [dict(id=f"short{k:02d}", publishAt=d + ":00:00-03:00", title=t + " #shorts", text=f"{x}\n\nA história completa está no canal, no vídeo \"{TIT}\".\n{IA}\n\n#shorts #história #curiosidades #juroqueaconteceu", tags=g + ["curiosidades", "desenho animado"], categoryId=27, privacyStatus="public") for k, (d, t, x, g) in enumerate(SH, 1)]
 json.dump(P, open(H + "/08_FINAL/pacote-vidiq.json", "w"), ensure_ascii=False, indent=1)
