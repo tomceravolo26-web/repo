@@ -41,7 +41,7 @@ def coberta():
 def persegue(s, bal="VEM CÁ!"):
     s.fundo(ceu, "dia", d=.35); s.nuvens(); s.fundo(rua5, "dia", d=.75, dy=-60, dx=-180 + min(360, s.u * 190))
     for j, (x, y, k) in enumerate(((1010, 700, .5), (760, 760, .55), (1060, 960, .8), (720, 1040, .78))): f = s.u * 9 + j * .7; s.P(x + 200 * (1 - ap(s.u, 0, 1.6, 8)) + 26 * math.sin(s.u * 3 + j), y - 46 * abs(math.sin(f)), k, -6 + 6 * math.sin(f), nota5, j, int(f / math.pi) % 2)
-    s.pes(270 + 16 * math.sin(s.u * 7), 950 - 40 * abs(math.sin(s.u * 9)), .66, "voce", ["choque", "choque", "grito"], "acena", None, -2); chao(s, 0, 1300); bal and balz(s, 760, V_(s, 330, 430), bal, .56, .35)
+    s.pes(270 + 16 * math.sin(s.u * 7), 950 - 40 * abs(math.sin(s.u * 9)), .66, "voce", ["choque"], "acena", None, -2); chao(s, 0, 1300); bal and balz(s, 760, V_(s, 330, 430), bal, .56, .35)
 def estufa(s, bal="PARA!"): s.esc(*ROXO); a, b = vibra(s, 5); g = .86 + .2 * ease(s.u / max(s.dur, .6)); s.A(M(540 + a, 1230 + b) @ np.diag([g, g, 1.]) @ M(-450, -820), porco, 1); balz(s, 540, 300, bal, .6)
 def pratoz(s, c=0, meio=0, t="CAFÉ"): s.esc(*PAD[("ama", "verde", "roxo")[c % 3]]); e = ap(s.u, .04, 2.2, 8); s.P(540, V_(s, 960, 900), .86, 0, prato5); s.P(540 + (190 if meio else 0), V_(s, 800, 740) - 700 * (1 - e), .62, 3 * math.sin(s.u * 4), carro, c, meio); balz(s, 540, V_(s, 420, 400), t, .6, .1)
 def mao(s): s.esc(*OCRE); f = s.u * 7; s.P(V_(s, 890, 1090), V_(s, 380, 480) - 30 * abs(math.sin(f)), V_(s, .5, .7), 5 * math.sin(f), nota5, 1, int(f / math.pi) % 2); s.A(M(V_(s, 110, 60), OYY(s) - 380 + 1100 * (1 - ap(s.u, 0, 1.8, 7)), 5 * math.sin(s.u * 5), V_(s, 1.12, 1.0), None, 400, 850), jura); s.A(M(OX, V_(s, 1290, 1200)), frente4, 0, d=1.05)
