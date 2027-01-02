@@ -155,4 +155,4 @@ if __name__ == "__main__":
     elif c == "som": som()
     elif c == "junta":
         open(OUT + "/lista.txt", "w").write("".join(f"file '{OUT}/p{k:03d}.mp4'\n" for k in range(NB)))
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", OUT + "/lista.txt", "-i", OUT + "/audio/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-3:LRA=11,aresample=192000,alimiter=limit=0.74:level=disabled,aresample=48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", f"{OUT}/{ID}.mp4"], check=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", OUT + "/lista.txt", "-i", OUT + "/audio/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-3:LRA=11,aresample=192000,alimiter=limit=0.74:level=disabled,aresample=48000", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-shortest", f"{OUT}/{ID}.mp4"], check=True)

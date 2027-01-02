@@ -1,75 +1,75 @@
 1
-00:00:00,250 --> 00:00:02,799
-Em 1963, o Brasil quase entrou em
+00:00:00,250 --> 00:00:02,959
+O Brasil quase entrou em guerra por uma lagosta.
 
 2
-00:00:02,799 --> 00:00:05,270
-guerra por causa de uma lagosta.
+00:00:03,079 --> 00:00:05,252
+Era 1963.
 
 3
-00:00:05,390 --> 00:00:07,619
+00:00:05,372 --> 00:00:07,600
 De um lado, um navio de guerra francês.
 
 4
-00:00:07,739 --> 00:00:11,090
+00:00:07,720 --> 00:00:11,071
 Do outro, a Marinha brasileira, saindo às pressas no Carnaval.
 
 5
-00:00:11,310 --> 00:00:13,684
+00:00:11,291 --> 00:00:13,665
 A briga era uma só: a lagosta anda ou nada?
 
 6
-00:00:13,804 --> 00:00:15,620
+00:00:13,785 --> 00:00:15,601
 Parece piada, mas era lei.
 
 7
-00:00:15,740 --> 00:00:18,418
+00:00:15,721 --> 00:00:18,400
 Se ela nada, é peixe, e a França podia pescar.
 
 8
-00:00:18,538 --> 00:00:21,305
+00:00:18,520 --> 00:00:21,287
 Se ela anda no chão do mar, o Brasil dizia: é nossa.
 
 9
-00:00:21,525 --> 00:00:23,659
+00:00:21,506 --> 00:00:23,640
 A França jurava que ela dava saltos.
 
 10
-00:00:23,779 --> 00:00:25,625
+00:00:23,760 --> 00:00:25,606
 O Brasil jurava que ela andava.
 
 11
-00:00:25,845 --> 00:00:28,355
+00:00:25,826 --> 00:00:28,336
 Os navios se encararam na costa do Nordeste.
 
 12
-00:00:28,475 --> 00:00:29,697
+00:00:28,456 --> 00:00:29,679
 Bastava um tiro.
 
 13
-00:00:29,817 --> 00:00:31,038
+00:00:29,799 --> 00:00:31,019
 Ninguém atirou.
 
 14
-00:00:31,158 --> 00:00:32,833
+00:00:31,139 --> 00:00:32,814
 Em março, a França recuou.
 
 15
-00:00:33,053 --> 00:00:34,051
+00:00:33,034 --> 00:00:34,032
 E a lagosta?
 
 16
-00:00:34,171 --> 00:00:35,748
+00:00:34,152 --> 00:00:35,729
 Anda quase o tempo todo.
 
 17
-00:00:35,868 --> 00:00:37,177
+00:00:35,849 --> 00:00:37,158
 Só nada para fugir.
 
 18
-00:00:37,297 --> 00:00:39,374
+00:00:37,278 --> 00:00:39,355
 Dois países, por causa de um jantar.
 
 19
-00:00:39,494 --> 00:00:40,979
+00:00:39,475 --> 00:00:40,960
 E eu juro que aconteceu.

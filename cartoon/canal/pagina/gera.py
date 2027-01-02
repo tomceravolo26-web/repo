@@ -2,7 +2,7 @@
 import json, sys, html, datetime as D, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
 DS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
-NOME = {"ep01_cacareco": "Cacareco", "ep02_lagosta": "Lagosta", "ep03_cafe": "Café", "ep04_santos_dumont": "Santos Dumont"}
+NOME = {"ep01_cacareco": "Cacareco", "ep02_lagosta": "Lagosta", "ep03_cafe": "Café", "ep04_santos_dumont": "Santos Dumont", "ep05_e_se": "E se"}
 V = []
 for ep in sys.argv[2:]:
     for n, p in enumerate(json.load(open(R/ep/"08_FINAL/pacote-vidiq.json")), 1):

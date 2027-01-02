@@ -21,7 +21,7 @@ V["longo"] = [
     ("mas quem tinha", "n", "duvida", "FRANÇA?", "BRASIL?"), ("a biologia", "n", "cara", "cientista", "", CO, "cream"), ("os dois, um", "p", "cara", "cientista", "OS DOIS!", RI, "cream"), ("a lagosta passa", "n", "anda"), ("só que, quando", "n", "susto", 1.6), ("ela anda para", "n", "bio"), ("e nada para fugir", "n", "bio", "NADA PARA FUGIR", 1),
     ("dois países, navios", "n", "duelo", "tarde"), ("tudo para decidir", "n", "lagc", "neutra", "pisca", "riso"), MAO]
 V["short01"] = [
-    ("em 1963", "n", "duelo", "dia", 1), ("quase entrou", "p", "canhaoz"), ("por causa de uma", "p", "lagc", "choque", "riso"), ("de um lado", "n", "navio", "fr"), ("do outro", "n", "frota"), ("saindo às", "n", "carna", "chama"),
+    ("o brasil quase", "n", "duelo", "dia", 1), ("por uma lagosta", "p", "lagc", "choque", "riso"), ("era 1963", "p", "canhaoz"), ("de um lado", "n", "navio", "fr"), ("do outro", "n", "frota"), ("saindo às", "n", "carna", "chama"),
     ("a briga era", "n", "duvida"), ("parece piada", "n", "turma", "gold", "embaixador delegado", CH), ("se ela nada", "n", "corte", "agua"), ("e a frança podia", "n", "pesca"), ("se ela anda", "n", "anda"), ("o brasil dizia", "n", "cara", "almirante", "É NOSSA!", GR, "gold"),
     ("a frança jurava", "n", "salta"), ("o brasil jurava", "n", "pernas"), ("os navios se", "n", "duelo", "tarde", 1), ("bastava um", "p", "canhaoz", "noite"), ("ninguém atirou", "n", "turma", "mar", "almirante marujo", NE), ("em março", "n", "recuo"),
     ("e a lagosta?", "p", "lagc", "neutra", "pisca"), ("anda quase", "n", "anda"), ("só nada para", "n", "susto", .5), ("dois países", "n", "duelo"), ("por causa de um jantar", "n", "pratoz"), MAO]

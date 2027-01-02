@@ -1,0 +1,126 @@
+{
+ "voice": "pf_dora",
+ "speed": 1.05,
+ "total": 40.425,
+ "sentences": [
+  {
+   "para": 0,
+   "sent": 0,
+   "start": 0.25,
+   "end": 2.788,
+   "text": "E se você ganhasse um bilhão de reais hoje?"
+  },
+  {
+   "para": 0,
+   "sent": 1,
+   "start": 2.908,
+   "end": 4.52,
+   "text": "Você jura que gasta tudo."
+  },
+  {
+   "para": 1,
+   "sent": 0,
+   "start": 4.74,
+   "end": 6.941,
+   "text": "Dia um: dez carrões, de um milhão cada."
+  },
+  {
+   "para": 1,
+   "sent": 1,
+   "start": 7.061,
+   "end": 9.355,
+   "text": "Sobram novecentos e noventa milhões."
+  },
+  {
+   "para": 1,
+   "sent": 2,
+   "start": 9.475,
+   "end": 11.485,
+   "text": "Dia dois: uma mansão de cinquenta."
+  },
+  {
+   "para": 1,
+   "sent": 3,
+   "start": 11.605,
+   "end": 13.465,
+   "text": "Sobram novecentos e quarenta."
+  },
+  {
+   "para": 1,
+   "sent": 4,
+   "start": 13.585,
+   "end": 15.784,
+   "text": "Dia três: churrasco para o bairro inteiro."
+  },
+  {
+   "para": 1,
+   "sent": 5,
+   "start": 15.904,
+   "end": 17.364,
+   "text": "Não fez nem cócega."
+  },
+  {
+   "para": 2,
+   "sent": 0,
+   "start": 17.584,
+   "end": 20.664,
+   "text": "Aí você cansa, larga o resto na poupança e vai dormir."
+  },
+  {
+   "para": 2,
+   "sent": 1,
+   "start": 20.784,
+   "end": 23.406,
+   "text": "Um mês depois, apareceram mais seis milhões."
+  },
+  {
+   "para": 2,
+   "sent": 2,
+   "start": 23.526,
+   "end": 25.338,
+   "text": "E você nem levantou da cama."
+  },
+  {
+   "para": 3,
+   "sent": 0,
+   "start": 25.558,
+   "end": 28.053,
+   "text": "Agora é o dinheiro que corre atrás de você."
+  },
+  {
+   "para": 3,
+   "sent": 1,
+   "start": 28.173,
+   "end": 32.318,
+   "text": "Para ele parar de crescer, você teria que torrar duzentos mil reais por dia."
+  },
+  {
+   "para": 3,
+   "sent": 2,
+   "start": 32.438,
+   "end": 35.484,
+   "text": "É um carro zero no café, outro no almoço e meio no jantar."
+  },
+  {
+   "para": 4,
+   "sent": 0,
+   "start": 35.704,
+   "end": 37.116,
+   "text": "O nome disso é juro."
+  },
+  {
+   "para": 4,
+   "sent": 1,
+   "start": 37.236,
+   "end": 39.274,
+   "text": "Não aconteceu, mas a conta é real."
+  },
+  {
+   "para": 4,
+   "sent": 2,
+   "start": 39.394,
+   "end": 40.205,
+   "text": "E eu juro."
+  }
+ ]
+}

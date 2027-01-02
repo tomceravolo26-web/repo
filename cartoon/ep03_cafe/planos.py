@@ -52,7 +52,7 @@ V["short06"] = [
     ("só que agora", "n", "pilha", 14, 12, "americana"), ("e não podiam", "p", "gangorra"), ("era só um", "n", "contagota"),
     ("ou seja", "n", "navioz", "tarde"), ("o problema de", "p", "trigoz", "americana", "E AGORA?", CH), ("e, em casa", "n", "fogueira"), ("foi a maior", "n", "trocaz"), ("não sei", "p", "graoz", "pisca", "convencido"), ("mas eu juro", "n", "mao")]
 V["short07"] = [
-    ("se sobrou", "n", "pilha", 20, 10), ("por que o brasil", "n", "chamas", "choque", "raiva"), ("em vez de", "p", "objeto", "ocre", 1.0, ("saca", "GRÁTIS?")),
+    ("por que queimar", "n", "chamas", "choque", "raiva"), ("em vez de", "p", "objeto", "ocre", 1.0, ("saca", "GRÁTIS?")), ("foi o que", "n", "pilha", 20, 10),
     ("pensa numa", "n", "figs"), ("se todo mundo", "n", "figs", 1), ("ela não vale", "p", "objeto", "vinho", 1.05, ("figurinha", 1)), ("com o café", "n", "graoz", "neutra", "choque"),
     ("em 1931", "n", "teto"), ("se o governo", "n", "cara", "bolsa/verde", "ministro", "É DE/GRAÇA!", RI), ("quem ia", "n", "concorre", "CADÊ/CLIENTE?", "colono", "CAFÉ", 0), ("o preço, que", "n", "preco"), ("ia para o", "p", "graoz", "choque", "choque"), ("o fazendeiro", "n", "fazenda", "fazendeiro", CH), ("e o colono", "p", "fazenda", "colono", NE, "E EU?"),
     ("então, ele", "n", "fosforo"), ("menos grão", "n", "gangorra", -1),

@@ -5,7 +5,9 @@ A página mostra só o episódio da vez (`python3 gera.py saida.html epNN_nome`)
 
 **Teste de 06 a 12/01/2027 (aprovado pelo Tom em 01/01):** 2 Shorts por dia, às 10h e 19h, com a lagosta e depois o café; longos 06/01 e 09/01 às 18h. Continua com média perto de 1.000 views por Short; volta a 1 por dia abaixo de 600.
 
-**De 13 a 19/01:** o EP04 ocupa um horário por dia. O outro horário de cada dia está reservado para o EP05, se o teste mandar continuar em 2 por dia.
+**De 13 a 19/01:** o EP04 ocupa um horário por dia. O outro horário livre (14 a 19/01) é da série "E se...?" (EP05), pedida pelo Tom em 02/01; ver `serie-e-se.md`.
+
+**Regravados em 02/01 com abertura mais curta:** EP02 short01 e EP03 short07. Se o Tom já agendou o arquivo antigo, trocar.
 
 Ritmo normal: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por dia, alternando 10h e 19h para comparar horários. Rever após duas semanas de números.
 
@@ -17,6 +19,7 @@ Ritmo normal: longo na quarta 18h com o 1º Short às 19h; depois 1 Short por di
 | 4 | EP01 short03 | 01/01 19h | Tiraram a candidata da cidade. Ela ganhou. #shorts | postado (print 01/01) |
 | 5 | EP01 short04 | 02/01 10h | O partido que prometeu não cumprir nada #shorts | postado (print 01/01) |
 | 6 | EP01 short05 | 03/01 19h | O chimpanzé que quase foi ao pódio da eleição #shorts | agendado pelo Tom |
+| 33 | EP05 short01 (piloto "E se") | 03/01 10h | E se você ganhasse R$ 1 bilhão hoje? #shorts | não |
 | 7 | EP01 short06 | 04/01 10h | A vereadora mais votada está num museu #shorts | agendado pelo Tom |
 | 8 | EP01 short07 | 05/01 19h | Quantos votos teve a rinoceronte? #shorts | agendado pelo Tom |
 | 9 | EP02 short01 | 06/01 10h | O Brasil quase entrou em guerra por uma lagosta #shorts | não |

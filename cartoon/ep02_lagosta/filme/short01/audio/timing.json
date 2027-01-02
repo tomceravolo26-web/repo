@@ -1,132 +1,139 @@
 {
  "voice": "pf_dora",
  "speed": 1.05,
- "total": 41.199,
+ "total": 41.18,
  "sentences": [
   {
    "para": 0,
    "sent": 0,
    "start": 0.25,
-   "end": 5.27,
-   "text": "Em 1963, o Brasil quase entrou em guerra por causa de uma lagosta."
+   "end": 2.959,
+   "text": "O Brasil quase entrou em guerra por uma lagosta."
   },
   {
    "para": 0,
    "sent": 1,
-   "start": 5.39,
-   "end": 7.619,
-   "text": "De um lado, um navio de guerra francês."
+   "start": 3.079,
+   "end": 5.252,
+   "text": "Era 1963."
   },
   {
    "para": 0,
    "sent": 2,
-   "start": 7.739,
-   "end": 11.09,
+   "start": 5.372,
+   "end": 7.6,
+   "text": "De um lado, um navio de guerra francês."
+  },
+  {
+   "para": 0,
+   "sent": 3,
+   "start": 7.72,
+   "end": 11.071,
    "text": "Do outro, a Marinha brasileira, saindo às pressas no Carnaval."
   },
   {
    "para": 1,
    "sent": 0,
-   "start": 11.31,
-   "end": 13.684,
+   "start": 11.291,
+   "end": 13.665,
    "text": "A briga era uma só: a lagosta anda ou nada?"
   },
   {
    "para": 1,
    "sent": 1,
-   "start": 13.804,
-   "end": 15.62,
+   "start": 13.785,
+   "end": 15.601,
    "text": "Parece piada, mas era lei."
   },
   {
    "para": 1,
    "sent": 2,
-   "start": 15.74,
-   "end": 18.418,
+   "start": 15.721,
+   "end": 18.4,
    "text": "Se ela nada, é peixe, e a França podia pescar."
   },
   {
    "para": 1,
    "sent": 3,
-   "start": 18.538,
-   "end": 21.305,
+   "start": 18.52,
+   "end": 21.287,
    "text": "Se ela anda no chão do mar, o Brasil dizia: é nossa."
   },
   {
    "para": 2,
    "sent": 0,
-   "start": 21.525,
-   "end": 23.659,
+   "start": 21.506,
+   "end": 23.64,
    "text": "A França jurava que ela dava saltos."
   },
   {
    "para": 2,
    "sent": 1,
-   "start": 23.779,
-   "end": 25.625,
+   "start": 23.76,
+   "end": 25.606,
    "text": "O Brasil jurava que ela andava."
   },
   {
    "para": 3,
    "sent": 0,
-   "start": 25.845,
-   "end": 28.355,
+   "start": 25.826,
+   "end": 28.336,
    "text": "Os navios se encararam na costa do Nordeste."
   },
   {
    "para": 3,
    "sent": 1,
-   "start": 28.475,
-   "end": 29.697,
+   "start": 28.456,
+   "end": 29.679,
    "text": "Bastava um tiro."
   },
   {
    "para": 3,
    "sent": 2,
-   "start": 29.817,
-   "end": 31.038,
+   "start": 29.799,
+   "end": 31.019,
    "text": "Ninguém atirou."
   },
   {
    "para": 3,
    "sent": 3,
-   "start": 31.158,
-   "end": 32.833,
+   "start": 31.139,
+   "end": 32.814,
    "text": "Em março, a França recuou."
   },
   {
    "para": 4,
    "sent": 0,
-   "start": 33.053,
-   "end": 34.051,
+   "start": 33.034,
+   "end": 34.032,
    "text": "E a lagosta?"
   },
   {
    "para": 4,
    "sent": 1,
-   "start": 34.171,
-   "end": 35.748,
+   "start": 34.152,
+   "end": 35.729,
    "text": "Anda quase o tempo todo."
   },
   {
    "para": 4,
    "sent": 2,
-   "start": 35.868,
-   "end": 37.177,
+   "start": 35.849,
+   "end": 37.158,
    "text": "Só nada para fugir."
   },
   {
    "para": 4,
    "sent": 3,
-   "start": 37.297,
-   "end": 39.374,
+   "start": 37.278,
+   "end": 39.355,
    "text": "Dois países, por causa de um jantar."
   },
   {
    "para": 4,
    "sent": 4,
-   "start": 39.494,
-   "end": 40.979,
+   "start": 39.475,
+   "end": 40.96,
    "text": "E eu juro que aconteceu."
   }
  ]
