@@ -1,5 +1,12 @@
 # Banco de histórias (estilo cartoon HQ)
 
+## PRIORIDADE desde 02/01/2027: assuntos atuais (pedido do Tom)
+De cada 10 vídeos: 4 "E se você vendesse..." (dinheiro na rua), 3 "E se..." (Brasil, corpo, futebol), 2 "qual compensa mais", 1 história antiga da lista de baixo.
+Próximos: 1. `apagao` internet fora do ar 24 h · 2. `carros` elétrico, híbrido ou gasolina · 3. `milhao` todo brasileiro recebe 1 milhão · 4. goleiro com a mão no campo todo · 5. máquina de pelúcia · 6. `fogo` carro pegando fogo · 7. água no semáforo · 8. mercadinho no prédio · 9. comprar ou alugar · 10. time da quarta divisão
+Fatos de 1, 2, 3 e 6 já estão em `ep/_pesquisa-lote-01.md`. Feito: `espeto`.
+Outras ideias da mesma linha: marmitas, lavar carro, açaí na praia, barbearia de 1 cadeira, motorista de aplicativo, revender tênis, brigadeiro na faculdade, Mega sozinho, 3 dias sem dormir, uma semana sem luz, São Paulo país, fim do café, fim do dinheiro em papel, 10 reais por dia por 10 anos, sem impedimento, pênalti do meio-campo, carro próprio ou aplicativo, financiar ou juntar, CLT ou autônomo, 10 mil hoje ou 100 por dia.
+Evitar o óbvio já repetido por todo mundo ("seu coração parasse", "a Terra parasse"), a não ser com ângulo novo.
+
 Regra de ouro: o **fato** só entra no roteiro depois de conferido em 2 fontes. Aqui embaixo está a ideia e o gancho, **não** o texto final.
 Situação: `feito` · `pronto pra roteirizar` (fatos já conferidos) · `a conferir` (ideia boa, falta pesquisa).
 

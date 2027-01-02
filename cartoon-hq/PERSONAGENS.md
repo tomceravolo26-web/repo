@@ -54,3 +54,7 @@ Todos menos o Lupa podem trocar de papel em outras histórias. Os personagens hi
 | `gari` | varredor de rua | varrendo | não |
 
 Cenários novos: f_trigo, f_lagoa, f_porto, f_conves, f_fundo, f_museu, f_conselho, f_mercado, f_budapeste, f_sarjeta.
+
+## Elenco novo (02/01/2027, episódio espeto)
+- `beto` (vendedor jovem, avental; rig completo) e `beto_triste` (encharcado, mesma cara) · figurantes de fila sem rig: `cli_a` (moça de blusa verde), `cli_b` (homem de bigode, camisa azul), `cli_c` (avó de óculos)
+- Objetos: `churras` (carrinho com brasa), `espeto`, `carne`, `carvao`, `molho` · Cenário: `f_rua_n` (rua de bairro à noite, bandeirinhas)

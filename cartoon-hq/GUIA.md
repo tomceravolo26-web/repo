@@ -22,6 +22,14 @@ Motor próprio em Python + Skia. Custo zero: arte, voz, som e vídeo saem de mod
 | `render.py` | Folha de quadros, prévia e final |
 | `revisar.py` | Auditoria automática do MP4 |
 
+## Modo econômico (padrão desde 02/01/2027): gastar pouco do limite de uso
+1. **Cenas prontas:** `from kit import *`. O episódio é uma lista curta de cenas e elementos (modelo: `ep_espeto.py`, umas 50 linhas). `kit.py` tem personagem vivo, objeto, fila de gente, etiqueta que encolhe sozinha, placa, número que rola, calendário, grade de 10 a 100 itens, conta com ícones, pilhas que comparam, lista com visto, relógio, chuva, fumaça, festa. Câmera, tremor e sons saem sozinhos. Faça 2 a 4 cenas exclusivas por episódio, para os vídeos não ficarem com a mesma cara. Cena nova que serve para outros entra no `kit.py`.
+2. **Um comando:** `nohup ferramentas/tudo.sh preparar ep1 ep2 ep3 &` faz voz, legenda e desenhos de todos. Escreva os episódios enquanto isso e espere com `sleep` longo, sem ficar olhando. Depois `ferramentas/tudo.sh fechar ep1` faz teste, som, vídeo, auditoria e a cópia leve.
+3. **Reaproveitar:** no máximo 6 a 8 desenhos novos por episódio. Olhe `PERSONAGENS.md` antes.
+4. **Revisão enxuta:** `ferramentas/olhar.py <ep>` dá 2 instantes por cena e avisa etiqueta que não cabe. Uma folha de 12 quadros por vez; depois da correção, só os trechos mexidos. Nada de olhar todas as folhas.
+5. **Pesquisa em lote:** use `ep/_pesquisa-lote-*.md` primeiro. Quando acabar, pesquise 6 histórias de uma vez e guarde num lote novo.
+6. Não leia os arquivos `ep_*.py` antigos nem `palco.py` inteiros: `kit.py` e `ep_espeto.py` bastam.
+
 ## Passo a passo (máquina limpa até o MP4)
 Tudo roda de dentro de `cartoon-hq/`. Os atalhos ficam em `ferramentas/` e já sabem os caminhos (`ferramentas/ambiente.sh`).
 1. **Montar a máquina:** `bash montar.sh` (baixa uns 13 GB; 8 GB de RAM pedem 12 GB de swap, o script cria). Voz de referência do Tom em `../assets/voz_tom/referencia_tom.wav`, nunca no GitHub.

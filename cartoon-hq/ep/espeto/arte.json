@@ -1,0 +1,91 @@
+[
+ {
+  "id": "beto",
+  "estilo": "per",
+  "seed": 301,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a cheerful young Brazilian street food vendor, age 25, warm brown skin, short curly black hair, clean-shaven face with no moustache and no beard, big expressive eyes with large white sclera and small dark pupils, closed mouth, thick black eyebrows, plain white apron over a mustard yellow t-shirt. Both arms spread out away from his body, open hands palms up, five fingers on each hand."
+ },
+ {
+  "id": "f_rua_n",
+  "estilo": "fundo",
+  "seed": 302,
+  "w": 624,
+  "h": 1104,
+  "prompt": "A lively Brazilian neighborhood street corner at night seen from the front: simple colorful low houses with tiled roofs, a warm glowing street lamp, string lights and small colorful paper flags across the street, deep purple sky with stars. No text, no signs. The bottom third is empty dark asphalt ground."
+ },
+ {
+  "id": "churras",
+  "estilo": "obj",
+  "seed": 303,
+  "w": 768,
+  "h": 768,
+  "prompt": "One small metal street barbecue grill cart seen from the front, long rectangular charcoal grill box full of glowing orange coals with a flat empty metal grate on top, dark red painted metal body, two bicycle wheels below. Nothing on the grate. No text."
+ },
+ {
+  "id": "espeto",
+  "estilo": "obj",
+  "seed": 304,
+  "w": 1024,
+  "h": 512,
+  "prompt": "One single Brazilian beef barbecue skewer lying horizontally, long thin wooden stick passing through six chunky grilled brown beef cubes with char marks and a shiny glaze, side view."
+ },
+ {
+  "id": "cli_a",
+  "estilo": "per",
+  "seed": 305,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a happy hungry young Brazilian woman, age 28, dark brown skin, big curly black hair, big expressive eyes with large white sclera and small dark pupils, closed mouth, green blouse, arms down at her sides."
+ },
+ {
+  "id": "cli_b",
+  "estilo": "per",
+  "seed": 306,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a big happy hungry Brazilian man, age 40, round belly, light brown skin, thick black moustache, big expressive eyes with large white sclera and small dark pupils, closed mouth, blue plain football style shirt with no logo and no number, arms down at his sides."
+ },
+ {
+  "id": "cli_c",
+  "estilo": "per",
+  "seed": 307,
+  "w": 688,
+  "h": 848,
+  "prompt": "Waist-up front view character of a sweet smiling Brazilian grandmother, age 70, white hair in a bun, round glasses pushed up on her head, big expressive eyes with large white sclera and small dark pupils, closed mouth, purple floral dress, arms down at her sides."
+ },
+ {
+  "id": "carne",
+  "estilo": "obj",
+  "seed": 308,
+  "w": 640,
+  "h": 640,
+  "prompt": "One white tray with big raw red beef cubes, seen slightly from above. No text."
+ },
+ {
+  "id": "carvao",
+  "estilo": "obj",
+  "seed": 309,
+  "w": 640,
+  "h": 640,
+  "prompt": "One open brown paper sack full of black charcoal pieces, some pieces on the ground in front, front view. No text, no label."
+ },
+ {
+  "id": "molho",
+  "estilo": "obj",
+  "seed": 310,
+  "w": 640,
+  "h": 640,
+  "prompt": "One red plastic sauce squeeze bottle with a pointed nozzle standing next to a small bowl of yellow cassava flour farofa, front view. No text, no label."
+ },
+ {
+  "id": "beto_triste",
+  "estilo": "per",
+  "seed": 311,
+  "w": 688,
+  "h": 848,
+  "prompt": "The same man with the same face, same hair and same white apron, now soaking wet, flat wet hair, water drops on his face, very sad disappointed expression with raised inner eyebrows, big expressive eyes with large white sclera and small dark pupils, closed mouth, corners of the mouth down, same pose.",
+  "ref": "beto"
+ }
+]
