@@ -42,17 +42,20 @@ Regras da fila:
 | 35 | 7e02e661-62e7-4b91-851e-acaf1bd45384 | dd04ff9a | 02/01 19h | E se você vendesse espetinho todo fim de semana? | 02/01/2027, aprovado e adiantado a pedido do Tom ("o mais rápido possível") | 1c4e7a00-ee3a-43b5-9133-f79b81346241 |
 | 29 | b47f6519-6e79-42b5-9c0a-4f032134e7f2 | 677bea5b | 03/01 11h | 28.800 patinhos caíram no mar. A ciência agradeceu | 31/12, estilo documentário | a6dd8952-6a47-48f6-a27e-89d5b44e603b |
 | 30 | e2d521a7-c990-4386-8375-4713e825c0b7 | 5daceb74 | 03/01 19h | Ele trocou a cor do time. E a torcida se revoltou | 31/12, estilo documentário | 0593d6aa-cdcb-4b30-966c-1c0e4816ea67 |
-| 31 | 16159b9d-f4aa-4a36-ab75-5a69aba7daa1 | 573817bf | 04/01 11h | O exército que perdeu para um pássaro | 01/01/2027, estilo cartoon HQ | 9998a650-6e3f-48b6-9840-63c6dd15db74 |
-| 32 | de229137-5983-4224-af80-3f7601fca70d | ba55557e | 04/01 19h | O dinheiro era falso. As notas, não. | 01/01/2027, estilo cartoon HQ | b8135c2f-6802-4bf7-87b1-112011ba007d |
-| 33 | 738a47a9-5869-4765-9096-d67bb2e7c19f | df5ff3ac | 05/01 11h | Dois anos de obra. Vinte minutos no mar. | 01/01/2027, estilo cartoon HQ | 194fef15-3c80-46cf-8d59-3f95e891553e |
-| 34 | 0284b0b1-cdad-4c2f-82fb-54ef27a3aa3a | 61c7564c | 05/01 19h | A nota de 100 quintilhões que valia 20 centavos | 01/01/2027, estilo cartoon HQ | d17b3a5f-305b-45f1-9ed2-3e61cc1f07e0 |
+| 36 | f5d6c5f9-a1ac-4993-94ae-822620f91555 | ccbaaf9a | 04/01 11h | E se a internet do Brasil caísse por 24 horas? | 02/01/2027, linha "E se..." | e599e9eb-2ee5-475a-8c98-e935c2f1820e |
+| 37 | 43b53e31-1597-4210-be92-e4317819c0a0 | f0d3fa39 | 04/01 19h | E se todo brasileiro ganhasse 1 milhão amanhã? | 02/01/2027, linha "E se..." | b6613ead-b0e6-4fce-956d-56a30c8b46ed |
+| 38 | d4494fac-368d-40e3-8650-f996bc08d300 | 2bd94c50 | 05/01 11h | Elétrico, híbrido ou gasolina: qual sai mais barato? | 02/01/2027, linha "E se..." | c4ccf33e-6ad8-432c-a4c5-c06bad322b87 |
+| 31 | 16159b9d-f4aa-4a36-ab75-5a69aba7daa1 | e6700137 | 05/01 19h | O exército que perdeu para um pássaro | 01/01/2027, estilo cartoon HQ; só a data mudou em 02/01, com o ok do Tom | 9998a650-6e3f-48b6-9840-63c6dd15db74 |
 | 28 | 92d20a42-f950-45eb-af96-2c7b959c806e | 85839c42 | 06/01 11h | Ford construiu uma cidade na Amazônia. E nunca pisou nela | 31/12, estilo documentário; só a data mudou em 02/01, a pedido do Tom | 949a4058-0b0d-4285-a0e6-a3f12f59be18 |
+| 32 | de229137-5983-4224-af80-3f7601fca70d | 4a964eef | 06/01 19h | O dinheiro era falso. As notas, não. | 01/01/2027, estilo cartoon HQ; só a data mudou em 02/01, com o ok do Tom | b8135c2f-6802-4bf7-87b1-112011ba007d |
+| 33 | 738a47a9-5869-4765-9096-d67bb2e7c19f | 97da8d7e | 07/01 11h | Dois anos de obra. Vinte minutos no mar. | 01/01/2027, estilo cartoon HQ; só a data mudou em 02/01, com o ok do Tom | 194fef15-3c80-46cf-8d59-3f95e891553e |
+| 34 | 0284b0b1-cdad-4c2f-82fb-54ef27a3aa3a | a080fca8 | 07/01 19h | A nota de 100 quintilhões que valia 20 centavos | 01/01/2027, estilo cartoon HQ; só a data mudou em 02/01, com o ok do Tom | d17b3a5f-305b-45f1-9ed2-3e61cc1f07e0 |
 
 ## Calendário (novo desde 31/12/2026)
 O canal passou para o estilo documentário (fotos reais, histórias reais). O formato antigo de 1 longo + 7 Shorts por semana parou.
 - 01/01 a 03/01, 11h e 19h: os 6 primeiros Shorts em estilo documentário (itens 25 a 30), 2 por dia.
 - Itens 14 a 24 (SAF e Pix, inclusive o longo do Pix) foram suspensos e ficam privados. Nada foi apagado.
-- 04/01 e 05/01, 11h e 19h: os 4 primeiros Shorts em cartoon HQ (itens 31 a 34), aprovados pelo Tom em 01/01/2027. 
-- Desde 01/01/2027 o canal é no estilo cartoon HQ (branch cartoon-2d), no máximo 2 vídeos por dia, às 11h e 19h. Próximo horário livre: 06/01 19h. Envio previsto: 02/01 = itens 35, 29, 30; 03/01 = 31, 32, 33; 04/01 = 34, 28.
+- 04/01 a 07/01, 11h e 19h: itens 36, 37, 38, 31, 28, 32, 33 e 34. Envio previsto: 36, 37, 38 em 03/01; 31, 28, 32 em 04/01; 33, 34 em 05/01.
+- Desde 02/01/2027 a linha do canal é "E se..." em cartoon HQ (branch cartoon-2d), 2 vídeos por dia, às 11h e 19h. História antiga entra de vez em quando, no máximo 1 por semana. Próximo horário livre: 08/01 11h.
 - Longo novo só depois de ver qual Short prendeu mais.
 - EP005 (Dubai), já produzido no estilo antigo, fica guardado: não agendar sem o Tom pedir.
